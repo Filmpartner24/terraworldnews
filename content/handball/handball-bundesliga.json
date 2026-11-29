@@ -1335,7 +1335,11 @@
    "t1": "Rhein-Neckar-Löwen",
    "t2": "SG BBM Bietigheim",
    "date": "2026-11-28",
-   "time": "19:00"
+   "time": "19:00",
+   "ft": [
+    30,
+    26
+   ]
   },
   {
    "r": 14,
@@ -1499,55 +1503,64 @@
    "r": 17,
    "t1": "THW Kiel",
    "t2": "MT Melsungen",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "time": "19:00"
   },
   {
    "r": 17,
    "t1": "Frisch Auf Göppingen",
    "t2": "HBW Balingen-Weilstetten",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "time": "19:00"
   },
   {
    "r": 17,
    "t1": "Rhein-Neckar-Löwen",
    "t2": "Füchse Berlin",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "time": "20:00"
   },
   {
    "r": 17,
    "t1": "HSV Hamburg",
    "t2": "VfL Gummersbach",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "time": "20:00"
   },
   {
    "r": 17,
    "t1": "SG BBM Bietigheim",
    "t2": "SG Flensburg-Handewitt",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "time": "15:00"
   },
   {
    "r": 17,
    "t1": "TSV Hannover-Burgdorf",
    "t2": "SC Magdeburg",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "time": "16:30"
   },
   {
    "r": 17,
    "t1": "TVB 1898 Stuttgart",
    "t2": "HC Erlangen",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "time": "16:30"
   },
   {
    "r": 17,
    "t1": "TBV Lemgo",
    "t2": "ThSV Eisenach",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "time": "18:00"
   },
   {
    "r": 17,
    "t1": "HSG Wetzlar",
    "t2": "Bergischer HC",
-   "date": "2026-12-20"
+   "date": "2026-12-20",
+   "time": "18:00"
   }
  ],
  "cups": [],
@@ -1599,6 +1612,10 @@
   {
    "n": "hessenschau.de – Handball-Bundesliga, 16. Spieltag",
    "u": "https://www.hessenschau.de/sport/ergebnisse-tabellen/handball-1bl100~_matchday-16.html"
+  },
+  {
+   "n": "Calovo – HBL Spielplan",
+   "u": "https://www.calovo.de/sport/handball/hbl/spielplan"
   }
  ]
 }
