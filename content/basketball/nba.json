@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-11-28",
+ "asof": "2026-11-29",
  "tables": [
   {
    "name": {
@@ -23,7 +23,7 @@
     {
      "team": "Philadelphia 76ers",
      "w": 16,
-     "l": 4
+     "l": 5
     },
     {
      "team": "Atlanta Hawks",
@@ -57,7 +57,7 @@
     },
     {
      "team": "Orlando Magic",
-     "w": 7,
+     "w": 8,
      "l": 10
     },
     {
@@ -66,33 +66,33 @@
      "l": 11
     },
     {
-     "team": "Washington Wizards",
+     "team": "Chicago Bulls",
      "w": 7,
      "l": 12
     },
     {
-     "team": "Chicago Bulls",
-     "w": 6,
-     "l": 12
+     "team": "Washington Wizards",
+     "w": 7,
+     "l": 13
     },
     {
      "team": "Indiana Pacers",
      "w": 6,
-     "l": 13
-    },
-    {
-     "team": "Charlotte Hornets",
-     "w": 4,
-     "l": 13
+     "l": 14
     },
     {
      "team": "Brooklyn Nets",
+     "w": 5,
+     "l": 14
+    },
+    {
+     "team": "Charlotte Hornets",
      "w": 4,
      "l": 14
     },
     {
      "team": "Milwaukee Bucks",
-     "w": 2,
+     "w": 3,
      "l": 18
     }
    ]
@@ -118,13 +118,13 @@
      "l": 4
     },
     {
-     "team": "Memphis Grizzlies",
+     "team": "Houston Rockets",
      "w": 15,
      "l": 5
     },
     {
-     "team": "Houston Rockets",
-     "w": 14,
+     "team": "Memphis Grizzlies",
+     "w": 15,
      "l": 5
     },
     {
@@ -148,14 +148,14 @@
      "l": 7
     },
     {
-     "team": "Oklahoma City Thunder",
+     "team": "Golden State Warriors",
      "w": 10,
      "l": 9
     },
     {
-     "team": "Golden State Warriors",
+     "team": "Oklahoma City Thunder",
      "w": 10,
-     "l": 9
+     "l": 10
     },
     {
      "team": "Phoenix Suns",
@@ -186,42 +186,6 @@
   }
  ],
  "matches": [
-  {
-   "t1": "New York Knicks",
-   "t2": "Miami Heat",
-   "date": "2026-11-27",
-   "ft": [
-    105,
-    108
-   ]
-  },
-  {
-   "t1": "Detroit Pistons",
-   "t2": "Milwaukee Bucks",
-   "date": "2026-11-27",
-   "ft": [
-    113,
-    98
-   ]
-  },
-  {
-   "t1": "Indiana Pacers",
-   "t2": "Philadelphia 76ers",
-   "date": "2026-11-27",
-   "ft": [
-    87,
-    111
-   ]
-  },
-  {
-   "t1": "Toronto Raptors",
-   "t2": "Brooklyn Nets",
-   "date": "2026-11-27",
-   "ft": [
-    124,
-    100
-   ]
-  },
   {
    "t1": "Boston Celtics",
    "t2": "Atlanta Hawks",
@@ -280,25 +244,37 @@
    "t1": "Washington Wizards",
    "t2": "Orlando Magic",
    "date": "2026-11-28",
-   "time": "23:00"
+   "ft": [
+    91,
+    116
+   ]
   },
   {
    "t1": "Charlotte Hornets",
    "t2": "Brooklyn Nets",
-   "date": "2026-11-29",
-   "time": "00:00"
-  },
-  {
-   "t1": "Chicago Bulls",
-   "t2": "Indiana Pacers",
-   "date": "2026-11-29",
-   "time": "02:00"
+   "date": "2026-11-28",
+   "ft": [
+    116,
+    118
+   ]
   },
   {
    "t1": "Milwaukee Bucks",
    "t2": "Oklahoma City Thunder",
-   "date": "2026-11-29",
-   "time": "02:00"
+   "date": "2026-11-28",
+   "ft": [
+    119,
+    111
+   ]
+  },
+  {
+   "t1": "Houston Rockets",
+   "t2": "Philadelphia 76ers",
+   "date": "2026-11-28",
+   "ft": [
+    131,
+    93
+   ]
   },
   {
    "t1": "Cleveland Cavaliers",
@@ -327,20 +303,24 @@
  ],
  "src": [
   {
-   "n": "ESPN – NBA Standings 2026-27 (abgerufen 28.11.2026, nach den Spielen vom 27.11.2026 US-Zeit)",
+   "n": "ESPN – NBA Standings 2026-27 (abgerufen 29.11.2026, nach den Spielen vom 28.11.2026 US-Zeit)",
    "u": "https://www.espn.com/nba/standings"
   },
   {
-   "n": "NBA.com – Emirates NBA Cup Nov. 27: Recap, Final Group Games & Brackets (28.11.2026)",
-   "u": "https://www.nba.com/news/emirates-nba-cup-live-updates-november-27"
+   "n": "ESPN/AP – Rockets 131-93 76ers (28.11.2026)",
+   "u": "https://www.espn.com/nba/recap/_/gameId/401910050"
   },
   {
-   "n": "ESPN/AP – Heat 108-105 Knicks (27.11.2026)",
-   "u": "https://www.espn.com/nba/recap?gameId=401909326"
+   "n": "ESPN/AP – Bucks 119-111 Thunder (28.11.2026)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910049"
   },
   {
-   "n": "CBNC – Saturday Morning NBA Recap, 28.11.2026 (Ergebnisse und Spiele vom 28.11.)",
-   "u": "https://cbnc.com/saturday-morning-nba-recap-november-28-2026/"
+   "n": "ESPN/AP – Nets 118-116 Hornets (28.11.2026)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910047"
+  },
+  {
+   "n": "ESPN/AP – Magic 116-91 Wizards (28.11.2026)",
+   "u": "https://www.espn.com/nba/recap/_/gameId/401910046"
   },
   {
    "n": "OG.com – NBA Weekend Schedule Nov. 27–29, 2026 (Anwurfzeiten ET, in deutsche Zeit umgerechnet)",
