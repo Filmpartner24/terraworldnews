@@ -10,7 +10,7 @@
   "de": "World Boxing Council",
   "en": "World Boxing Council"
  },
- "asof": "2026-11-28",
+ "asof": "2026-11-29",
  "champions": [
   {
    "div": {
@@ -22,9 +22,9 @@
    "name": "Agit Kabayel",
    "country": "Deutschland",
    "note": {
-    "bg": "Повишен в редовен шампион през юни 2026 след отказа на Усик от титлата",
-    "de": "Im Juni 2026 nach Titelniederlegung von Usyk zum regulären Champion erhoben",
-    "en": "Elevated to full champion in June 2026 after Usyk vacated"
+    "bg": "Обявен за редовен шампион през юни 2026 г. след отказа на Усик; първа защита на 28.11.2026 г. срещу Нелсън Хиса (ТКО 2)",
+    "de": "Im Juni 2026 nach Titelniederlegung von Usyk zum regulären Champion erhoben; erste Verteidigung am 28.11.2026 gegen Nelson Hysa (TKO 2)",
+    "en": "Elevated to full champion in June 2026 after Usyk vacated; first defence on 28 Nov 2026 vs Nelson Hysa (TKO 2)"
    }
   },
   {
@@ -220,23 +220,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-11-28",
-   "place": "Düsseldorf, Deutschland",
-   "f1": "Agit Kabayel",
-   "f2": "Nelson Hysa",
-   "div": {
-    "bg": "Тежка категория",
-    "de": "Schwergewicht",
-    "en": "Heavyweight"
-   },
-   "title": {
-    "bg": "Световна титла на WBC",
-    "de": "WBC-WM",
-    "en": "WBC world title"
-   },
-   "note": "Merkur Spiel-Arena; erste Titelverteidigung"
-  },
-  {
    "date": "2026-12-05",
    "place": "Glendale (Arizona), USA",
    "f1": "David Benavidez",
@@ -306,6 +289,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-11-28",
+   "place": "Merkur Spiel-Arena, Düsseldorf, Deutschland",
+   "f1": "Agit Kabayel",
+   "f2": "Nelson Hysa",
+   "res": {
+    "bg": "ТКО 2-ри рунд (2:42, хавлия от ъгъла)",
+    "de": "TKO 2. Runde (2:42, Handtuch aus der Ecke)",
+    "en": "TKO round 2 (2:42, corner threw in the towel)"
+   },
+   "div": {
+    "bg": "Тежка категория",
+    "de": "Schwergewicht",
+    "en": "Heavyweight"
+   },
+   "title": {
+    "bg": "Световна титла на WBC",
+    "de": "WBC-WM",
+    "en": "WBC world title"
+   }
+  },
   {
    "date": "2026-11-07",
    "place": "AO Arena, Manchester, Großbritannien",
@@ -518,6 +522,10 @@
   }
  ],
  "src": [
+  {
+   "n": "ESPN, 28.11.2026",
+   "u": "https://africa.espn.com/boxing/story/_/id/50626164/agit-kabayel-nelson-hysa-defends-wbc-heavyweight-title"
+  },
   {
    "n": "Boxing Insider – Zuffa Boxing 13 results (14.11.2026)",
    "u": "https://www.boxinginsider.com/headlines/zuffa-boxing-13-results-adames-outpoints-warburton-in-riyadh-castro-upsets-butaev/"
