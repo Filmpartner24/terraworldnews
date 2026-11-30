@@ -10,7 +10,7 @@
   "de": "World Boxing Organization",
   "en": "World Boxing Organization"
  },
- "asof": "2026-11-28",
+ "asof": "2026-11-30",
  "champions": [
   {
    "div": {
@@ -112,9 +112,9 @@
    "name": "Shakur Stevenson",
    "country": "USA",
    "note": {
-    "de": "Verhandlungsfrist für die Pflichtverteidigung gegen Raymond Muratalla ohne Einigung abgelaufen; laut Dan Rafael Börsenversteigerung am 30.11.2026 (75/25)",
-    "bg": "Срокът за преговори за задължителната защита срещу Реймънд Мураталя изтече без споразумение; според Дан Рафаел търг на 30.11.2026 г. (75/25)",
-    "en": "Negotiation period for mandatory defence against Raymond Muratalla expired without a deal; purse bid on 30.11.2026 (75/25), per Dan Rafael"
+    "de": "Pflichtverteidigung gegen Raymond Muratalla: WBO verlängerte die Verhandlungsfrist nach „erheblichen Fortschritten“ bis 07.12.2026; die für 30.11. geplante Börsenversteigerung wurde verschoben (The Ring, 29.11.2026)",
+    "bg": "Задължителна защита срещу Реймънд Мураталя: WBO удължи срока за преговори до 07.12.2026 г. след „значителен напредък“; търгът, планиран за 30.11., е отложен (The Ring, 29.11.2026)",
+    "en": "Mandatory defence against Raymond Muratalla: WBO extended the negotiation period to 07.12.2026 after \"significant progress\"; the purse bid planned for 30.11 was postponed (The Ring, 29.11.2026)"
    }
   },
   {
@@ -214,22 +214,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-11-29",
-   "place": "Ryogoku Kokugikan, Tokio, Japan",
-   "f1": "Kenshiro Teraji",
-   "f2": "Jassiel Amador",
-   "div": {
-    "bg": "Супер муха категория",
-    "de": "Superfliegengewicht",
-    "en": "Super Flyweight"
-   },
-   "title": {
-    "bg": "Световна титла на WBO",
-    "de": "WBO-WM",
-    "en": "WBO world title"
-   }
-  },
   {
    "date": "2026-12-05",
    "place": "Glendale (Arizona), USA",
@@ -350,6 +334,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-11-29",
+   "place": "Ryogoku Kokugikan, Tokio, Japan",
+   "f1": "Kenshiro Teraji",
+   "f2": "Jassiel Amador",
+   "res": {
+    "bg": "КО в 5-ия рунд",
+    "de": "KO 5. Runde",
+    "en": "KO round 5"
+   },
+   "div": {
+    "bg": "Супер муха категория",
+    "de": "Superfliegengewicht",
+    "en": "Super Flyweight"
+   },
+   "title": {
+    "bg": "Световна титла на WBO",
+    "de": "WBO-WM",
+    "en": "WBO world title"
+   }
+  },
   {
    "date": "2026-11-14",
    "place": "Dignity Health Sports Park, Carson (Kalifornien), USA",
@@ -649,6 +654,18 @@
   {
    "n": "Boxing 24/7, 23.11.2026",
    "u": "https://www.boxing247.com/boxing-news/devin-haney-refuses-vada-amendment-for-liam-paro-fight/311482"
+  },
+  {
+   "n": "The Ring, 29.11.2026",
+   "u": "https://www.ringmagazine.com/news/masuda-beats-tsutsumi-in-thriller-after-teraji-jimenez-retain-titles-125DORruq9eCVvI1Sqfexi"
+  },
+  {
+   "n": "FIGHTMAG, 29.11.2026",
+   "u": "https://www.fightmag.com/boxing-riku-masuda-vs-seiya-tsutsumi-2-live-results/"
+  },
+  {
+   "n": "The Ring, 29.11.2026",
+   "u": "https://www.ringmagazine.com/news/stevenson-muratalla-talks-progressing-purse-bid-delayed-6LUS9CcfjoO0axeJoxCh12"
   }
  ]
 }
