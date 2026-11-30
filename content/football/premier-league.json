@@ -1247,7 +1247,10 @@
    "time": "15:00",
    "t1": "Arsenal FC",
    "t2": "Manchester City FC",
-   "ft": null
+   "ft": [
+    2,
+    2
+   ]
   },
   {
    "r": 12,
@@ -1266,7 +1269,10 @@
    "time": "15:00",
    "t1": "Everton FC",
    "t2": "Liverpool FC",
-   "ft": null
+   "ft": [
+    1,
+    1
+   ]
   },
   {
    "r": 12,
@@ -1274,7 +1280,10 @@
    "time": "15:00",
    "t1": "Fulham FC",
    "t2": "AFC Bournemouth",
-   "ft": null
+   "ft": [
+    1,
+    2
+   ]
   },
   {
    "r": 12,
@@ -1293,7 +1302,10 @@
    "time": "15:00",
    "t1": "Brighton & Hove Albion FC",
    "t2": "Newcastle United FC",
-   "ft": null
+   "ft": [
+    0,
+    1
+   ]
   },
   {
    "r": 12,
@@ -1301,7 +1313,10 @@
    "time": "15:00",
    "t1": "Sunderland AFC",
    "t2": "Tottenham Hotspur FC",
-   "ft": null
+   "ft": [
+    0,
+    2
+   ]
   },
   {
    "r": 12,
@@ -1309,7 +1324,10 @@
    "time": "15:00",
    "t1": "Crystal Palace FC",
    "t2": "Hull City AFC",
-   "ft": null
+   "ft": [
+    2,
+    3
+   ]
   },
   {
    "r": 13,
@@ -3820,6 +3838,10 @@
   {
    "n": "Sky Sports – Premier League Ergebnisse",
    "u": "https://www.skysports.com/premier-league-scores-fixtures"
+  },
+  {
+   "n": "CBS Sports – Premier League Ergebnisse (29.11.2026)",
+   "u": "https://www.cbssports.com/soccer/premier-league/schedule/"
   }
  ]
 }

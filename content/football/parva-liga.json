@@ -1189,7 +1189,8 @@
    "time": "15:15",
    "t1": "Botev Vratsa",
    "t2": "Ludogorets Razgrad",
-   "ft": null
+   "ft": null,
+   "status": "postponed"
   },
   {
    "r": 16,
@@ -1208,7 +1209,10 @@
    "time": "13:30",
    "t1": "Arda Kardzhali",
    "t2": "CSKA 1948",
-   "ft": null
+   "ft": [
+    2,
+    1
+   ]
   },
   {
    "r": 16,
@@ -1216,7 +1220,8 @@
    "time": "16:00",
    "t1": "Septemvri Sofia",
    "t2": "Levski Sofia",
-   "ft": null
+   "ft": null,
+   "status": "postponed"
   },
   {
    "r": 16,
@@ -1981,6 +1986,22 @@
   {
    "n": "Фокус – Ботев Враца – Лудогорец отложен за 29.11.2026",
    "u": "https://www.focus-news.net/sport/3063511.html"
+  },
+  {
+   "n": "Fakti.bg – Арда – ЦСКА 1948 2:1 (29.11.2026)",
+   "u": "https://fakti.bg/sport/1105886-arda-nadvi-cska-1948-s-2-1-v-snejen-mach"
+  },
+  {
+   "n": "Sportal.bg – Арда – ЦСКА 1948 (29.11.2026)",
+   "u": "https://sportal.bg/news-2026112914173411096"
+  },
+  {
+   "n": "БНР – Септември – Левски отложен заради снега (29.11.2026)",
+   "u": "https://bnrnews.bg/main/post/565146/zaradi-snega-otlozhiha-macha-septemvri-levski-s-24-chasa"
+  },
+  {
+   "n": "24 часа – Снегът и програмата в елита (30.11.2026)",
+   "u": "https://www.24chasa.bg/sport/article/24020989"
   }
  ]
 }
