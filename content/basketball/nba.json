@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-11-29",
+ "asof": "2026-11-30",
  "tables": [
   {
    "name": {
@@ -27,42 +27,42 @@
     },
     {
      "team": "Atlanta Hawks",
-     "w": 12,
+     "w": 13,
      "l": 6
     },
     {
      "team": "Detroit Pistons",
      "w": 12,
-     "l": 6
-    },
-    {
-     "team": "Boston Celtics",
-     "w": 12,
-     "l": 7
-    },
-    {
-     "team": "New York Knicks",
-     "w": 12,
      "l": 7
     },
     {
      "team": "Miami Heat",
-     "w": 11,
+     "w": 12,
      "l": 7
     },
     {
-     "team": "Cleveland Cavaliers",
+     "team": "Boston Celtics",
+     "w": 12,
+     "l": 8
+    },
+    {
+     "team": "New York Knicks",
+     "w": 12,
+     "l": 8
+    },
+    {
+     "team": "Orlando Magic",
      "w": 9,
      "l": 10
     },
     {
-     "team": "Orlando Magic",
-     "w": 8,
-     "l": 10
+     "team": "Cleveland Cavaliers",
+     "w": 9,
+     "l": 11
     },
     {
      "team": "Toronto Raptors",
-     "w": 7,
+     "w": 8,
      "l": 11
     },
     {
@@ -109,12 +109,12 @@
    "rows": [
     {
      "team": "San Antonio Spurs",
-     "w": 16,
+     "w": 17,
      "l": 4
     },
     {
      "team": "Los Angeles Lakers",
-     "w": 15,
+     "w": 16,
      "l": 4
     },
     {
@@ -125,21 +125,16 @@
     {
      "team": "Memphis Grizzlies",
      "w": 15,
-     "l": 5
+     "l": 6
     },
     {
      "team": "Minnesota Timberwolves",
-     "w": 14,
+     "w": 15,
      "l": 6
     },
     {
      "team": "Portland Trail Blazers",
-     "w": 13,
-     "l": 6
-    },
-    {
-     "team": "Denver Nuggets",
-     "w": 11,
+     "w": 14,
      "l": 6
     },
     {
@@ -148,8 +143,13 @@
      "l": 7
     },
     {
+     "team": "Denver Nuggets",
+     "w": 11,
+     "l": 7
+    },
+    {
      "team": "Golden State Warriors",
-     "w": 10,
+     "w": 11,
      "l": 9
     },
     {
@@ -160,171 +160,219 @@
     {
      "team": "Phoenix Suns",
      "w": 9,
-     "l": 9
+     "l": 10
     },
     {
      "team": "New Orleans Pelicans",
      "w": 6,
-     "l": 14
+     "l": 15
     },
     {
      "team": "LA Clippers",
      "w": 4,
-     "l": 14
+     "l": 15
     },
     {
      "team": "Utah Jazz",
-     "w": 3,
+     "w": 4,
      "l": 17
     },
     {
      "team": "Sacramento Kings",
      "w": 2,
-     "l": 16
+     "l": 17
     }
    ]
   }
  ],
  "matches": [
   {
-   "t1": "Boston Celtics",
-   "t2": "Atlanta Hawks",
-   "date": "2026-11-27",
-   "ft": [
-    86,
-    87
-   ]
-  },
-  {
-   "t1": "Minnesota Timberwolves",
-   "t2": "Memphis Grizzlies",
-   "date": "2026-11-27",
-   "ft": [
-    109,
-    114
-   ]
-  },
-  {
-   "t1": "Phoenix Suns",
-   "t2": "Dallas Mavericks",
-   "date": "2026-11-27",
-   "ft": [
-    109,
-    113
-   ]
-  },
-  {
-   "t1": "San Antonio Spurs",
-   "t2": "Los Angeles Lakers",
-   "date": "2026-11-27",
-   "ft": [
-    99,
-    96
-   ]
-  },
-  {
-   "t1": "Utah Jazz",
-   "t2": "Denver Nuggets",
-   "date": "2026-11-27",
-   "ft": [
-    107,
-    120
-   ]
-  },
-  {
-   "t1": "Portland Trail Blazers",
-   "t2": "Golden State Warriors",
-   "date": "2026-11-27",
-   "ft": [
-    116,
-    94
-   ]
-  },
-  {
-   "t1": "Washington Wizards",
+   "t1": "Detroit Pistons",
    "t2": "Orlando Magic",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "ft": [
-    91,
-    116
-   ]
-  },
-  {
-   "t1": "Charlotte Hornets",
-   "t2": "Brooklyn Nets",
-   "date": "2026-11-28",
-   "ft": [
-    116,
-    118
-   ]
-  },
-  {
-   "t1": "Milwaukee Bucks",
-   "t2": "Oklahoma City Thunder",
-   "date": "2026-11-28",
-   "ft": [
-    119,
-    111
-   ]
-  },
-  {
-   "t1": "Houston Rockets",
-   "t2": "Philadelphia 76ers",
-   "date": "2026-11-28",
-   "ft": [
-    131,
-    93
+    101,
+    108
    ]
   },
   {
    "t1": "Cleveland Cavaliers",
    "t2": "Miami Heat",
    "date": "2026-11-29",
-   "time": "21:30"
+   "ft": [
+    119,
+    124
+   ]
   },
   {
    "t1": "Memphis Grizzlies",
    "t2": "Los Angeles Lakers",
    "date": "2026-11-29",
-   "time": "22:00"
+   "ft": [
+    95,
+    103
+   ]
   },
   {
    "t1": "San Antonio Spurs",
    "t2": "Boston Celtics",
    "date": "2026-11-29",
-   "time": "22:00"
+   "ft": [
+    126,
+    105
+   ]
   },
   {
    "t1": "Utah Jazz",
    "t2": "Phoenix Suns",
    "date": "2026-11-29",
-   "time": "23:00"
+   "ft": [
+    112,
+    105
+   ]
+  },
+  {
+   "t1": "Toronto Raptors",
+   "t2": "Denver Nuggets",
+   "date": "2026-11-29",
+   "ft": [
+    118,
+    105
+   ]
+  },
+  {
+   "t1": "New York Knicks",
+   "t2": "Atlanta Hawks",
+   "date": "2026-11-29",
+   "ft": [
+    108,
+    132
+   ]
+  },
+  {
+   "t1": "Sacramento Kings",
+   "t2": "Minnesota Timberwolves",
+   "date": "2026-11-29",
+   "ft": [
+    98,
+    116
+   ]
+  },
+  {
+   "t1": "Portland Trail Blazers",
+   "t2": "New Orleans Pelicans",
+   "date": "2026-11-29",
+   "ft": [
+    112,
+    109
+   ]
+  },
+  {
+   "t1": "Golden State Warriors",
+   "t2": "LA Clippers",
+   "date": "2026-11-29",
+   "ft": [
+    105,
+    103
+   ]
+  },
+  {
+   "t1": "Charlotte Hornets",
+   "t2": "Washington Wizards",
+   "date": "2026-12-01",
+   "time": "01:00"
+  },
+  {
+   "t1": "Detroit Pistons",
+   "t2": "Denver Nuggets",
+   "date": "2026-12-01",
+   "time": "01:00"
+  },
+  {
+   "t1": "Houston Rockets",
+   "t2": "Los Angeles Lakers",
+   "date": "2026-12-01",
+   "time": "01:30"
+  },
+  {
+   "t1": "Brooklyn Nets",
+   "t2": "Oklahoma City Thunder",
+   "date": "2026-12-01",
+   "time": "01:30"
+  },
+  {
+   "t1": "Dallas Mavericks",
+   "t2": "Boston Celtics",
+   "date": "2026-12-01",
+   "time": "02:00"
+  },
+  {
+   "t1": "Milwaukee Bucks",
+   "t2": "San Antonio Spurs",
+   "date": "2026-12-01",
+   "time": "02:00"
+  },
+  {
+   "t1": "Sacramento Kings",
+   "t2": "New Orleans Pelicans",
+   "date": "2026-12-01",
+   "time": "04:00"
+  },
+  {
+   "t1": "Cleveland Cavaliers",
+   "t2": "Indiana Pacers",
+   "date": "2026-12-02",
+   "time": "01:00"
+  },
+  {
+   "t1": "Philadelphia 76ers",
+   "t2": "Memphis Grizzlies",
+   "date": "2026-12-02",
+   "time": "01:00"
+  },
+  {
+   "t1": "Miami Heat",
+   "t2": "Atlanta Hawks",
+   "date": "2026-12-02",
+   "time": "01:30"
   }
  ],
  "src": [
   {
-   "n": "ESPN – NBA Standings 2026-27 (abgerufen 29.11.2026, nach den Spielen vom 28.11.2026 US-Zeit)",
-   "u": "https://www.espn.com/nba/standings"
+   "n": "ESPN/AP – Raptors 118-105 Nuggets (29.11.2026, mit Tabellenstand nach den Spielen)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910057"
   },
   {
-   "n": "ESPN/AP – Rockets 131-93 76ers (28.11.2026)",
-   "u": "https://www.espn.com/nba/recap/_/gameId/401910050"
+   "n": "ESPN/AP – Spurs 126-105 Celtics (29.11.2026)",
+   "u": "https://www.espn.com/nba/recap/_/gameId/401910052"
   },
   {
-   "n": "ESPN/AP – Bucks 119-111 Thunder (28.11.2026)",
-   "u": "https://www.espn.com/nba/recap?gameId=401910049"
+   "n": "ESPN/AP – Hawks 132-108 Knicks (29.11.2026)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910056"
   },
   {
-   "n": "ESPN/AP – Nets 118-116 Hornets (28.11.2026)",
-   "u": "https://www.espn.com/nba/recap?gameId=401910047"
+   "n": "ESPN/AP – Lakers 103-95 Grizzlies (29.11.2026)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910051"
   },
   {
-   "n": "ESPN/AP – Magic 116-91 Wizards (28.11.2026)",
-   "u": "https://www.espn.com/nba/recap/_/gameId/401910046"
+   "n": "ESPN – Warriors 105-103 Clippers (29.11.2026)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910059"
   },
   {
-   "n": "OG.com – NBA Weekend Schedule Nov. 27–29, 2026 (Anwurfzeiten ET, in deutsche Zeit umgerechnet)",
-   "u": "https://og.com/learn/nba-weekend-schedule-predictions-nov-27-29-2026"
+   "n": "ESPN – Heat 124-119 Cavaliers (29.11.2026)",
+   "u": "https://www.espn.com/nba/game/_/gameId/401910054/heat-cavaliers"
+  },
+  {
+   "n": "ESPN – Jazz 112-105 Suns (29.11.2026)",
+   "u": "https://www.espn.com/nba/game/_/gameId/401910053/suns-jazz"
+  },
+  {
+   "n": "ABC News/AP – Franz Wagner's 31 points and Desmond Bane's 27 lead Magic to 108-101 win over Pistons (29.11.2026)",
+   "u": "https://abcnews.com/Sports/wireStory/franz-wagners-31-points-desmond-banes-27-lead-138522928"
+  },
+  {
+   "n": "Sport Flash – NBA-Spielplan 30.11./01.12.2026 (US-Ostküstenzeit, in deutsche Zeit umgerechnet)",
+   "u": "https://www.sport-flash.com/sports/basketball/us/calendar/2026-11-30/nba-2026-2027"
   },
   {
    "n": "NBA.com – Standings",
