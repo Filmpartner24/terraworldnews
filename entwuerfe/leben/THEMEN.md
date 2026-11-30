@@ -52,3 +52,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-11-25 – Heiligabend und Silvester: Wer arbeiten muss – und welche Zuschläge in DE und BG gelten – Entwurf
 - 2026-11-26 – Krank im Winterurlaub: Was die EHIC in Deutschland und Bulgarien zahlt – und was nicht – Entwurf
 - 2026-11-27 – Altes Handy weg? So löschst du es sicher – und hier gibst du es in DE und BG ab – Entwurf
+- 2026-11-30 – Gutscheine von 2023 verfallen an Silvester – und was in Bulgarien für Lewa-Gutscheine gilt – Entwurf
