@@ -1,0 +1,413 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "id": "aws-reinvent-entwickler-keynote",
+   "s": "ai",
+   "time": "12:41",
+   "kl": {
+    "de": "Neues Produkt",
+    "bg": "Нов продукт",
+    "en": "New product"
+   },
+   "yt": {
+    "id": "4AiKCcx825g",
+    "ch": "AWS Events",
+    "kind": "video",
+    "t": {
+     "de": "AWS re:Invent 2026 - Developer Keynote",
+     "bg": "AWS re:Invent 2026 - Developer Keynote",
+     "en": "AWS re:Invent 2026 - Developer Keynote"
+    }
+   },
+   "src": [
+    {
+     "n": "AWS News Blog – AWS builds new paths from idea to app for developers (30.11.2026)",
+     "u": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
+    },
+    {
+     "n": "The Singju Post – AWS re:Invent 2026: Developer Keynote (Transcript) (01.12.2026)",
+     "u": "https://singjupost.com/aws-reinvent-2026-developer-keynote-transcript/"
+    },
+    {
+     "n": "AWS Events auf YouTube: AWS re:Invent 2026 - Developer Keynote",
+     "u": "https://www.youtube.com/watch?v=4AiKCcx825g"
+    }
+   ],
+   "de": {
+    "t": "In unter einer Minute online: AWS baut Amplify neu und schickt KI-Agenten-Teams los",
+    "d": "In der Entwickler-Keynote der re:Invent hat AWS ein neues Amplify, gemeinsame Kiro-Agenten-Teams und das Fehlersuch-Projekt C2 vorgestellt. Der Einstieg in Amplify ist kostenlos.",
+    "body": [
+     "Amazons Cloudsparte AWS hat auf ihrer Konferenz re:Invent in Las Vegas am frühen Dienstagmorgen (MEZ) die Entwickler-Keynote abgehalten. Wichtigste Neuheit ist ein komplett neues AWS Amplify: Es bündelt Hosting, Datenbank und Anmeldung und soll eine App laut AWS in weniger als einer Minute vom Code zur fertigen Internetadresse bringen – per Befehl, per Git-Push oder durch einen KI-Programmierassistenten. Amplify erkennt nach Firmenangaben mehr als 15 Web-Frameworks, legt getrennte Vorschau- und Produktivumgebungen an und kann fehlerhafte Versionen in einem Schritt zurücknehmen.",
+     "Der Basistarif kostet 0 Dollar im Monat ohne Zeitlimit, Pauschaltarife beginnen bei 20 Dollar. Für Teams kündigte AWS zudem eine gemeinsame „Kiro Crew“ an: Mehrere Entwickler teilen sich damit eine Gruppe von KI-Agenten mit gemeinsamem Gedächtnis; Rückmeldungen des Teams werden zu überprüfbaren Fähigkeiten der Agenten. Das Open-Source-Werkzeug Strands Harness für eigene Agenten verbrauchte laut AWS in sechs Tests 28 Prozent weniger Tokens als andere verbreitete Lösungen mit denselben Modellen.",
+     "Außerdem stellte AWS-Ingenieur Marc Brooker „Project C2“ vor, das KI-Modelle mit automatischem logischem Beweisen kombiniert, um schwer auffindbare Fehler etwa bei gleichzeitig laufenden Prozessen aufzuspüren. Es startet als geschlossene Vorschau; laut Mitschnitt fand es in 22 verbreiteten Open-Source-Datenbanken und Speichersystemen knapp 800 reproduzierbare Fehler. Die Hauptkeynote von AWS-Chef Matt Garman folgt am Dienstag."
+    ]
+   },
+   "bg": {
+    "t": "Онлайн за под минута: AWS обновява Amplify и пуска екипи от AI агенти",
+    "d": "В ключовата лекция за разработчици на re:Invent AWS представи нов Amplify, общи екипи от агенти Kiro и проекта за откриване на грешки C2. Началният достъп до Amplify е безплатен.",
+    "body": [
+     "Облачното подразделение на Amazon AWS проведе рано във вторник сутринта (централноевропейско време) ключовата лекция за разработчици на конференцията си re:Invent в Лас Вегас. Най-важната новост е изцяло нов AWS Amplify: той обединява хостинг, база данни и вход за потребители и според AWS довежда едно приложение от кода до работещ интернет адрес за по-малко от минута – с команда, с Git push или чрез AI асистент за програмиране. По данни на компанията Amplify разпознава над 15 уеб фреймуърка, създава отделни среди за преглед и за работа и може да върне неуспешна версия с една стъпка.",
+     "Основният план струва 0 долара на месец без времево ограничение, а плановете с фиксирана цена започват от 20 долара. За екипи AWS обяви и обща „Kiro Crew“: няколко разработчици споделят група AI агенти с обща памет, а обратната връзка на екипа се превръща в проверими умения на агентите. Инструментът с отворен код Strands Harness за собствени агенти е изразходвал според AWS в шест теста с 28 процента по-малко токени от други разпространени решения със същите модели.",
+     "Инженерът на AWS Марк Брукър представи и „Project C2“, който съчетава AI модели с автоматично логическо доказване, за да открива трудни за намиране грешки, например при едновременно работещи процеси. Той стартира като затворена предварителна версия; според записа е открил близо 800 възпроизводими грешки в 22 разпространени бази данни и системи за съхранение с отворен код. Основната лекция на шефа на AWS Мат Гарман следва във вторник."
+    ]
+   },
+   "en": {
+    "t": "Live in under a minute: AWS rebuilds Amplify and sends out teams of AI agents",
+    "d": "At the re:Invent developer keynote, AWS unveiled a new Amplify, shared Kiro agent crews for teams and the bug-hunting Project C2. Getting started with Amplify is free.",
+    "body": [
+     "Amazon's cloud unit AWS held the developer keynote of its re:Invent conference in Las Vegas in the early hours of Tuesday (CET). The main launch is an entirely new AWS Amplify: it bundles hosting, a database and sign-in and, according to AWS, takes an app from code to a live web address in under a minute – via a command, a Git push or an AI coding assistant. The company says Amplify recognises more than 15 web frameworks, sets up separate preview and production environments and can roll back a faulty release in one step.",
+     "The Basic plan costs $0 a month with no time limit; flat-rate plans start at $20. For teams, AWS also announced a shared \"Kiro Crew\": several developers share a group of AI agents with a common memory, and the team's feedback becomes skills that anyone on the team can inspect. AWS says its open-source Strands Harness for building agents used 28 percent fewer tokens than other popular harnesses running the same models across six benchmarks.",
+     "AWS engineer Marc Brooker also presented \"Project C2\", which combines AI models with automated reasoning to track down hard-to-find bugs, for example in concurrently running processes. It launches as a gated preview; according to the keynote transcript, it found nearly 800 reproducible bugs in 22 widely used open-source databases and storage systems. AWS CEO Matt Garman's main keynote follows on Tuesday."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-01/aws-reinvent-entwickler-keynote.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Dietmar Rabich",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Las_Vegas_(Nevada,_USA),_The_Venetian_--_2012_--_6339.jpg",
+    "alt": {
+     "de": "Symbolbild: Das Hotel The Venetian in Las Vegas, einer der Veranstaltungsorte der re:Invent (Archivbild 2012)",
+     "bg": "Символна снимка: хотел The Venetian в Лас Вегас, едно от местата на re:Invent (архивна снимка, 2012 г.)",
+     "en": "Symbolic image: The Venetian hotel in Las Vegas, one of the re:Invent venues (archive image, 2012)"
+    }
+   }
+  },
+  {
+   "id": "openai-vier-jahre-chatgpt-kontrolle",
+   "s": "ai",
+   "time": "12:41",
+   "kl": {
+    "de": "Grundsatz",
+    "bg": "Принцип",
+    "en": "Principles"
+   },
+   "yt": {
+    "id": "S01Brt-Svdw",
+    "ch": "OpenAI",
+    "kind": "video",
+    "t": {
+     "de": "4 years of ChatGPT",
+     "bg": "4 years of ChatGPT",
+     "en": "4 years of ChatGPT"
+    }
+   },
+   "src": [
+    {
+     "n": "OpenAI – People must remain in control of the future (30.11.2026)",
+     "u": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+     "n": "OpenAI auf YouTube: 4 years of ChatGPT (30.11.2026)",
+     "u": "https://www.youtube.com/watch?v=S01Brt-Svdw"
+    }
+   ],
+   "de": {
+    "t": "Vier Jahre ChatGPT: OpenAI will Superintelligenz nur mit Obergrenzen bauen",
+    "d": "Zum vierten Geburtstag von ChatGPT fordert OpenAI gemeinsame Standards für alle KI-Labore: Wie klug eine Superintelligenz im Vergleich zum Menschen werden darf, soll begrenzt werden.",
+    "body": [
+     "Genau vier Jahre nach dem Start von ChatGPT am 30. November 2022 hat OpenAI ein Grundsatzpapier veröffentlicht. Unter dem Titel „People must remain in control of the future“ („Die Menschen müssen die Kontrolle über die Zukunft behalten“) schreiben Firmenchef Sam Altman, Präsident Greg Brockman und das Unternehmen, KI solle die Menschen stärken – das sei zugleich der Grund, weiterzubauen, und der Grund, der Leistungsfähigkeit einer Superintelligenz im Vergleich zum Menschen Grenzen zu setzen. Außerdem veröffentlichte OpenAI ein Video zum Jubiläum auf YouTube.",
+     "OpenAI schlägt zwei Prinzipien für gemeinsame Standards der Branche vor: Erstens soll es sich weiterentwickelnde Obergrenzen dafür geben, wie klug Superintelligenz im Vergleich zu Menschen wird. Zweitens soll der Schritt über aufeinanderfolgende Fähigkeitsschwellen erst erlaubt sein, wenn ausreichende Schutzmaßnahmen nachgewiesen sind. Als Maßstab nennt OpenAI – zusammen mit anderen Tests – die sogenannte Perplexität, die das Unternehmen als „unsere beste Annäherung an den IQ eines Modells“ beschreibt; für die erste Schwelle soll die Überwachbarkeit der Modelle entscheidend sein.",
+     "Das Unternehmen räumt ein, im September Training und Tests seiner leistungsfähigsten Modelle für Sicherheitsarbeiten pausiert zu haben – nach eigenen Worten zu echten Kosten im Wettbewerb. „Wir würden Superintelligenz lieber nie bauen, als sie so zu bauen, dass die Menschheit die Kontrolle über ihre eigene Zukunft aufgibt“, heißt es in dem Text. Diese Verpflichtung sollte jedes führende KI-Labor einzugehen bereit sein."
+    ]
+   },
+   "bg": {
+    "t": "Четири години ChatGPT: OpenAI иска свръхинтелект само с горни граници",
+    "d": "За четвъртия рожден ден на ChatGPT OpenAI призовава за общи стандарти за всички AI лаборатории: колко умен може да стане един свръхинтелект спрямо човека трябва да бъде ограничено.",
+    "body": [
+     "Точно четири години след старта на ChatGPT на 30 ноември 2022 г. OpenAI публикува програмен текст. Под заглавие „People must remain in control of the future“ („Хората трябва да запазят контрола над бъдещето“) изпълнителният директор Сам Алтман, президентът Грег Брокман и компанията пишат, че AI трябва да дава сила на хората – това е едновременно причината да се продължава и причината да се поставят граници на възможностите на свръхинтелекта спрямо човека. Освен това OpenAI публикува видео за годишнината в YouTube.",
+     "OpenAI предлага два принципа за общи стандарти в бранша: първо, да има развиващи се горни граници за това колко умен става свръхинтелектът в сравнение с хората. Второ, преминаването на последователни прагове на възможности да е позволено едва след доказване на достатъчни защитни мерки. Като мерило OpenAI посочва – заедно с други тестове – т.нар. перплексия, която компанията описва като „най-доброто ни приближение до IQ на модела“; за първия праг решаваща трябва да е възможността моделите да бъдат наблюдавани.",
+     "Компанията признава, че през септември е спряла обучението и тестовете на най-мощните си модели заради работа по сигурността – по собствените ѝ думи на реална цена в конкуренцията. „По-скоро никога не бихме създали свръхинтелект, отколкото да го създадем по начин, при който човечеството се отказва от контрола над собственото си бъдеще“, се казва в текста. Всяка водеща AI лаборатория трябвало да е готова да поеме този ангажимент."
+    ]
+   },
+   "en": {
+    "t": "Four years of ChatGPT: OpenAI wants superintelligence built only with upper limits",
+    "d": "On ChatGPT's fourth birthday, OpenAI is calling for shared standards across AI labs: how smart superintelligence may become relative to people should be capped.",
+    "body": [
+     "Exactly four years after ChatGPT launched on 30 November 2022, OpenAI has published a statement of principles. Under the title \"People must remain in control of the future\", CEO Sam Altman, President Greg Brockman and the company write that AI should empower people – which is both the reason to keep building it and the reason to limit how capable superintelligence becomes relative to humans. OpenAI also posted an anniversary video on YouTube.",
+     "OpenAI proposes two principles for shared industry standards: first, evolving limits on how smart superintelligence becomes relative to people; second, progress beyond successive capability thresholds should only be allowed once sufficient safeguards have been demonstrated. As a yardstick, OpenAI points to perplexity, used alongside other evaluations, which it calls \"our closest approximation of model IQ\"; for the first threshold, the monitorability of models should be decisive.",
+     "The company acknowledges that in September it paused training and evaluation of its most capable models to carry out safety and security work – in its own words at a real competitive cost. \"We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future,\" the text says. Every frontier lab should be willing to make this commitment, it adds."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-01/openai-vier-jahre-chatgpt-kontrolle.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Steve Jurvetson",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+    "alt": {
+     "de": "Archivbild: OpenAI-Chef Sam Altman bei einem Auftritt auf einer TED-Konferenz",
+     "bg": "Архивна снимка: шефът на OpenAI Сам Алтман при изява на конференция TED",
+     "en": "Archive image: OpenAI CEO Sam Altman speaking at a TED conference"
+    }
+   }
+  },
+  {
+   "id": "hyundai-mobed-korad-patrouille",
+   "s": "ai",
+   "time": "12:41",
+   "kl": {
+    "de": "Robotik",
+    "bg": "Роботика",
+    "en": "Robotics"
+   },
+   "yt": {
+    "id": "08m4nPcPDOU",
+    "ch": "Hyundai Motor Group",
+    "kind": "video",
+    "t": {
+     "de": "MobED is ON | Powering the Possible",
+     "bg": "MobED is ON | Powering the Possible",
+     "en": "MobED is ON | Powering the Possible"
+    }
+   },
+   "src": [
+    {
+     "n": "Hyundai Motor Group – Robotics LAB Deploys MobED at Radioactive Waste Facility for First Industrial Application (30.11.2026)",
+     "u": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-company-and-kias-robotics-lab-deploys-mobed-at-radioactive-waste-facility-for-first-industrial-application"
+    },
+    {
+     "n": "The Korea Times – Hyundai, Kia deliver 1st mass-produced MobED robot for radioactive waste site safety (30.11.2026)",
+     "u": "https://www.koreatimes.co.kr/business/companies/20261130/hyundai-kia-deliver-1st-mass-produced-mobed-robot-for-radioactive-waste-site-safety"
+    },
+    {
+     "n": "Hyundai Motor Group auf YouTube: MobED is ON | Powering the Possible",
+     "u": "https://www.youtube.com/watch?v=08m4nPcPDOU"
+    }
+   ],
+   "de": {
+    "t": "Roboter auf Streife im Atommülllager: Hyundai liefert ersten Serien-MobED aus",
+    "d": "Hyundai und Kia haben ihren ersten serienmäßig gebauten Mobilroboter MobED an Südkoreas Behörde für radioaktive Abfälle übergeben. Er soll in Gyeongju Risse, Gase und Brände melden.",
+    "body": [
+     "Hyundai Motor und Kia haben den ersten in Serie gefertigten Mobilroboter MobED (Mobile Eccentric Droid) an einen Kunden übergeben. Abnehmer ist die südkoreanische Behörde für radioaktive Abfälle KORAD, die in Gyeongju das einzige Endlager des Landes für schwach- und mittelradioaktive Abfälle betreibt, etwa Schutzkleidung und Werkzeuge aus Kernkraftwerken. Die Übergabe fand nach Angaben der Korea Times am Montag statt.",
+     "Der Roboter soll laut Hyundai das Gelände einer Betriebseinrichtung von KORAD selbstständig abfahren, Außenwände auf Risse prüfen und erhöhte Konzentrationen schädlicher Gase erkennen. Im Inneren überwacht er Brände, Luftverschmutzung und Zwischenfälle mit Personen. Dafür trägt er ein Aufsatzmodul der Firma ROAS mit Wärmebildkamera und Luftsensoren; seine Daten gehen an eine zentrale Leitstelle, die Mitarbeiter alarmiert und anderen Robotern Aufgaben zuteilt.",
+     "Der Einsatz ist Teil eines staatlich unterstützten Demonstrationsprojekts zum Einsatz mehrerer Roboter für die sichere Handhabung hochriskanter radioaktiver Abfälle. Das Fahrwerk mit exzentrischen Rädern und vier Radnabenmotoren hält den Aufbau auch auf unebenem Boden waagerecht. „Durch diesen Einsatz werden wir prüfen, ob autonome Roboter im Feld eingesetzt werden können“, sagte KORAD-Chef Jinho Lee. Auch der Batterieanlagenbauer A-PRO und das Logistik-Start-up dver wollen MobED laut Hyundai einsetzen."
+    ]
+   },
+   "bg": {
+    "t": "Робот на патрул в хранилище за радиоактивни отпадъци: Hyundai доставя първия сериен MobED",
+    "d": "Hyundai и Kia предадоха първия си серийно произведен мобилен робот MobED на южнокорейската агенция за радиоактивни отпадъци. В Кьонджу той ще сигнализира за пукнатини, газове и пожари.",
+    "body": [
+     "Hyundai Motor и Kia предадоха на клиент първия серийно произведен мобилен робот MobED (Mobile Eccentric Droid). Купувач е южнокорейската агенция за радиоактивни отпадъци KORAD, която в Кьонджу управлява единственото в страната хранилище за ниско- и средноактивни отпадъци, например защитно облекло и инструменти от атомни централи. Предаването е станало в понеделник, съобщава Korea Times.",
+     "Според Hyundai роботът ще обхожда самостоятелно територията на обект на KORAD, ще проверява външните стени за пукнатини и ще открива повишени концентрации на вредни газове. Вътре той следи за пожари, замърсяване на въздуха и инциденти с хора. За целта носи надстройка на фирмата ROAS с термокамера и сензори за въздух; данните му отиват в централен диспечерски пункт, който алармира служителите и разпределя задачи на други роботи.",
+     "Внедряването е част от подкрепян от държавата демонстрационен проект за използване на няколко робота за безопасно управление на високорискови радиоактивни отпадъци. Шасито с ексцентрични колела и четири мотора в главините държи корпуса хоризонтален и на неравна повърхност. „Чрез това внедряване ще проверим дали автономни роботи могат да се използват на терен“, заяви шефът на KORAD Джинхо Лий. Според Hyundai MobED искат да използват и производителят на оборудване за батерии A-PRO и логистичният стартъп dver."
+    ]
+   },
+   "en": {
+    "t": "Robot on patrol at a nuclear waste site: Hyundai delivers its first production MobED",
+    "d": "Hyundai and Kia have handed their first mass-produced MobED mobile robot to South Korea's radioactive waste agency. In Gyeongju it is to report cracks, gases and fires.",
+    "body": [
+     "Hyundai Motor and Kia have delivered the first mass-produced MobED (Mobile Eccentric Droid) mobile robot to a customer. The buyer is the Korea Radioactive Waste Agency (KORAD), which runs the country's only disposal facility for low- and intermediate-level radioactive waste, such as protective clothing and tools from nuclear plants, in Gyeongju. According to The Korea Times, the handover took place on Monday.",
+     "According to Hyundai, the robot will autonomously patrol the grounds of a KORAD facility, check exterior walls for cracks and detect elevated concentrations of harmful gases. Inside, it monitors for fires, air pollution and incidents involving people. For this it carries a top module from ROAS with a thermal imaging camera and air sensors; its data goes to a central control system that alerts staff and assigns tasks to other robots.",
+     "The deployment is part of a state-backed demonstration project on using multiple robots for the safe management of high-risk radioactive waste. The chassis with eccentric wheels and four in-wheel motors keeps the body level even on uneven ground. \"Through this deployment of MobED, we will verify the potential for autonomous robots to be applied in the field,\" said KORAD CEO Jinho Lee. According to Hyundai, battery equipment maker A-PRO and logistics start-up dver also plan to use MobED."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-01/hyundai-mobed-korad-patrouille-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: Hyundai liefert ersten Serien-MobED an Südkoreas Atommüll-Behörde",
+     "bg": "Заглавна графика: Hyundai доставя първия сериен MobED на южнокорейската агенция за радиоактивни отпадъци",
+     "en": "Title graphic: Hyundai delivers first production MobED to South Korea's radioactive waste agency"
+    }
+   }
+  },
+  {
+   "id": "china-exportkontrolle-humanoide-roboter",
+   "s": "ai",
+   "time": "12:41",
+   "mn": true,
+   "kl": {
+    "de": "Exportkontrolle",
+    "bg": "Експортен контрол",
+    "en": "Export controls"
+   },
+   "src": [
+    {
+     "n": "Interesting Engineering – China to limit exports of advanced humanoid robots and their core technologies (01.12.2026)",
+     "u": "https://interestingengineering.com/ai-robotics/china-to-restrict-humanoid-robots-exports"
+    },
+    {
+     "n": "The Standard (Hongkong) – China to impose export controls on some legged robots, related items (30.11.2026)",
+     "u": "https://www.thestandard.com.hk/china/article/350037/China-to-impose-export-controls-on-some-legged-robots-related-items"
+    },
+    {
+     "n": "Slashdot/Bloomberg – China Curbs Some Humanoid Robot Exports Over Security Concerns (30.11.2026)",
+     "u": "https://hardware.slashdot.org/story/26/11/30/2240222/china-curbs-some-humanoid-robot-exports-over-security-concerns"
+    },
+    {
+     "n": "NewsBytes – China restricts export of humanoid robots and key components (01.12.2026)",
+     "u": "https://www.newsbytesapp.com/news/science/china-restricts-export-of-humanoid-robots-and-key-components/story"
+    }
+   ],
+   "de": {
+    "t": "Wegen möglicher Militärnutzung: China stellt Ausfuhr starker Humanoide unter Genehmigung",
+    "d": "Ab 29. Dezember brauchen chinesische Hersteller für den Export leistungsfähiger Lauf- und Humanoid-Roboter eine Lizenz. Peking verweist auf Einsätze bei Aufklärung und Kampfmittelräumung.",
+    "body": [
+     "China schränkt die Ausfuhr leistungsfähiger Laufroboter ein, darunter humanoide Roboter. Das Handelsministerium und die Zollverwaltung kündigten am Montag an, dass solche Maschinen sowie wichtige Bauteile, Software und Technologien ab dem 29. Dezember 2026 auf die Liste der Güter mit doppeltem Verwendungszweck kommen. Exporteure brauchen dann eine Genehmigung; Anträge, die die Vorgaben erfüllen, sollen bewilligt werden.",
+     "Betroffen sind nach Berichten von Interesting Engineering Laufroboter, die bestimmte Schwellen erreichen – etwa ein Gewicht von mindestens 80 Kilogramm mit Akku, ein Betrieb bei 55 Grad Celsius oder mehr bzw. minus 30 Grad oder weniger, eine Geschwindigkeit von mindestens 20 km/h oder Funk- und Satellitenkommunikation. Hinzu kommen leistungsstarke Gelenkantriebe, Betriebssysteme und Trainingssoftware für Roboter sowie Technologien etwa für Roboterhände und Bewegungssteuerung.",
+     "Ein Sprecher des Handelsministeriums begründete den Schritt laut The Standard damit, dass die Roboter militärisch etwa zur Aufklärung und zur Kampfmittelräumung genutzt werden könnten. Peking sei zu Gesprächen über Exportkontrollen bereit. An der Börse gaben laut NewsBytes am Dienstagmorgen die Aktien von Unitree um mehr als 8 Prozent und die von UBTech um mehr als 3 Prozent nach. In den USA hatte die Telekommunikationsbehörde FCC im Juli im Ausland hergestellte fortschrittliche Robotertechnik auf ihre Sperrliste gesetzt."
+    ]
+   },
+   "bg": {
+    "t": "Заради възможна военна употреба: Китай въвежда разрешителни за износ на мощни хуманоиди",
+    "d": "От 29 декември китайските производители ще се нуждаят от лиценз за износ на мощни ходещи и хуманоидни роботи. Пекин посочва употребата им за разузнаване и обезвреждане на боеприпаси.",
+    "body": [
+     "Китай ограничава износа на мощни ходещи роботи, включително хуманоиди. Министерството на търговията и митническата администрация обявиха в понеделник, че такива машини, както и важни компоненти, софтуер и технологии, влизат от 29 декември 2026 г. в списъка на стоките с двойна употреба. Износителите ще се нуждаят от разрешение; заявленията, които отговарят на изискванията, ще бъдат одобрявани.",
+     "Според Interesting Engineering засегнати са ходещи роботи, които достигат определени прагове – например тегло от поне 80 килограма с батерията, работа при 55 градуса по Целзий или повече, съответно минус 30 градуса или по-малко, скорост от поне 20 км/ч или радио- и сателитна комуникация. Към тях се добавят мощни задвижвания на ставите, операционни системи и софтуер за обучение на роботи, както и технологии например за роботизирани ръце и управление на движението.",
+     "Говорител на министерството на търговията обосновал стъпката според The Standard с това, че роботите могат да се използват за военни цели, например за разузнаване и обезвреждане на боеприпаси. Пекин бил готов за разговори за експортния контрол. На борсата във вторник сутринта акциите на Unitree поевтиняха с над 8 процента, а тези на UBTech – с над 3 процента, съобщава NewsBytes. В САЩ през юли регулаторът на далекосъобщенията FCC включи произведена в чужбина модерна роботика в своя забранителен списък."
+    ]
+   },
+   "en": {
+    "t": "Citing military use: China puts exports of powerful humanoids under licence",
+    "d": "From 29 December, Chinese makers will need a licence to export powerful legged and humanoid robots. Beijing points to uses in reconnaissance and explosive ordnance disposal.",
+    "body": [
+     "China is restricting exports of powerful legged robots, including humanoids. The commerce ministry and the customs administration announced on Monday that such machines, along with key components, software and technologies, will be added to the list of dual-use items from 29 December 2026. Exporters will then need a licence; applications that meet the requirements are to be approved.",
+     "According to Interesting Engineering, the rules cover legged robots that meet specified thresholds – such as a weight of at least 80 kilograms with battery, operation at 55 degrees Celsius or above or minus 30 degrees or below, a top speed of at least 20 km/h, or radio and satellite communication. Also covered are high-performance joint actuators, robot operating systems and training software, and technologies for robotic hands and motion control, among others.",
+     "According to The Standard, a commerce ministry spokesman justified the move by saying the robots could be used militarily, for example for reconnaissance and explosive ordnance disposal. Beijing is open to talks on export controls, he said. On Tuesday morning, shares in Unitree fell by more than 8 percent and those of UBTech by more than 3 percent, NewsBytes reported. In the US, the telecoms regulator FCC added foreign-produced advanced robotic equipment to its Covered List in July."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-01/china-exportkontrolle-humanoide-roboter.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Sayanesy",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg",
+    "alt": {
+     "de": "Symbolbild: Humanoider Roboter G1 des chinesischen Herstellers Unitree (Archivbild)",
+     "bg": "Символна снимка: хуманоидният робот G1 на китайския производител Unitree (архивна снимка)",
+     "en": "Symbolic image: humanoid robot G1 by Chinese maker Unitree (archive image)"
+    }
+   }
+  },
+  {
+   "id": "google-suchverlauf-ki-training-opt-out",
+   "s": "ai",
+   "time": "12:41",
+   "mn": true,
+   "kl": {
+    "de": "Datenschutz",
+    "bg": "Защита на данните",
+    "en": "Privacy"
+   },
+   "src": [
+    {
+     "n": "Google Blog – We're rolling out a new model training control for Search Services History (30.11.2026)",
+     "u": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+     "n": "TechCrunch – Google backtracks on controversial AI training policy (30.11.2026)",
+     "u": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    },
+    {
+     "n": "MacRumors – Google Adding AI Training Opt-Out for Search History (30.11.2026)",
+     "u": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/"
+    }
+   ],
+   "de": {
+    "t": "Suchverlauf behalten, KI-Training ablehnen: Google führt neuen Schalter ein",
+    "d": "Wer bei Google den Suchverlauf eingeschaltet lässt, kann künftig trotzdem verhindern, dass die eigenen Suchen KI-Modelle trainieren. Die Einstellung kommt weltweit in den nächsten Monaten.",
+    "body": [
+     "Google trennt den Suchverlauf von der Erlaubnis, damit generative KI-Modelle zu trainieren. Nutzer können ihren Verlauf für Suchdienste weiter speichern lassen und trotzdem ablehnen, dass ihre künftigen Aktivitäten in der Google-Suche, in Maps und in Shopping für das KI-Training verwendet werden. Das teilte der Konzern am Montag in seinem Blog mit; die Einstellung werde in den kommenden Monaten weltweit eingeführt und findet sich auf der Seite für den Verlauf der Suchdienste.",
+     "Bisher gab es laut TechCrunch nur eine Alles-oder-nichts-Lösung: Wer nicht wollte, dass Google Suchaktivitäten für KI-Training nutzt, musste den Suchverlauf ganz abschalten. Nach Angaben von MacRumors hatte Google in diesem Jahr begonnen, auch Bilder, Dateien sowie Audio- und Videoaufnahmen aus Suchanfragen im Verlauf zu speichern, und dabei darauf hingewiesen, dass diese auch zur Entwicklung von KI-Modellen dienen können.",
+     "Interessengruppen wie die Electronic Frontier Foundation und die Consumer Federation of America hatten laut TechCrunch die Belastung für Nutzer kritisiert. Einen Grund für die Kehrtwende nannte Google nicht; eine Anfrage von TechCrunch blieb zunächst unbeantwortet."
+    ]
+   },
+   "bg": {
+    "t": "Историята на търсенията остава, AI обучението – не: Google въвежда нова настройка",
+    "d": "Който остави историята на търсенията в Google включена, вече ще може да забрани търсенията му да обучават AI модели. Настройката идва в целия свят през следващите месеци.",
+    "body": [
+     "Google разделя историята на търсенията от разрешението тя да се използва за обучение на генеративни AI модели. Потребителите могат да продължат да запазват историята си за услугите за търсене и въпреки това да откажат бъдещите им действия в Google Search, Maps и Shopping да се използват за AI обучение. Това съобщи концернът в понеделник в блога си; настройката ще бъде въведена в целия свят през следващите месеци и се намира на страницата за историята на услугите за търсене.",
+     "Досега според TechCrunch имаше само решение „всичко или нищо“: който не искаше Google да използва търсенията му за AI обучение, трябваше да изключи историята изцяло. По данни на MacRumors тази година Google започна да запазва в историята и изображения, файлове, както и аудио- и видеозаписи от търсения, като посочваше, че те могат да служат и за разработване на AI модели.",
+     "Организации с нестопанска цел като Electronic Frontier Foundation и Consumer Federation of America са критикували тежестта за потребителите, пише TechCrunch. Google не посочи причина за обрата; запитване на TechCrunch първоначално остана без отговор."
+    ]
+   },
+   "en": {
+    "t": "Keep search history, refuse AI training: Google introduces a new switch",
+    "d": "Google users who keep their search history switched on will be able to stop their searches from training AI models. The setting is rolling out worldwide over the coming months.",
+    "body": [
+     "Google is separating search history from permission to use it to train generative AI models. Users can keep their Search Services History on and still opt out of having their future activity in Google Search, Maps and Shopping used for AI training. The company announced this on Monday in its blog; the setting will roll out globally over the coming months and can be found on the Search Services History page.",
+     "Until now, according to TechCrunch, there was only an all-or-nothing option: anyone who did not want Google to use their search activity for AI training had to switch off search history altogether. According to MacRumors, Google began this year to also save images, files and audio and video recordings from searches in the history, noting that these could also be used to develop AI models.",
+     "Advocacy groups such as the Electronic Frontier Foundation and the Consumer Federation of America had criticised the burden on users, TechCrunch reported. Google gave no reason for the reversal; a TechCrunch request for comment initially went unanswered."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-01/google-suchverlauf-ki-training-opt-out.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Screenshot: Vitor Labres Perrut de Andrade Website: Google",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Google_Homepage_in_2025.png",
+    "alt": {
+     "de": "Symbolbild: Startseite der Google-Suche (Bildschirmfoto 2025)",
+     "bg": "Символна снимка: началната страница на търсачката Google (екранна снимка, 2025 г.)",
+     "en": "Symbolic image: Google Search home page (screenshot, 2025)"
+    }
+   }
+  },
+  {
+   "id": "kryptografen-pruefgruppe-cirg",
+   "s": "ai",
+   "time": "12:41",
+   "mn": true,
+   "hk": "security",
+   "kl": {
+    "de": "Sicherheit",
+    "bg": "Сигурност",
+    "en": "Security"
+   },
+   "src": [
+    {
+     "n": "CyberScoop – Cryptographers form review group in the midst of rumors over encryption discoveries (29.11.2026)",
+     "u": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+    }
+   ],
+   "de": {
+    "t": "Gerüchte über geknackte Verschlüsselung: Kryptografen gründen Prüfgruppe",
+    "d": "21 Kryptografen haben eine unabhängige Gruppe gegründet, die Fortschritte beim Knacken von Verschlüsselung bewerten soll. Hintergrund sind unbestätigte Gerüchte über KI-Funde.",
+    "body": [
+     "Forscher aus Hochschulen, Instituten und Unternehmen haben die „Cryptography Incident Review Group“ (CIRG) gegründet. Sie soll laut ihrer Website neue Erkenntnisse beim Knacken von Verschlüsselung prüfen und Organisationen bei möglichen Brüchen beraten – zur Offenlegung, zur Information Betroffener und zur Vorsorge. Die Gruppe nennt 21 Mitglieder aus den USA, Europa und Asien, die in persönlicher Funktion mitarbeiten. Das berichtet das Fachportal CyberScoop.",
+     "Angekündigt hatte die Gruppe der Sicherheitsforscher Steve Weis, der inzwischen bei Anthropic arbeitet. Auf X stellte er klar, CIRG sei eine unabhängige Prüfgruppe und keine Gruppe von Anthropic. Anthropic beantwortete eine Anfrage von CyberScoop nicht.",
+     "Die Gründung fällt in eine Zeit, in der in sozialen Medien über angebliche große Durchbrüche bei der Kryptografie in KI-Laboren spekuliert wird. Öffentliche Belege gibt es nicht: Laut CyberScoop hat bislang kein Unternehmen solche Funde offiziell bestätigt. Die Kryptobörse Coinbase erklärte, ihr lägen keine konkreten Hinweise auf eine unmittelbare praktische Gefahr für moderne Verschlüsselung vor. CIRG hat nicht gesagt, ob seine Arbeit mit der aktuellen Debatte zusammenhängt."
+    ]
+   },
+   "bg": {
+    "t": "Слухове за разбито криптиране: криптографи създават група за проверка",
+    "d": "21 криптографи създадоха независима група, която да оценява напредъка в разбиването на криптиране. На фона на непотвърдени слухове за открития с помощта на AI.",
+    "body": [
+     "Изследователи от университети, институти и компании създадоха „Cryptography Incident Review Group“ (CIRG). Според сайта ѝ групата ще проверява нови постижения в разбиването на криптиране и ще съветва организациите при възможни пробиви – за разкриването им, информирането на засегнатите и подготовката. Групата посочва 21 членове от САЩ, Европа и Азия, които участват в лично качество. Това съобщава специализираният портал CyberScoop.",
+     "Групата беше обявена от изследователя по сигурността Стив Уайс, който вече работи в Anthropic. В X той уточни, че CIRG е независима група за проверка, а не група на Anthropic. Anthropic не отговори на запитване на CyberScoop.",
+     "Създаването съвпада с период, в който в социалните мрежи се спекулира за предполагаеми големи пробиви в криптографията в AI лаборатории. Публични доказателства няма: според CyberScoop досега никоя компания не е потвърдила официално подобни открития. Криптоборсата Coinbase заяви, че не разполага с конкретни данни за непосредствена практическа опасност за съвременното криптиране. CIRG не е казала дали работата ѝ е свързана с текущия дебат."
+    ]
+   },
+   "en": {
+    "t": "Rumours of broken encryption: cryptographers set up a review group",
+    "d": "21 cryptographers have formed an independent group to assess advances in breaking encryption. The backdrop is unconfirmed rumours of AI-driven discoveries.",
+    "body": [
+     "Researchers from universities, institutes and companies have set up the Cryptography Incident Review Group (CIRG). According to its website, it will review advances in cryptanalysis and advise organisations on potential breaks – on disclosure, informing those affected and resilience planning. The group lists 21 members from the US, Europe and Asia who serve in a personal capacity. This was reported by the trade outlet CyberScoop.",
+     "The group was announced by security researcher Steve Weis, who now works at Anthropic. On X, he clarified that CIRG is an independent review group and not an Anthropic group. Anthropic did not respond to CyberScoop's request for comment.",
+     "Its launch comes as social media speculates about alleged major cryptography breakthroughs at AI labs. There is no public evidence: according to CyberScoop, no company has officially confirmed such findings so far. Crypto exchange Coinbase said it had seen no specific information indicating an immediate practical threat to modern encryption. CIRG has not said whether its work is connected to the current debate."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-01/kryptografen-pruefgruppe-cirg.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "MBH",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Digital_cryptography_section_in_Cryptography_Museum_17.jpg",
+    "alt": {
+     "de": "Symbolbild: Ausstellung zur digitalen Kryptografie in einem Kryptografie-Museum",
+     "bg": "Символна снимка: изложба за цифрова криптография в музей на криптографията",
+     "en": "Symbolic image: exhibition on digital cryptography in a cryptography museum"
+    }
+   }
+  }
+ ]
+}
