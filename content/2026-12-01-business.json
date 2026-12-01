@@ -2,66 +2,6 @@
  "date": "2026-12-01",
  "items": [
   {
-   "id": "riverlane-quanten-fehlerkorrektur-finanzierung-2026-12-01",
-   "s": "business",
-   "bk": "startups",
-   "time": "07:42",
-   "src": [
-    {
-     "n": "Tech.eu – Riverlane secures $140M Series D to scale its quantum error correction technology (30.11.2026)",
-     "u": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology/"
-    },
-    {
-     "n": "The Quantum Insider – Riverlane Raises $140 Million in Series D Funding (30.11.2026)",
-     "u": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/"
-    },
-    {
-     "n": "The Next Web – Nvidia and AMD back UK quantum startup Riverlane’s $140M round (30.11.2026)",
-     "u": "https://thenextweb.com/news/riverlane-series-d-140m"
-    }
-   ],
-   "de": {
-    "t": "Reparaturdienst für Quantenrechner: Riverlane aus Cambridge holt 140 Mio. Dollar",
-    "d": "Das britische Start-up baut Chips und Software, die Rechenfehler von Quantencomputern in Echtzeit korrigieren. Nvidia und AMD steigen ein, die Bewertung liegt jetzt über 1,2 Milliarden Dollar.",
-    "body": [
-     "Das Quanten-Start-up Riverlane aus dem englischen Cambridge hat in einer Finanzierungsrunde der Serie D 140 Millionen Dollar eingesammelt, wie am Montag, 30. November, bekannt wurde. Angeführt wird die Runde vom Investor Planet First Partners. Neu dabei sind unter anderem die Chipkonzerne Nvidia und AMD (über AMD Ventures), der Quantencomputer-Hersteller Rigetti, Fidelity International, Ten Eleven Ventures, der britische Pensionsfonds Railpen und Liberty Global. Bisherige Geldgeber wie Cambridge Innovation Capital, ETF Partners und Paeonia zogen mit. Laut den Fachdiensten Tech.eu und The Quantum Insider wird Riverlane nun mit mehr als 1,2 Milliarden Dollar bewertet. Insgesamt hat die 2016 aus der Universität Cambridge ausgegründete Firma laut The Next Web damit über 250 Millionen Dollar eingesammelt.",
-     "Was verkauft Riverlane? Quantencomputer rechnen mit Qubits – extrem empfindlichen Bausteinen, bei denen schon kleinste Störungen Fehler erzeugen. Riverlane baut die Schicht zwischen den Qubits und der Software, die solche Fehler laufend erkennt und korrigiert: die Hardware „Deltaflow“ und die Software „Deltakit“. Das System soll mit allen gängigen Qubit-Arten funktionieren; als Partner nennt die Firma unter anderem IQM, Quantinuum, Rigetti, Pasqal und Alice & Bob. Riverlane verdient also nicht mit eigenen Quantenrechnern, sondern als Zulieferer für viele Hersteller. Gründer und Chef Steve Brierley sagte, Fehlerkorrektur in Echtzeit sei „der einzige Weg“ zu wirklich nützlichen Quantencomputern. Das Geld soll in beide Produkte, in die Expansion in die USA und den asiatisch-pazifischen Raum sowie in neue Fachleute fließen.",
-     "Chancen sieht die Branche darin, dass jeder größere Quantencomputer eine solche Fehlerkorrektur brauchen dürfte – führende Fahrpläne peilen fehlertolerante Maschinen laut The Quantum Insider schon für 2028/29 an. Riverlane wirbt, mit derselben Zahl an Qubits bis zu 10.000-mal mehr fehlerfreie Rechenschritte zu ermöglichen und Herstellern drei bis fünf Jahre Entwicklungszeit zu sparen; das sind Angaben des Unternehmens. Risiken: Umsatz und Mitarbeiterzahl wurden nicht genannt, die Technik ist noch nicht im großen Maßstab erprobt, und ob und wann Quantenrechner wirtschaftlich nützlich werden, ist offen. Dieser Text ist keine Anlageberatung."
-    ]
-   },
-   "bg": {
-    "t": "Ремонтна служба за квантови компютри: Riverlane от Кеймбридж набра 140 млн. долара",
-    "d": "Британският стартъп прави чипове и софтуер, които поправят грешките на квантовите компютри в реално време. Nvidia и AMD влизат като инвеститори, оценката вече е над 1,2 млрд. долара.",
-    "body": [
-     "Квантовият стартъп Riverlane от английския Кеймбридж е набрал 140 млн. долара в инвестиционен рунд от серия D, стана ясно в понеделник, 30 ноември. Рундът се води от инвеститора Planet First Partners. Нови участници са сред други чип гигантите Nvidia и AMD (чрез AMD Ventures), производителят на квантови компютри Rigetti, Fidelity International, Ten Eleven Ventures, британският пенсионен фонд Railpen и Liberty Global. Досегашни инвеститори като Cambridge Innovation Capital, ETF Partners и Paeonia също участват. Според специализираните сайтове Tech.eu и The Quantum Insider Riverlane вече е оценена на над 1,2 млрд. долара. Общо компанията, отделена от Кеймбриджкия университет през 2016 г., е набрала над 250 млн. долара, пише The Next Web.",
-     "Какво продава Riverlane? Квантовите компютри работят с кюбити – изключително чувствителни елементи, при които и най-малкото смущение води до грешки. Riverlane прави слоя между кюбитите и софтуера, който непрекъснато открива и поправя тези грешки: хардуера „Deltaflow“ и софтуера „Deltakit“. Системата трябва да работи с всички основни видове кюбити; сред партньорите си фирмата посочва IQM, Quantinuum, Rigetti, Pasqal и Alice & Bob. Тоест Riverlane не печели от собствени квантови компютри, а като доставчик за много производители. Основателят и шеф Стив Брайърли заяви, че корекцията на грешки в реално време е „единственият път“ към наистина полезни квантови компютри. Парите ще отидат за двата продукта, за разширяване в САЩ и Азиатско-тихоокеанския регион и за нови специалисти.",
-     "Шанс бранша вижда в това, че всеки по-голям квантов компютър вероятно ще има нужда от такава корекция – водещите пътни карти целят машини, устойчиви на грешки, още за 2028–2029 г., според The Quantum Insider. Riverlane твърди, че при същия брой кюбити позволява до 10 000 пъти повече безгрешни изчислителни стъпки и спестява на производителите три до пет години разработка; това са данни на самата компания. Рискове: приходите и броят служители не са оповестени, технологията още не е изпитана в голям мащаб, а дали и кога квантовите компютри ще станат икономически полезни, е открит въпрос. Този текст не е инвестиционен съвет."
-    ]
-   },
-   "en": {
-    "t": "Repair crew for quantum computers: Cambridge's Riverlane raises $140 million",
-    "d": "The British start-up builds chips and software that fix quantum computers' errors in real time. Nvidia and AMD are among the new backers, and the valuation now tops $1.2 billion.",
-    "body": [
-     "Quantum start-up Riverlane, based in Cambridge, England, has raised $140 million in a Series D round, it was announced on Monday, 30 November. The round is led by Planet First Partners. New investors include chipmakers Nvidia and AMD (via AMD Ventures), quantum computer maker Rigetti, Fidelity International, Ten Eleven Ventures, UK pension fund Railpen and Liberty Global. Existing backers such as Cambridge Innovation Capital, ETF Partners and Paeonia also took part. According to Tech.eu and The Quantum Insider, Riverlane is now valued at more than $1.2 billion. The company, spun out of the University of Cambridge in 2016, has raised over $250 million in total, The Next Web reports.",
-     "What does Riverlane sell? Quantum computers run on qubits – extremely fragile components where the slightest disturbance causes errors. Riverlane builds the layer between the qubits and the software that continuously detects and corrects those errors: the 'Deltaflow' hardware and the 'Deltakit' software. The system is designed to work with all major qubit types; partners named by the company include IQM, Quantinuum, Rigetti, Pasqal and Alice & Bob. So Riverlane does not earn money from its own quantum computers but as a supplier to many makers. Founder and CEO Steve Brierley said real-time error correction is 'the only way' to truly useful quantum computing. The money will go into both products, expansion in the US and Asia-Pacific, and new specialists.",
-     "The opportunity, as the industry sees it, is that every large quantum computer is likely to need such error correction – leading roadmaps aim for fault-tolerant machines as early as 2028–29, according to The Quantum Insider. Riverlane says it can deliver up to 10,000 times more error-free operations from the same qubits and save makers three to five years of development; these are the company's own claims. Risks: revenue and headcount were not disclosed, the technology is not yet proven at scale, and whether and when quantum computers become commercially useful remains open. This article is not investment advice."
-    ]
-   },
-   "img": {
-    "f": "/assets/news/2026-12-01/riverlane-quanten-fehlerkorrektur-finanzierung-2026-12-01.webp",
-    "w": 1200,
-    "h": 675,
-    "art": "OJB Quantum",
-    "lic": "CC BY 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg",
-    "alt": {
-     "de": "Symbolbild: Kühlsystem eines Quantencomputers (IBM Quantum System One, Archivbild)",
-     "bg": "Символна снимка: охладителна система на квантов компютър (IBM Quantum System One, архив)",
-     "en": "Symbolic image: cooling system of a quantum computer (IBM Quantum System One, archive photo)"
-    }
-   }
-  },
-  {
    "id": "paketdienste-geschaeftsmodell-weihnachtssaison-2026-12-01",
    "s": "business",
    "bk": "modelle",
