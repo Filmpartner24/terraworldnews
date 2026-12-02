@@ -545,6 +545,10 @@ section{position:relative}
 .bgimg.sturm{inset:-4% 0;opacity:.85;background-position:50% 40%}
 .synopsis .film-cap,.synopsis .sec{text-shadow:0 2px 14px rgba(0,0,0,.95)}
 .films.synopsis{padding-bottom:clamp(5rem,9vw,7rem)}
+/* v59: small dark gap between epic and Sturmwacht backgrounds */
+.synopsis>.bgwrap.synbg{top:clamp(2rem,4vw,3.5rem);height:max(calc(100% + 10vh),56.25vw);transform:translateX(-50%)}
+.films.synopsis{padding-top:clamp(9rem,15vw,12rem)}
+.story-epi{padding-bottom:clamp(4rem,8vw,6rem)}
 
 /* lazy background images */
 .bgimg.lenker.on{background-image:url(img/bg_lenker.webp)}
