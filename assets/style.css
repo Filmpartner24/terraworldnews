@@ -531,6 +531,8 @@ section{position:relative}
 .story-epi>.epibg{height:auto;top:0;bottom:0}
 .bgimg.epi{inset:-8% -2%;opacity:.8;filter:brightness(1) contrast(1.05);background-position:50% 35%}
 .story-epi p,.story-epi h3{text-shadow:0 2px 14px rgba(0,0,0,.95),0 0 28px rgba(0,0,0,.8)}
+.story-epi>.bgwrap.epibg{position:absolute;top:0;bottom:0;left:50%;right:auto;width:100vw;height:auto;transform:translateX(-50%);z-index:-1;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%)}
+.story-epi{border-top-color:transparent}
 
 /* lazy background images */
 .bgimg.lenker.on{background-image:url(img/bg_lenker.webp)}
