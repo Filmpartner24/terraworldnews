@@ -526,6 +526,11 @@ section{position:relative}
 .films.synopsis{padding-top:clamp(2rem,5vw,3.5rem);padding-bottom:clamp(1rem,3vw,2rem)}
 .films.synopsis .sec{margin-bottom:clamp(1.8rem,4vw,2.6rem)}
 .films.synopsis .film{margin-bottom:0}
+/* v55: background behind "An epic of darkness and hope" */
+.story-epi{position:relative;isolation:isolate;padding-bottom:clamp(4rem,8vw,6rem)}
+.story-epi>.epibg{height:auto;top:0;bottom:0}
+.bgimg.epi{inset:-8% -2%;opacity:.8;filter:brightness(1) contrast(1.05);background-position:50% 35%}
+.story-epi p,.story-epi h3{text-shadow:0 2px 14px rgba(0,0,0,.95),0 0 28px rgba(0,0,0,.8)}
 
 /* lazy background images */
 .bgimg.lenker.on{background-image:url(img/bg_lenker.webp)}
@@ -540,3 +545,4 @@ section{position:relative}
 .bgimg.thron.on{background-image:url(img/bg_thron.webp)}
 .bgimg.angriff.on{background-image:url(img/bg_angriff.webp)}
 .bgimg.schlacht.on{background-image:url(img/bg_schlacht.webp)}
+.bgimg.epi.on{background-image:url(img/bg_epi.webp)}
