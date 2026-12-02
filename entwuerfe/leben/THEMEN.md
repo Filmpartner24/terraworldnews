@@ -54,3 +54,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-11-27 – Altes Handy weg? So löschst du es sicher – und hier gibst du es in DE und BG ab – Entwurf
 - 2026-11-30 – Gutscheine von 2023 verfallen an Silvester – und was in Bulgarien für Lewa-Gutscheine gilt – Entwurf
 - 2026-12-01 – Nebenkostenabrechnung: Frist endet an Silvester – was Mieter in DE und BG prüfen sollten – Entwurf
+- 2026-12-02 – Weniger Netto ab Januar? Was die neuen Beitragsgrenzen in DE und BG bedeuten – Entwurf
