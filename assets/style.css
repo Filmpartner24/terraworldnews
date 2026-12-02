@@ -557,6 +557,11 @@ section{position:relative}
 #films .film-cap,#films .sec,#films .films-lead,#films .films-note{text-shadow:0 2px 14px rgba(0,0,0,.95)}
 #films::before{display:none}
 .synopsis>.bgwrap.synbg{height:calc(100% + 4rem)}
+/* v61: keep epic background from overlapping the synopsis image */
+.story-epi>.bgwrap.epibg{top:-10vh;height:calc(100% + 10vh);transform:translateX(-50%)}
+.story-epi{padding-bottom:clamp(3rem,6vw,4.5rem)}
+.story{padding-bottom:clamp(3rem,6vw,4.5rem)}
+.synopsis>.bgwrap.synbg{top:clamp(4rem,7vw,6rem)}
 
 /* lazy background images */
 .bgimg.lenker.on{background-image:url(img/bg_lenker.webp)}
