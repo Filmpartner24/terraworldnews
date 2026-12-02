@@ -538,6 +538,13 @@ section{position:relative}
 .bgimg.epi{inset:-4% 0;background-position:50% 50%;opacity:.85}
 .story-epi{margin-top:clamp(9rem,16vw,13rem);padding-bottom:clamp(6rem,11vw,9rem)}
 .films.synopsis{padding-top:clamp(5rem,9vw,7rem)}
+/* v58: Sturmwacht background behind video synopsis */
+.films.synopsis{isolation:isolate}
+.synopsis>.bgwrap.synbg{position:absolute;top:50%;bottom:auto;left:50%;right:auto;width:100vw;height:max(calc(100% + 24vh),56.25vw);transform:translate(-50%,-50%);z-index:-1;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+.synopsis>.bgwrap.synbg::after{content:"";position:absolute;inset:0;background:radial-gradient(45% 55% at 50% 50%,rgba(3,5,8,.55),rgba(3,5,8,.2) 80%,transparent)}
+.bgimg.sturm{inset:-4% 0;opacity:.85;background-position:50% 40%}
+.synopsis .film-cap,.synopsis .sec{text-shadow:0 2px 14px rgba(0,0,0,.95)}
+.films.synopsis{padding-bottom:clamp(5rem,9vw,7rem)}
 
 /* lazy background images */
 .bgimg.lenker.on{background-image:url(img/bg_lenker.webp)}
@@ -553,3 +560,4 @@ section{position:relative}
 .bgimg.angriff.on{background-image:url(img/bg_angriff.webp)}
 .bgimg.schlacht.on{background-image:url(img/bg_schlacht.webp)}
 .bgimg.epi.on{background-image:url(img/bg_epi.webp)}
+.bgimg.sturm.on{background-image:url(img/bg_sturm.webp)}
