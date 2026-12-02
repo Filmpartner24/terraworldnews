@@ -533,6 +533,11 @@ section{position:relative}
 .story-epi p,.story-epi h3{text-shadow:0 2px 14px rgba(0,0,0,.95),0 0 28px rgba(0,0,0,.8)}
 .story-epi>.bgwrap.epibg{position:absolute;top:0;bottom:0;left:50%;right:auto;width:100vw;height:auto;transform:translateX(-50%);z-index:-1;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%)}
 .story-epi{border-top-color:transparent}
+/* v57: epic background taller, full image */
+.story-epi>.bgwrap.epibg{top:50%;bottom:auto;height:max(calc(100% + 36vh),56.25vw);transform:translate(-50%,-50%);-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+.bgimg.epi{inset:-4% 0;background-position:50% 50%;opacity:.85}
+.story-epi{margin-top:clamp(9rem,16vw,13rem);padding-bottom:clamp(6rem,11vw,9rem)}
+.films.synopsis{padding-top:clamp(5rem,9vw,7rem)}
 
 /* lazy background images */
 .bgimg.lenker.on{background-image:url(img/bg_lenker.webp)}
