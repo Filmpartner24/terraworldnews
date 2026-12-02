@@ -549,6 +549,14 @@ section{position:relative}
 .synopsis>.bgwrap.synbg{top:clamp(2rem,4vw,3.5rem);height:max(calc(100% + 10vh),56.25vw);transform:translateX(-50%)}
 .films.synopsis{padding-top:clamp(9rem,15vw,12rem)}
 .story-epi{padding-bottom:clamp(4rem,8vw,6rem)}
+/* v60: sea battle background behind concept films */
+#films.films{isolation:isolate;padding-top:clamp(9rem,15vw,12rem)}
+#films>.bgwrap.filmsbg{position:absolute;top:clamp(2rem,4vw,3.5rem);bottom:auto;left:50%;right:auto;width:100vw;height:max(calc(100% + 10vh),56.25vw);transform:translateX(-50%);z-index:-1;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 85%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 85%,transparent 100%)}
+#films>.bgwrap.filmsbg::after{content:"";position:absolute;inset:0;background:radial-gradient(45% 55% at 50% 50%,rgba(3,5,8,.55),rgba(3,5,8,.2) 80%,transparent)}
+.bgimg.see{inset:-4% 0;opacity:.85;background-position:50% 40%}
+#films .film-cap,#films .sec,#films .films-lead,#films .films-note{text-shadow:0 2px 14px rgba(0,0,0,.95)}
+#films::before{display:none}
+.synopsis>.bgwrap.synbg{height:calc(100% + 4rem)}
 
 /* lazy background images */
 .bgimg.lenker.on{background-image:url(img/bg_lenker.webp)}
@@ -565,3 +573,4 @@ section{position:relative}
 .bgimg.schlacht.on{background-image:url(img/bg_schlacht.webp)}
 .bgimg.epi.on{background-image:url(img/bg_epi.webp)}
 .bgimg.sturm.on{background-image:url(img/bg_sturm.webp)}
+.bgimg.see.on{background-image:url(img/bg_see.webp)}
