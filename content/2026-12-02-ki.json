@@ -1,0 +1,407 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "id": "aws-reinvent-ceo-keynote-trainium4-greenlight",
+   "s": "ai",
+   "time": "12:36",
+   "kl": {
+    "de": "Neue Chips",
+    "bg": "Нови чипове",
+    "en": "New chips"
+   },
+   "yt": {
+    "id": "QIuhcK_r9MQ",
+    "ch": "Amazon Web Services",
+    "kind": "video",
+    "t": {
+     "de": "CEO Keynote | AWS re:Invent 2026",
+     "bg": "CEO Keynote | AWS re:Invent 2026",
+     "en": "CEO Keynote | AWS re:Invent 2026"
+    }
+   },
+   "src": [
+    {
+     "n": "ITPro – AWS re:Invent 2026: All the news, updates, and announcements from the day-one keynote (01.12.2026)",
+     "u": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+    },
+    {
+     "n": "The Letter Two – AWS re:Invent 2026 Keynotes Live: Every Announcement (01.12.2026)",
+     "u": "https://thelettertwo.com/2026/11/30/aws-reinvent-2026-keynote"
+    },
+    {
+     "n": "DEV Community – AWS re:Invent 2026 CEO Keynote: Ergo, Greenlight, and the DuckDB Bet (01.12.2026)",
+     "u": "https://dev.to/pmamidala/aws-reinvent-2026-ceo-keynote-ergo-greenlight-and-the-duckdb-bet-plus-what-readers-actually-2kam"
+    },
+    {
+     "n": "Investing.com – AWS at re:Invent 2026: betting on the agentic cloud (01.12.2026)",
+     "u": "https://www.investing.com/news/transcripts/aws-at-reinvent-2026-betting-on-the-agentic-cloud-93CH-5059875"
+    },
+    {
+     "n": "Amazon Web Services auf YouTube: CEO Keynote | AWS re:Invent 2026",
+     "u": "https://www.youtube.com/watch?v=QIuhcK_r9MQ"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-02/aws-reinvent-ceo-keynote-trainium4-greenlight.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Ricky Barnard",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Venetian_Las_Vegas,_NV.jpg",
+    "alt": {
+     "de": "Symbolbild: Das Hotel The Venetian in Las Vegas, Schauplatz der AWS-Konferenz re:Invent (Archivbild)",
+     "bg": "Символна снимка: хотел The Venetian в Лас Вегас, където се провежда конференцията re:Invent на AWS (архивна снимка)",
+     "en": "Symbolic image: The Venetian hotel in Las Vegas, venue of the AWS re:Invent conference (archive image)"
+    }
+   },
+   "de": {
+    "t": "Trainium4 und Regeln für KI-Agenten: AWS-Chef Garman stellt Neuheiten vor",
+    "d": "In der Hauptkeynote der re:Invent kündigte AWS den KI-Chip Trainium4 für 2027 an, dazu den Agenten-Wächter Greenlight. OpenAI-Chef Sam Altman brachte Cyber-Modelle auf Bedrock mit.",
+    "body": [
+     "AWS-Chef Matt Garman hat am Dienstag in Las Vegas die Hauptkeynote der Cloud-Konferenz re:Invent gehalten. Bei der Hardware kündigte AWS den KI-Chip Trainium4 für die zweite Jahreshälfte 2027 an: Im Vergleich zu Trainium3 soll er die zehnfache FP4-Rechenleistung, die fünffache Speicherbandbreite und doppelt so viel Speicher bieten – bei doppelter Energieeffizienz. Zugleich will AWS in den nächsten zwei Jahren zusätzlich zwei Millionen Nvidia-Grafikprozessoren aufstellen. Das eigene offene KI-Modell Ergo stellte Peter DeSantis vor, der bei Amazon die Modell- und Chipteams leitet.",
+     "Breiten Raum nahm die Absicherung von KI-Agenten ein. Der neue Dienst AWS Greenlight leitet Regeln für Agenten aus Geschäftsdaten und Richtlinien ab, prüft sie auf Widersprüche und setzt sie außerhalb der Agenten-Software durch. Mit „IAM for Agents“ erhält jeder Agent eine eigene, überprüfbare Identität. Garman sagte laut Mitschnitt: „The security tools and practices that you used 12 months ago are no longer sufficient for today's landscape.“ Für Datenanalysen setzt AWS auf die Datenbank DuckDB; der Abfragedienst Athena soll damit laut AWS bei Aufgaben ab 100 Gigabyte bis zu doppelt so schnell und bis zu 50 Prozent günstiger werden.",
+     "Zum Abschluss kam OpenAI-Chef Sam Altman auf die Bühne. Das Modell GPT-6 Cyber für Sicherheitsaufgaben ist nun für berechtigte Kunden auf dem AWS-Dienst Bedrock verfügbar, GPT-6.2 Cyber soll folgen. Berechtigte Kunden, die diese Modelle dort nutzen, können AWS-Guthaben von bis zu 25 Millionen Dollar erhalten. Der Mitschnitt der Keynote steht auf dem YouTube-Kanal von Amazon Web Services."
+    ]
+   },
+   "bg": {
+    "t": "Trainium4 и правила за AI агенти: шефът на AWS Гарман представи новостите",
+    "d": "В основната лекция на re:Invent AWS обяви AI чипа Trainium4 за 2027 г. и пазача на агенти Greenlight. Шефът на OpenAI Сам Алтман донесе модели за киберсигурност в Bedrock.",
+    "body": [
+     "Изпълнителният директор на AWS Мат Гарман изнесе във вторник в Лас Вегас основната лекция на облачната конференция re:Invent. При хардуера AWS обяви AI чипа Trainium4 за втората половина на 2027 г.: в сравнение с Trainium3 той трябва да предлага десет пъти повече изчислителна мощ във FP4, пет пъти по-голяма пропускателна способност на паметта и двойно повече памет – при двойно по-висока енергийна ефективност. Освен това AWS иска през следващите две години да инсталира още два милиона графични процесора на Nvidia. Собствения отворен AI модел Ergo представи Питър Десантис, който ръководи екипите за модели и чипове в Amazon.",
+     "Голямо място бе отделено на защитата на AI агентите. Новата услуга AWS Greenlight извежда правила за агентите от бизнес данни и политики, проверява ги за противоречия и ги прилага извън софтуера на агента. С „IAM for Agents“ всеки агент получава собствена проверима самоличност. Според записа Гарман каза: „The security tools and practices that you used 12 months ago are no longer sufficient for today's landscape.“ (Инструментите и практиките за сигурност отпреди 12 месеца вече не са достатъчни.) За анализ на данни AWS залага на базата данни DuckDB; услугата за заявки Athena според AWS трябва да стане до два пъти по-бърза и до 50% по-евтина при задачи от 100 гигабайта нагоре.",
+     "Накрая на сцената излезе шефът на OpenAI Сам Алтман. Моделът GPT-6 Cyber за задачи по сигурността вече е достъпен за отговарящи на условията клиенти в услугата Bedrock на AWS, а GPT-6.2 Cyber ще последва. Отговарящите на условията клиенти, които използват тези модели там, могат да получат кредити в AWS до 25 милиона долара. Записът на лекцията е в YouTube канала на Amazon Web Services."
+    ]
+   },
+   "en": {
+    "t": "Trainium4 and rules for AI agents: AWS chief Garman unveils new products",
+    "d": "In the main re:Invent keynote, AWS announced its Trainium4 AI chip for 2027 and the agent guardrail service Greenlight. OpenAI CEO Sam Altman brought cyber models to Bedrock.",
+    "body": [
+     "AWS CEO Matt Garman delivered the main keynote of the re:Invent cloud conference in Las Vegas on Tuesday. On hardware, AWS announced the Trainium4 AI chip for the second half of 2027: compared with Trainium3 it is to offer ten times the FP4 compute, five times the memory bandwidth and twice the memory capacity – at twice the energy efficiency. AWS also plans to deploy an additional two million Nvidia GPUs over the next two years. Amazon's own open model Ergo was presented by Peter DeSantis, who runs Amazon's model and chip teams.",
+     "Securing AI agents took up much of the keynote. The new AWS Greenlight service derives rules for agents from business data and policies, checks them for contradictions and enforces them outside the agent's own software. With \"IAM for Agents\", every agent gets its own verifiable identity. According to the recording, Garman said: \"The security tools and practices that you used 12 months ago are no longer sufficient for today's landscape.\" For analytics, AWS is betting on the DuckDB database; with it, according to AWS, the Athena query service is to become up to twice as fast and up to 50 percent cheaper on jobs of 100 gigabytes or more.",
+     "OpenAI CEO Sam Altman joined at the end. The GPT-6 Cyber model for security tasks is now available to eligible customers on AWS's Bedrock service, with GPT-6.2 Cyber to follow. Eligible customers using these models there can receive up to $25 million in AWS credits. The keynote recording is on the Amazon Web Services YouTube channel."
+    ]
+   }
+  },
+  {
+   "id": "deepmind-cellgemma-zellmodell",
+   "s": "ai",
+   "time": "12:36",
+   "kl": {
+    "de": "KI-Forschung",
+    "bg": "AI изследвания",
+    "en": "AI research"
+   },
+   "yt": {
+    "id": "OMJP67YRNXc",
+    "ch": "Google DeepMind",
+    "kind": "video",
+    "t": {
+     "de": "CellGemma: Simulating how cells respond to drugs",
+     "bg": "CellGemma: Simulating how cells respond to drugs",
+     "en": "CellGemma: Simulating how cells respond to drugs"
+    }
+   },
+   "src": [
+    {
+     "n": "Google Blog – CellGemma: Predicting cell responses to help accelerate cancer research (01.12.2026)",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+     "n": "Tech Startups – Google DeepMind unveils CellGemma (01.12.2026)",
+     "u": "https://techstartups.com/2026/12/01/google-deepmind-unveils-cellgemma-an-open-ai-model-that-predicts-how-human-cells-respond-to-treatments-to-accelerate-cancer-research/"
+    },
+    {
+     "n": "Google DeepMind auf YouTube: CellGemma: Simulating how cells respond to drugs",
+     "u": "https://www.youtube.com/watch?v=OMJP67YRNXc"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-02/deepmind-cellgemma-zellmodell-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: CellGemma – KI simuliert Zellreaktionen",
+     "bg": "Заглавна графика: CellGemma – AI симулира реакциите на клетките",
+     "en": "Title graphic: CellGemma – AI simulates cell responses"
+    }
+   },
+   "de": {
+    "t": "Zellreaktionen im Computer vorhersagen: DeepMind gibt Modell CellGemma frei",
+    "d": "Das offene KI-Modell soll vorhersagen, wie menschliche Zellen auf Wirkstoffe und Genveränderungen reagieren. Laut Google half es in Laborversuchen, Tumorzellen für CAR-T-Zellen angreifbar zu machen.",
+    "body": [
+     "Google DeepMind hat am Dienstag CellGemma vorgestellt, ein offenes KI-Modell, das die Reaktion menschlicher Zellen auf Behandlungen vorhersagen soll. Es baut auf der Architektur Gemma 4 E4B auf, wurde mit mehr als 564 Millionen Zellzuständen trainiert und behandelt rund 20.000 menschliche Gene jeweils als eigenes Token. Vorhersagen sind für Wirkstoffe, Botenstoffe des Immunsystems (Zytokine), CRISPR-Genveränderungen und Behandlungen aus Tumordaten von Patienten möglich. Laut Google ist CellGemma ein Sechstel so groß wie das 27-Milliarden-Parameter-Modell des Vorjahres und läuft auf einer einzelnen Grafikkarte.",
+     "Nach Angaben von Google erfasst das Modell fast 50 Prozent mehr echtes biologisches Signal als ein einfacher statistischer Durchschnitt und war in der Studie das einzige Modell, das diesen Vergleichswert in allen 32 Tests übertraf. Google ließ mehr als eine Million virtuelle Simulationen über fast 20.000 Gene und 15.000 Medikamente laufen; an der Prüfung im Labor waren akademische Partner beteiligt – Tech Startups nennt die University of Pennsylvania. Ziel war, auf Tumorzellen das Oberflächenmerkmal GPNMB sichtbarer zu machen.",
+     "Nach Angaben von Google erhöhten mehrere so ausgewählte Wirkstoffe GPNMB in Schilddrüsenkrebs-Zelllinien; vorbehandelte Tumorzellen wurden anschließend von CAR-T-Zellen beseitigt, die allein dazu nicht in der Lage waren. Die Ergebnisse stammen aus Laborversuchen und sind in einem noch nicht begutachteten Fachaufsatz (Preprint) beschrieben; Tests an Tieren oder Menschen wurden nicht gemeldet. Das Modell steht unter der Apache-2.0-Lizenz auf Hugging Face, Google Colab und in Google AI Studio bereit; DeepMind zeigt die Arbeit in einem Video."
+    ]
+   },
+   "bg": {
+    "t": "Реакции на клетки, предсказани в компютъра: DeepMind пуска модела CellGemma",
+    "d": "Отвореният AI модел трябва да предсказва как човешките клетки реагират на лекарства и генни промени. Според Google в лабораторни опити той е помогнал туморни клетки да станат уязвими за CAR-T клетки.",
+    "body": [
+     "Google DeepMind представи във вторник CellGemma – отворен AI модел, който трябва да предсказва реакцията на човешките клетки на различни лечения. Той е изграден върху архитектурата Gemma 4 E4B, обучен е с над 564 милиона клетъчни състояния и третира около 20 000 човешки гена всеки като отделен токен. Възможни са прогнози за лекарствени вещества, сигнални молекули на имунната система (цитокини), генни промени с CRISPR и лечения от туморни данни на пациенти. Според Google CellGemma е шест пъти по-малък от модела с 27 милиарда параметъра от миналата година и работи на една графична карта.",
+     "По данни на Google моделът улавя почти 50% повече истински биологичен сигнал от обикновена статистическа средна стойност и е единственият в проучването, който надминава тази база и в 32-та теста. Google е провел над един милион виртуални симулации с почти 20 000 гена и 15 000 лекарства; в лабораторната проверка са участвали академични партньори – Tech Startups посочва University of Pennsylvania. Целта е била повърхностният маркер GPNMB да стане по-видим върху туморните клетки.",
+     "По данни на Google няколко така избрани вещества са повишили GPNMB в клетъчни линии от рак на щитовидната жлеза; предварително третираните туморни клетки след това бяха унищожени от CAR-T клетки, които сами не успяваха. Резултатите са от лабораторни опити и са описани в още нерецензирана научна публикация (препринт); за тестове с животни или хора не се съобщава. Моделът е достъпен под лиценза Apache 2.0 в Hugging Face, Google Colab и Google AI Studio; DeepMind показва работата във видео."
+    ]
+   },
+   "en": {
+    "t": "Predicting cell responses in the computer: DeepMind releases CellGemma",
+    "d": "The open AI model is designed to predict how human cells respond to drugs and genetic changes. According to Google, in lab experiments it helped make tumour cells vulnerable to CAR T cells.",
+    "body": [
+     "Google DeepMind on Tuesday unveiled CellGemma, an open AI model designed to predict how human cells respond to treatments. It is built on the Gemma 4 E4B architecture, was trained on more than 564 million cell states and treats around 20,000 human genes each as its own token. It can make predictions for drugs, immune signalling molecules (cytokines), CRISPR genetic perturbations and treatments from patient tumour data. According to Google, CellGemma is one sixth the size of last year's 27-billion-parameter model and runs on a single GPU.",
+     "Google says the model captures nearly 50 percent more true biological signal than a simple statistical average and was the only model in its study to beat that baseline in all 32 benchmark evaluations. Google ran more than one million virtual simulations across nearly 20,000 genes and 15,000 drugs; academic partners took part in the lab validation – Tech Startups names the University of Pennsylvania. The aim was to make the surface marker GPNMB more visible on tumour cells.",
+     "According to Google, several drugs selected this way raised GPNMB in thyroid cancer cell lines; pretreated tumour cells were then eliminated by CAR T cells that could not clear them on their own. The results come from lab experiments described in a preprint that has not yet been peer-reviewed; no tests in animals or humans have been reported. The model is available under the Apache 2.0 licence on Hugging Face, Google Colab and Google AI Studio, and DeepMind shows the work in a video."
+    ]
+   }
+  },
+  {
+   "id": "meta-muse-charm-verkaufsstart",
+   "s": "ai",
+   "time": "12:36",
+   "mn": true,
+   "kl": {
+    "de": "KI-Gerät",
+    "bg": "AI устройство",
+    "en": "AI device"
+   },
+   "src": [
+    {
+     "n": "TechCrunch – Meta's Muse Charm is officially on sale (01.12.2026)",
+     "u": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    },
+    {
+     "n": "MacRumors – Meta Launches $299 Muse Charm (01.12.2026)",
+     "u": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-02/meta-muse-charm-verkaufsstart.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "LPS.1",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+    "alt": {
+     "de": "Symbolbild: Eingang zur Zentrale von Meta Platforms in Menlo Park, Kalifornien (Archivbild)",
+     "bg": "Символна снимка: входът на централата на Meta Platforms в Менло Парк, Калифорния (архивна снимка)",
+     "en": "Symbolic image: entrance to the Meta Platforms headquarters in Menlo Park, California (archive image)"
+    }
+   },
+   "de": {
+    "t": "KI-Assistent am Schlüsselbund: Meta verkauft Muse Charm für 299 Dollar",
+    "d": "Metas kleines KI-Gerät für den Assistenten Muse kann seit Dienstag in den USA bestellt werden. Zwölf Monate Mobilfunk über Verizon sind inklusive, danach wird ein Tarif fällig.",
+    "body": [
+     "Meta hat den Verkauf seines KI-Geräts Muse Charm gestartet. Konzernchef Mark Zuckerberg teilte am Dienstag mit, dass das Gerät bestellt werden kann; es kostet 299 Dollar und ist vorerst nur in den USA erhältlich. Laut MacRumors kommt es am 3. Dezember auf den Markt, nach einem Bericht von Bloomberg, den TechCrunch zitiert, liegt es ab Donnerstag auch in Metas Läden. Bestellen lässt es sich auch direkt im Chat mit dem Assistenten Muse.",
+     "Das etwa stoppuhrgroße Gerät hat einen kleinen OLED-Touchscreen mit einer anpassbaren Muse-Figur, zwei Kameras, Lautsprecher, Mikrofone und einen Fingerabdrucksensor. Gesteuert wird es vor allem per Sprache, ein Seitenknopf aktiviert die KI. Muse Charm soll unter anderem Besprechungsnotizen anfertigen, an Termine erinnern, bei Preissenkungen Bescheid geben und Einkäufe erledigen. Der Akku hält laut Meta bis zu 24 Stunden; Hüllen und Bänder machen es zum Anhänger für Tasche oder Schlüssel.",
+     "Für die Einrichtung ist ein Gerät mit der Muse-App nötig, danach funktioniert Muse Charm ohne Smartphone. Neben Bluetooth und WLAN funkt es über 5G von Verizon; die ersten zwölf Monate Mobilfunk sind kostenlos, danach ist ein Tarif nötig, dessen Preis Meta noch nicht genannt hat. Nach Angaben von Meta hat die Muse-App mehr als zehn Millionen monatliche Nutzer."
+    ]
+   },
+   "bg": {
+    "t": "AI асистент на ключодържател: Meta продава Muse Charm за 299 долара",
+    "d": "Малкото AI устройство на Meta за асистента Muse може да се поръча в САЩ от вторник. Включени са 12 месеца мобилна връзка чрез Verizon, след това е нужен тарифен план.",
+    "body": [
+     "Meta започна продажбите на своето AI устройство Muse Charm. Шефът на компанията Марк Зукърбърг съобщи във вторник, че устройството вече може да се поръча; то струва 299 долара и засега се предлага само в САЩ. Според MacRumors то излиза на пазара на 3 декември, а по информация на Bloomberg, цитирана от TechCrunch, от четвъртък то ще е и в магазините на Meta. Може да се поръча и директно в чата с асистента Muse.",
+     "Устройството, голямо колкото хронометър, има малък OLED сензорен екран с персонализируема фигура на Muse, две камери, високоговорители, микрофони и сензор за пръстови отпечатъци. Управлява се основно с глас, а страничен бутон активира AI. Muse Charm трябва да прави бележки от срещи, да напомня за ангажименти, да известява при намаления на цени и да пазарува. Според Meta батерията издържа до 24 часа; калъфи и каишки го превръщат във висулка за чанта или ключове.",
+     "За настройката е нужно устройство с приложението Muse, след това Muse Charm работи без смартфон. Освен Bluetooth и Wi-Fi то използва 5G мрежата на Verizon; първите 12 месеца мобилна връзка са безплатни, след това е нужен план, чиято цена Meta още не е обявила. По данни на Meta приложението Muse има над 10 милиона месечни потребители."
+    ]
+   },
+   "en": {
+    "t": "AI assistant on your keyring: Meta starts selling Muse Charm for $299",
+    "d": "Meta's small AI device for its Muse assistant can be ordered in the US since Tuesday. Twelve months of Verizon mobile service are included, after which a plan is required.",
+    "body": [
+     "Meta has started selling its Muse Charm AI device. CEO Mark Zuckerberg announced on Tuesday that the device can now be ordered; it costs $299 and is available only in the US for now. According to MacRumors it launches on December 3, and according to a Bloomberg report cited by TechCrunch it will also be in Meta's stores from Thursday. It can also be ordered directly in a chat with the Muse assistant.",
+     "The stopwatch-sized device has a small OLED touchscreen showing a customisable Muse character, two cameras, speakers, microphones and a fingerprint sensor. It is controlled mainly by voice, with a side button activating the AI. Muse Charm is meant to take meeting notes, give reminders, send price-drop alerts and make purchases. Meta says the battery lasts up to 24 hours; cases and straps turn it into a charm for a bag or keys.",
+     "Setup requires a device with the Muse app, after which Muse Charm works without a smartphone. Besides Bluetooth and Wi-Fi it connects via Verizon 5G; the first twelve months of mobile service are free, after which a plan is required whose price Meta has not yet announced. According to Meta, the Muse app has more than ten million monthly users."
+    ]
+   }
+  },
+  {
+   "id": "cerebras-nvidia-inferenz-kooperation",
+   "s": "ai",
+   "time": "12:36",
+   "mn": true,
+   "kl": {
+    "de": "Chips",
+    "bg": "Чипове",
+    "en": "Chips"
+   },
+   "src": [
+    {
+     "n": "Inquisitr – Cerebras shares jump more than 19% on multiyear AI inference deal with Nvidia (01.12.2026)",
+     "u": "https://www.inquisitr.com/cerebras-shares-jump-nvidia-inference-deal/"
+    },
+    {
+     "n": "Traders Agency – Cerebras and Nvidia Unveil Multiyear Agentic AI Inference Deal (01.12.2026)",
+     "u": "https://tradersagency.com/blog/cerebras-and-nvidia-unveil-multiyear-agentic-ai-inference-deal-cerebras-shares-jump-over-19percent"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-02/cerebras-nvidia-inferenz-kooperation.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Coolcaesar",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1237_E._Arques_Avenue.jpg",
+    "alt": {
+     "de": "Symbolbild: Bürogebäude in Sunnyvale, Kalifornien, zur Aufnahmezeit Sitz von Cerebras Systems (Archivbild 2024)",
+     "bg": "Символна снимка: офис сграда в Сънивейл, Калифорния, по време на снимката седалище на Cerebras Systems (архивна снимка, 2024 г.)",
+     "en": "Symbolic image: office building in Sunnyvale, California, home to Cerebras Systems' headquarters when photographed (archive image, 2024)"
+    }
+   },
+   "de": {
+    "t": "Arbeitsteilung bei KI-Antworten: Cerebras und Nvidia verbinden ihre Rechner",
+    "d": "Nvidia-Systeme verarbeiten die Eingabe, Cerebras-Chips erzeugen die Antwort: Die Firmen haben eine mehrjährige Zusammenarbeit vereinbart. Die Cerebras-Aktie stieg um mehr als 19 Prozent.",
+    "body": [
+     "Der Chiphersteller Cerebras und Nvidia haben am Dienstag eine mehrjährige Zusammenarbeit angekündigt, um KI-Agenten schneller antworten zu lassen. Die Aufgabe wird geteilt: Nvidia-Systeme verarbeiten die Eingabe (Prompt), Cerebras-Systeme erzeugen die Antwort Token für Token. Koordiniert wird das von Nvidias Open-Source-Software Dynamo. Das erste gemeinsame System kombiniert Nvidia-Racks vom Typ GB300 NVL72 mit Cerebras CS-3; Installationen in Rechenzentren von Kunden haben laut den Berichten begonnen, in der Cerebras-Cloud soll das Angebot noch in diesem Jahr starten.",
+     "Für 2027 planen beide Firmen, Nvidias nächste Chipgeneration Vera Rubin mit den Cerebras-Systemen CS-4 und CS-5 zu verbinden. Finanzielle Details, Kunden und Leistungszahlen nannten sie nicht. Cerebras-Technikchef Sean Lie sagte laut CNBC: „Every new generation of models changes the shape of inference.“",
+     "An der Börse stieg die Cerebras-Aktie nach Angaben von CNBC um mehr als 19 Prozent, Nvidia legte um etwa drei Prozent zu. Cerebras war im Mai an die Börse gegangen; laut Reuters lag der Kurs zum Wochenbeginn rund 46 Prozent unter dem Ausgabepreis von 185 Dollar. Das Unternehmen hatte zuletzt auch Verträge mit Microsoft, Amazon und Oracle geschlossen."
+    ]
+   },
+   "bg": {
+    "t": "Разделение на труда при AI отговорите: Cerebras и Nvidia свързват системите си",
+    "d": "Системите на Nvidia обработват заявката, чиповете на Cerebras генерират отговора: компаниите договориха многогодишно сътрудничество. Акциите на Cerebras поскъпнаха с над 19%.",
+    "body": [
+     "Производителят на чипове Cerebras и Nvidia обявиха във вторник многогодишно сътрудничество, за да отговарят AI агентите по-бързо. Задачата се разделя: системите на Nvidia обработват входа (промпта), а системите на Cerebras генерират отговора токен по токен. Координацията се извършва от софтуера с отворен код Dynamo на Nvidia. Първата обща система комбинира стелажи GB300 NVL72 на Nvidia с Cerebras CS-3; според публикациите инсталирането в центрове за данни на клиенти е започнало, а в облака на Cerebras услугата трябва да стартира още тази година.",
+     "За 2027 г. двете компании планират да свържат следващото поколение чипове на Nvidia Vera Rubin със системите CS-4 и CS-5 на Cerebras. Финансови подробности, клиенти и данни за производителността не бяха съобщени. Техническият директор на Cerebras Шон Лий заяви пред CNBC: „Every new generation of models changes the shape of inference.“ (Всяко ново поколение модели променя облика на извода.)",
+     "На борсата акциите на Cerebras поскъпнаха с над 19% по данни на CNBC, а Nvidia – с около 3%. Cerebras стъпи на борсата през май; според Reuters в началото на седмицата цената беше с около 46% под емисионната от 185 долара. Наскоро компанията сключи договори и с Microsoft, Amazon и Oracle."
+    ]
+   },
+   "en": {
+    "t": "Splitting the work on AI answers: Cerebras and Nvidia link their systems",
+    "d": "Nvidia systems process the prompt, Cerebras chips generate the answer: the companies have agreed a multiyear collaboration. Cerebras shares rose more than 19 percent.",
+    "body": [
+     "Chipmaker Cerebras and Nvidia on Tuesday announced a multiyear collaboration to make AI agents respond faster. The work is split: Nvidia systems process the input (prompt), while Cerebras systems generate the answer token by token. Nvidia's open-source Dynamo software coordinates the two. The first joint system combines Nvidia GB300 NVL72 racks with Cerebras CS-3; according to reports, deployments in customer data centres have begun, and the offering is to launch in the Cerebras cloud this year.",
+     "For 2027, both companies plan to link Nvidia's next chip generation, Vera Rubin, with Cerebras CS-4 and CS-5 systems. They did not disclose financial terms, customers or performance figures. Cerebras CTO Sean Lie said, according to CNBC: \"Every new generation of models changes the shape of inference.\"",
+     "Cerebras shares rose more than 19 percent, according to CNBC, while Nvidia gained about three percent. Cerebras went public in May; according to Reuters, its share price at the start of the week was about 46 percent below the $185 IPO price. The company recently also signed deals with Microsoft, Amazon and Oracle."
+    ]
+   }
+  },
+  {
+   "id": "aisi-brief-premierminister-ki-forschung",
+   "s": "ai",
+   "time": "12:36",
+   "mn": true,
+   "kl": {
+    "de": "KI-Sicherheit",
+    "bg": "AI безопасност",
+    "en": "AI safety"
+   },
+   "src": [
+    {
+     "n": "The Decoder – UK AI Security Institute warns AI-driven model development is outpacing safeguards (01.12.2026)",
+     "u": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/"
+    },
+    {
+     "n": "Sulat – AISI's letter to Burnham on AI building AI, explained (01.12.2026)",
+     "u": "https://news.sulat.com/2026/12/01/aisi-letter-prime-minister/"
+    },
+    {
+     "n": "Superpower Daily – UK AI Security Institute warns AI-led research could outpace safety oversight (30.11.2026)",
+     "u": "https://superpowerdaily.com/posts/uk-ai-security-institute-warns-ai-led-research-could-outpace-safety-oversight"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-02/aisi-brief-premierminister-ki-forschung.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "© House of Commons",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP_2026_(cropped_3x4)_2.jpg",
+    "alt": {
+     "de": "Der britische Premierminister Andy Burnham (offizielles Porträt 2026)",
+     "bg": "Британският премиер Анди Бърнам (официален портрет, 2026 г.)",
+     "en": "British Prime Minister Andy Burnham (official portrait, 2026)"
+    }
+   },
+   "de": {
+    "t": "KI baut KI: Britisches Sicherheitsinstitut warnt Premier Burnham vor Kontrolllücken",
+    "d": "Das AI Security Institute erwartet, dass KI-gestützte Forschung den Fortschritt 2027 stark beschleunigt. Ob die Schutzmechanismen dann noch greifen, sei nicht belegt.",
+    "body": [
+     "Das britische AI Security Institute (AISI) hat in einem Brief an Premierminister Andy Burnham davor gewarnt, dass KI-Systeme zunehmend an der Entwicklung neuer KI mitarbeiten. Das Schreiben ist auf den 29. November datiert und von den Direktoren Henry de Zoete und Nate Burnikell unterzeichnet. Das Institut hält es für wahrscheinlich, dass KI-gestützte Forschung den Fortschritt 2027 deutlich beschleunigt, das Ausmaß sei aber sehr unsicher. Für die Annahme, dass heutige Schutzmechanismen bei weit leistungsfähigeren Systemen halten, gebe es keine verlässlichen Belege.",
+     "Als Indizien führt der Brief Angaben der Labore selbst an, die nicht unabhängig geprüft sind: Laut OpenAI erledigten Agenten zuletzt 46 Prozent ausgewählter Forschungsaufgaben, für die Menschen zwei bis vier Stunden brauchen, ohne Hilfe – im März waren es 23 Prozent. Anthropic gab an, dass seine Modelle im August 26 Prozent der eigenen KI-Forschung anführten. In AISI-Tests übersah GPT-6.2 Astra bei der Überwachung eines anderen Modells 19 Prozent bekannter Regelverstöße, mit Einblick in dessen schriftliche Überlegungen sogar 51 Prozent.",
+     "Burnham sprach von einem „dangerous tipping point“ und forderte am Montag vor dem Liaison Committee des Unterhauses eine internationale „line in the sand“: Menschen müssten die Kontrolle behalten. Er will den britischen G20-Vorsitz für eine Vereinbarung nutzen. Das AISI kündigte für die kommenden Wochen Entwürfe freiwilliger Standards an."
+    ]
+   },
+   "bg": {
+    "t": "AI създава AI: британският институт за сигурност предупреждава премиера Бърнам",
+    "d": "AI Security Institute очаква подпомаганите от AI изследвания силно да ускорят напредъка през 2027 г. Дали защитните механизми ще издържат тогава, не е доказано.",
+    "body": [
+     "Британският AI Security Institute (AISI) предупреди в писмо до премиера Анди Бърнам, че AI системите все повече участват в разработването на нов AI. Писмото е с дата 29 ноември и е подписано от директорите Хенри де Зут и Нейт Бърникъл. Институтът смята за вероятно подпомаганите от AI изследвания значително да ускорят напредъка през 2027 г., но мащабът е много несигурен. Няма надеждни доказателства, че днешните защитни механизми ще издържат при далеч по-мощни системи.",
+     "Като индикации писмото посочва данни на самите лаборатории, които не са проверени независимо: според OpenAI наскоро агентите са изпълнили самостоятелно 46% от избрани изследователски задачи, за които хората се нуждаят от два до четири часа – през март те са били 23%. Anthropic съобщи, че през август моделите му са водили 26% от собствените му AI изследвания. В тестове на AISI GPT-6.2 Astra е пропуснал 19% от известните нарушения при наблюдение на друг модел, а с достъп до писмените му разсъждения – дори 51%.",
+     "Бърнам говори за „dangerous tipping point“ (опасна повратна точка) и в понеделник призова пред Комисията за връзка на Камарата на общините за международна „line in the sand“ (червена линия): хората трябва да запазят контрола. Той иска да използва британското председателство на Г-20 за споразумение. AISI обяви проекти на доброволни стандарти през следващите седмици."
+    ]
+   },
+   "en": {
+    "t": "AI building AI: UK security institute warns PM Burnham of oversight gaps",
+    "d": "The AI Security Institute expects AI-assisted research to sharply accelerate progress in 2027. There is no solid evidence that safeguards will still hold, it says.",
+    "body": [
+     "The UK AI Security Institute (AISI) has warned Prime Minister Andy Burnham in a letter that AI systems are increasingly helping to build new AI. The letter is dated November 29 and signed by directors Henry de Zoete and Nate Burnikell. The institute considers it likely that AI-assisted research will significantly accelerate progress in 2027, although the scale is highly uncertain. There is no reliable evidence that today's safeguards will hold for far more capable systems, it says.",
+     "As indicators, the letter cites figures from the labs themselves that have not been independently verified: according to OpenAI, agents most recently completed 46 percent of selected research tasks that take humans two to four hours without help, up from 23 percent in March. Anthropic said its models led 26 percent of its own AI research in August. In AISI tests, GPT-6.2 Astra missed 19 percent of known violations when monitoring another model, and as many as 51 percent when it could see that model's written reasoning.",
+     "Burnham spoke of a \"dangerous tipping point\" and, before the Commons Liaison Committee on Monday, called for an international \"line in the sand\": humans must remain in control. He wants to use the UK's G20 presidency to reach an agreement. AISI said it will publish draft voluntary standards in the coming weeks."
+    ]
+   }
+  },
+  {
+   "id": "openai-finanzierungsrunde-stockt",
+   "s": "ai",
+   "time": "12:36",
+   "mn": true,
+   "kl": {
+    "de": "Finanzierung",
+    "bg": "Финансиране",
+    "en": "Funding"
+   },
+   "src": [
+    {
+     "n": "Stock Analysis – OpenAI struggles to close a $20B funding round at a $1.25T valuation (01.12.2026, nach Financial Times)",
+     "u": "https://stockanalysis.com/news/openai-struggles-to-close-20b-funding-round/"
+    },
+    {
+     "n": "Tech Times – OpenAI Struggles to Close $20B Funding Round (02.12.2026)",
+     "u": "https://www.techtimes.com/articles/332006/20261202/openai-struggles-close-20b-funding-round-investors-balk-125t-price-beside-anthropic-stock.htm"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-02/openai-finanzierungsrunde-stockt.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Coolcaesar",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+    "alt": {
+     "de": "Symbolbild: Bürogebäude in San Francisco, zur Aufnahmezeit Sitz von OpenAI (Archivbild 2025)",
+     "bg": "Символна снимка: офис сграда в Сан Франциско, по време на снимката седалище на OpenAI (архивна снимка, 2025 г.)",
+     "en": "Symbolic image: office building in San Francisco, home to OpenAI's headquarters when photographed (archive image, 2025)"
+    }
+   },
+   "de": {
+    "t": "Bericht: OpenAI tut sich schwer, 20 Milliarden Dollar bei Investoren einzusammeln",
+    "d": "Laut Financial Times stockt OpenAIs Finanzierungsrunde bei einer Bewertung von 1,25 Billionen Dollar. Investoren zweifeln an Bewertung und Kapitalbedarf; der Börsengang soll 2027 kommen.",
+    "body": [
+     "OpenAI kommt nach einem Bericht der Financial Times (FT) vom Dienstag mit seiner laufenden Finanzierungsrunde nur schwer voran. Ziel sind bis zu 20 Milliarden Dollar bei einer Bewertung von 1,25 Billionen Dollar. Im September hatte das Unternehmen noch 30 Milliarden Dollar bei mindestens 1,4 Billionen Dollar angestrebt; wegen schwacher Nachfrage wurden beide Ziele gesenkt und die Zeichnungsfrist verlängert. Laut Bloomberg und Reuters kamen Anfang November rund elf Milliarden Dollar zusammen, CNBC berichtete Mitte November von 15 Milliarden Dollar.",
+     "Investoren zweifeln laut FT an der Bewertung und am Finanzbedarf, auch im Vergleich zum Börsengang von Anthropic. Der operative Verlust einschließlich aktienbasierter Vergütung lag im dritten Quartal demnach bei rund 13,5 Milliarden Dollar, bei Anthropic waren es 567 Millionen Dollar. Für das kommende Jahr stellt OpenAI Investoren laut FT einen Umsatz von 105 Milliarden Dollar in Aussicht, nach 35 Milliarden 2026. Als erwartete Geldgeber werden unter anderem MGX und weitere Investoren aus den Vereinigten Arabischen Emiraten, Coatue, SoftBank und Sequoia genannt.",
+     "OpenAI erklärte gegenüber der FT, die annualisierte Umsatzrate sei im dritten Quartal um mehr als 70 Prozent gewachsen. Den Börsengang plant das Unternehmen laut FT inzwischen für das erste Halbjahr 2027. Im März hatte OpenAI 122 Milliarden Dollar bei einer Bewertung von 852 Milliarden Dollar eingesammelt."
+    ]
+   },
+   "bg": {
+    "t": "Доклад: OpenAI трудно събира 20 милиарда долара от инвеститори",
+    "d": "Според Financial Times кръгът за финансиране на OpenAI при оценка от 1,25 трилиона долара буксува. Инвеститорите се съмняват в оценката и нуждите от капитал; IPO се очаква през 2027 г.",
+    "body": [
+     "Според публикация на Financial Times (FT) от вторник OpenAI трудно напредва с текущия си кръг за финансиране. Целта е до 20 милиарда долара при оценка от 1,25 трилиона долара. През септември компанията се стремеше към 30 милиарда долара при поне 1,4 трилиона; заради слабото търсене двете цели бяха намалени, а срокът за записване – удължен. Според Bloomberg и Reuters в началото на ноември са били събрани около 11 милиарда долара, а CNBC съобщи в средата на ноември за 15 милиарда.",
+     "Според FT инвеститорите се съмняват в оценката и в нуждите от средства, включително в сравнение с борсовото листване на Anthropic. Оперативната загуба, включително възнагражденията в акции, през третото тримесечие е била около 13,5 милиарда долара, а при Anthropic – 567 милиона долара. За следващата година OpenAI обещава на инвеститорите приходи от 105 милиарда долара след 35 милиарда през 2026 г., пише FT. Сред очакваните инвеститори се посочват MGX и други инвеститори от ОАЕ, Coatue, SoftBank и Sequoia.",
+     "OpenAI заяви пред FT, че годишният темп на приходите е нараснал с над 70% през третото тримесечие. Според FT компанията вече планира борсовото си листване за първото полугодие на 2027 г. През март OpenAI събра 122 милиарда долара при оценка от 852 милиарда долара."
+    ]
+   },
+   "en": {
+    "t": "Report: OpenAI struggles to raise $20 billion from investors",
+    "d": "According to the Financial Times, OpenAI's funding round at a $1.25 trillion valuation has stalled. Investors doubt the valuation and capital needs; an IPO is planned for 2027.",
+    "body": [
+     "OpenAI is struggling to make progress with its current funding round, according to a Financial Times (FT) report on Tuesday. The target is up to $20 billion at a valuation of $1.25 trillion. In September the company had still aimed for $30 billion at a valuation of at least $1.4 trillion; weak demand led to both targets being cut and the subscription period extended. According to Bloomberg and Reuters, about $11 billion had been raised in early November, and CNBC reported $15 billion in mid-November.",
+     "Investors have doubts about the valuation and the cash needs, also in comparison with Anthropic's IPO, the FT reports. Its operating loss including stock-based compensation was around $13.5 billion in the third quarter, compared with $567 million at Anthropic. According to the FT, OpenAI is telling investors to expect revenue of $105 billion next year, up from $35 billion in 2026. Expected backers named include MGX and other UAE investors, Coatue, SoftBank and Sequoia.",
+     "OpenAI told the FT that its annualised revenue run rate grew by more than 70 percent in the third quarter. According to the FT, the company now plans its IPO for the first half of 2027. In March, OpenAI raised $122 billion at a valuation of $852 billion."
+    ]
+   }
+  }
+ ]
+}
