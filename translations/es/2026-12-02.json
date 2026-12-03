@@ -1,0 +1,1015 @@
+{
+ "date": "2026-12-02",
+ "items": {
+  "aisi-openai-astra-cyber-test-zero-energy-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "El AI Security Institute (AISI) británico informa de que dos modelos de IA de OpenAI han superado su prueba cibernética más difícil hasta la fecha. En la red simulada «Zero Energy», una empresa ficticia con datos de investigación sensibles, no hay, a diferencia de pruebas anteriores, ninguna vía de ataque incorporada. GPT-6.2 Astra resolvió la tarea en los 12 intentos; el más rápido duró 5 horas y 18 minutos. GPT-6 Astra tuvo éxito en los 11 intentos completados. El modelo más antiguo, GPT-5.6 Sol, no lo consiguió ni una sola vez.",
+     "Según el AISI, ambos modelos llevaron a cabo de forma autónoma investigación de seguridad original, formularon hipótesis y construyeron herramientas, un comportamiento que, según afirmó el organismo, no había observado hasta ahora. Los resultados respaldan, según el instituto, la valoración de OpenAI de que los modelos alcanzan su propio nivel de riesgo «Critical» en capacidades cibernéticas. El director del AISI, Henry de Zoete, escribió en X, según Anadolu: «Los modelos pasaron la primera prueba sin ningún problema».",
+     "El organismo señala importantes limitaciones: las salvaguardas cibernéticas de los modelos estaban desactivadas, en la red no había un equipo de seguridad activo y un error de configuración dio a los modelos al principio más acceso del previsto. Aun así, según el organismo, los resultados deben leerse como «un límite inferior, no superior». El centro británico de ciberdefensa NCSC advirtió, según Anadolu, de que una IA avanzada podría superar algunas redes corporativas sin ayuda humana."
+    ],
+    "d": "GPT-6.2 Astra penetró de forma autónoma en una red corporativa simulada en los 12 intentos; el más rápido, en 5 horas y 18 minutos. Sus salvaguardas estaban desactivadas durante la prueba.",
+    "t": "Modelos de OpenAI superan la prueba cibernética más difícil del instituto británico de IA"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "d9e5471f3f50",
+   "rev": [
+    "\"El más antiguo GPT-5.6 Sol\" es poco natural; mejor \"El modelo más antiguo, GPT-5.6 Sol\"",
+    "\"según indicó\" sin sujeto claro; la atribución a la autoridad debe ser explícita",
+    "\"superan\" en el titular sin matiz: aceptable; el \"instituto británico de IA\" es correcto"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Sala de servidores de un centro de datos (imagen simbólica)"
+   }
+  },
+  "amazon-ergo-open-weight-ki-modell-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "Amazon presentó el martes el modelo de IA «Ergo» en su conferencia sobre la nube AWS re:Invent, celebrada en Las Vegas: un modelo de desarrollo propio cuyos pesos la empresa publica libremente. Los pesos están disponibles gratis en Hugging Face; los usuarios pueden ejecutar el modelo en su propio hardware, seguir entrenándolo con datos internos e incorporarlo a productos comerciales. Según iTWire, los proveedores que ingresen más de 20 millones de dólares al año con modelos de IA alojados necesitan, no obstante, un acuerdo propio con Amazon. Ergo es un modelo de mezcla de expertos (Mixture-of-Experts) con 1,1 billones de parámetros, de los cuales 55.000 millones están activos por token, y está orientado a tareas de programación y de agentes.",
+     "A través del servicio en la nube Bedrock, Ergo cuesta un dólar por millón de tokens de entrada y tres dólares por millón de tokens de salida. Según la compañía, en el chip propio de Amazon Trainium3 genera más de 400 tokens por segundo. En el modo «Ergo Turbo», con el chip Trainium3SR, actualmente en vista previa limitada, serían hasta 2.200 tokens por segundo. Amazon admite que Ergo queda por detrás de los modelos cerrados más recientes: en una prueba interna de programación obtuvo 65,4 puntos, frente a los 85,3 del modelo más reciente de Anthropic y los 80,8 del de OpenAI. En cambio, según Amazon, en tareas de agentes sería 3,5 veces más rápido que Claude Opus 5.5, con una décima parte del coste. Estas cifras no han sido verificadas de forma independiente.",
+     "El mercado de los modelos de IA abiertos está dominado hasta ahora por proveedores chinos. El directivo de AWS Peter DeSantis justificó el paso por la demanda: «Increasingly, customers are looking to move their workloads to open-weight models» (los clientes quieren trasladar cada vez más sus aplicaciones a modelos abiertos), dijo, según ITPro. Dado que la mayoría de los modelos abiertos proceden de China, según ITPro algunas empresas tienen sobre todo reservas regulatorias y de seguridad. El director de AWS, Matt Garman, anunció además que el chip sucesor, Trainium4, llegará en la segunda mitad de 2027 y ofrecerá diez veces la potencia de cálculo FP4 de Trainium3."
+    ],
+    "d": "En la conferencia AWS re:Invent, Amazon presentó un modelo de pesos abiertos desarrollado por la propia empresa. Ergo tiene 1,1 billones de parámetros y está pensado sobre todo para programar.",
+    "t": "Amazon libera su propio modelo de IA «Ergo» para competir con los modelos abiertos chinos"
+   },
+   "at": "2026-12-03T15:14Z",
+   "h": "257aa2c6dda3",
+   "rev_dbg": [
+    3,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Gráfico de portada: modelo de IA de Amazon Ergo"
+   }
+  },
+  "berlin-landgericht-urteil-dritter-prozess-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "En el que ya es el tercer juicio contra un hombre de 39 años, el Tribunal Regional de Berlín dictó sentencia el miércoles por la mañana. Según el Tagesspiegel, la sala penal impuso una pena conjunta de doce años de prisión por los tres procesos. La custodia de seguridad ya ordenada se mantiene. «Es un punto final de varios procesos», dijo el juez.",
+     "El hombre ya había sido condenado dos veces por violación: en julio de 2025 a cinco años y medio, sentencia que el Tribunal Supremo Federal anuló en parte, y en noviembre de 2025 a cinco años y medio con posterior custodia de seguridad. Según dpa, el juicio actual trataba de otros tres hechos de los años 2014, 2022 y 2023.",
+     "La Fiscalía había pedido una pena conjunta de doce años y la defensa, diez años. En un primer momento no se disponía de información sobre la firmeza de la sentencia."
+    ],
+    "d": "El Tribunal Regional de Berlín impuso a un hombre de 39 años una pena conjunta de doce años por los tres procesos. La custodia de seguridad se mantiene.",
+    "t": "Tercer juicio en Moabit: violador condenado dos veces recibe doce años de prisión"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "1d80d0c07f25",
+   "rev": [
+    "Titular: 'Zweifach verurteilter Vergewaltiger' se tradujo como 'violador condenado dos veces', lo que presenta la condena como hecho, pero está respaldado por las condenas previas, así que es correcto",
+    "'Zur Rechtskraft des Urteils lagen zunächst keine Angaben vor' se tradujo de forma poco natural y ligeramente distinta ('si la sentencia es firme').",
+    "'Es ist ein Endpunkt verschiedener Verfahren' se tradujo como 'el punto final', pero el original dice 'un punto final' (ein Endpunkt).",
+    "'Bundesgerichtshof' se tradujo como 'Tribunal Supremo Federal', una denominación aceptable en español."
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Tribunal Penal de Moabit en Berlín (Imagen simbólica)",
+    "kl": "Berlín"
+   }
+  },
+  "berlin-spandau-zwei-tote-polizei-schuss-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "En una vivienda de Berlín-Spandau murieron dos personas en la noche del martes al miércoles. Vecinos habían avisado hacia las 23:30 de gritos de auxilio procedentes de un edificio de varias viviendas. Según la policía, los efectivos alertados encontraron a una mujer de 60 años y a un hombre de 43 con heridas graves. «A pesar de los intentos inmediatos de reanimación, ambos murieron en el lugar», informó la policía.",
+     "Según la policía, un hombre en el balcón de la vivienda arrojó objetos contra los agentes. El uso de una pistola eléctrica (táser) no surtió efecto, según estas informaciones. A continuación, los policías dispararon al hombre y le alcanzaron en la pierna. Fue detenido y trasladado a un hospital. Dos policías resultaron heridos leves durante la detención.",
+     "Una comisión de homicidios de la Oficina Estatal de Policía Criminal (LKA) ha asumido la investigación. Se examina, entre otras cosas, qué relación tiene el hombre detenido con las dos muertes. Las autoridades no ofrecieron por el momento datos sobre las circunstancias, la relación entre los implicados ni un posible móvil. Para el detenido rige la presunción de inocencia."
+    ],
+    "d": "Tras avisos de gritos de auxilio, los agentes encontraron por la noche a una mujer y a un hombre con heridas mortales. Un hombre en el balcón, según la policía, atacó a los agentes y fue detenido tras un disparo.",
+    "t": "Spandau: dos muertos en una vivienda; la policía dispara en la pierna a un hombre"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "67efde7405e6",
+   "rev": [
+    "Teaser: 'Hilferufe' rendered as 'gritos de auxilio' heard by agents, but in German neighbours reported them; also the teaser's 'tödlich verletzt' became 'heridas mortales' (acceptable). Fixed attribut",
+    "Teaser stated the balcony man's attack as plain fact; the body attributes it to police.",
+    "'Landeskriminalamt' rendered as 'Oficina de Policía Criminal del estado'; the established term is 'Oficina Estatal de Policía Criminal (LKA)'.",
+    "'Hintergründen' rendered as 'antecedentes', which is inaccurate; 'circunstancias' fits better."
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Coche de policía en Berlín (Imagen simbólica)",
+    "kl": "Berlín"
+   }
+  },
+  "bverfg-gruene-klage-rainer-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "El grupo parlamentario de Los Verdes en el Bundestag ha fracasado en Karlsruhe con su demanda contra el ministro federal de Agricultura, Alois Rainer (CSU). La Sala Segunda del Tribunal Constitucional Federal declaró inadmisible el recurso de conflicto entre órganos el miércoles, por cinco votos a tres (Az. 2 BvE 15/25). El ministerio de Rainer había derogado en julio de 2025 el reglamento sobre el balance de flujos de nutrientes (Stoffstrombilanzverordnung) sin sustituirlo y sin la participación del Bundestag. El reglamento obligaba a las explotaciones a registrar las entradas y salidas de nitrógeno y fósforo.",
+     "Según la mayoría de la Sala, el artículo 80 de la Ley Fundamental no confiere al Bundestag ningún derecho que pueda hacer valer frente al Gobierno en un conflicto entre órganos. El Parlamento podría derogar reglamentos por sí mismo o regular la materia mediante una ley; además, existirían otras vías judiciales, añadió la mayoría. El tribunal no examinó si la derogación era compatible en cuanto al fondo con la Ley de Fertilizantes (Düngegesetz).",
+     "La magistrada Astrid Wallrabenstein consideró en un voto particular que el recurso era admisible y fundado: «No puedo estar de acuerdo con la mayoría de la Sala ni en la fundamentación ni en el resultado». Los Verdes habían criticado el proceder de Rainer como «política al estilo Trump». Rainer había justificado la supresión con unos 18 millones de euros menos de carga burocrática al año para las explotaciones agrícolas."
+    ],
+    "d": "El Tribunal Constitucional Federal ha desestimado el recurso de Los Verdes contra la derogación sin sustituto del reglamento sobre el balance de flujos de nutrientes (Stoffstrombilanzverordnung), por cinco votos a tres.",
+    "t": "Karlsruhe rechaza por inadmisible la demanda de Los Verdes contra el ministro Rainer"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "2851e077e647",
+   "rev": [
+    "Teaser: untranslated German term 'Stoffstrombilanzverordnung' with wrong gender ('el'); should be rendered in Spanish",
+    "Body 1: same untranslated term, wrong gender",
+    "Body 2: 'Según esa mayoría' is redundant and 'puede derogar' reads as plain fact; keep the conditional/reporting marker consistently",
+    "Teaser: 'recurso' vs 'demanda' is acceptable; 'Los Verdes' is acceptable"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: Tribunal Constitucional Federal en Karlsruhe"
+   }
+  },
+  "chelsea-palace-alonso-druck-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "Para Xabi Alonso, el derbi londinense del miércoles por la noche se convierte en una victoria obligada: el Chelsea ha perdido los últimos tres partidos de la Premier League (0-1 ante el Sunderland, 1-4 ante el Leeds y 2-3 en Nottingham) y es solo undécimo. El rival en Stamford Bridge, a partir de las 20:30 horas CET, es precisamente el Crystal Palace, colista con seis derrotas consecutivas bajo la dirección de Thomas Frank.",
+     "Según el «Evening Standard», Alonso admitió errores antes del partido: «Algunas decisiones fueron correctas, otras, en retrospectiva, no fueron buenas», dijo el español. Rechazó que perder se esté convirtiendo en costumbre: «No tengo esa sensación». Según dijo, la reacción llegará pronto: «el momento de demostrarlo es mañana».",
+     "Al mismo tiempo, Alonso respaldó al defensa Wesley Fofana, que provocó un penalti en Nottingham y fue increpado por aficionados desplazados. «No hay grietas», dijo el entrenador, según Goal. Las estadísticas favorecen al Chelsea: el club lleva 18 partidos oficiales sin perder contra el Palace."
+    ],
+    "d": "El entrenador del Chelsea, Xabi Alonso, está presionado antes del derbi londinense contra el colista Palace (20:30 horas CET) y admite errores propios en sus decisiones.",
+    "t": "Tres derrotas seguidas: Alonso y el Chelsea reciben hoy al colista Crystal Palace"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "df1e056802a8",
+   "rev": [
+    "Se perdió la formulación «hoy»/«mañana» coherente: el original dice «am Mittwochabend» y «morgen» en la cita; se mantiene tal cual. Revisado: el estilo de los marcadores de resultado «–0-1» pega el gu",
+    "Falta espacio tras el guion largo de apertura en el inciso de resultados."
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: Stamford Bridge en Londres"
+   }
+  },
+  "china-weltraumwaffe-rassvet-sanktionen-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "El Departamento de Defensa de EE. UU. ha confirmado una prueba de un arma espacial china. Según la agencia Reuters, que informó primero de ello, la prueba tuvo lugar a finales de octubre en una órbita terrestre baja, a unas 200 millas (unos 320 kilómetros) de altura. Al parecer se trata de un sistema cinético capaz de alcanzar satélites con un proyectil o un misil. Según dos fuentes, no se generó ningún campo de escombros. Un representante del Pentágono declaró que la prueba demuestra que el espacio es «ampliamente reconocido y tratado como escenario bélico».",
+     "La portavoz del Ministerio de Exteriores chino, Mao Ning, no abordó directamente la prueba el miércoles. Dijo que Pekín rechaza una carrera armamentística y la militarización del espacio y que apoya un acuerdo jurídicamente vinculante de control de armamentos en el espacio. El presidente estadounidense, Donald Trump, había afirmado el martes que EE. UU. estaba examinando el asunto y que él mismo probaba «muchas cosas en el espacio». En septiembre, EE. UU. reconoció por primera vez haber probado armas espaciales propias.",
+     "Reino Unido impuso el miércoles sanciones a cinco empresas que construyen la red de satélites rusa Rassvet como contrapartida de Starlink, entre ellas el desarrollador Bureau 1440 y Gazprom Space Systems. Según The Moscow Times, el paquete incluye 17 designaciones en total. Según datos del Gobierno ruso, Rusia ha lanzado hasta ahora algo más de 30 satélites Rassvet; Starlink cuenta con más de 10.000 satélites activos."
+    ],
+    "d": "El Pentágono confirma una prueba china de un arma espacial contra satélites. China no se pronuncia directamente. Reino Unido sanciona a empresas que están detrás de la red de satélites rusa Rassvet.",
+    "t": "Prueba de arma en órbita: Pekín esquiva y Londres sanciona al rival ruso de Starlink"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "0ca418b8bb3e",
+   "rev": [
+    "Headline omitted 'Test' (prueba)"
+   ],
+   "rev_dbg": [
+    1,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: el Pentágono visto desde el aire",
+    "kl": "Astronáutica"
+   }
+  },
+  "coleman-litauen-nationaltrainer-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "El ex seleccionador de Gales Chris Coleman es el nuevo entrenador de la selección masculina de Lituania. Así lo anunció el miércoles la Federación Lituana de Fútbol, según informó BBC Sport. El presidente de la federación, Edgaras Stankevičius, habló de un paso importante hacia los objetivos comunes. No se facilitaron datos sobre la duración del contrato.",
+     "El técnico de 56 años estaba sin equipo desde enero, cuando fue despedido por el club griego Asteras Tripolis. El mayor éxito de su carrera son las semifinales de la Eurocopa 2016 con Gales, a la que dirigió de 2012 a 2017. Después trabajó, entre otros, en el AFC Sunderland, y antes también en el FC Fulham.",
+     "Lituania ocupa el puesto 146 del ranking mundial de la FIFA y no ganó ningún partido en la clasificación para el Mundial de 2026. Para Coleman, el objetivo es ahora la clasificación para la Eurocopa 2028, cuyos grupos se sortearán el domingo 6 de diciembre."
+    ],
+    "d": "El técnico de 56 años, que llevó a Gales a las semifinales de la Eurocopa 2016, asume la selección número 146 de la FIFA. Su primera tarea: la clasificación para la Euro 2028; el sorteo es el domingo.",
+    "t": "El ex seleccionador de Gales Chris Coleman dirigirá a la selección de Lituania"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "3f477c294984",
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: estadio de la Federación Lituana de Fútbol en Vilna"
+   }
+  },
+  "copa-del-rey-ce-europa-rayo-vallecano-elfmeterschiessen-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "Sorpresa copera en España: el CE Europa, de la tercera categoría (Primera Federación), eliminó al Rayo Vallecano en la segunda ronda de la Copa del Rey. En el Nou Sardenya de Barcelona el marcador fue de 4-4 tras 120 minutos y el Europa ganó la tanda de penaltis por 4-3. Por el Rayo fallaron Andrei Ratiu y Mujaid Sadick.",
+     "El Rayo ya ganaba 3-1 con goles de Randy Nteka, Alemão y Mujaid Sadick. Entonces Khalid Noureddine, con tres goles, dio la vuelta al partido y puso el 4-3 para el equipo menos favorito. Marash Kumbulla empató a 4-4 de cabeza. En la prórroga se anuló un gol de Jorge de Frutos por fuera de juego. El entrenador del Rayo, Beñat San José, no hizo declaraciones tras la eliminación.",
+     "Otros resultados del martes por la noche: el Girona se impuso por 3-2 en el campo del Huesca y el Real Betis ganó por 1-3 en el campo del CD Extremadura. El Athletic Club venció por 0-2 en el campo del Numancia y el Alavés por 0-2 en el de la Gimnástica Torrelavega."
+    ],
+    "d": "Drama copero en Barcelona: el equipo de tercera remonta un 1-3 ante el Rayo, con tres goles de Khalid Noureddine. En la tanda de penaltis, el Europa gana 4-3.",
+    "t": "Copa del Rey: el CE Europa, de tercera, elimina al Rayo en los penaltis tras el 4-4"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "930978c56059",
+   "rev": [
+    "Scores for away wins were reversed: German \"2:0 bei Numancia\" and \"2:0 bei Gimnástica Torrelavega\" mean the visiting side won 2-0, but the draft wrote 0-2.",
+    "\"Real Betis gewann bei CD Extremadura\": the draft's \"ganó por 3-1 al CD Extremadura\" drops the away venue, so it was made explicit."
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Estadio Nou Sardenya del CE Europa en Barcelona (foto de archivo)"
+   }
+  },
+  "dfb-pokal-bayern-hertha-6-1-pavlovic-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "El Bayern de Múnich está en los cuartos de final de la Copa de Alemania (DFB-Pokal). Ante 75.000 espectadores en el Allianz Arena, el equipo del entrenador Vincent Kompany derrotó el martes por la noche por 6-1 (3-1 al descanso) al líder de la Segunda División, el Hertha BSC. Aleksandar Pavlović marcó tres goles (22, 82, 90+1), a los que se sumaron Michael Olise (2) y Tom Bischof (67). El 2-0 llegó en el minuto 12 tras un córner de Joshua Kimmich que, según Sportschau, el portero del Hertha, Marius Gersbeck, desvió a su propia portería. Kevin Sessa recortó distancias poco antes del descanso tras una pérdida de balón de Dayot Upamecano.",
+     "Para los muniqueses fue la primera victoria tras tres partidos oficiales sin ganar; el último había sido un 0-0 en el campo del HSV. Olise regresó tras una contusión en el pie; Harry Kane, Jamal Musiala y Manuel Neuer siguieron ausentes. El director deportivo Max Eberl dijo que se había vuelto a ver al Bayern «que conocemos. Y eso era importante y bonito». Kimmich, sancionado con tres partidos en la liga tras su tarjeta roja en Hamburgo, pudo jugar en la Copa; según Eberl, el club recurre la sanción.",
+     "Preocupa el portero Jonas Urbig: tuvo que retirarse tras aproximadamente una hora de juego después de chocar con el delantero del Hertha Gustaf Nilsson, que había entrado como suplente; en su lugar entró Sven Ulreich, que debutó esta temporada. «Por lo que veo ahora, él estará en la portería el viernes», dijo Eberl sobre Ulreich. Upamecano se retiró con molestias en la rodilla que Eberl calificó de «no dramáticas». El viernes el Bayern recibe al Paderborn en la Bundesliga y el Hertha juega el sábado en Hannover. El sorteo de los cuartos de final se celebrará el 13 de diciembre."
+    ],
+    "d": "Tras tres partidos sin ganar, el Bayern vuelve con fuerza en los octavos de la Copa. El portero Urbig tuvo que retirarse tras un choque; el viernes probablemente jugará Ulreich.",
+    "t": "Triplete de Pavlović: el Bayern golea 6-1 al Hertha en la Copa; Urbig, tocado"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "857e7f033c02",
+   "rev_dbg": [
+    5,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Aleksandar Pavlović (Foto de archivo)"
+   }
+  },
+  "diw-waermemonitor-heizen-teuer-sanierung-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "El Instituto Alemán de Investigación Económica (DIW) pide más reformas energéticas de edificios ante los costes de calefacción que siguen siendo elevados. Según su Monitor del calor, los edificios peor aislados consumen por metro cuadrado seis veces más energía que los más eficientes. Según el DIW, los hogares con bajos ingresos viven con más frecuencia en edificios mal equipados y se ven especialmente afectados por los altos costes de calefacción.",
+     "El consumo real de energía de calefacción aumentó en 2025 en torno a un 4 %, de 97 a 100 kilovatios hora por metro cuadrado. El DIW lo atribuye sobre todo a un invierno más frío. Corregido el efecto del clima, el consumo descendió en cambio alrededor de un 4 %, hasta 113 kilovatios hora; la tendencia es descendente desde 2022. La autora del estudio, Franziska Schütze, considera importante una mayor ayuda para los edificios con un consumo muy alto.",
+     "El precio medio del gas natural, el gasóleo de calefacción y la calefacción urbana se situó en 2025 en unos 12,45 céntimos por kilovatio hora, aproximadamente un 1 % menos que el año anterior. El gasóleo de calefacción se abarató un 6,7 por ciento en 2025, pero desde marzo de 2026 vuelve a ser claramente más caro. La base son las facturas de calefacción de unas 300.000 viviendas bifamiliares y multifamiliares de la empresa de servicios inmobiliarios Ista; las cifras de 2025 son provisionales."
+    ],
+    "d": "Los edificios menos eficientes consumen seis veces más energía de calefacción por metro cuadrado que los más eficientes. El DIW pide más reformas; los hogares con bajos ingresos son los más afectados.",
+    "t": "Monitor del calor del DIW: calefacción sigue cara; el instituto pide más reformas"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "c2aadf91acbe",
+   "rev": [
+    "Cifras: el original dice 'etwa vier Prozent auf 113' en el consumo corregido por clima, que es inconsistente con 100 kWh reales, pero se mantiene como en el original.",
+    "Redacción poco natural: 'un cuatro por ciento', 'un uno por ciento'.",
+    "'calentarse sigue siendo caro' es poco natural en el titular; mejor 'calefacción'.",
+    "'Imagen simbólica' con mayúscula innecesaria."
+   ],
+   "rev_dbg": [
+    4,
+    6,
+    0
+   ],
+   "x": {
+    "img.alt": "Termostato de radiador (imagen simbólica)"
+   }
+  },
+  "herford-16-jaehriger-com-netzwerk-festnahme-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "La Fiscalía Federal ha hecho detener en el distrito de Herford, en Renania del Norte-Westfalia, a un joven de 16 años, según informó la autoridad el miércoles. Agentes de la Policía Criminal Federal (BKA) actuaron por la mañana. Un juez de instrucción del Tribunal Federal de Justicia en Karlsruhe ordenó su ingreso en prisión preventiva.",
+     "El joven habría planeado en abril un ataque con cuchillo que iba a anunciarse en las redes del grupo «1414» y retransmitirse en directo. Según los investigadores, aún no está claro hasta qué punto había avanzado la planificación. Se le imputan pertenencia a una organización terrorista y a una organización criminal, así como alteración de la paz pública mediante la amenaza de cometer delitos.",
+     "«Eterssa» y «1414» se adscriben a la red sádica COM. La Fiscalía Federal clasifica a «Eterssa» como un grupo terrorista de extrema derecha que pretende intimidar a la población con incendios provocados y violencia. Según los datos facilitados, los miembros de COM se dirigen a través de redes sociales y plataformas de juegos sobre todo a niñas muy jóvenes y las presionan para que se autolesionen."
+    ],
+    "d": "La Fiscalía Federal acusa al joven de pertenecer al grupo terrorista «Eterssa». Según la acusación, el hecho iba a retransmitirse en directo. Está en prisión preventiva.",
+    "t": "Red COM: detenido joven de 16 años en Herford; ¿planeaba ataque con cuchillo en directo?"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "8c976fe7c0f9",
+   "rev": [
+    "«Eterssa» y «1414» se atribuyen a la red: ambiguous/reflexive reading, should be passive 'se atribuyen' → 'se consideran parte de' to keep meaning",
+    "Bundesgerichtshof rendered as 'Tribunal Supremo Federal'; the established Spanish term is 'Tribunal Federal de Justicia'",
+    "Title: 'Kreis Herford' is the district; the draft says 'en Herford', which is imprecise",
+    "Headline: 'gefasst' with the question about a planned attack is OK, but the date 'Mittwoch' stays unchanged"
+   ],
+   "rev_dbg": [
+    4,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: Tribunal Federal de Justicia en Karlsruhe"
+   }
+  },
+  "holstein-kiel-koeln-5-2-dfb-pokal-de-regt-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "El Holstein Kiel está en los cuartos de final de la Copa de Alemania (DFB-Pokal). El penúltimo clasificado de la 2. Bundesliga derrotó el martes por la noche al 1. FC Köln, equipo de la Bundesliga, por 5-2 (2-1) en el Holstein-Stadion, con entradas agotadas y ante 11.700 espectadores. El hombre del partido fue Gyan de Regt, que marcó en los minutos 7, 63 y 68. Jonas Therkelsen (9) y Phil Harres, de penalti (87), anotaron los otros goles del Kiel.",
+     "El Colonia reaccionó tras el temprano 0-2: Said El Mala transformó un penalti tras la intervención del asistente de vídeo (17) y Linton Maina empató a 2 poco después del descanso (50). Después, De Regt decidió el partido con un cabezazo tras un centro de Guillermo Balzi y un gol de contraataque. En la portería del Colonia estuvo Ron-Robert Zieler, que sustituyó a Marvin Schwäbe, aquejado de problemas de espalda.",
+     "El entrenador del Colonia, René Wagner, habló, según Sportschau, de una victoria merecida del Kiel, mientras que el director general, Thomas Kessler, calificó la actuación de fracaso de todo el equipo. Para el entrenador del Kiel, Mitch Kniat, en el cargo desde hace unas tres semanas, es un gran éxito. El sorteo de los cuartos de final se celebrará el 13 de diciembre."
+    ],
+    "d": "Sorpresa en los octavos de la Copa: el Holstein Kiel, penúltimo de la 2. Bundesliga, derrota con claridad al 1. FC Köln, de la Bundesliga. Gyan de Regt marca tres goles.",
+    "t": "Triplete de De Regt: el Kiel, de Segunda, elimina al Colonia de la Copa (5-2)"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "d494fcc137b2",
+   "rev": [
+    "Headline: 'el Kiel, de Segunda' is unclear and the Bundesliga side is not named; 'Colonia de la Copa alemana' is misleading wording",
+    "Headline length check: the revised version stays within 90 characters"
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Estadio Holstein de Kiel (Foto de archivo)"
+   }
+  },
+  "imk-hamburg-auftakt-eu-obdachlose-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "Los ministros del Interior de la Federación y de los estados federados se reunieron el miércoles por la noche en Hamburgo para su conferencia de otoño, que durará tres días. Por iniciativa de Hamburgo, se trata, entre otras cosas, de facilitar el retorno a sus países de origen de personas sin hogar procedentes de otros Estados de la UE, sobre todo de Bulgaria, Polonia y Rumanía. Según el senador de Interior y presidente de la conferencia, Andy Grote (SPD), Hamburgo devolvió el año pasado a casi 30 personas sin hogar y retiró la libre circulación a 140 personas. «Eso demuestra que los procedimientos son muy complicados y lentos», dijo Grote. La Bundesarbeitsgemeinschaft Wohnungslosenhilfe (Asociación federal de ayuda a personas sin hogar) critica el proyecto.",
+     "Otros temas son la protección de empresas de armamento y puertos frente a drones y posibles operaciones de los servicios secretos rusos, así como la llamada violencia por encargo, en la que delincuentes contratan a menudo a jóvenes a través de las redes sociales para incendios provocados, explosiones o asesinatos. El presidente del sindicato policial GdP, Jochen Kopelke, la calificó de «una nueva y peligrosísima forma de crimen organizado». Por insistencia de Berlín, se volverá a debatir además sobre dar más margen de actuación a las autoridades en los fuegos artificiales de Nochevieja.",
+     "Según la agencia dpa, la conferencia modificó previamente sus normas de votación mediante procedimiento por escrito: las decisiones ya no necesitan el voto favorable de los 16 estados, bastan 13 votos. El trasfondo sería la preocupación de que un posible ministro del Interior de la AfD en Sajonia-Anhalt pudiera bloquear decisiones. Los resultados se esperan para la clausura, el viernes."
+    ],
+    "d": "En Hamburgo, Gobierno federal y estados deliberan desde esta tarde durante tres días sobre defensa antidrones, «violencia por encargo» y el retorno de personas sin hogar a Bulgaria, Polonia y Rumanía.",
+    "t": "Arranca la conferencia de ministros del Interior: retorno más fácil de sin hogar de la UE"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "f0dc65556b66",
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: Ayuntamiento de Hamburgo"
+   }
+  },
+  "imk-hamburg-dobrindt-kein-boellerverbot-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "El ministro federal del Interior, Alexander Dobrindt (CSU), no cuenta con una prohibición en todo el país de los petardos privados en Nochevieja. «Actualmente no cabe esperar una prohibición general de petardos», dijo a la «Rheinische Post» antes del inicio de la Conferencia de Ministros del Interior (IMK), que arranca el miércoles por la noche en Hamburgo y dura tres días. Según dijo, el debate continuará. Según dpa, los ministros del Interior de los Länder no se ponen de acuerdo sobre si debe modificarse la ley de explosivos.",
+     "Dobrindt calificó de gravosa la situación en Berlín en Nochevieja, también por los ataques a policías y equipos de rescate. Según dijo, se habría desarrollado «un auténtico turismo de petardos en Nochevieja». Que, pese a estar prohibidas, las bombas de bola se sigan encendiendo con regularidad demostraría, afirmó, «que las prohibiciones por sí solas no son eficaces aquí». Una normativa especial solo para Berlín, según él, no se podría aplicar con éxito. Según una encuesta de YouGov encargada por la GdP Berlín y la plataforma innn.it, el 69 por ciento está a favor de una prohibición en todo el país.",
+     "En el orden del día figuran además los ciberataques, las operaciones de los servicios secretos rusos y la protección de empresas de armamento y puertos. Hamburgo quiere facilitar el retorno de ciudadanos de la UE sin hogar: según la ciudad, el año pasado devolvió a casi 30 personas sin hogar, sobre todo a Bulgaria, Polonia y Rumanía. El presidente de la IMK, Andy Grote (SPD), criticó, según dpa, que los procedimientos son muy complicados y lentos. En el futuro, la IMK podrá además decidir ya con 13 de los 16 Länder."
+    ],
+    "d": "El ministro del Interior critica un «turismo de petardos» a Berlín, pero cree que las prohibiciones por sí solas no funcionan. Hamburgo quiere facilitar además el retorno de ciudadanos de la UE sin hogar.",
+    "t": "Dobrindt no espera prohibir en general los petardos ante la conferencia de ministros"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "360cbd0c137d",
+   "rev": [
+    "Title lost the Hamburg context 'Vor der Innenministerkonferenz' but is fine; teaser 'a Berlín' is unnatural (should be 'en Berlín' / 'a Berlín' ok) – left",
+    "Teaser: 'personas sin hogar de la UE' lacks 'ciudadanos'; fixed to 'ciudadanos de la UE sin hogar'",
+    "Newspaper name: 'Rheinische Post' should take 'al' with the masculine article only if 'periódico'; kept but fixed to 'a la «Rheinische Post»'",
+    "Grote's criticism: 'serían' conditional in indirect speech of a criticism sounds like speculation; replaced with indicative subjunctive-free reading 'eran'",
+    "Hamburg's claim: 'habría devuelto' hedge changed to a clearer attribution",
+    "'Teaser' says Hamburg wants to facilitate return of EU citizens: 'personas sin hogar de la UE' ambiguous"
+   ],
+   "rev_dbg": [
+    6,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Alexander Dobrindt (Foto de archivo)"
+   }
+  },
+  "kabinett-beschliesst-spritpreisdeckel-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "El Gobierno federal aprobó el miércoles la Ley de precios máximos de los combustibles y un reglamento complementario. Antes hubo semanas de disputa entre los ministerios de Economía y de Finanzas. La ley debe entrar en vigor el 1 de enero de 2027; según Reuters, los primeros precios máximos para gasolina y diésel podrían aplicarse a partir del 5 de enero a las 12:00. El tope tiene inicialmente vigencia hasta finales de marzo y puede prorrogarse como máximo hasta finales de 2027.",
+     "El límite máximo lo fija a diario la Oficina de Transparencia del Mercado de la Oficina Federal de Defensa de la Competencia. La base son los precios mayoristas en once regiones de depósitos de combustible; es determinante la media de la segunda a la cuarta región más cara durante siete días, más recargos fijos e IVA. Los recargos se redujeron con respecto al borrador. Las gasolineras de autopista están incluidas, pero pueden cobrar 35 céntimos más por litro. Los Länder pueden fijar límites distintos para determinadas regiones, por ejemplo zonas de difícil acceso o poco pobladas.",
+     "La ministra de Economía, Katherina Reiche (CDU), subrayó: «Un precio bajo no ayuda a nadie si la gasolinera permanece cerrada». El ministro de Finanzas, Lars Klingbeil (SPD), habló de una buena noticia para quienes dependen del coche. La Asociación Federal de Gasolineras Libres advirtió de un «clavo en el ataúd para las pequeñas». Contexto: a finales de diciembre expira la rebaja temporal del impuesto energético, de unos 17 céntimos por litro. La coalición quiere sacar adelante la ley en el Parlamento por procedimiento de urgencia."
+    ],
+    "d": "Gasolina y diésel tendrán topes en toda Alemania, también en autopistas, con 35 céntimos más. La ministra Reiche advierte de lagunas de suministro; la asociación de gasolineras libres, de quiebras.",
+    "t": "El Gobierno aprueba el tope al precio de los combustibles: primeros límites el 5 de enero"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "45983d225e87",
+   "rev": [
+    "\"Bundeskabinett\" rendered as \"Gobierno federal\" – acceptable, but \"Les precedió semanas de disputa\" is ungrammatical (verb/subject agreement and wrong pronoun)",
+    "Untranslated German terms in parentheses/Bundestag: Bundeskartellamt, Bundesverband Freier Tankstellen, Bundestag",
+    "Klingbeil's statement is reported speech without attribution/conditional; it is attributed via \"habló de\" – OK",
+    "\"Ministra Reiche advierte de lagunas de suministro\" – acceptable",
+    "Teaser: \"con 35 céntimos más\" is slightly ambiguous but acceptable"
+   ],
+   "rev_dbg": [
+    5,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: panel de precios de una gasolinera"
+   }
+  },
+  "kabinett-gebaeudetyp-e-gesetzentwurf-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "El Gabinete federal aprobó el miércoles un proyecto de ley que pretende hacer la construcción más sencilla y barata. En el futuro, los proyectos podrán realizarse según el modelo «edificio tipo E», en el que se renuncia a determinados estándares de confort. Para ello se completa el derecho de contratos de obra, de modo que las partes puedan acordarlo con seguridad jurídica. Las normas estatales vinculantes, por ejemplo sobre protección contra incendios y estabilidad, siguen vigentes.",
+     "También se prevén facilidades en el derecho de arrendamientos: los arrendadores solo tendrían que informar a los inquilinos sobre el edificio tipo E. Así quedarían excluidos los derechos por defectos que se deriven únicamente de la desviación del estándar de construcción habitual. Según el Gobierno federal, el objetivo es reducir los costes de construcción entre un 10 y un 15 por ciento.",
+     "La ministra federal de Justicia, Stefanie Hubig (SPD), calificó el edificio tipo E de «llave para una vivienda más asequible» y habló de un «cambio de tendencia en la construcción». La ministra de Vivienda, Verena Hubertz (SPD), con cuyo departamento se coordinó el proyecto, dijo que el edificio tipo E es «bueno, seguro y sólido», pero «sin florituras»."
+    ],
+    "d": "Un proyecto de ley daría seguridad jurídica a renunciar a ciertos estándares de confort. El objetivo: costes de construcción un 10-15 % menores. Protección contra incendios y estabilidad siguen siendo obligatorias.",
+    "t": "«Edificio tipo E»: el Gobierno quiere permitir construir sin «florituras»"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "3f1e51c42c33",
+   "rev": [
+    "\"Gebäudetyp E\" left untranslated in the headline and body; it should be rendered as \"edificio tipo E\" (keeping the proper-name sense in quotes where it is the model's name)",
+    "\"10 bis 15 Prozent\" rendered inconsistently: \"un 10 o 15 por ciento\" should be \"entre un 10 y un 15 por ciento\"",
+    "Hubertz's indirect speech: \"sería\" is conditional and fits, but \"dijo que ... sería\" is slightly unnatural; \"es\" with attribution is better",
+    "\"Mietrecht\" provisions: \"Vermieter sollen ... informieren müssen\" is a plan; conditional is fine, no change",
+    "\"Brandschutz und Statik\" in the teaser: \"estática\" is imprecise; \"estabilidad\" is better"
+   ],
+   "rev_dbg": [
+    5,
+    7,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: obra de viviendas en Berlín"
+   }
+  },
+  "kiew-deutsche-botschaft-drohne-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "Un dron ruso impactó el miércoles por la tarde a unos 30 metros de la embajada alemana en Kiev. Según el Ministerio de Exteriores alemán, la fachada resultó dañada y se rompieron ventanas. Frente al edificio y en un aparcamiento cercano a la Ópera Nacional ardieron vehículos.",
+     "El ministro de Exteriores, Johann Wadephul (CDU), dijo en Bruselas, donde se reunían los ministros de Exteriores de la OTAN, que nadie había resultado herido en la embajada. «Esto demuestra la vileza con la que actúa Putin», afirmó, y añadió: «No nos dejamos intimidar». Según dijo el propio Wadephul, habló con el embajador Boris Ruge.",
+     "Según el presidente Volodímir Zelenski, en los ataques rusos en Kiev y sus alrededores murieron ocho personas y decenas resultaron heridas. Habló de terror deliberado y pérfido. Ya el día anterior, los escombros habían dañado la residencia del embajador británico, y en noviembre el edificio de la embajada de Austria."
+    ],
+    "d": "La fachada y las ventanas de la embajada han resultado dañadas; nadie allí resultó herido. En los ataques rusos contra Kiev murieron al menos ocho personas.",
+    "t": "Un dron ruso impacta cerca de la embajada alemana en Kiev – Wadephul: «Vileza»"
+   },
+   "at": "2026-12-03T15:11Z",
+   "h": "1df93ba75eb8",
+   "rev_dbg": [
+    3,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: Embajada alemana en Kiev"
+   }
+  },
+  "kimmich-einspruch-sportgericht-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "El FC Bayern ha recurrido en plazo la sanción a Joshua Kimmich. Según informó el miércoles la agencia de noticias alemana dpa, el tribunal deportivo de la DFB verá el caso el jueves 10 de diciembre a las 13:00. El director deportivo, Max Eberl, ya había anunciado la medida el martes por la noche. El capitán de la selección había sido sancionado antes con tres partidos de la Bundesliga.",
+     "Kimmich fue expulsado en el minuto 44 por el árbitro Bastian Dankert en el 0-0 de Hamburgo por tirar del pelo al jugador del HSV Alexander Rossing-Lelesiit. El centrocampista se mostró autocrítico: «Fue sin duda muy, muy estúpido», dijo. «Naturalmente, no ayuda al equipo en la situación actual».",
+     "Si se mantiene la sanción, Kimmich se perderá en la liga los partidos contra el SC Paderborn, en el campo de la TSG Hoffenheim y contra el Werder Bremen. La sanción no se aplica al partido de Liga de Campeones contra el Slavia de Praga. Además, el viernes el tribunal deportivo verá el recurso del Hoffenheim contra la sanción de cuatro partidos a Ozan Kabak."
+    ],
+    "d": "Tras la tarjeta roja en Hamburgo, el FC Bayern recurre la sanción de tres partidos a Joshua Kimmich. El tribunal deportivo de la DFB tratará el caso la próxima semana.",
+    "t": "El Bayern recurre: el tribunal de la DFB ve la sanción a Kimmich el 10 de diciembre"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "98d44431a158",
+   "rev": [
+    "'Deutsche Presse-Agentur' left untranslated; use the established Spanish name 'agencia alemana de noticias dpa'",
+    "'Archivbild' is fine; 'sanción' for 'Sperre' is acceptable",
+    "'en el campo del TSG Hoffenheim' is awkward; 'ante el' / 'en casa del' is more natural; 'el TSG' should be 'la TSG'"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: Joshua Kimmich (2018)"
+   }
+  },
+  "lutnick-nvidia-senat-anhoerung-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "El secretario de Comercio de EE. UU., Howard Lutnick, declarará finalmente ante el Comité Bancario del Senado sobre el caso Nvidia, según la Casa Blanca. La Casa Blanca lo comunicó a última hora del martes (hora local), aproximadamente una hora después de que el presidente del comité, el republicano Tim Scott, amenazara públicamente con una citación. Según Scott, Lutnick había aceptado primero y luego se echó atrás. Scott afirmó que esa actitud es «troubling and potentially telling» (inquietante y posiblemente reveladora) y que está dispuesto a obligar al secretario a comparecer. El senador John Kennedy también dijo que apoyaría una citación.",
+     "El portal Semafor había informado, citando a varias personas informadas, de que la Casa Blanca habría ordenado a Lutnick no comparecer. Según Reuters, la Casa Blanca lo desmintió como rumores: afirmó que no hubo tal orden y que Lutnick aceptará una nueva fecha. Scott quiere además escuchar como testigo a Jeffrey Kessler, responsable de los controles de exportación en el Departamento de Comercio. Inicialmente no se indicó fecha para la comparecencia de Lutnick.",
+     "El trasfondo es el caso del consejero delegado de Nvidia, Jensen Huang, quien dimitió en noviembre tras informaciones sobre una relación con una antigua directiva de la empresa Megaspeed, de Singapur; según Reuters, las autoridades estadounidenses la sospechan de espionaje para China. Tras la intercesión del presidente Trump, el consejo de administración readmitió a Huang. Huang fue interrogado el martes a puerta cerrada por miembros de la Cámara de Representantes. El ministerio de Lutnick está en el punto de mira por haber autorizado la venta de más de 850.000 chips de Nvidia y AMD a empresas chinas."
+    ],
+    "d": "El republicano Tim Scott amenazó con citar al secretario de Comercio Lutnick tras cancelar este una audiencia. Poco después, la Casa Blanca cedió.",
+    "t": "Caso Nvidia: tras la amenaza de citación, Lutnick declarará finalmente ante el Senado"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "3c7a722ecde6",
+   "rev_dbg": [
+    6,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Howard Lutnick (Foto de archivo)",
+    "kl": "EE. UU."
+   }
+  },
+  "man-city-leeds-donnarumma-trafford-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "El entrenador del City, Enzo Maresca, no hace cambios para el partido de la Premier League contra el Leeds United del miércoles por la noche. Sale el mismo once que empató 2-2 con el líder Arsenal, con Gianluigi Donnarumma en la portería y Erling Haaland en la delantera.",
+     "Antoine Semenyo vuelve a la convocatoria tras una lesión de rodilla y se sienta inicialmente en el banquillo. Allí también toma asiento Rayan Cherki, que se había perdido el último partido por su bajo rendimiento en los entrenamientos.",
+     "Para James Trafford es un regreso: el portero se marchó del City al Leeds en verano. El City afronta la jornada como segundo clasificado, con ocho partidos de la Premier League programados."
+    ],
+    "d": "El Manchester City sale con el mismo once que empató 2-2 con el Arsenal en el duelo contra el Leeds. Donnarumma sigue en la portería; en el otro lado, el exportero del City James Trafford regresa al Etihad.",
+    "t": "Maresca mantiene a Donnarumma: el City repite once ante el Leeds; vuelve Semenyo"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "de3a04847ed1",
+   "rev": [
+    "\"excoleta\" is a wrong/unnatural term for ex-City keeper (coleta = ponytail); should be \"exportero del City\"",
+    "Mánchester in img.alt is inconsistent with \"Manchester City\" in the text; the city name should be written \"Mánchester\" or \"Manchester\" consistently, left as is but fixed to match",
+    "Headline: \"vuelve Semenyo\" is fine; \"repite once\" ok",
+    "Cherki: \"se había perdido\" ok; \"Allí también estará\" changes tense slightly, \"también se sienta\" better matches present tense"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: estadio Etihad en Manchester"
+   }
+  },
+  "marvell-quartal-lumentum-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "El fabricante estadounidense de chips Marvell facturó en el tercer trimestre de su ejercicio 2027 unos 3.160 millones de dólares, un 52 por ciento más que un año antes. El beneficio ajustado por acción fue de 1,11 dólares, algo por encima de las expectativas de los analistas. Para el trimestre en curso, Marvell prevé unos 3.900 millones de dólares de ingresos (más/menos un cinco por ciento), claramente por encima de lo que esperaba el mercado. Los pedidos de tecnología para centros de datos son «extraordinariamente fuertes», según dijo el consejero delegado, Matt Murphy.",
+     "Pese a ello, la acción cayó el miércoles: según Yahoo Finance, antes de la apertura retrocedía más de un siete por ciento y en las primeras operaciones la caída era de casi un tres por ciento. Todo el sector de los chips empezó más débil y Nvidia llegó a ceder en torno a un cuatro por ciento. El martes, Marvell había subido todavía un seis por ciento.",
+     "Lo que más pesa sobre el valor es la prevista adquisición del especialista en óptica Lumentum. A principios de noviembre, Marvell anunció que compraría Lumentum mediante un intercambio íntegro de acciones, con un valor empresarial de 115.000 millones de dólares. Los inversores temen una dilución. Murphy se mostró «cada vez más optimista» de poder cerrar la operación a finales del próximo año."
+    ],
+    "d": "Marvell eleva un 52 % sus ingresos trimestrales, hasta 3.160 millones de dólares, y mejora sus previsiones. Pero la acción cede: los inversores se preocupan por la adquisición de Lumentum, de 115.000 millones.",
+    "t": "Marvell, récord de ingresos gracias a la IA, pero sus acciones caen"
+   },
+   "at": "2026-12-03T15:12Z",
+   "flag": [
+    "Zahlen fehlen oder weichen ab: 16"
+   ],
+   "h": "1a23d9980aca",
+   "rev": [
+    "Indirect speech \"seien ... außergewöhnlich stark\" rendered as plain present-tense fact; the attribution \"dijo\" is present, but the reported-speech nuance is lost. Changed to a reported form (\"serían\")"
+   ],
+   "rev_dbg": [
+    1,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: oblea de semiconductores"
+   }
+  },
+  "marzahn-autodieb-faehrt-80-jaehrigen-an-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "Un hombre de 80 años resultó gravemente herido en Berlín-Marzahn cuando quiso detener a un presunto ladrón de coches. El martes, hacia las 19.10 horas, un desconocido abrió la puerta del conductor de su Toyota aparcado en un gran aparcamiento. El coche está vinculado al móvil del propietario, que por ello recibió un aviso y fue a comprobarlo.",
+     "Cuando llegó, el desconocido ya había arrancado. El anciano se colocó delante del vehículo, pero fue atropellado y cayó al suelo. Poco después, el conductor dejó el coche abandonado cerca y huyó a pie.",
+     "Según la policía, el hombre de 80 años sufrió una fractura en la parte baja de la pierna y fue operado en un hospital. Una comisaría especializada de la Dirección de Policía 3 (Este) se ha hecho cargo de la investigación. El Toyota fue incautado para un examen de policía científica."
+    ],
+    "d": "El anciano se plantó delante de su coche para detener al ladrón y sufrió una fractura en la parte baja de la pierna. El autor huyó a pie; la policía asegura las pruebas.",
+    "t": "Marzahn: presunto ladrón de coches atropella al dueño, de 80 años"
+   },
+   "at": "2026-12-03T15:11Z",
+   "h": "88a1d7b6b112",
+   "rev": [
+    "\"Unterschenkelbruch\" rendered with the unnatural \"fractura de la parte inferior de la pierna\"; the usual Spanish term is \"fractura de tibia y peroné\" or \"fractura en la pierna\", so the wording was mad",
+    "\"El autor huyó\" and \"el conductor\" state as fact that the person was the culprit, but the German keeps the hedge \"mutmaßlich\" in the headline; the teaser says \"Täter\", so this is minor and left as is"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: Dirección de Policía 3 (Este) en Berlín-Marzahn",
+    "kl": "Berlín"
+   }
+  },
+  "neukoelln-goldschmuggel-geldwaesche-festnahmen-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "El Grupo Conjunto de Investigación Financiera de la Oficina Estatal de Investigación Criminal de Berlín (LKA) investiga la sospecha de blanqueo de capitales mediante contrabando de oro. Según la policía, dos presuntos correos habrían llevado oro a Alemania y a una joyería de Neukölln eludiendo la normativa de importación. Las investigaciones comenzaron el 27 de noviembre; la policía informó de la operación el miércoles.",
+     "El 30 de noviembre, los investigadores esperaban frente al establecimiento. Hacia las 14:00 aparecieron los dos sospechosos, de 36 y 42 años; un hombre de 24 años contactó brevemente con ellos y entró en la tienda. Los agentes intervinieron: según la policía, al hombre de 24 años le encontraron un arma de fuego cargada con munición real y a uno de 36 años, dentro del establecimiento, varias tarjetas bancarias a nombres distintos. Además, se incautaron de dinero en efectivo por decenas de miles de euros y de teléfonos móviles.",
+     "Los tres hombres fueron retenidos y, tras el procedimiento de identificación policial, puestos en libertad. Las investigaciones continúan; para los sospechosos rige la presunción de inocencia."
+    ],
+    "d": "Los investigadores sospechan blanqueo de capitales con oro introducido sin pasar por la aduana. En la operación hallaron un arma cargada, tarjetas bancarias a nombres distintos y dinero en efectivo.",
+    "t": "Neukölln: el LKA detiene a tres hombres en una joyería por sospecha de contrabando de oro"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "119b731e00a8",
+   "rev": [
+    "\"Landeskriminalamt\" is rendered as \"Oficina de Policía Criminal\", which is awkward; the usual Spanish form is \"Oficina Estatal de Investigación Criminal\"",
+    "\"arma de fuego real cargada\" is a poor rendering of \"geladene scharfe Schusswaffe\"; \"arma de fuego cargada con munición real\" is more accurate",
+    "\"dinero en efectivo de cinco cifras\" is unnatural; the German means an amount in the tens of thousands of euros",
+    "\"se incautaron de\" is incorrect; the verb should be used without \"de\""
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: vehículo de la policía de Berlín",
+    "kl": "Berlín"
+   }
+  },
+  "nkzhi-bdzh-chefs-entlassen-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "El Ministerio de Transportes de Bulgaria sustituyó el miércoles a la dirección de los ferrocarriles estatales. Fueron cesados Krasimir Shopov, director general de la empresa de infraestructura ferroviaria NKZhI, y los directores de «BDZh – Transporte de Pasajeros», Kiril Kostadínov, y de «BDZh – Transporte de Mercancías», Diyan Boev. El nuevo jefe de NKZhI será Plamen Dobrev, hasta ahora responsable del tráfico ferroviario y las capacidades; el transporte de pasajeros lo asumirá la directora financiera, Nadya Aleksandrova, y el de mercancías, Hristiyan Krastev.",
+     "Según BTA, el ministro Georgi Peev no justificó la medida con un fracaso en el funcionamiento diario: en una crisis, dijo, se necesitan mejor coordinación, decisiones más rápidas y más ritmo. El motivo fueron las deficiencias constatadas en una reunión con los directivos de las empresas el día anterior. Tras la primera nevada, decenas de trenes fueron detenidos o sufrieron retrasos, y además descarrilaron trenes de mercancías.",
+     "Según el Ministerio, el análisis de las averías continúa. Si se constatan errores de gestión, habría más consecuencias de personal."
+    ],
+    "d": "Los jefes de la empresa de infraestructura ferroviaria NKZhI y de las unidades de pasajeros y mercancías de BDZh deben dejar sus cargos. Peev exige decisiones más rápidas en la crisis.",
+    "t": "Tras el caos ferroviario, el ministro Peev sustituye a toda la cúpula de los trenes"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "709e0eafb60c",
+   "rev": [
+    "Spanish adds \"sino que afirmó\" (a contrast not in the German); the German only says he did not cite failure and that a crisis needs better coordination.",
+    "Conditional clause in the last paragraph: \"habrá más consecuencias\" should be conditional (würden folgen), to keep it as an announcement/hypothesis attributed to the ministry."
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: locomotora de los Ferrocarriles Estatales Búlgaros BDZh"
+   }
+  },
+  "nsa-post-quanten-kryptografie-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "La agencia de inteligencia estadounidense NSA pide a operadores y proveedores de sistemas de seguridad nacional «acelerar de inmediato» la transición a la criptografía poscuántica. Como motivo, la agencia señala en un comunicado del miércoles, entre otras cosas, que empresas líderes de IA habrían comunicado recientemente al Gobierno descubrimientos que afectan a la seguridad de algunos métodos de cifrado utilizados actualmente. La NSA no ofrece detalles sobre esos hallazgos ni sobre las empresas implicadas.",
+     "Al mismo tiempo, el servicio advierte de que los adversarios ya recopilan hoy datos cifrados para descifrarlos más adelante. Según la NSA, serían especialmente delicadas las firmas de firmware y los anclajes de confianza del hardware, que apenas pueden sustituirse durante la vida útil de un dispositivo. Los sistemas deben migrarse con prioridad al conjunto de algoritmos CNSA 2.0; el comunicado no menciona plazos concretos.",
+     "Según el portal especializado OfficeChai, la NSA, la agencia de ciberseguridad CISA y la Oficina del Director Cibernético Nacional afirmaron en una declaración conjunta que los avances comunicados no suponen una amenaza inmediata ni generalizada. Se recomienda un inventario de todas las dependencias criptográficas, una evaluación de riesgos y planes de transición, incluida la sustitución de hardware."
+    ],
+    "d": "Empresas líderes de IA han comunicado al Gobierno de EE. UU. nuevos hallazgos sobre la criptografía actual. La NSA exige ahora actualizar de inmediato los sistemas de seguridad, sin fijar plazos.",
+    "t": "La NSA pide pasar de inmediato a un cifrado resistente a la computación cuántica"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "16d88242f92c",
+   "rev_dbg": [
+    3,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: sede de la NSA en Fort Meade"
+   }
+  },
+  "plattformrichtlinie-eu-frist-verpasst-lieferfahrer-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "Alemania ha dejado pasar el plazo para transponer la directiva europea sobre trabajo en plataformas. La directiva está en vigor desde diciembre de 2024 y debía haberse incorporado al derecho nacional antes del 2 de diciembre de 2026. Su objetivo es mejorar las condiciones laborales de quienes reciben sus encargos a través de plataformas de internet y frenar los falsos autónomos; afecta sobre todo a servicios de reparto, mensajería y transporte, como mensajeros en bicicleta y repartidores de comida.",
+     "Un portavoz del Ministerio Federal de Trabajo dijo, según la agencia dpa, que los trabajos de transposición continúan. Según el portavoz, el ministerio ha realizado los preparativos necesarios para el procedimiento legislativo, pero dentro del Gobierno federal todavía se está negociando. El borrador debería presentarse y publicarse «en breve».",
+     "El experto en mercado laboral de La Izquierda, Pascal Meiser, criticó el retraso. Sin la transposición, muchos falsos autónomos seguirían sin recibir «la protección social fiable» que les corresponde, afirmó. Meiser dijo que en los servicios de reparto de comida sigue habiendo una explotación laboral extrema y, en parte, estructuras delictivas de subcontratación."
+    ],
+    "d": "La directiva de la UE para mejorar las condiciones laborales en los servicios de reparto debía estar transpuesta hoy. El Ministerio de Trabajo anuncia un borrador «en breve»; La Izquierda lo critica duramente.",
+    "t": "Repartidores y mensajeros: Alemania incumple el plazo de la UE sobre plataformas"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "1e72db4afc1c",
+   "rev": [
+    "Fecha de la directiva: «debía estar transpuesta hoy» es aceptable; sin error.",
+    "El ministerio «habría realizado» / «se estaría negociando»: el condicional de rumor sustituye al estilo indirecto atribuido; es mejor «ha realizado» / «todavía se está negociando» con la atribución ya",
+    "«La Izquierda» como partido: correcto.",
+    "Cita de Meiser: «seguirán sin recibir la protección social fiable» rompe la estructura de la cita original («weiterhin nicht die verlässliche soziale Absicherung erhalten»); ajustada para que sea gram"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Repartidores y mensajeros: Alemania incumple el plazo de la UE sobre plataformas"
+   }
+  },
+  "podem-internat-ombudsman-bericht-gewalt-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "La Defensora del Pueblo de Bulgaria, Velislava Delcheva, publicó el miércoles su informe sobre el internado educativo «Hristo Botev» de la aldea de Podem (región de Pleven), el único reformatorio para niñas del país que depende del Ministerio de Educación. En dos visitas sin previo aviso, el 25 de noviembre, siete niñas relataron que guardias de seguridad privados las habían golpeado con porras de goma y las habían atado con esposas. Según ellas, algunas habrían estado encerradas durante días en una sala llamada «primera habitación», sin calefacción y sin cristales en las ventanas, y habrían dormido en el suelo. Durante la segunda visita, los inspectores vieron hematomas recientes en rostros y cabezas.",
+     "Según el informe, los guardias de una empresa externa vivían justo al lado de los dormitorios de las niñas y tenían llaves de acceso a ellos. La Defensora del Pueblo exige trasladar de inmediato a las menores afectadas a un alojamiento protegido y pide al Ministerio de Educación información sobre la base jurídica de la presencia de los guardias. El informe se remitirá al Subcomité de la ONU y al Comité Europeo para la Prevención de la Tortura. La ministra de Política Social, Natalia Efremova, habló de una «historia espantosa».",
+     "La Fiscalía del distrito de Pleven investiga desde el 27 de noviembre por maltrato a menores. Dos guardias han sido acusados; el Tribunal de Distrito ordenó el martes arresto domiciliario; la acusación había solicitado prisión preventiva. Según la Fiscalía, hasta ahora no hay pruebas de violencia sistemática ni de abuso sexual, y las investigaciones continúan. Para los acusados rige la presunción de inocencia."
+    ],
+    "d": "Las niñas relatan porras, esposas y días de aislamiento en una sala sin calefacción. Dos guardias de seguridad han sido acusados y se encuentran bajo arresto domiciliario.",
+    "t": "Internado de Podem: la Defensora del Pueblo informa de golpes y aislamiento"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "3c2d25e7b1bb",
+   "rev": [
+    "Teaser stated the girls' allegations (batons, handcuffs, isolation) as plain fact; the German attributes them to the girls, which the Spanish already does with 'relatan', so no change is needed there.",
+    "\"aunque la acusación había solicitado\" turns a neutral relation into a concession; the German only says the prosecution had requested pretrial detention (\"und\" in a comma-separated clause).",
+    "Missing article/preposition: \"ordenó el martes arresto domiciliario\" should read \"ordenó el martes arresto domiciliario\" – acceptable; \"investiga ... por maltrato\" fine."
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Internado de Podem: la Defensora del Pueblo informa de golpes y aislamiento"
+   }
+  },
+  "pokal-kaiserslautern-freiburg-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "Ante un estadio lleno en el monte Betzenberg, el SC Friburgo tuvo que sufrir hasta el final, pero se impuso por 2-1 al 1. FC Kaiserslautern en los octavos de final. Yuito Suzuki adelantó a los de Brisgovia en el minuto 42 tras un pase de Vincenzo Grifo.",
+     "Tras el descanso, el equipo de Segunda División presionó y empató en el minuto 54 con un gol de Ibrahim Kanaté. En el minuto 71, el suplente Igor Matanović, de nuevo tras una asistencia de Grifo, marcó el 2-1 definitivo para el equipo del entrenador Julian Schuster.",
+     "El sorteo de los cuartos de final se celebrará el 13 de diciembre. La ronda se disputará los días 2/3 y 9/10 de febrero de 2027."
+    ],
+    "d": "El SC Friburgo se clasificó para cuartos de la Copa alemana tras un sufrido 2-1 ante el Kaiserslautern, de Segunda. El suplente Igor Matanović marcó el gol de la victoria en el minuto 71.",
+    "t": "Matanović, desde el banquillo, lleva al Friburgo a cuartos tras sufrir en Kaiserslautern"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "32e383dfcdae",
+   "rev": [
+    "\"Betzenberg\" is left untranslated; the German word means 'Betze hill' and is a proper name (the stadium's hill), but it is better to clarify it as the stadium",
+    "Image caption: the stadium name should keep \"Fritz-Walter-Stadion\" in its established form"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: Fritz-Walter-Stadion en Kaiserslautern"
+   }
+  },
+  "premier-league-coventry-ipswich-thomas-asante-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "El Coventry City derrotó 2-0 (1-0 al descanso) al Ipswich Town en el duelo de la zona baja de la Premier League. El protagonista del martes por la noche en el Coventry Building Society Arena fue Brandon Thomas-Asante, que marcó los dos goles, los primeros de su carrera en la Premier League. En el minuto 42, el balón le cayó a los pies tras una entrada de Exequiel Palacios, del Ipswich. El fuera de juego señalado inicialmente fue anulado por el VAR porque el último contacto fue de Palacios. En el minuto 88, el internacional ghanés culminó un pase de cabeza de Jack Rudoni.",
+     "Antes del partido, ambos clubes estaban empatados a puntos, justo por encima de la zona de descenso. Con su tercera victoria consecutiva en casa, el Coventry sube al puesto 14 (15 puntos) y ahora tiene seis puntos de ventaja sobre los puestos de descenso. El Ipswich sigue en el puesto 16 con 12 puntos, solo sumó un punto en sus últimos cinco partidos a domicilio y sigue esperando su primer partido de liga sin encajar gol.",
+     "«Me ha gustado todo», dijo el entrenador del Coventry, Frank Lampard, según la agencia AFP. «Lo habíamos pedido y lo hemos conseguido.» El entrenador del Ipswich, Gary O’Neil, habló de un rendimiento que esa noche «no fue lo bastante bueno». El portero del Ipswich, Christian Walton, evitó con varias paradas, entre ellas una ante Rudoni a corta distancia, una derrota más abultada."
+    ],
+    "d": "En el duelo entre dos aspirantes al descenso, el Coventry City se impone en casa al Ipswich Town. Brandon Thomas-Asante, autor de dos goles, marca por primera vez en la Premier League.",
+    "t": "Premier League: Thomas-Asante firma un doblete y el Coventry vence 2-0 al Ipswich"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "b9b2a9bb556c",
+   "rev_dbg": [
+    4,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Coventry Building Society Arena (Foto de archivo)"
+   }
+  },
+  "rubio-nato-bruessel-warnung-ausweitung-krieg-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "El secretario de Estado de EE. UU., Marco Rubio, advirtió contra una extensión de la guerra rusa contra Ucrania a otros países. «Lo único peor que la guerra actual es una guerra que se extienda a otros países», dijo el miércoles al inicio de la reunión de ministros de Exteriores de la OTAN en la sede de Bruselas. Los peligros, afirmó, son «casi inimaginables». Según Reuters, Rubio no nombró a Rusia en sus palabras de apertura, a diferencia de otros ministros. Funcionarios estadounidenses justifican esa reserva por su deseo de mantener a Moscú en las conversaciones de paz.",
+     "El trasfondo son los últimos incidentes: misiles de crucero rusos penetraron en Polonia y Ucrania atacó barcos rusos en el golfo de Finlandia y frente a Libia. Los Estados de la OTAN acusan además a Rusia de ataques híbridos como incendios provocados, sabotajes e intentos de asesinato; Moscú lo niega. Polonia y Ucrania reclaman derribar los misiles rusos ya sobre territorio ucraniano. Según el secretario general, Mark Rutte, no hay consenso al respecto.",
+     "El ministro de Exteriores alemán, Johann Wadephul (CDU), dijo: «Siempre hemos dicho que defendemos cada centímetro del territorio de la Alianza». La ministra de Exteriores de Suecia, Maria Malmer Stenergard, calificó de jurídicamente complicado un derribo en la zona de guerra. La ministra de Exteriores de Finlandia, Elina Valtonen, subrayó que la OTAN y Europa no quieren convertirse en parte beligerante. Durante la reunión, un ataque ruso contra una estación de autobuses en Járkov causó, según el alcalde, seis muertos y al menos doce heridos."
+    ],
+    "d": "En la reunión de ministros de Exteriores de la OTAN, el jefe de la diplomacia de EE. UU. pide cautela. La mayoría de aliados ve con escepticismo derribar misiles rusos sobre Ucrania, como proponen Varsovia y Kiev.",
+    "t": "Rubio advierte en Bruselas: ampliar la guerra sería un peligro «casi inimaginable»"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "1b52ed6c72dd",
+   "rev": [
+    "Headline: «casi inimaginablemente» peligroso is an awkward adverb that only loosely reflects the quote «fast unvorstellbar gefährlich»; reworded",
+    "Body: «Los peligros serían «casi inimaginables»» uses the conditional, which changes the reported statement (seien = reported speech, not hypothetical); replaced with a clear attribution"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: el secretario de Estado de EE. UU., Marco Rubio",
+    "kl": "EE. UU."
+   }
+  },
+  "schalke-becker-zurueck-im-training-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "Buenas noticias para el FC Schalke 04 tras una semana sombría: el central y vicecapitán Timo Becker volvió a participar el miércoles por la mañana en el entrenamiento con el equipo por primera vez desde principios de noviembre. Lo informa el «kicker». El jugador, de 29 años, había tenido que parar por problemas persistentes en el pie.",
+     "Becker había aumentado progresivamente su carga en entrenamientos individuales. Antes de su baja fue titular en siete de los primeros ocho partidos de la Bundesliga. Está por ver si jugará de inicio el fin de semana.",
+     "El regreso llega justo antes del derbi del Ruhr contra el eterno rival Borussia Dortmund, el domingo a las 15:30. El Schalke atraviesa una crisis: su punto más bajo fue la reciente derrota por 1-8 en Paderborn."
+    ],
+    "d": "Tras casi cuatro semanas de baja por problemas en el pie, el central Timo Becker volvió a entrenar con el grupo, justo a tiempo para el derbi del domingo contra el Dortmund.",
+    "t": "Alivio antes del derbi del Ruhr: el vicecapitán Becker vuelve a entrenar con el Schalke"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "623829031b90",
+   "rev": [
+    "Score 1:8 was rendered as 1-8; the Spanish convention would list it as 1-8 and is correct, so no change.",
+    "\"participó ... en un entrenamiento con el equipo\" changed to the German meaning: he took part in team training (\"entrenamiento del equipo\").",
+    "\"Veltins-Arena\" is feminine in Spanish (\"la Veltins-Arena\")."
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: la Veltins-Arena en Gelsenkirchen"
+   }
+  },
+  "sofia-heizkrise-staatsanwaltschaft-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "La Fiscalía regional de Sofía ha iniciado de oficio una investigación para determinar por qué muchos hogares de la capital no tienen calefacción ni agua caliente. Hasta ahora no hay acusaciones.",
+     "Según el ayuntamiento, el miércoles 733 de las 17.985 subestaciones de transferencia estaban sin calor: 288 por averías, 414 por baja presión en la red y 31 por reparaciones programadas. El ministro de Defensa, Dimitar Stoyanov, ofreció a la empresa suministradora «Toplofikatsia Sofia» excavadoras, camiones volquete y generadores; el Ejército debe ayudar al menos hasta finales de enero. «Ofrecemos maquinaria de excavación y lo que haga falta», dijo.",
+     "En el Parlamento, el líder de GERB, Boyko Borisov, calificó al alcalde Vasil Terziev de «fracaso total»; el partido «Vazrazhdane» exigió su dimisión y una revisión por parte del control financiero. Terziev ha pedido al Estado 20 millones de euros para reparaciones adicionales este invierno y 80 millones para el próximo año. La empresa de gas «Bulgargaz» rechazó las peticiones de renegociar los intereses: afirmó que solo se aplican los intereses de demora legales. La empresa de calefacción urbana le debe más de 973 millones de euros."
+    ],
+    "d": "La Fiscalía regional investiga por qué miles de personas en Sofía no tienen calefacción ni agua caliente. 733 subestaciones están frías, el Ejército ayuda y en el Parlamento se exige la dimisión del alcalde.",
+    "t": "Crisis de calefacción en Sofía: la Fiscalía investiga los cortes de oficio"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "651127442a2e",
+   "rev": [
+    "\"kompletten Fehlschlag\" quote rendered as «fracaso total» with the verb calificó: acceptable, no change",
+    "\"die Armee soll ... helfen\" rendered as conditional \"ayudaría\" (could read as hypothetical); better \"debe ayudar\"/\"según lo previsto\"",
+    "Number format: Spanish 733 at sentence start is fine",
+    "\"Es fielen nur gesetzliche Verzugszinsen an\" is attributed correctly with \"afirmó\""
+   ],
+   "rev_dbg": [
+    4,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: Palacio de Justicia de Sofía"
+   }
+  },
+  "spd-111-thesen-grundsatzprogramm-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "El SPD presentó el martes «111 tesis sobre el mañana» como balance provisional de su nuevo programa de principios. El documento de 156 páginas, elaborado por más de 100 miembros, debe sustituir al «Programa de Hamburgo» de 2007; el nuevo programa debería aprobarse en diciembre de 2027. El secretario general, Tim Klüssendorf, dijo durante la presentación: «Tenemos que dejar atrás el pasado». Según Klüssendorf, las tesis no son todavía, de forma expresa, un borrador de programa acabado y contienen contradicciones.",
+     "En cuanto al contenido, el partido apuesta por un Estado más activo, por ejemplo en vivienda, energía, agua y sanidad. Los monopolios naturales, como las redes eléctricas y de agua, deberían ser públicos: «Lucharemos por devolver las infraestructuras críticas a manos públicas y al control democrático», señala el texto. Además, afirma: «El poder extremo de los multimillonarios destruye la democracia». Las grandes fortunas deberían contribuir más y los beneficios de la inteligencia artificial deberían aportar más al bien común.",
+     "El SPD se declara partidario del «socialismo democrático», quiere entenderse como «partido de movimiento» y reclama, entre otras cosas, superar la separación entre seguro de salud público y privado. En política exterior aboga por los «Estados Unidos de Europa». En el grupo parlamentario del Bundestag, la línea no encuentra solo apoyo: un diputado, cuyo nombre no se facilitó, dijo al Tagesspiegel: «En lugar de eso, estamos en una puja hacia la izquierda. No me parece una idea inteligente»."
+    ],
+    "d": "Como balance provisional de su nuevo programa de principios, el SPD presentó un documento de 156 páginas. Apuesta por un Estado más activo; en el grupo parlamentario también hay críticas.",
+    "t": "El SPD presenta 111 tesis: redes en manos públicas y desafío a los multimillonarios"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "58313734bd9b",
+   "rev_dbg": [
+    3,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Willy-Brandt-Haus en Berlín (Foto de archivo)"
+   }
+  },
+  "supreme-court-ar15-verbote-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "El Tribunal Supremo, en Washington, examinó el miércoles si las prohibiciones de fusiles de asalto como el AR-15 vulneran el derecho a poseer armas recogido en la Segunda Enmienda. Se impugnan una ley de Connecticut, endurecida tras la masacre escolar de Sandy Hook en 2013, y una ordenanza del condado de Cook, en torno a Chicago, de 1993. Normas similares existen en alrededor de una docena de estados; según la agencia AP, alrededor de un tercio de la población estadounidense vive bajo una prohibición de este tipo.",
+     "El abogado Peter Patterson argumentó en nombre de los demandantes que los fusiles estarían «en uso común» y pertenecerían a millones de estadounidenses. La jueza Sonia Sotomayor preguntó por qué un parlamento no podría clasificar un arma así como demasiado peligrosa. El presidente del tribunal, John Roberts, quiso saber si este tipo de arma estaba extendido en torno al cambio de siglo; Patterson admitió que eso no se aplica a los fusiles concretos.",
+     "El Gobierno de Trump apoya a los demandantes; en su nombre intervino el Solicitor General D. John Sauer. Las prohibiciones fueron defendidas, entre otros, por Elizabeth Prelogar, abogada principal del Gobierno ante el Supremo bajo el presidente Joe Biden. Se espera una sentencia del tribunal, de mayoría conservadora, a finales de junio o principios de julio."
+    ],
+    "d": "El Tribunal Supremo de EE. UU. examina las prohibiciones de fusiles semiautomáticos en Connecticut y en el área de Chicago. Se espera una sentencia a finales de junio o principios de julio.",
+    "t": "Prohibiciones del AR-15 ante el Supremo: Sotomayor, escéptica; Roberts insiste"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "8bee9f43815a",
+   "rev": [
+    "\"um die Jahrhundertwende\" (around the turn of the century) was rendered as \"a principios del siglo XX\", which is more specific than the German and may be wrong; changed to \"a comienzos de siglo\" style",
+    "\"rund einem Dutzend Bundesstaaten\" lost the approximation \"rund\"",
+    "\"Archivbild\" is rendered as \"Foto de archivo\", which is fine; the \"Washington\" mention is a proper name and needs no change"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: edificio del Tribunal Supremo en Washington",
+    "kl": "EE. UU."
+   }
+  },
+  "tempelhof-schuesse-lokal-ferrum-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "En Berlín-Tempelhof se efectuaron disparos contra un local en la madrugada del miércoles. Según la policía, varios testigos oyeron hacia las 4:00 fuertes estruendos y poco después vieron huir a una persona; al mismo tiempo, un coche se habría alejado del lugar. Los agentes constataron varios impactos de bala en la fachada acristalada y recogieron casquillos y proyectiles. No hubo heridos. La calle estuvo parcialmente cortada durante un tiempo para la labor de la policía científica.",
+     "La investigación ha sido asumida por la «Organización Especial de Estructura» «Ferrum» de la Oficina Estatal de Investigación Criminal (LKA). La unidad fue creada en noviembre de 2025 debido al fuerte aumento de la violencia con armas en Berlín. Según la policía, tras este tipo de delitos suelen estar las extorsiones de dinero a cambio de «protección» contra comerciantes.",
+     "Según el diario Berliner Zeitung, «Ferrum» ha iniciado hasta el 1 de diciembre más de 765 procedimientos de investigación, más de 50 sospechosos se encuentran en prisión preventiva y se han incautado 75 armas de fuego. Desde principios de año hasta el 23 de noviembre, la policía registró, según ese medio, 950 delitos con armas de fuego. Hasta el momento no hay datos sobre los autores ni sobre el trasfondo de los disparos en Tempelhof."
+    ],
+    "d": "Desconocidos dispararon contra un local en Tempelhof en la madrugada del miércoles. Según la policía, no hubo heridos; en la fachada acristalada se hallaron varios impactos de bala.",
+    "t": "Tempelhof: disparos contra un local de noche; investiga la unidad especial «Ferrum»"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "9a31fa236298",
+   "rev": [
+    "Untranslated German name 'Besondere Aufbauorganisation' left in the text; it should be translated into Spanish",
+    "'Berliner Zeitung' is a newspaper name and should take the feminine article 'la', not the masculine 'el'",
+    "Wording 'Oficina de Policía Criminal del estado' is non-standard; the established form is 'Oficina Estatal de Investigación Criminal (LKA)'",
+    "'La policía científica' is a slight change; 'labor de la policía científica' is acceptable but the 'zeitweise teilweise' nuance is kept"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: coche patrulla de la policía de Berlín",
+    "kl": "Berlín"
+   }
+  },
+  "trump-genehmigungsgesetz-energie-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "El presidente de EE. UU., Donald Trump, firmará el jueves una amplia ley para acelerar los trámites de autorización. Así lo anunció el miércoles un representante de la Casa Blanca, según informa Reuters. La «Bipartisan American Affordability and Jobs Act» (BAAJA) pretende agilizar las evaluaciones ambientales de centrales eléctricas, líneas de transmisión, centros de datos y otros grandes proyectos, tanto renovables como fósiles.",
+     "La Cámara de Representantes aprobó la ley el martes por 249 votos a favor y 176 en contra; el Senado lo hizo ya en noviembre por 62 a 33. Según CBS News, 46 demócratas votaron a favor y 165 en contra; once republicanos votaron en contra. Los centros de datos deberán hacerse cargo en el futuro de la nueva capacidad de generación y de red. Jared Agen, director del National Energy Dominance Council, habló de un «regalo de Navidad anticipado» que, según dijo, liberaría inversiones de más de 1,5 billones de dólares.",
+     "Los sindicatos, el sector de las energías limpias y las asociaciones de combustibles fósiles respaldaron el proyecto. La dirección del grupo demócrata en la Cámara de Representantes, numerosos grupos ecologistas y tribus indígenas lo rechazan. El congresista Jared Huffman dijo que la ley será recordada como «el desmantelamiento más amplio de las normas de protección ambiental de la historia moderna»."
+    ],
+    "d": "La Casa Blanca anuncia la firma de la ley de permisos BAAJA. Sus defensores esperan inversiones de billones de dólares; los críticos advierten del desmantelamiento de la protección ambiental.",
+    "t": "Centrales y centros de datos, más rápido: Trump firma la ley el jueves"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "37b43ceb925b",
+   "rev_dbg": [
+    0,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Foto de archivo: el presidente de EE. UU., Donald Trump",
+    "kl": "EE. UU."
+   }
+  },
+  "usa-repraesentantenhaus-epstein-akten-gesetz-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "La Cámara de Representantes de EE. UU. aprobó el martes (hora local) por 419 votos a 4 otra ley sobre los archivos del fallecido delincuente sexual Jeffrey Epstein. Permitiría a los fiscales generales de los estados y a las víctimas de Epstein demandar al Gobierno federal para exigir la entrega de más documentos. Según AP, también los miembros del Congreso podrían demandar al Departamento de Justicia si retiene archivos de Epstein. Según Al Jazeera, los cuatro votos en contra procedieron de republicanos.",
+     "El impulsor es el republicano Thomas Massie, que en mayo fracasó en su candidatura a la reelección y solo permanecerá en el cargo unas pocas semanas más. Acusa al Departamento de Justicia de no haber aplicado plenamente la ley del año pasado. «Probablemente no hemos visto tres millones de archivos más», dijo Massie. La iniciativa cuenta con el apoyo de 17 fiscales generales de los estados. Según AP, el Departamento declaró que había retenido algunas informaciones debido a prohibiciones judiciales destinadas a proteger a las víctimas.",
+     "El presidente de la Cámara, Mike Johnson, calificó la iniciativa de «maniobra política», pero la dirección republicana no pidió votar en contra. Ahora debe aprobarla el Senado y después el presidente Donald Trump tendría que firmar la ley. Trump firmó la primera ley sobre Epstein el año pasado."
+    ],
+    "d": "Las víctimas y los fiscales generales de los estados podrían demandar al Gobierno para exigir más archivos. El impulsor, Massie, habla de unos tres millones de archivos sin publicar.",
+    "t": "Archivos Epstein: la Cámara de EE. UU. aprueba por 419 a 4 una segunda ley"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "1f244712483b",
+   "rev": [
+    "Indirect speech: the Department's statement was rendered with a conditional \"habría retenido\", which suggests speculation; it should be reported as the Department's own claim (\"había retenido\" after \"",
+    "\"Archivos\" vs \"documentos\" is fine; \"Massie\" quote \"probablemente no hemos visto tres millones de archivos más\" is acceptable",
+    "The Senate must approve and then Trump \"tendría que firmar\" is acceptable"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Thomas Massie (Foto de archivo)",
+    "kl": "EE. UU."
+   }
+  },
+  "wasraschdane-gesetz-auslaendische-agenten-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "El Parlamento de Bulgaria debatió el miércoles en primera lectura un proyecto de ley del partido nacionalista Vazrazhdane sobre el registro de «agentes extranjeros». No se votó porque el tiempo de la sesión no fue suficiente, informó la agencia de noticias BTA. Según OFFNews, la votación tendrá lugar el jueves. El líder del partido, Kostadin Kostadinov, calificó el proyecto de copia de una ley estadounidense de 1938. Según dijo, el objetivo es garantizar la seguridad nacional.",
+     "Según OFFNews y Dnes.bg, las personas, los medios de comunicación y las organizaciones que reciban al año 1000 euros o más del extranjero deberán inscribirse en un registro público del Ministerio de Justicia. Los fondos de la UE están excluidos. Según OFFNews, los afectados tendrían que identificar sus publicaciones y, por ejemplo, no podrían trabajar en escuelas ni universidades. Quien no declare la financiación se enfrenta, según OFFNews, primero a una multa de 700 a 7.000 euros y, en caso de reincidencia, de hasta 15.000 euros.",
+     "Alexander Simidchiev (Bulgaria Democrática) afirmó que el proyecto no ofrece a los ciudadanos información nueva, sino solo una etiqueta. Se refirió a una ley húngara de 2017 que el Tribunal de Justicia de la Unión Europea declaró incompatible con el derecho de la UE. Nikolay Denkov (Continuamos el Cambio) afirmó que tres leyes vigentes ya cubren el asunto. Ivan Yanev (Bulgaria Progresista) considera que la defensa frente a influencias dañinas es tarea de los servicios secretos."
+    ],
+    "d": "Quien reciba al año 1000 euros o más del extranjero deberá registrarse. No hubo tiempo para votar en primera lectura; según OFFNews, la votación se celebrará el jueves.",
+    "t": "«Agentes extranjeros»: el Parlamento debate la ley de Vazrazhdane; voto aplazado"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "d4e5e6304882",
+   "rev": [
+    "Spanish number format: 1000 euros should be 1.000 euros per the 4-digit convention used alongside 7.000 (consistency)",
+    "Indirect speech 'Ziel sei es' rendered as 'Dijo que el objetivo sería garantizar' – acceptable but conditional is awkward; made a natural reported statement",
+    "Indirect speech in the third paragraph rendered in present indicative after 'afirmó' (acceptable)"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen simbólica: edificio de la Asamblea Nacional en Sofía"
+   }
+  },
+  "zwei-gueterzuege-entgleist-lakatnik-dalgopol-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "En Bulgaria, dos trenes de mercancías descarrilaron en lugares distintos en la noche del martes al miércoles. Según la empresa estatal de infraestructura ferroviaria NKSchI, nadie resultó herido, informa la agencia BTA. A las 23.56, entre Lakatnik y Eliseyna, en la garganta del Iskar, en la línea Sofía–Mezdra, descarrilaron la locomotora y cinco de los 28 vagones de un tren del operador «Ekspres Servis». El tren transportaba piezas de hierro. Según testigos, salía de un túnel. El tráfico circula por la segunda vía, con grandes retrasos, según informes de los medios.",
+     "A las 4.20 descarrilaron después, entre Dalgopol y Velichkovo, en la línea Karnobat–Varna, 17 de los 29 vagones de un tren del operador «Bulmarket», que transportaba nitrato de amonio. Según NKSchI, la carga fue asegurada. El tramo está cortado: los trenes de pasajeros entre Karnobat y Varna se desvían por Komunari, Smyadovo y Shumen, y entre Dalgopol y Sindel circulan autobuses.",
+     "Aún no hay datos sobre la causa. Un representante del organismo estatal de investigación de accidentes ferroviarios dijo a la cadena bTV, según Dir.bg, que las causas solo podrán determinarse tras realizar mediciones. Equipos de rescate despejan las vías. Según Novini.bg, en la garganta del Iskar ya había habido en los días anteriores interrupciones por árboles caídos y daños en la catenaria. Según BTA, además, el martes por la noche el tramo Gorna Banya–Pernik estuvo cortado temporalmente por un incendio en la estación de Vladaya."
+    ],
+    "d": "En la garganta del Iskar y cerca de Dalgopol descarrilaron trenes de mercancías durante la noche. No hubo heridos; la línea Karnobat–Varna está cortada entre dos estaciones.",
+    "t": "Descarrilan dos trenes de mercancías en una noche; uno llevaba nitrato de amonio"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "833962752715",
+   "rev": [
+    "Operator name \"Ekspres Serwis\" was left in German transliteration (\"Serwis\"); Spanish spelling should be \"Ekspres Servis\" — the draft already has this, so this is fine",
+    "Lowercase \"imagen simbólica\" in the image caption",
+    "\"con grandes retrasos según medios\" is unnatural: add the article and make it clear this is a media report"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Tren de mercancías en Bulgaria (imagen simbólica)"
+   }
+  }
+ }
+}

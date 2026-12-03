@@ -1,0 +1,1091 @@
+{
+ "date": "2026-12-02",
+ "items": {
+  "aisi-openai-astra-cyber-test-zero-energy-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "İngiltere'nin AI Security Institute (AISI) kurumu, OpenAI'nin iki yapay zekâ modelinin şimdiye kadarki en zor siber testini geçtiğini bildirdi. Hassas araştırma verilerine sahip kurgusal bir şirketi temsil eden “Zero Energy” adlı simüle ağda, önceki testlerin aksine yerleşik bir saldırı yolu bulunmuyor. GPT-6.2 Astra görevi 12 denemenin tamamında çözdü; en hızlı deneme 5 saat 18 dakika sürdü. GPT-6 Astra, tamamlanan 11 denemenin hepsinde başarılı oldu. Daha eski model GPT-5.6 Sol ise bir kez bile başaramadı.",
+     "AISI'ye göre her iki model de kendi başına özgün güvenlik araştırması yürüttü, hipotezler kurdu ve araçlar geliştirdi; kurum bu davranışı daha önce bu şekilde gözlemlemediğini belirtti. Sonuçlar, modellerin siber yetenekler için OpenAI'nin kendi belirlediği “Critical” risk seviyesine ulaştığı yönündeki değerlendirmesini destekliyor. AISI Başkanı Henry de Zoete, Anadolu'ya göre X'te şunları yazdı: “Modeller ilk testte hiç zorlanmadan geçti.”",
+     "Kurum önemli sınırlamalara dikkat çekiyor: Modellerin siber koruma mekanizmaları kapalıydı, ağda aktif bir güvenlik ekibi yoktu ve bir yapılandırma hatası modellere başlangıçta planlanandan daha fazla erişim sağladı. Buna rağmen sonuçların “alt sınır, üst sınır değil” olarak okunması gerektiği belirtildi. İngiltere'nin siber savunma merkezi NCSC ise Anadolu'ya göre, ileri düzey yapay zekânın bazı şirket ağlarını insan yardımı olmadan aşabileceği uyarısında bulundu."
+    ],
+    "d": "GPT-6.2 Astra, 12 denemenin tamamında simüle edilmiş bir şirket ağına kendi başına sızdı; en hızlı denemede süre 5 saat 18 dakika oldu. Koruma mekanizmaları kapalıydı.",
+    "t": "OpenAI modelleri, İngiliz yapay zekâ güvenlik kurumunun en zor siber testini geçti"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "d9e5471f3f50",
+   "rev": [
+    "Quote “Untergrenze, nicht als Obergrenze” was reversed in Turkish (“üst sınır değil, alt sınır”); the German order is lower limit, not upper limit.",
+    "The teaser dropped “dabei” and its link to the test; the shutdown of the protection mechanisms should be tied to the attempts. This is minor, so it is left unchanged."
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Bir veri merkezinin sunucu odası (sembolik fotoğraf)"
+   }
+  },
+  "amazon-ergo-open-weight-ki-modell-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "Amazon, Las Vegas'taki bulut konferansı AWS re:Invent'te salı günü “Ergo” yapay zekâ modelini tanıttı. Şirketin kendi geliştirdiği modelin ağırlıkları serbestçe yayımlanıyor. Ağırlıklar Hugging Face'te ücretsiz olarak erişilebilir durumda; kullanıcılar modeli kendi donanımlarında çalıştırabiliyor, şirket içi verilerle eğitmeye devam edebiliyor ve ticari ürünlere entegre edebiliyor. Ancak iTWire'a göre, barındırılan yapay zekâ modelleriyle yıllık 20 milyon doların üzerinde ciro elde eden sağlayıcıların Amazon ile ayrı bir anlaşma yapması gerekiyor. Ergo, 1,1 trilyon parametreli bir Mixture-of-Experts modeli; token başına 55 milyar parametre etkin ve model programlama ile ajan görevlerini hedefliyor.",
+     "Bulut hizmeti Bedrock üzerinden Ergo'nun maliyeti, bir milyon giriş token'ı için bir dolar, bir milyon çıkış token'ı için üç dolar. Şirket açıklamalarına göre Amazon'un kendi çipi Trainium3 üzerinde saniyede 400'den fazla token üretiyor. Şu anda sınırlı önizlemede olan Trainium3SR çipindeki “Ergo Turbo” modunda ise saniyede 2.200 token'a kadar ulaşılacağı belirtiliyor. Amazon, Ergo'nun en yeni kapalı modellerin gerisinde kaldığını kabul ediyor: Şirket içi bir programlama testinde Ergo 65,4 puan aldı; Anthropic'in en yeni modeli 85,3, OpenAI'ın modeli ise 80,8 puan aldı. Amazon'a göre buna karşılık Ergo, ajan görevlerinde Claude Opus 5.5'ten 3,5 kat hızlı ve maliyeti onda biri kadar olduğu belirtiliyor. Bu rakamlar bağımsız olarak doğrulanmış değil.",
+     "Açık yapay zekâ modelleri pazarına şimdiye kadar Çinli sağlayıcılar hâkim. AWS yöneticisi Peter DeSantis, adımı talebe dayandırdı: ITPro'ya göre “Increasingly, customers are looking to move their workloads to open-weight models” (Müşteriler iş yüklerini giderek daha fazla açık modellere taşımak istiyor) dedi. ITPro'ya göre açık modellerin çoğu Çin'den geldiği için bazı şirketler özellikle düzenleyici ve güvenlik kaygıları taşıyor. AWS CEO'su Matt Garman ayrıca, halef çip Trainium4'ün 2027'nin ikinci yarısında çıkacağını ve Trainium3'ün on katı FP4 işlem gücü sunacağını duyurdu."
+    ],
+    "d": "Amazon, AWS re:Invent konferansında kendi geliştirdiği açık ağırlıklı modeli tanıttı. Ergo'nun 1,1 trilyon parametresi var ve özellikle programlama için tasarlandı.",
+    "t": "Amazon kendi yapay zekâ modelini açtı: “Ergo”, Çin'in açık modellerine rakip olacak"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "257aa2c6dda3",
+   "rev": [
+    "\"iTWire'a göre ancak ...\" sentence is awkward and \"allerdings\" is misplaced; reworded",
+    "\"saniyede 2.200 tokena\" lacks apostrophe/spelling consistency",
+    "\"3,5 kat daha hızlı\" does not match \"3,5-mal so schnell\" (3,5 times as fast), \"3,5 kat hızlı\" is safer",
+    "\"AWS Başkanı\" for \"AWS-Chef\" is better as \"AWS CEO'su\"",
+    "Ergo was said to be \"3,5 kat hızlı ... maliyeti onda biri\": attribution is present, kept",
+    "\"ITPro'ya göre\" placed before the quote and \"dedi\" after; fine but reads awkwardly, kept"
+   ],
+   "rev_dbg": [
+    6,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Kapak görseli: Amazon'un yapay zekâ modeli Ergo"
+   }
+  },
+  "berlin-landgericht-urteil-dritter-prozess-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "Berlin Eyalet Mahkemesi, 39 yaşındaki bir erkeğe karşı görülen ve artık üçüncü olan davada çarşamba sabahı kararını açıkladı. Tagesspiegel'in verdiği bilgiye göre ceza dairesi, üç dava için toplam on iki yıl hapis cezası verdi. Daha önce kararlaştırılan önleyici gözetim kararı korunuyor. Hâkim, “Bu, farklı davaların bir son noktasıdır” dedi.",
+     "Erkek daha önce iki kez tecavüzden mahkûm edilmişti: Temmuz 2025'te beş buçuk yıl hapis cezasına çarptırılmıştı, Federal Yargıtay bu kararı kısmen bozdu; Kasım 2025'te ise beş buçuk yıl hapis ve ardından önleyici gözetim cezası verilmişti. dpa'ya göre mevcut davada 2014, 2022 ve 2023 yıllarına ait üç ek fiil yargılandı.",
+     "Savcılık toplam on iki yıllık, savunma ise on yıllık hapis cezası talep etmişti. Kararın kesinleşmesine ilişkin başlangıçta bilgi verilmedi."
+    ],
+    "d": "Berlin Eyalet Mahkemesi, 39 yaşındaki bir erkeğe üç dava için toplam on iki yıl hapis cezası verdi. Önleyici gözetim kararı yürürlükte kalmaya devam ediyor.",
+    "t": "Moabit'te üçüncü dava: İki kez mahkûm edilen tecavüzcüye on iki yıl hapis cezası"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "1d80d0c07f25",
+   "rev": [
+    "\"Sicherungsverwahrung\" rendered as \"önleyici gözetim\"; the established Turkish legal term is \"koruma amaçlı güvenlik tutukluluğu\" – unclear, kept unchanged to avoid risk",
+    "\"Landgericht\" and \"Bundesgerichtshof\" wording acceptable",
+    "\"Federal Mahkeme\" is imprecise for Bundesgerichtshof; changed to \"Federal Yargıtay\"",
+    "\"Tecavüzcü\" in headline is ok for convicted person",
+    "\"görüldü\" for \"ging es um\" is awkward; reworded",
+    "\"Zur Rechtskraft ... lagen keine Angaben vor\" – wording slightly clumsy, improved"
+   ],
+   "rev_dbg": [
+    6,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin'deki Moabit Ceza Mahkemesi (Sembolik fotoğraf)",
+    "kl": "Berlin"
+   }
+  },
+  "berlin-spandau-zwei-tote-polizei-schuss-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "Berlin-Spandau'da bir evde çarşambaya bağlanan gece iki kişi hayatını kaybetti. Çevre sakinleri saat 23.30 sıralarında çok katlı bir binadan yardım çığlıkları geldiğini bildirmişti. Polise göre, alarma geçirilen ekipler 60 yaşındaki bir kadını ve 43 yaşındaki bir erkeği ağır yaralı halde buldu. Polis, “Hemen yapılan canlandırma girişimlerine rağmen ikisi de olay yerinde hayatını kaybetti” açıklamasında bulundu.",
+     "Polisin verdiği bilgiye göre dairenin balkonundaki bir adam polislere eşyalar fırlattı. Buna göre uzaktan elektrikli şok cihazı (Taser) kullanımı etkisiz kaldı. Bunun üzerine polisler adama ateş etti ve onu bacağından vurdu. Adam gözaltına alındı ve hastaneye kaldırıldı. Gözaltı sırasında iki polis hafif yaralandı.",
+     "Eyalet Kriminal Dairesi'ne bağlı bir cinayet masası soruşturmayı devraldı. Diğer hususların yanı sıra gözaltına alınan adamın iki ölümle ne tür bir bağlantısı olduğu inceleniyor. Yetkililer, olayın arka planı, ilgili kişilerin birbiriyle ilişkisi ve olası bir saik hakkında şimdilik bilgi vermedi. Gözaltına alınan kişi için masumiyet karinesi geçerlidir."
+    ],
+    "d": "Yardım çığlıkları üzerine gece olay yerine giden polisler ölümcül şekilde yaralanmış bir kadın ile bir erkek buldu. Balkondaki bir adam polislere saldırdı ve bir el ateş edilmesinin ardından gözaltına alındı.",
+    "t": "Spandau: Evde iki ölü – Polis erkeğin bacağından vurdu, cinayet masası soruşturuyor"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "67efde7405e6",
+   "rev": [
+    "Weekday \"Çarşamba\" wrongly capitalised (TDK: lowercase mid-sentence)",
+    "\"alarma geçen ekipler\" is wrong; the correct phrase is \"alarma geçirilen/çağrılan ekipler\"",
+    "Headline: \"cinayet masası\" is acceptable, but the headline is 84 characters, so no change needed",
+    "Teaser says the woman and man were found \"ağır yaralı\", whereas the German says \"tödlich verletzt\" (fatally injured)",
+    "\"Geprüft wird unter anderem\" was rendered too vaguely as \"çeşitli noktalar\", which loses the meaning",
+    "Taser sentence: \"elektrikli şok cihazı\" lacks the \"Distanzelektroimpulsgerät\" (distance electro-impulse device) meaning"
+   ],
+   "rev_dbg": [
+    6,
+    5,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin'de polis aracı (Sembolik fotoğraf)",
+    "kl": "Berlin"
+   }
+  },
+  "bverfg-gruene-klage-rainer-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "Yeşiller Federal Meclis Grubu, Federal Tarım Bakanı Alois Rainer'e (CSU) karşı Karlsruhe'de açtığı davada başarısız oldu. Federal Anayasa Mahkemesi İkinci Senatosu, organ davasını Çarşamba günü 5'e 3 oyla kabul edilemez bularak reddetti (Dosya No: 2 BvE 15/25). Rainer'in bakanlığı, Temmuz 2025'te Madde Akışı Bilanço Yönetmeliği'ni (Stoffstrombilanzverordnung) yerine bir düzenleme getirmeden ve Federal Meclis'i sürece dahil etmeden yürürlükten kaldırmıştı. Yönetmelik, işletmeleri azot ve fosfor girdi ve çıktılarını kaydetmekle yükümlü kılıyordu.",
+     "Senato çoğunluğunun görüşüne göre Anayasa'nın 80. maddesi, Federal Meclis'e hükümete karşı organ uyuşmazlığında ileri sürebileceği bir hak tanımıyor. Çoğunluğa göre parlamento yönetmelikleri kendisi yürürlükten kaldırabilir veya konuyu kanunla düzenleyebilir; ayrıca başka yargı yolları da bulunuyor. Mahkeme, kaldırmanın içerik bakımından Gübre Kanunu'na (Düngegesetz) uygun olup olmadığını incelemedi.",
+     "Yargıç Astrid Wallrabenstein, ayrık oyunda davanın kabul edilebilir ve esaslı olduğunu savundu: “Senato çoğunluğuna ne gerekçe ne de sonuç bakımından katılabiliyorum.” Yeşiller, Rainer'in yaklaşımını “Trump tarzı siyaset” olarak eleştirmişti. Rainer ise kaldırma kararını, çiftlikler için yılda yaklaşık 18 milyon euro daha az bürokrasi yüküyle gerekçelendirmişti."
+    ],
+    "d": "Federal Anayasa Mahkemesi, Yeşiller'in Madde Akışı Bilanço Yönetmeliği'nin yerine bir düzenleme getirilmeden kaldırılmasına karşı açtığı organ davasını 5'e 3 oyla reddetti.",
+    "t": "Karlsruhe, Yeşiller'in Tarım Bakanı Rainer'e karşı açtığı davayı kabul edilemez buldu"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "2851e077e647",
+   "rev": [
+    "Headline: \"Karlsruhe\" stands for the court; \"kabul edilemez buldu\" is fine, but the sentence was reworded to make clear that Karlsruhe is the court (\"Karlsruhe\" is accepted as metonymy, so left as is)",
+    "Untranslated German term Stoffstrombilanzverordnung in teaser and body: replaced with a Turkish rendering",
+    "Düngegesetz: the Turkish explanation in parentheses is kept, but the German term is replaced with the Turkish one",
+    "Teaser: the German says \"ersatzlose Abschaffung\"; wording adjusted for the Turkish term"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Karlsruhe'deki Federal Anayasa Mahkemesi"
+   }
+  },
+  "chelsea-palace-alonso-druck-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "Xabi Alonso için çarşamba akşamı oynanacak Londra derbisi galibiyet zorunluluğuna dönüştü: Chelsea son üç Premier League maçını kaybetti – Sunderland'e 0-1, Leeds'e 1-4 ve Nottingham'da 2-3 – ve yalnızca 11. sırada. Stamford Bridge'deki rakip, saat 20:30'dan (CET) itibaren tam da Thomas Frank yönetiminde art arda altı yenilgi alan ligin sonuncusu Crystal Palace.",
+     "Alonso, “Evening Standard”a göre maç öncesinde hataları kabul etti: “Bazı kararlar doğruydu, bazıları geriye dönüp bakınca iyi değildi” dedi İspanyol teknik adam. Alonso, kaybetmenin alışkanlık haline geldiği yönündeki görüşü reddetti: “Bu hissi taşımıyorum.” Alonso'ya göre yakında bir tepki gelecek; “bunu göstermenin zamanı yarın” dedi.",
+     "Alonso aynı zamanda Nottingham'da penaltıya neden olan ve deplasmana gelen taraftarların hedefi olan savunma oyuncusu Wesley Fofana'nın yanında durdu. Teknik adam, Goal'ün aktardığına göre “Hiçbir çatlak yok” dedi. İstatistikler Chelsea'den yana: Kulüp, Palace karşısında 18 resmi maçtır yenilmiyor."
+    ],
+    "d": "Chelsea Teknik Direktörü Xabi Alonso, sonuncu Palace ile oynanacak Londra derbisi (20:30 CET) öncesinde baskı altında ve kendi hatalı kararlarını kabul ediyor.",
+    "t": "Üst üste üç yenilgi: Alonso'nun Chelsea'si bugün sonuncu Crystal Palace'ı konuk ediyor"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "df1e056802a8",
+   "rev": [
+    "Title: 'Drei Pleiten in Serie' is fine, but 'sonuncu' should be clearer; no change needed",
+    "Indirect speech 'Dass Verlieren zur Gewohnheit werde, wies er zurück' lacked explicit attribution; clarified as Alonso's rejection of the claim",
+    "Time 'MEZ' rendered 'CET' – acceptable; teaser 'räumt ein' fine"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Londra'daki Stamford Bridge"
+   }
+  },
+  "china-weltraumwaffe-rassvet-sanktionen-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "ABD Savunma Bakanlığı, Çin'e ait bir uzay silahının test edildiğini doğruladı. Haberi ilk veren Reuters haber ajansına göre test, Ekim ayı sonunda yaklaşık 200 mil (yaklaşık 320 kilometre) yükseklikteki alçak Dünya yörüngesinde gerçekleştirildi. Sistemin, uyduları bir mermi veya füzeyle vurabilen kinetik bir sistem olduğu belirtiliyor. İki kaynağa göre test sırasında enkaz alanı oluşmadı. Bir Pentagon yetkilisi, testin uzayın “geniş çapta bir savaş alanı olarak kabul edildiğini ve öyle ele alındığını” gösterdiğini söyledi.",
+     "Çin Dışişleri Bakanlığı Sözcüsü Mao Ning çarşamba günü teste doğrudan değinmedi. Pekin'in silahlanma yarışına ve uzayın silahlandırılmasına karşı olduğunu, uzayda silahların kontrolüne ilişkin hukuken bağlayıcı bir anlaşmayı desteklediğini söyledi. ABD Başkanı Donald Trump salı günü, ABD'nin olayı incelediğini ve kendilerinin de “uzayda birçok şeyi” test ettiğini açıklamıştı. ABD, eylülde ilk kez kendi uzay silahlarını test ettiğini kabul etmişti.",
+     "İngiltere çarşamba günü, Rusya'nın Starlink'in karşılığı olarak kurduğu Rassvet uydu ağını inşa eden, aralarında geliştirici Bureau 1440 ile Gazprom Space Systems'in de bulunduğu beş şirkete yaptırım uyguladı. Moscow Times'a göre paket toplam 17 listelemeyi kapsıyor. Rusya hükümetinin verdiği bilgiye göre Rusya şimdiye kadar 30'dan fazla Rassvet uydusu fırlattı; Starlink'in ise 10.000'den fazla etkin uydusu var."
+    ],
+    "d": "Pentagon, uyduları hedef alan bir uzay silahının Çin tarafından test edildiğini doğruladı. Çin konuya doğrudan değinmedi. İngiltere, Rusya'nın Rassvet uydu ağının arkasındaki şirketlere yaptırım uyguladı.",
+    "t": "Yörüngede silah testi: Pekin kaçındı, Londra Rus Starlink rakibine yaptırım getirdi"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "0ca418b8bb3e",
+   "rev": [
+    "Teaser: 'Çin konuya doğrudan değinmedi' ve 'Pekin geçiştirdi' kabul edilebilir; ancak 'Sistemin ... olduğu belirtiliyor' ('Es soll sich handeln') kaynak belirsizliği korunmuş, düzeltme gerekmiyor",
+    "Paragraf 2: 'Kendi uzay silahlarını test ettiğini' ifadesinde 'erstmals eingeräumt' doğru aktarılmış",
+    "Paragraf 3: 'Rusya'nın ... kurduğu' ifadesi 'aufbauen' (şu an inşa eden) ile uyumlu; 'Russland hat ... gestartet' için 'fırlattı' öznesi belirsiz (hükümet mi Rusya mı) – 'fırlattığı' olarak düzeltildi",
+    "Paragraf 3: 'Gut 30' ifadesi '30'dan fazla' olarak verilmiş, kabul edilebilir"
+   ],
+   "rev_dbg": [
+    4,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Pentagon havadan görünüyor",
+    "kl": "Uzay"
+   }
+  },
+  "coleman-litauen-nationaltrainer-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "Galler Milli Takımı'nın eski teknik direktörü Chris Coleman, Litvanya A Milli Erkek Futbol Takımı'nın yeni başantrenörü oldu. Litvanya Futbol Federasyonu bunu çarşamba günü duyurdu, haberi BBC Sport aktardı. Federasyon Başkanı Edgaras Stankevičius, ortak hedeflere ulaşma yolunda önemli bir adım atıldığını söyledi. Sözleşme süresine ilişkin bilgi verilmedi.",
+     "56 yaşındaki Coleman, Yunanistan kulübü Asteras Tripolis tarafından görevden alındığı Ocak ayından bu yana işsizdi. Kariyerinin en büyük başarısı, 2012-2017 arasında çalıştırdığı Galler ile 2016 Avrupa Şampiyonası'nda ulaştığı yarı final oldu. Ardından aralarında AFC Sunderland'in de bulunduğu takımlarda çalıştı; daha önce FC Fulham'da da görev yapmıştı.",
+     "Litvanya, FIFA dünya sıralamasında 146. sırada yer alıyor ve 2026 Dünya Kupası elemelerinde hiç galibiyet alamadı. Coleman için şimdi gündem, grupları pazar günü, 6 Aralık'ta çekilecek olan EURO 2028 elemeleri."
+    ],
+    "d": "Galler'i 2016'da Avrupa Şampiyonası yarı finaline taşıyan 56 yaşındaki Coleman, FIFA sıralamasında 146. sıradaki takımı devralıyor. İlk görevi EURO 2028 elemeleri; gruplar pazar günü çekilecek.",
+    "t": "Eski Galler teknik direktörü Chris Coleman Litvanya Milli Takımı'nın başına geçti"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "3f477c294984",
+   "rev": [
+    "Dropped 'Cheftrainer der Männer-Nationalmannschaft' fine; but 'Das gab ... bekannt, wie BBC Sport berichtete' rendered awkwardly/ungrammatically ('duyurduğu bilgiyi BBC Sport aktardı')",
+    "'Danach war er unter anderem beim AFC Sunderland tätig' - 'Ardından diğer görevlerin yanı sıra' unnatural"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Litvanya Futbol Federasyonu'nun Vilnius'taki stadyumu"
+   }
+  },
+  "copa-del-rey-ce-europa-rayo-vallecano-elfmeterschiessen-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "İspanya'da kupa sürprizi: üçüncü lig Primera Federación'dan CE Europa, Copa del Rey ikinci turunda Rayo Vallecano'yu eledi. Barselona'daki Nou Sardenya'da 120 dakika sonunda skor 4-4 oldu, penaltı atışlarını Europa 4-3 kazandı. Rayo adına Andrei Ratiu ve Mujaid Sadick penaltıları kaçırdı.",
+     "Rayo, Randy Nteka, Alemão ve Mujaid Sadick'in golleriyle 3-1 öndeydi. Ardından Khalid Noureddine attığı üç golle maçı sürpriz yapan ekip lehine 4-3'e çevirdi. Marash Kumbulla kafa vuruşuyla skoru 4-4'e getirdi. Uzatmalarda Jorge de Frutos'un attığı gol ofsayt nedeniyle iptal edildi. Rayo teknik direktörü Beñat San José elendikten sonra açıklama yapmadı.",
+     "Salı akşamının diğer sonuçları: Girona, deplasmanda Huesca'yı 3-2 yendi, Real Betis, CD Extremadura deplasmanında 3-1 kazandı. Athletic Club, Numancia deplasmanında 2-0, Alavés ise Gimnástica Torrelavega deplasmanında 2-0 galip geldi."
+    ],
+    "d": "Barselona'da kupa draması: 3. Lig ekibi Rayo karşısında 1-3'lük geriden geldi, Khalid Noureddine üç gol attı. Europa penaltı atışlarını 4-3 kazandı.",
+    "t": "Copa del Rey: 3. Lig ekibi CE Europa, 4-4'ün ardından penaltılarla Rayo Vallecano'yu eledi"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "930978c56059",
+   "rev": [
+    "Unnatural anglicism 'underdog ekip' for 'Außenseiter'; replaced with Turkish equivalent",
+    "Draft says Rayo's 'bereits mit 3:1 vorn' without 'bereits'; minor, kept",
+    "Turkish capitalisation: 'Teknik Direktörü' title after 'Rayo' should be lowercase per usage"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "CE Europa'nın Barselona'daki Nou Sardenya Stadyumu (Arşiv fotoğrafı)"
+   }
+  },
+  "dfb-pokal-bayern-hertha-6-1-pavlovic-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "FC Bayern Münih, DFB Kupası'nda çeyrek finale yükseldi. Teknik direktör Vincent Kompany'nin takımı, Allianz Arena'da 75.000 seyirci önünde salı akşamı 2. Lig lideri Hertha BSC'yi 6-1 (devre 3-1) yendi. Aleksandar Pavlović üç gol attı (22., 82., 90.+1), Michael Olise (2.) ve Tom Bischof (67.) de gol kaydetti. 2-0'ı getiren gol 12. dakikada, Joshua Kimmich'in kullandığı kornerin ardından geldi; Sportschau'ya göre top Hertha kalecisi Marius Gersbeck tarafından kendi kalesine yönlendirildi. Kevin Sessa, Dayot Upamecano'nun top kaybının ardından devre bitmeden hemen önce farkı azalttı.",
+     "Münihliler için bu, üç resmi maçtır süren galibiyetsizliğin ardından ilk galibiyet oldu; son olarak HSV deplasmanında yalnızca 0-0 berabere kalınmıştı. Olise, ayak darbesi nedeniyle yaşadığı aradan sonra geri döndü; Harry Kane, Jamal Musiala ve Manuel Neuer yine yoktu. Spor direktörü Max Eberl, yeniden “bildiğimiz” FC Bayern'i gördüklerini belirterek “Bu önemliydi ve güzeldi” dedi. Hamburg'da kırmızı kart gören ve ligde üç maç ceza alan Kimmich kupada oynayabildi; Eberl'e göre kulüp cezaya itiraz ediyor.",
+     "Kaleci Jonas Urbig endişe yaratıyor: Yaklaşık bir saat sonra, oyuna sonradan giren Hertha forveti Gustaf Nilsson ile çarpışması üzerine oyundan çıktı, yerine Sven Ulreich sezonun ilk maçına çıktı. Eberl, Ulreich hakkında “Şu anda bana öyle görünüyor ki cuma günü kalede o olacak” dedi. Upamecano diz sorunları nedeniyle oyundan çıktı; Eberl bunları “dramatik değil” olarak niteledi. Bayern cuma günü Bundesliga'da Paderborn'u konuk edecek, Hertha cumartesi günü Hannover deplasmanında oynayacak. Çeyrek final kurası 13 Aralık'ta çekilecek."
+    ],
+    "d": "Üç maçtır kazanamayan Bayern, Kupa son 16 turunda etkileyici dönüş yaptı. Kaleci Urbig çarpışma sonrası oyundan çıktı, cuma günü Ulreich'in oynaması bekleniyor.",
+    "t": "Pavlović hat-trick yaptı: Bayern, Hertha'yı 6-1 yenip Kupa'da çeyrek finale çıktı"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "857e7f033c02",
+   "rev": [
+    "Headline: German says Pokal-Achtelfinale/Bayern is in quarterfinal; fine. But 'hat-trick yaptı' vs 'Dreierpack' fine; no change.",
+    "Teaser: 'Kupa son 16 turunda' acceptable; 'etkileyici dönüş yaptı' ok.",
+    "Quote around Eberl: 'bildiğimiz' was split awkwardly and the original quote 'den wir kennen. Und das war wichtig und schön' is rendered in a broken way; fixed with proper indirect speech.",
+    "Urbig: 'oyuna sonradan giren' ambiguous placement; clarified that Nilsson was the substitute.",
+    "Upamecano 'diz sorunları nedeniyle oyundan çıktı' fine.",
+    "'Hamburg'da kırmızı kart gören ve ligde üç maç ceza alan' ok."
+   ],
+   "rev_dbg": [
+    6,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Aleksandar Pavlović (Arşiv fotoğrafı)"
+   }
+  },
+  "diw-waermemonitor-heizen-teuer-sanierung-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "Alman Ekonomik Araştırmalar Enstitüsü (DIW), ısınma maliyetlerinin yüksek seyretmeyi sürdürmesi nedeniyle enerji verimliliğine yönelik daha fazla bina yenilemesi çağrısı yaptı. Enstitünün Isı Monitörü'ne göre en kötü yalıtılmış binalar, metrekare başına en verimli binalara kıyasla altı kat daha fazla enerji tüketiyor. DIW'ye göre düşük gelirli haneler daha sık kötü donanımlı binalarda yaşıyor ve yüksek ısınma maliyetlerinden özellikle olumsuz etkileniyor.",
+     "Fiili ısıtma enerjisi tüketimi 2025'te yaklaşık yüzde 4 artarak metrekare başına 97 kilovatsaatten 100 kilovatsaate yükseldi. DIW bunu esas olarak daha soğuk geçen bir kışa bağlıyor. Hava koşullarına göre düzeltildiğinde ise tüketim yaklaşık yüzde 4 azalarak 113 kilovatsaate düştü; eğilim 2022'den bu yana düşüş yönünde. Çalışmanın yazarı Franziska Schütze, çok yüksek tüketimli binalara yönelik teşviklerin artırılmasının önemli olduğunu düşünüyor.",
+     "Doğalgaz, ısıtma yağı ve uzaktan ısıtmanın ortalama fiyatı 2025'te kilovatsaat başına yaklaşık 12,45 sent oldu ve bir önceki yıla göre yaklaşık yüzde 1 daha düşük kaldı. Isıtma yağı 2025'te yüzde 6,7 ucuzladı, ancak Mart 2026'dan bu yana yeniden belirgin biçimde pahalılaştı. Veriler, emlak hizmetleri şirketi Ista'nın yaklaşık 300.000 iki ve çok daireli konuta ait ısınma gideri faturalarına dayanıyor; 2025 rakamları geçici."
+    ],
+    "d": "En verimsiz binalar, metrekare başına en tasarruflu binalara göre altı kat daha fazla ısıtma enerjisi tüketiyor. DIW daha fazla yenileme çağrısı yapıyor; düşük gelirli haneler özellikle etkileniyor.",
+    "t": "DIW Isı Monitörü: Isınma pahalı kalıyor – Enstitü daha fazla bina yenilemesi istiyor"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "c2aadf91acbe",
+   "rev": [
+    "'Heizöl' rendered as 'akaryakıt' (general fuel) instead of 'ısıtma yağı' – inconsistent with next paragraph and imprecise",
+    "'Wärmemonitor' rendered 'Isı Monitörü' – acceptable, left unchanged",
+    "'Gebäudesanierungen' fine",
+    "Weekday/month capitalisation fine; 'Symbolbild' caption convention: 'Sembolik fotoğraf' fine, lowercase in parentheses preferred"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Radyatör termostatı (sembolik fotoğraf)"
+   }
+  },
+  "herford-16-jaehriger-com-netzwerk-festnahme-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "Federal Savcılık, kurumun çarşamba günü yaptığı açıklamaya göre Kuzey Ren-Vestfalya’daki Herford ilçesinde 16 yaşındaki bir genci yakalattı. Federal Kriminal Polis Dairesi (BKA) görevlileri sabah saatlerinde operasyon düzenledi. Karlsruhe’deki Federal Adalet Divanı’nda görevli bir soruşturma hakimi tutuklama kararı verdi.",
+     "Gencin nisan ayında, “1414” grubunun ağlarında duyurulacak ve canlı yayınlanacak bir bıçaklı saldırı planladığı iddia ediliyor. Soruşturmacıların açıklamasına göre planlamanın ne kadar ilerlediği henüz belli değil. Genç hakkında terör örgütüne ve suç örgütüne üyelik ile suç işleneceğini tehdit ederek kamu barışını bozma suçlamaları yöneltiliyor.",
+     "“Eterssa” ve “1414”, sadist COM ağının bir parçası olarak değerlendiriliyor. Federal Savcılık, “Eterssa”yı kundaklama ve şiddet yoluyla halkta güvensizlik yaratmayı amaçlayan aşırı sağcı bir terör örgütü olarak sınıflandırıyor. Verilen bilgilere göre COM üyeleri sosyal medya ve oyun platformları üzerinden özellikle çok genç kızları hedef alıyor ve onları kendilerine zarar vermeye yönlendiriyor."
+    ],
+    "d": "Federal Savcılık, genci “Eterssa” terör örgütüne üyelikle suçluyor. Savcılığa göre eylem canlı yayınlanacaktı. Genç tutuklu bulunuyor.",
+    "t": "COM ağı: Herford’da 16 yaşındaki genç yakalandı – canlı yayınlı bıçaklı saldırı planı mı?"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "8c976fe7c0f9",
+   "rev": [
+    "\"Bundesgerichtshof\" rendered as \"Federal Mahkeme\" (twice); the established Turkish term is \"Federal Adalet Divanı\"",
+    "\"Federal Kriminal Dairesi\" is not the usual rendering of Bundeskriminalamt; \"Federal Kriminal Polis Dairesi (BKA)\" is standard",
+    "\"Ermittlungsrichter\" and \"Untersuchungshaft\": \"soruşturma hakimi\" is acceptable, but \"gözaltına aldırdı\" for \"festnehmen lassen\" should be \"tutuklattı/yakalattı\" (festnehmen = arrest, not custody)",
+    "The teaser says \"terör örgütüne üyelikle suçluyor\"; the German \"wirft vor\" is fine, but the presumption of innocence is better kept with \"şüpheli\" wording, which is already covered by \"suçluyor\" (left"
+   ],
+   "rev_dbg": [
+    4,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Karlsruhe’deki Federal Adalet Divanı"
+   }
+  },
+  "holstein-kiel-koeln-5-2-dfb-pokal-de-regt-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "Holstein Kiel, DFB Kupası'nda çeyrek finale yükseldi. 2. Bundesliga'nın sondan ikinci sırasındaki ekip, salı akşamı bilet satışlarının tükendiği Holstein-Stadion'da 11.700 seyircinin önünde Bundesliga takımı 1. FC Köln'ü 5-2 (ilk yarı 2-1) yendi. Maçın adamı 7., 63. ve 68. dakikalarda gol atan Gyan de Regt oldu. Kiel'in diğer gollerini Jonas Therkelsen (9.) ve penaltıdan Phil Harres (87.) kaydetti.",
+     "Köln, erken gelen 0-2'lik geriliğin ardından geri döndü: Said El Mala, video yardımcı hakemin müdahalesinin ardından penaltıyı gole çevirdi (17.), Linton Maina ise devre arasından hemen sonra skoru 2-2'ye getirdi (50.). Ardından de Regt, Guillermo Balzi'nin ortasında kafayla ve bir kontratak golüyle maçın kaderini belirledi. Köln kalesinde, sırt sorunları yaşayan Marvin Schwäbe'nin yerine Ron-Robert Zieler vardı.",
+     "Köln Teknik Direktörü René Wagner, Sportschau'ya göre Kiel'in galibiyetinin hak edilmiş olduğunu söyledi; Genel Müdür Thomas Kessler ise takımın bu performansını tüm ekibin başarısızlığı olarak nitelendirdi. Yaklaşık üç haftadır görevde olan Kiel Teknik Direktörü Mitch Kniat için bu büyük bir başarı. Çeyrek final kurası 13 Aralık'ta çekilecek."
+    ],
+    "d": "Son 16 turunda kupa sürprizi: 2. Bundesliga'nın sondan ikinci ekibi Holstein Kiel, Bundesliga takımı 1. FC Köln'ü farklı yendi. Gyan de Regt üç gol attı.",
+    "t": "De Regt üç gol attı: İkinci lig ekibi Kiel, Köln'ü 5-2'lik skorla DFB Kupası'ndan eledi"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "d494fcc137b2",
+   "rev": [
+    "Headline: 'attı' with colon is fine; 'Zweitligist' ok. Headline length OK.",
+    "'erken bulunan 0-2'lik geriye düşmenin' is an unnatural, broken construction for 'nach dem frühen 0:2'",
+    "'devre arasından kısa süre sonra' is ungrammatical; should be 'devre arasından kısa süre sonra' → 'devreden kısa süre sonra'",
+    "'Genel Müdür' for Geschäftsführer is acceptable; left unchanged"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Kiel'deki Holstein-Stadion (Arşiv fotoğrafı)"
+   }
+  },
+  "imk-hamburg-auftakt-eu-obdachlose-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "Federal hükümet ve eyaletlerin içişleri bakanları çarşamba akşamı Hamburg'da üç günlük sonbahar konferansı için bir araya geldi. Hamburg'un girişimiyle, diğer AB ülkelerinden – özellikle Bulgaristan, Polonya ve Romanya'dan – gelen evsiz insanların kendi ülkelerine daha kolay geri gönderilmesi de görüşülecek. İçişleri Senatörü ve konferans başkanı Andy Grote'a (SPD) göre Hamburg geçen yıl 30'a yakın evsizi geri gönderdi ve 140 kişinin serbest dolaşım hakkını sona erdirdi. Grote, “Bu, usullerin çok karmaşık ve yavaş olduğunu gösteriyor” dedi. Federal Evsizlere Yardım Çalışma Grubu girişimi eleştiriyor.",
+     "Diğer gündem maddeleri arasında silah şirketlerinin ve limanların dronlara ve Rus istihbarat servislerinin olası operasyonlarına karşı korunması ile suçluların çoğu kez gençleri sosyal medya üzerinden kundaklama, patlatma veya cinayet için tuttuğu, “sipariş üzerine şiddet” denen olgu yer alıyor. Polis Sendikası (GdP) Başkanı Jochen Kopelke bunu “organize suçun yeni ve son derece tehlikeli bir biçimi” olarak nitelendirdi. Berlin'in ısrarı üzerine, yetkililerin yılbaşı havai fişeklerinde daha fazla takdir yetkisine sahip olması konusu da yeniden ele alınacak.",
+     "dpa'nın bildirdiğine göre konferans, önceden yazılı usulle oy kurallarını değiştirdi: Kararlar için artık 16 eyaletin tamamının onayı gerekmiyor, 13 oy yeterli oluyor. Arka planda, Saksonya-Anhalt'ta olası bir AfD'li içişleri bakanının kararları engelleyebileceği endişesi yatıyor. Sonuçların cuma günü kapanışta açıklanması bekleniyor."
+    ],
+    "d": "Federal hükümet ve eyaletler Hamburg'da bu akşamdan itibaren üç gün görüşecek: gündemde dron savunması, “sipariş üzerine şiddet” ve Bulgaristan, Polonya ile Romanya'dan evsizlerin geri gönderilmesi var.",
+    "t": "İçişleri Bakanları Konferansı başladı: Evsiz AB vatandaşlarının dönüşü kolaylaşacak"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "f0dc65556b66",
+   "rev": [
+    "Teaser: 'ab heute Abend' (starting this evening) was omitted",
+    "Untranslated German term Bundesarbeitsgemeinschaft Wohnungslosenhilfe left in parentheses; the organisation's name is better given in Turkish only",
+    "Indirect speech about the concern: the attribution 'belirtiliyor' is unnatural, so it was reworded to state the concern directly",
+    "Fixed the awkward 'Hamburg'un girişimiyle ... de görüşülecek' phrasing and the 'Polis Sendikası' name (GdP = Gewerkschaft der Polizei)"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Hamburg Belediye Binası"
+   }
+  },
+  "imk-hamburg-dobrindt-kein-boellerverbot-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "Federal İçişleri Bakanı Alexander Dobrindt (CSU), özel yılbaşı havai fişeklerine ülke genelinde yasak getirilmesini beklemiyor. Dobrindt, çarşamba akşamı Hamburg'da başlayacak ve üç gün sürecek İçişleri Bakanları Konferansı'ndan (IMK) önce “Rheinische Post”a yaptığı açıklamada “Şu anda genel bir havai fişek yasağı beklenmiyor” dedi. Tartışmanın sürdürüleceğini de söyledi. dpa'ya göre eyalet içişleri bakanları, Patlayıcı Maddeler Yasası'nın değiştirilip değiştirilmeyeceği konusunda görüş birliği içinde değil.",
+     "Dobrindt, Berlin'de yılbaşı gecesinin yarattığı durumu, polis ve kurtarma ekiplerine yönelik saldırılar nedeniyle de yük oluşturan bir durum olarak nitelendirdi. Dobrindt'e göre “yılbaşında tam anlamıyla bir havai fişek turizmi ortaya çıktı”. Dobrindt, yasak olan top bombalarının buna rağmen düzenli olarak patlatılmasının “yasakların tek başına burada etkili olmadığını” gösterdiğini söyledi. Dobrindt'e göre yalnızca Berlin için özel bir düzenleme başarılı biçimde uygulanamaz. GdP Berlin ve innn.it platformu adına yapılan bir YouGov anketine göre yüzde 69 ülke genelinde yasaktan yana.",
+     "Gündemde ayrıca siber saldırılar, Rus istihbarat operasyonları ile savunma sanayisi şirketlerinin ve limanların korunması da yer alıyor. Hamburg, evsiz AB vatandaşlarının geri gönderilmesini kolaylaştırmak istiyor: Hamburg'a göre kent geçen yıl, çoğunlukla Bulgaristan, Polonya ve Romanya'ya olmak üzere yaklaşık 30 evsizi geri gönderdi. IMK Başkanı Andy Grote (SPD), dpa'ya göre usullerin çok karmaşık ve yavaş olduğunu söyleyerek eleştirdi. Bundan böyle IMK'nın 16 eyaletten yalnızca 13'ünün oyuyla da karar alabilmesi öngörülüyor."
+    ],
+    "d": "Federal İçişleri Bakanı, Berlin'e yönelik bir “havai fişek turizmini” eleştirdi, ancak yasakların tek başına etkisiz olduğunu söyledi. Hamburg ayrıca evsiz AB vatandaşlarının geri gönderilmesini kolaylaştırmak istiyor.",
+    "t": "İçişleri Bakanları Konferansı öncesi: Dobrindt genel bir havai fişek yasağı beklemiyor"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "360cbd0c137d",
+   "rev": [
+    "Teaser quotes: Turkish “…” quotes and the claim 'Berlin'e yönelik' are awkward; kept mostly, but 'eleştirdi' fine",
+    "Second paragraph: 'Dobrindt'e göre' repeated and the sentence about Kugelbomben is broken (subject/verb mismatch, 'yine de' meaning)",
+    "Quote 'Verbote alleine hier nicht wirksam sind' rendered as 'etkili olmadığını' inside quotes with wrong form",
+    "'Es habe sich ... entwickelt' sentence awkward; wording adjusted",
+    "Third paragraph: 'Belirtildiğine göre' lacks clear attribution to Hamburg; made explicit",
+    "Last sentence: 'mit 13 von 16 Ländern' means with only 13 of 16 states; 'de' is ambiguous, fixed"
+   ],
+   "rev_dbg": [
+    6,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Alexander Dobrindt (Arşiv fotoğrafı)"
+   }
+  },
+  "kabinett-beschliesst-spritpreisdeckel-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "Federal Kabine çarşamba günü Akaryakıt Azami Fiyat Yasası'nı ve buna ilişkin bir yönetmeliği onayladı. Bunun öncesinde Ekonomi ve Maliye bakanlıkları arasında haftalarca süren bir tartışma yaşanmıştı. Yasanın 1 Ocak 2027'de yürürlüğe girmesi öngörülüyor; Reuters'in verdiği bilgiye göre benzin ve dizel için ilk azami fiyatlar 5 Ocak'ta saat 12:00'den itibaren geçerli olabilir. Tavan başlangıçta Mart sonuna kadar sınırlı ve en fazla 2027 sonuna kadar uzatılabilir.",
+     "Üst sınırı her gün Federal Rekabet Kurumu bünyesindeki Piyasa Şeffaflığı Dairesi belirliyor. Esas alınan, on bir depo bölgesindeki toptan satış fiyatlarıdır; belirleyici olan, yedi günlük dönemde en pahalı ikinci ile dördüncü bölgenin ortalamasıdır, buna sabit ek ücretler ve katma değer vergisi eklenir. Ek ücretler taslağa kıyasla düşürüldü. Otoyol istasyonları kapsama dahil, ancak litre başına 35 sent daha fazla isteyebilecek. Eyaletler, örneğin ulaşımı zor veya seyrek nüfuslu bölgeler gibi bazı yerler için farklı üst sınırlar belirleyebilecek.",
+     "Ekonomi Bakanı Katherina Reiche (CDU) şunları söyledi: “İstasyon kapalı kalıyorsa düşük fiyatın kimseye yararı yok.” Maliye Bakanı Lars Klingbeil (SPD) ise arabaya bağımlı olan herkes için iyi bir haber olduğunu söyledi. Federal Bağımsız Akaryakıt İstasyonları Birliği, “küçükler için tabutun çivisi” olacağı uyarısında bulundu. Arka planda şu var: Litre başına yaklaşık 17 sentlik geçici enerji vergisi indirimi Aralık sonunda sona eriyor. Koalisyon yasayı Federal Meclis'ten acele usulle geçirmek istiyor."
+    ],
+    "d": "Benzin ve dizele ülke genelinde fiyat tavanı geliyor; otoyollarda 35 sent ek ücretle. Bakan Reiche arz boşluklarına, Bağımsız Akaryakıt İstasyonları Birliği ise iflaslara karşı uyardı.",
+    "t": "Kabine akaryakıt fiyat tavanını onayladı – ilk azami fiyatlar 5 Ocak'tan itibaren"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "45983d225e87",
+   "rev": [
+    "Teaser: \"arz açıklarına\" is an unnatural rendering of \"Versorgungslücken\" and the sentence is awkward; \"Bundesverband\" is rendered as a federal union rather than an association",
+    "\"Ministerin Reiche\": a ministerial title is added in Turkish but is accurate; no change needed",
+    "Reiche quote: \"wenn die Tankstelle geschlossen bleibt\" is rendered as \"İstasyon kapalı kalıyorsa\", which is acceptable; \"Markttransparenzstelle\" is fine",
+    "\"sabit ek ücretler\" is fine; \"Federal Rekabet Kurumu\" is fine",
+    "\"zweit- bis viertteuersten Region\" is fine",
+    "Klingbeil's statement is attributed correctly with \"söyledi\"; \"geliyor\" in the teaser states the cap as already coming, whereas the German \"bekommen\" is similar, so it stays",
+    "\"Bundesverband ... warnte vor einem 'Sargnagel'\" is rendered as \"olacağı uyarısında bulundu\"; this is acceptable"
+   ],
+   "rev_dbg": [
+    7,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Bir akaryakıt istasyonunun fiyat tabelası"
+   }
+  },
+  "kabinett-gebaeudetyp-e-gesetzentwurf-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "Federal Hükümet Kabinesi Çarşamba günü inşaatı daha kolay ve daha ucuz hale getirmesi öngörülen bir yasa tasarısını kabul etti. Bundan böyle inşaat projeleri, belirli konfor standartlarından vazgeçilen “Gebäudetyp E” modeline göre yapılabilecek. Bunun için inşaat sözleşmesi hukuku tamamlanıyor; böylece sözleşme tarafları bunu hukuki güvence altında kararlaştırabilecek. Yangın güvenliği ve yapı stabilitesi gibi bağlayıcı devlet kuralları geçerliliğini koruyor.",
+     "Kira hukukunda da kolaylıklar öngörülüyor: Ev sahiplerinin kiracıları yalnızca Gebäudetyp E hakkında bilgilendirmesi gerekecek. Böylece yalnızca olağan inşaat standardından sapmadan kaynaklanan ayıp talepleri dışlanmış olacak. Federal Hükümetin açıklamasına göre hedef, inşaat maliyetlerini yaklaşık yüzde 10 ila 15 düşürmek.",
+     "Federal Adalet Bakanı Stefanie Hubig (SPD), Gebäudetyp E’yi “daha fazla uygun fiyatlı konutun anahtarı” olarak nitelendirdi ve “inşaatta bir dönüm noktası”ndan söz etti. Taslağın kendi bakanlığıyla koordine edildiği Yapı Bakanı Verena Hubertz (SPD) ise Gebäudetyp E’nin “iyi, güvenli ve sağlam” olduğunu, ancak “gereksiz süs içermediğini” söyledi."
+    ],
+    "d": "Bir yasa tasarısı, belirli konfor standartlarından vazgeçilmesini hukuki açıdan güvenceye almayı amaçlıyor. Hedef, inşaat maliyetlerinde yüzde 10 ila 15 düşüş. Yangın güvenliği ve statik zorunlu olmaya devam ediyor.",
+    "t": "“Gebäudetyp E”: Kabine “gereksiz süs” olmadan inşaata izin vermek istiyor"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "3f1e51c42c33",
+   "rev": [
+    "Headline: untranslated German term/quote handling – \"Gebäudetyp E\" is the official name of the model (proper name), kept; the quote \"Schnickschnack\" rendered with a non-matching phrase \"gereksiz süs\" ",
+    "Gender/title: Bundesjustizministerin and Bauministerin rendered as \"Bakanı\" – acceptable in Turkish",
+    "Hubertz's ministry: German says the draft was coordinated with her ministry (\"mit deren Ressort abgestimmt\") – the Turkish \"kendi bakanlığıyla\" is correct",
+    "Mängelansprüche rendered as \"ayıp talepleri\" – correct legal term",
+    "Teaser: Gebäudetyp untranslated in body is a proper name; consistent",
+    "Teaser: \"Statik\" rendered as \"statik\" – changed to the clearer \"statik\" gerekliliği",
+    "Sentence \"Dafür wird ... ergänzt\" okay",
+    "Hedge \"sollen\" in the teaser: the draft says \"güvenceye alacak\" as plain fact; the bill only \"soll\" do this"
+   ],
+   "rev_dbg": [
+    8,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Berlin’de bir konut inşaatı"
+   }
+  },
+  "kiew-deutsche-botschaft-drohne-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "Bir Rus dronu Çarşamba öğleden sonra Kiev'deki Alman Büyükelçiliği'nin yaklaşık 30 metre yakınına düştü. Dışişleri Bakanlığı'nın verdiği bilgiye göre bina cephesi hasar gördü, camlar kırıldı. Binanın önünde ve Ulusal Opera yakınındaki bir otoparkta araçlar yandı.",
+     "Dışişleri Bakanı Johann Wadephul (CDU), NATO dışişleri bakanlarının toplandığı Brüksel'de yaptığı açıklamada, büyükelçilikte kimsenin yaralanmadığını söyledi. “Bu, Putin'in ne kadar alçakça hareket ettiğini gösteriyor” diyen Wadephul, “Yıldırılmaya izin vermeyeceğiz” dedi. Wadephul, kendi ifadesine göre Büyükelçi Boris Ruge ile görüştü.",
+     "Devlet Başkanı Volodymyr Zelenskyy'ye göre Rusya'nın Kiev ve çevresine düzenlediği saldırılarda sekiz kişi hayatını kaybetti, onlarca kişi yaralandı. Zelenskyy saldırıları kasıtlı ve sinsi terör olarak nitelendirdi. Bir gün önce de enkaz parçaları İngiltere Büyükelçisi'nin konutuna zarar vermişti; Kasım ayında ise Avusturya Büyükelçiliği binası hasar görmüştü."
+    ],
+    "d": "Büyükelçiliğin cephesi ve camları hasar gördü, binada kimse yaralanmadı. Rusya'nın Kiev'e yönelik saldırılarında en az sekiz kişi hayatını kaybetti.",
+    "t": "Rus dronu Kiev'deki Alman Büyükelçiliği yakınına düştü – Wadephul: “Alçaklık”"
+   },
+   "at": "2026-12-03T15:11Z",
+   "h": "1df93ba75eb8",
+   "rev_dbg": [
+    5,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Kiev'deki Alman Büyükelçiliği"
+   }
+  },
+  "kimmich-einspruch-sportgericht-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "FC Bayern, Joshua Kimmich'in cezasına süresi içinde itiraz etti. Alman Basın Ajansı'nın (dpa) çarşamba günü bildirdiğine göre DFB Spor Mahkemesi dosyayı 10 Aralık perşembe günü saat 13:00'te görüşecek. Spor direktörü Max Eberl bu adımı salı akşamı zaten duyurmuştu. Milli takım kaptanı daha önce üç Bundesliga maçı için ceza almıştı.",
+     "Kimmich, Hamburg'da 0-0 biten maçta 44. dakikada hakem Bastian Dankert tarafından oyundan atılmıştı; çünkü HSV oyuncusu Alexander Rossing-Lelesiit'i saçından çekmişti. Orta saha oyuncusu özeleştiri yaptı: “Kesinlikle çok, çok aptalcaydı” dedi. “Şu anki durumda takıma elbette bir yararı yok.”",
+     "Ceza onanırsa Kimmich ligde SC Paderborn maçında, TSG Hoffenheim deplasmanında ve Werder Bremen maçında forma giyemeyecek. Ceza, Slavia Prag ile oynanacak Şampiyonlar Ligi maçı için geçerli değil. Spor Mahkemesi ayrıca cuma günü Hoffenheim'ın Ozan Kabak'a verilen dört maçlık cezaya itirazını görüşecek."
+    ],
+    "d": "Hamburg'daki kırmızı kartın ardından FC Bayern, Joshua Kimmich'e verilen üç maçlık cezaya itiraz etti. DFB Spor Mahkemesi dosyayı gelecek hafta görüşecek.",
+    "t": "Bayern itiraz etti: DFB Spor Mahkemesi Kimmich cezasını 10 Aralık'ta görüşecek"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "98d44431a158",
+   "rev": [
+    "Weekdays and months: TDK convention requires lowercase weekday names (Çarşamba, Perşembe, Salı, Cuma)",
+    "'Ceza onanırsa' is correct, but 'Hoffenheim'ın' needs 'Hoffenheim'ın' as is, so no change",
+    "'Alman Basın Ajansı' is fine"
+   ],
+   "rev_dbg": [
+    3,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Joshua Kimmich (2018)"
+   }
+  },
+  "lutnick-nvidia-senat-anhoerung-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "Beyaz Saray'ın açıklamasına göre ABD Ticaret Bakanı Howard Lutnick, Nvidia skandalı kapsamında Senato Bankacılık Komitesi'nde yine de ifade verecek. Beyaz Saray, açıklamayı Salı akşamı geç saatlerde (yerel saatle) yaptı; bu, komite başkanı Cumhuriyetçi Tim Scott'ın kamuoyu önünde celp tehdidinde bulunmasından yaklaşık bir saat sonraydı. Scott'a göre Lutnick önce katılmayı kabul etmiş, sonra vazgeçmişti. Scott, bu tutumun “troubling and potentially telling” (endişe verici ve belki de çok şey anlatan) olduğunu söyledi; bakanı gelmeye zorlamaya hazır olduğunu belirtti. Senatör John Kennedy de celbi destekleyeceğini söyledi.",
+     "Semafor portalı, birden fazla bilgili kişiye dayanarak Beyaz Saray'ın Lutnick'e katılmaması talimatını verdiğini bildirmişti. Reuters'e göre Beyaz Saray bunu söylenti olarak reddetti: Böyle bir talimat verilmediğini, Lutnick'in yeni belirlenen bir tarihi kabul edeceğini bildirdi. Scott ayrıca Ticaret Bakanlığı'nda ihracat kontrollerinden sorumlu Jeffrey Kessler'i de tanık olarak dinlemek istiyor. Lutnick'in görüşmeye çıkacağı tarih başlangıçta açıklanmadı.",
+     "Arka planda Nvidia CEO'su Jensen Huang'ın karıştığı skandal var. Huang, şirketin Singapurlu Megaspeed firmasındaki eski bir yöneticiyle ilişkisi olduğuna dair haberlerin ardından Kasım'da istifa etmişti; Reuters'e göre ABD'li yetkililer bu kadının Çin adına casusluk yaptığından şüpheleniyor. Başkan Trump'ın devreye girmesinin ardından yönetim kurulu Huang'ı geri getirdi. Huang, Salı günü Temsilciler Meclisi üyeleri tarafından kapalı kapılar ardında sorgulandı. Lutnick'in bakanlığı, Nvidia ve AMD'nin 850.000'den fazla çipinin Çinli firmalara satışına izin verdiği için eleştiriliyor."
+    ],
+    "d": "Cumhuriyetçi Tim Scott, oturumu iptal eden Ticaret Bakanı Lutnick'i celple tehdit etti. Beyaz Saray kısa süre sonra geri adım attı.",
+    "t": "Nvidia skandalı: Celp tehdidinin ardından Lutnick'in Senato'da ifade vereceği bildirildi"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "3c7a722ecde6",
+   "rev": [
+    "Semafor sentence garbled: the original says Semafor, citing several informed people, reported that the White House had instructed Lutnick not to appear; the draft's wording is awkward and the attribut",
+    "Headline: 'ifade vereceği bildirildi' is acceptable, but the German 'nun doch' is better rendered with 'yine de'; kept as is.",
+    "The accusation against the woman (spying for China) is rendered with the wrong tense and without the 'suspect' framing; 'Çin adına casusluk yapmasından şüpheleniyor' is awkward.",
+    "'Kasım'da' is correct per TDK; no change needed.",
+    "'Olayın arka planında ... yer aldığı skandal var' is an addition and unnatural wording.",
+    "'Lutnick'in ifade vereceği tarih' - 'Lutnick'in oturuma çıkacağı tarih' follows the original more closely (Auftritt = appearance).",
+    "Reuters quote: the White House denied that 'rumours' (Gerüchte) were true and said that Lutnick will accept a newly scheduled date; the draft 'yeniden belirlenecek' changes 'neu angesetzt' (already sc"
+   ],
+   "rev_dbg": [
+    7,
+    5,
+    0
+   ],
+   "x": {
+    "img.alt": "Howard Lutnick (Arşiv fotoğrafı)",
+    "kl": "ABD"
+   }
+  },
+  "man-city-leeds-donnarumma-trafford-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "City Teknik Direktörü Enzo Maresca, çarşamba akşamı oynanacak Leeds United ile Premier Lig maçında değişikliğe gitmedi. Lider Arsenal ile 2-2 biten maçtaki ilk 11 sahaya çıkıyor; kalede Gianluigi Donnarumma, forvette Erling Haaland yer alıyor.",
+     "Antoine Semenyo, diz sakatlığının ardından kadroya geri döndü ve başlangıçta yedek kulübesinde oturuyor. Son maçı antrenmandaki zayıf performansı nedeniyle kaçıran Rayan Cherki de kulübede yer alıyor.",
+     "James Trafford için bu bir dönüş: Kaleci, yaz aylarında City'den Leeds'e transfer olmuştu. City, sekiz Premier Lig maçının oynanacağı hafta sonuna ikinci sırada giriyor."
+    ],
+    "d": "Manchester City, Leeds ile karşılaşmaya Arsenal'le 2-2 biten maçtaki ilk 11'le çıkıyor. Donnarumma kalede kalıyor; karşı tarafta eski City kalecisi James Trafford Etihad'a dönüyor.",
+    "t": "Maresca, Donnarumma'dan vazgeçmedi: City, Leeds karşısında değişiklik yapmadı"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "de3a04847ed1",
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Manchester'daki Etihad Stadyumu"
+   }
+  },
+  "marvell-quartal-lumentum-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "ABD'li çip şirketi Marvell, 2027 mali yılının üçüncü çeyreğinde yaklaşık 3,16 milyar dolar ciro elde etti; bu, bir yıl öncesine göre yüzde 52 artış anlamına geliyor. Düzeltilmiş hisse başına kâr 1,11 dolar oldu ve analistlerin beklentilerinin az farkla üzerinde kaldı. Marvell, içinde bulunulan çeyrek için yaklaşık 3,9 milyar dolar ciro hedefliyor (artı/eksi yüzde beş); bu, piyasanın beklentisinin belirgin şekilde üzerinde. Şirket CEO'su Matt Murphy, veri merkezi teknolojisine yönelik siparişlerin “olağanüstü güçlü” olduğunu söyledi.",
+     "Buna rağmen hisse Çarşamba günü değer kaybetti: Yahoo Finance'in verilerine göre seans öncesi işlemlerde yüzde 7'den fazla düştü, erken işlemlerde kayıp yüzde 3'e yakındı. Çip sektörünün tamamı daha zayıf başladı, Nvidia zaman zaman yaklaşık yüzde 4 geriledi. Marvell Salı günü ise yüzde 6 yükselmişti.",
+     "Hisse üzerinde baskı yaratan asıl unsur, optik uzmanı Lumentum'un planlanan satın alınması. Marvell, Kasım başında Lumentum'u tamamen hisse takasıyla, 115 milyar dolarlık şirket değeri üzerinden satın alacağını duyurmuştu. Yatırımcılar hisse değerinin seyrelmesinden endişe ediyor. Murphy, anlaşmayı gelecek yıl sonuna kadar tamamlayabilecekleri konusunda “giderek daha iyimser” olduğunu belirtti."
+    ],
+    "d": "Marvell çeyreklik cirosunu yüzde 52 artırarak 3,16 milyar dolara çıkardı ve yıllık görünümünü yükseltti. Ancak hisse geriledi: Yatırımcılar Lumentum'u 115 milyar dolara devralma planından endişe ediyor.",
+    "t": "Çip devi Marvell: Yapay zekâ sayesinde rekor ciro – Hisse yine de düştü"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "1a23d9980aca",
+   "rev": [
+    "Teaser: \"115 milyarlık\" lacks the currency (115-Milliarden-Übernahme of Lumentum is in dollars; unit missing/unclear)",
+    "Teaser: \"beklentisini yükseltti\" is vague; \"hebt den Ausblick an\" should be rendered as raising the outlook/forecast (\"gelir beklentisini/ görünümünü\"); acceptable but \"devralınmasından\" is awkward"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Yarı iletken gofret"
+   }
+  },
+  "marzahn-autodieb-faehrt-80-jaehrigen-an-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "Berlin-Marzahn'da 80 yaşındaki bir adam, şüpheli bir araba hırsızını durdurmak isterken ağır yaralandı. Salı günü saat 19.10 sıralarında kimliği belirsiz bir kişi, büyük bir otoparkta park halindeki Toyota'sının sürücü kapısını açtı. Araç, sahibinin cep telefonuyla eşleştirilmiş durumda olduğu için sahibi bir bildirim aldı ve kontrol etmeye gitti.",
+     "Yaşlı adam yanına vardığında kimliği belirsiz kişi çoktan yola çıkmıştı. Yaşlı adam arabanın önüne geçti, ancak çarpıldı ve yere düştü. Sürücü, kısa süre sonra aracı yakında bırakıp yaya olarak kaçtı.",
+     "Polisin verdiği bilgiye göre 80 yaşındaki adamın alt bacağı kırıldı ve hastanede ameliyat edildi. Soruşturmayı Polis Müdürlüğü 3'ün (Doğu) ilgili uzman komiserlik devraldı. Toyota, adli teknik inceleme için el konuldu."
+    ],
+    "d": "Yaşlı adam hırsızı durdurmak için arabasının önüne geçti ve alt bacak kırığı yaşadı. Fail yaya olarak kaçtı, polis delil topluyor.",
+    "t": "Marzahn: Şüpheli araba hırsızı 80 yaşındaki araç sahibine çarptı"
+   },
+   "at": "2026-12-03T15:11Z",
+   "h": "88a1d7b6b112",
+   "rev": [
+    "Untranslated German word 'kriminal' (kriminaltechnische Untersuchung) replaced with Turkish 'adli/kriminal-teknik' equivalent",
+    "'Şüpheli araba hırsızı' in headline: acceptable, but 'iddiaya göre' in the body is awkward; replaced with 'şüpheli' to keep 'mutmaßlich'",
+    "'polis izleri güvence altına alıyor' is unnatural; use 'iz topluyor'",
+    "'Fachkommissariat' rendered awkwardly; made natural"
+   ],
+   "rev_dbg": [
+    4,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Berlin-Marzahn'daki Polis Müdürlüğü 3 (Doğu)",
+    "kl": "Berlin"
+   }
+  },
+  "neukoelln-goldschmuggel-geldwaesche-festnahmen-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "Berlin Eyalet Kriminal Dairesi'nin (LKA) Ortak Mali Soruşturma Grubu, altın kaçakçılığı yoluyla kara para aklama şüphesini soruşturuyor. Polisin açıklamasına göre, iki iddia edilen kurye altını ithalat kurallarını aşarak Almanya'ya ve Neukölln'deki bir kuyumcu dükkânına getirmiş olabilir. Soruşturma 27 Kasım'da başladı; polis operasyonu çarşamba günü duyurdu.",
+     "30 Kasım'da soruşturmacılar dükkânın önünde bekledi. Saat 14.00 sularında 36 ve 42 yaşlarındaki iki şüpheli geldi, 24 yaşındaki bir kişi kısa süre onlarla temasa geçip dükkâna girdi. Polis memurları müdahale etti: Polisin açıklamasına göre 24 yaşındaki kişinin üzerinde dolu ve gerçek (keskin atışa uygun) bir ateşli silah, dükkândaki 36 yaşındaki kişinin üzerinde ise farklı isimlere kayıtlı birkaç banka kartı bulundu. Ayrıca beş haneli tutarda nakit para ile cep telefonlarına el konuldu.",
+     "Üç erkek de gözaltına alındı ve kimlik tespit işlemlerinin ardından serbest bırakıldı. Soruşturma sürüyor; şüpheliler için masumiyet karinesi geçerli."
+    ],
+    "d": "Soruşturmacılar, ithalat denetimi atlatılarak kaçak sokulan altın yoluyla kara para aklandığından şüpheleniyor. Operasyonda dolu bir ateşli silah, farklı isimlere kayıtlı banka kartları ve nakit para bulundu.",
+    "t": "Neukölln: LKA bir kuyumcuda üç erkeği gözaltına aldı – altın kaçakçılığı şüphesi"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "119b731e00a8",
+   "rev": [
+    "Typo in teaser: 'şüphelenüyor' should be 'şüpheleniyor'",
+    "'Müfettişler' is not the right term for 'Ermittler'; 'soruşturmacılar' is more accurate (teaser)",
+    "'ithalattan kaçırılan altın' is awkward; the German says gold smuggled past the import controls",
+    "Quote 'dolu, gerçek bir ateşli silah' is a clumsy rendering of 'geladene scharfe Schusswaffe'",
+    "Ermittler in body rendered as 'müfettişler'; 'soruşturmacılar' is more fitting",
+    "'Gewahrsam' is rendered as 'gözaltı', which is acceptable; 'Bargeld im fünfstelligen Bereich' is fine"
+   ],
+   "rev_dbg": [
+    6,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Berlin Polisi'nin bir müdahale aracı",
+    "kl": "Berlin"
+   }
+  },
+  "nkzhi-bdzh-chefs-entlassen-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "Bulgaristan Ulaştırma Bakanlığı çarşamba günü devlet demiryollarının yönetimini değiştirdi. Demiryolu altyapı şirketi NKZhI genel müdürü Krasimir Shopov ile „BDZh – Yolcu Taşımacılığı“ yöneticisi Kiril Kostadinov ve „BDZh – Yük Taşımacılığı“ yöneticisi Diyan Boev görevden alındı. NKZhI'nin yeni başkanı, şimdiye kadar tren trafiği ve kapasiteden sorumlu olan Plamen Dobrev olacak; yolcu taşımacılığını mali işler direktörü Nadya Aleksandrova, yük taşımacılığını ise Hristiyan Krastev devralacak.",
+     "BTA'ya göre Bakan Georgi Peev, bu adımı günlük işleyişteki başarısızlıkla gerekçelendirmedi; Peev, bir krizde daha iyi koordinasyona, daha hızlı kararlara ve daha fazla tempoya ihtiyaç duyulduğunu söyledi. Adımın nedeni, bir gün önce şirket yöneticileriyle yapılan toplantıda tespit edilen eksiklikler oldu. İlk kar yağışının ardından onlarca tren durdurulmuş veya gecikmiş, ayrıca yük trenleri raydan çıkmıştı.",
+     "Bakanlığın açıklamasına göre arızaların analizi sürüyor. Yönetim hataları tespit edilirse başka kadro değişikliklerinin de izleyeceği belirtildi."
+    ],
+    "d": "NKZhI demiryolu altyapı şirketinin ile BDZh Yolcu Taşımacılığı ve BDZh Yük Taşımacılığı'nın başkanları görevi bırakmak zorunda kaldı. Peev, kriz sırasında daha hızlı karar alınmasını istiyor.",
+    "t": "Tren kaosunun ardından Ulaştırma Bakanı Peev tüm demiryolu yönetimini değiştirdi"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "709e0eafb60c",
+   "rev": [
+    "Teaser: ungrammatical 'şirketinin ile' and the 'görevden alındı' wording; German says 'müssen gehen'",
+    "Teaser: 'NKZhI' is inconsistent with the German abbreviation; the body uses the same form consistently, so it is kept",
+    "Body: 'Hristiyan Krastev' is the established Turkish form of Christian, so it stays; 'Diyan' and 'Nadya' are fine",
+    "Last sentence: conditional rendering 'tespit edilirse ... izleyeceği belirtildi' is acceptable; 'başka görevden almalar' is slightly narrower than 'personelle Konsequenzen', so it was changed to 'başk"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Bulgaristan Devlet Demiryolları BDZh'ye ait lokomotif"
+   }
+  },
+  "nsa-post-quanten-kryptografie-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "ABD istihbarat kurumu NSA, ulusal güvenlik sistemlerinin işletmecilerinden ve tedarikçilerinden kuantum sonrası kriptografiye geçişi “derhal hızlandırmalarını” istedi. Kurum, çarşamba günü yaptığı açıklamada gerekçe olarak, diğer unsurların yanı sıra, önde gelen yapay zekâ şirketlerinin yakın zamanda hükümete, şu anda kullanılan bazı şifreleme yöntemlerinin güvenliğini etkileyen keşifler bildirdiğini gösterdi. NSA, bu bulgulara ve ilgili şirketlere ilişkin ayrıntı vermiyor.",
+     "Kurum aynı zamanda, rakiplerin şifrelenmiş verileri daha sonra çözmek üzere bugünden topladığını belirterek uyarıyor. NSA'ya göre özellikle donanım yazılımı imzaları ve donanım güven çapaları hassas; bunların bir cihazın ömrü boyunca değiştirilmesi neredeyse mümkün değil. Sistemlerin öncelikle CNSA 2.0 algoritma paketine geçirilmesi öngörülüyor; açıklamada somut bir süre belirtilmiyor.",
+     "OfficeChai uzman portalına göre NSA, siber güvenlik kurumu CISA ve Ulusal Siber Direktörlük Ofisi ortak açıklamada, bildirilen gelişmelerin doğrudan ve yaygın bir tehdit oluşturmadığını belirtti. Tüm kriptografik bağımlılıkların envanterinin çıkarılması, risk değerlendirmesi ve donanımın değiştirilmesine kadar varan geçiş planları öneriliyor."
+    ],
+    "d": "Önde gelen yapay zekâ şirketleri ABD hükümetine günümüzde kullanılan kriptografiyle ilgili yeni bulgular bildirdi. NSA şimdi güvenlik sistemlerinin hemen yenilenmesini istiyor; süre belirtmiyor.",
+    "t": "NSA, kuantum sonrası şifrelemeye derhal geçilmesini istiyor"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "16d88242f92c",
+   "rev": [
+    "Indirect speech \"rakiplerin ... topladığı\" was rendered as a plain fact; an attribution to the NSA was added (\"uyarıyor\" alone is not enough because the content is stated as fact).",
+    "Opinion \"hassas\" is attributed, but the second clause reads as the NSA's claim only partly; kept. Minor: \"gerekçe olarak ... gösterdi\" is acceptable."
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: NSA merkezi, Fort Meade"
+   }
+  },
+  "plattformrichtlinie-eu-frist-verpasst-lieferfahrer-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "Almanya, AB Platform Direktifi'nin uygulanması için tanınan süreyi geçirdi. Direktif Aralık 2024'ten beri yürürlükte ve 2 Aralık 2026'ya kadar ulusal hukuka aktarılmış olması gerekiyordu. Direktifin, siparişlerini internet platformları üzerinden alan kişilerin çalışma koşullarını iyileştirmesi ve sahte serbest çalışmayı sınırlaması amaçlanıyor; özellikle teslimat, kurye ve sürücü hizmetleri, örneğin bisikletli kuryeler ve yemek dağıtıcıları etkileniyor.",
+     "dpa'nın aktardığına göre Federal Çalışma Bakanlığı'nın bir sözcüsü, uygulamaya yönelik çalışmaların sürdüğünü söyledi. Sözcüye göre bakanlık yasama süreci için gerekli hazırlıkları yapmış, ancak federal hükümet içinde hâlâ görüş birliği sağlanmaya çalışılıyor. Bakanlık taslağının “kısa süre içinde” sunulup yayımlanacağı belirtildi.",
+     "Sol Parti'nin işgücü piyasası uzmanı Pascal Meiser gecikmeyi eleştirdi. Meiser'e göre uygulama olmadan birçok sahte serbest çalışan, hak ettikleri “güvenilir sosyal güvenceyi” almaya devam edemeyecek. Meiser, yemek dağıtım hizmetlerinde hâlâ aşırı iş sömürüsü ve kısmen suç unsuru taşıyan alt yüklenici yapılarının bulunduğunu söyledi."
+    ],
+    "d": "AB'nin teslimat hizmetlerinde daha iyi çalışma koşullarına ilişkin direktifinin bugüne kadar uygulanması gerekiyordu. Çalışma Bakanlığı taslağı “kısa süre içinde” açıklayacağını duyurdu, Sol Parti sert eleştiri getirdi.",
+    "t": "Kuryeler ve teslimat sürücüleri: Almanya AB'nin platform direktifi süresini kaçırdı"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "1e72db4afc1c",
+   "rev": [
+    "Bakanlık sözcüsünün ifadesi: 'Sözcüğe göre' yanlış/bozuk ifade (sözcük = word); 'Sözcüye göre' olmalı",
+    "Meiser'in alıntısı dilbilgisi açısından bozuk: 'almaya devam edemeyecek' anlamı 'weiterhin nicht erhalten' ile aynı değil; 'almaya devam edemeyecek' yerine 'almayı sürdürmeyecek' daha doğru",
+    "Taslak: 'Referentenentwurf' = bakanlık taslağı; 'Taslak metin' kabul edilebilir ama 'Bakanlık taslağı' daha net",
+    "Başlık ve teaser: 'Plattformrichtlinie' için 'Platform Direktifi' tutarlılığı; başlıkta küçük harf, tutarlılık için düzeltildi"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    1
+   ],
+   "x": {
+    "img.alt": "Kuryeler ve teslimat sürücüleri: Almanya AB'nin platform direktifi süresini kaçırdı"
+   }
+  },
+  "podem-internat-ombudsman-bericht-gewalt-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "Bulgaristan Ombudsmanı Velislava Delçeva, çarşamba günü Podem köyündeki (Pleven bölgesi) “Hristo Botev” ıslah yurduna ilişkin raporunu yayımladı. Burası, ülkenin Milli Eğitim Bakanlığı’na bağlı kızlara yönelik tek ıslah okulu. 25 Kasım’daki önceden haber verilmeyen iki ziyarette yedi kız, özel güvenlik görevlilerinin kendilerini cop ile dövdüğünü ve kelepçeyle bağladığını anlattı. Bazı kızlar ise günlerce “birinci oda” denilen, ısıtması ve pencere camı olmayan bir odaya kapatıldıklarını ve yerde uyuduklarını söyledi. İkinci ziyarette denetçiler, kızların yüzlerinde ve başlarında taze morluklar gördü.",
+     "Rapora göre, harici bir şirketin güvenlik görevlileri kızların yatakhanelerinin hemen yanında kalıyordu ve yatakhanelerin anahtarları onlardaydı. Ombudsman, etkilenen çocukların derhal korunaklı bir yere nakledilmesini istiyor ve Milli Eğitim Bakanlığı’ndan güvenlik görevlilerinin bulunmasının hukuki dayanağı hakkında bilgi talep ediyor. Rapor, BM Alt Komitesi’ne ve Avrupa İşkenceyi Önleme Komitesi’ne gönderilecek. Sosyal Politikalar Bakanı Natalia Efremova ise “korkunç bir hikâye” dedi.",
+     "Pleven Bölge Savcılığı, 27 Kasım’dan bu yana reşit olmayanlara kötü muamele suçundan soruşturma yürütüyor. İki güvenlik görevlisi hakkında iddianame düzenlendi; Bölge Mahkemesi salı günü ev hapsine karar verdi, savcılık ise tutuklama talep etmişti. Savcılığa göre şu ana kadar sistematik şiddete veya cinsel istismara dair delil bulunmuyor, soruşturma sürüyor. Sanıklar için masumiyet karinesi geçerlidir."
+    ],
+    "d": "Kızlar copları, kelepçeleri ve ısıtmasız bir odada günlerce süren tecriti anlatıyor. İki güvenlik görevlisi hakkında iddianame düzenlendi, ikisi de ev hapsinde.",
+    "t": "Podem kız yurdu: Ombudsman raporu darbe ve tecrit iddialarını ortaya koydu"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "3c2d25e7b1bb",
+   "rev": [
+    "Weekdays \"Çarşamba\" and \"Salı\" are capitalised mid-sentence; TDK requires lowercase",
+    "Teaser: \"Kızlar ... anlatıyor\" is stated as fact and \"ev hapsinde bulunuyorlar\" is a loose rendering; clarified to \"kızlar anlatıyor\" with a proper attribution and \"ev hapsinde\"",
+    "\"Sanıklar\" for \"Beschuldigte\" is acceptable; \"Mutmaßlich\" is not in the source, so no change",
+    "\"Bazı kızlar ... söyledi\" keeps the attribution, so it is fine"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Podem kız yurdu: Ombudsman raporu darbe ve tecrit iddialarını ortaya koydu"
+   }
+  },
+  "pokal-kaiserslautern-freiburg-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "Betzenberg'de (Kaiserslautern) dolu tribünler önünde oynanan maçta SC Freiburg son dakikaya kadar zorlandı, ancak son 16 turunda deplasmanda 1. FC Kaiserslautern'i 2-1 yendi. Yuito Suzuki, Vincenzo Grifo'nun pasıyla 42. dakikada Breisgau'daki ekibi öne geçirdi.",
+     "Devre arasından sonra baskı kuran ikinci lig ekibi, 54. dakikada Ibrahim Kanaté ile beraberliği buldu. 71. dakikada sonradan oyuna giren Igor Matanović, yine Grifo'nun asistiyle, teknik direktör Julian Schuster'in takımına 2-1'lik belirleyici golü kazandırdı.",
+     "Çeyrek final kurası 13 aralıkta çekilecek. Turun maçları 2/3 ve 9/10 şubat 2027'de oynanacak."
+    ],
+    "d": "SC Freiburg, ikinci ligdeki 1. FC Kaiserslautern deplasmanında zorlu geçen maçı 2-1 kazanarak DFB Kupası'nda çeyrek finale yükseldi. Sonradan oyuna giren Igor Matanović 71. dakikada galibiyet golünü attı.",
+    "t": "Yedek Matanović coştu: Freiburg, Kaiserslautern deplasmanında titreyerek çeyrek finalde"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "32e383dfcdae",
+   "rev": [
+    "Betzenberg and Breisgau left untranslated/unexplained: Betzenberg is the stadium's hill name (proper name, acceptable), but 'Breisgau ekibi' should be rendered naturally",
+    "Headline: 'Yedek Matanović fark yarattı' loses 'sticht' idiom and 'zittert sich' (narrow win); adjusted to keep the meaning",
+    "'son 16 turunda' is awkward; should be 'son 16 turunda' with correct idiom 'son 16 turu maçında'",
+    "'son dakikaya kadar zorlandı' misses 'bis zum Schluss zittern' (until the end) – acceptable but refined",
+    "Turkish capitalisation: 'Şubat' should be lowercase 'şubat', 'Aralık' should be 'aralık' per TDK",
+    "Grifo 'asistiyle' fine; 'kazandırdı' fine"
+   ],
+   "rev_dbg": [
+    6,
+    6,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Kaiserslautern'deki Fritz-Walter-Stadion"
+   }
+  },
+  "premier-league-coventry-ipswich-thomas-asante-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "Coventry City, Premier League’deki dibe yakın takımların maçında Ipswich Town’ı 2-0 (devre 1-0) yendi. Salı akşamı Coventry Building Society Arena’da maçın adamı, her iki golü de atan Brandon Thomas-Asante oldu; bunlar onun Premier League’deki ilk golleriydi. 42. dakikada Ipswich’ten Exequiel Palacios’un müdahalesinin ardından top onun önüne düştü. Başta verilen ofsaytı VAR, son temasın Palacios’tan gelmesi nedeniyle iptal etti. 88. dakikada Ganalı milli futbolcu, Jack Rudoni’nin kafayla yaptığı asisti gole çevirdi.",
+     "Maç öncesinde iki kulüp de puan eşitliğiyle küme düşme hattının hemen üzerinde yer alıyordu. Üst üste üçüncü iç saha galibiyetiyle Coventry 14. sıraya (15 puan) yükseldi ve küme düşme hattına altı puan fark attı. Ipswich ise 12 puanla 16. sırada kaldı, son beş deplasman maçından yalnızca bir puan çıkardı ve ligde hâlâ gol yemediği ilk maçı bekliyor.",
+     "Coventry teknik direktörü Frank Lampard, AFP haber ajansına göre “Her şeyi beğendim” dedi. Lampard, “Bunu talep ettik ve yerine getirdik” ifadelerini kullandı. Ipswich teknik direktörü Gary O’Neil ise takımının bu akşamki performansının “yeterince iyi olmadığını” söyledi. Ipswich kalecisi Christian Walton, aralarında Rudoni’nin kısa mesafeden yaptığı denemenin de bulunduğu birçok kurtarışla daha ağır bir yenilginin önüne geçti."
+    ],
+    "d": "İki küme düşme adayının karşılaşmasında Coventry City, evinde Ipswich Town’ı yendi. Çifte golün sahibi Brandon Thomas-Asante, Premier League’de ilk kez gol attı.",
+    "t": "Premier League: Thomas-Asante’nin çifte golüyle Coventry, Ipswich’i 2-0 yendi"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "b9b2a9bb556c",
+   "rev": [
+    "Lampard'ın ikinci alıntısı 'Bunu istemiştik' ifadesi 'Das haben wir gefordert' (bunu talep ettik) anlamına uygun biçimde düzeltildi",
+    "'Vor dem Spiel ... punktgleich' ile 'Ipswich ... Platz 16' tutarlılığı korundu; tutarsızlık yok",
+    "'Gegen Rudoni aus kurzer Distanz' ifadesi 'Rudoni'nin kısa mesafeden şutuna karşı' olarak netleştirildi",
+    "'wartet auf das erste Spiel ohne Gegentor' ifadesi doğal Türkçeye getirildi"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Coventry Building Society Arena (Arşiv fotoğrafı)"
+   }
+  },
+  "rubio-nato-bruessel-warnung-ausweitung-krieg-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "ABD Dışişleri Bakanı Marco Rubio, Rusya'nın Ukrayna'ya karşı yürüttüğü savaşın başka ülkelere yayılması konusunda uyardı. Rubio, NATO dışişleri bakanlarının Brüksel'deki genel merkezde yaptığı toplantının başında çarşamba günü “Şu anki savaştan daha kötü olan tek şey, başka ülkelere yayılan bir savaştır” dedi. Tehlikelerin “neredeyse akıl almaz” olduğunu söyledi. Reuters'in aktardığına göre Rubio, açılış konuşmasında diğer bakanların aksine Rusya'nın adını anmadı. ABD'li yetkililer bu çekinceyi, Moskova'yı barış görüşmelerinde tutmak istemeleriyle gerekçelendiriyor.",
+     "Arka planda son dönemdeki olaylar yer alıyor: Rus seyir füzeleri Polonya'ya girdi, Ukrayna ise Finlandiya Körfezi'nde ve Libya açıklarında Rus gemilerine saldırdı. NATO ülkeleri ayrıca Rusya'yı kundaklama, sabotaj ve suikast girişimleri gibi hibrit saldırılarla suçluyor; Moskova bunu reddediyor. Polonya ve Ukrayna, Rus füzelerinin daha Ukrayna toprakları üzerinde düşürülmesini talep ediyor. Genel Sekreter Mark Rutte'ye göre bu konuda bir uzlaşı yok.",
+     "Almanya Dışişleri Bakanı Johann Wadephul (CDU) “İttifak topraklarının her santimetresini savunacağımızı hep söyledik” dedi. İsveç Dışişleri Bakanı Maria Malmer Stenergard, savaş bölgesinde füze düşürülmesini hukuki açıdan karmaşık olarak nitelendirdi. Finlandiya Dışişleri Bakanı Elina Valtonen, NATO'nun ve Avrupa'nın savaşın tarafı olmak istemediğini vurguladı. Toplantı sürerken Harkiv'de bir otobüs terminaline düzenlenen Rus saldırısında, belediye başkanının verdiği bilgiye göre altı kişi öldü, en az 12 kişi yaralandı."
+    ],
+    "d": "ABD Dışişleri Bakanı, NATO dışişleri bakanları toplantısında temkinli olunması çağrısı yaptı. Varşova ve Kiev'in Rus füzelerinin daha Ukrayna üzerinde düşürülmesi önerisine ittifak üyelerinin çoğu şüpheyle yaklaşıyor.",
+    "t": "Rubio Brüksel'de uyardı: Ukrayna savaşı genişlerse “neredeyse akıl almaz” tehlikeli"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "1b52ed6c72dd",
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: ABD Dışişleri Bakanı Marco Rubio",
+    "kl": "ABD"
+   }
+  },
+  "schalke-becker-zurueck-im-training-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "FC Schalke 04 için kasvetli bir haftanın ardından iyi haber: Stoper ve kaptan yardımcısı Timo Becker, Kasım başından bu yana ilk kez Çarşamba sabahı takım antrenmanına katıldı. Haberi “kicker” duyurdu. 29 yaşındaki oyuncu, devam eden ayak sorunları nedeniyle ara vermek zorunda kalmıştı.",
+     "Becker son dönemde bireysel antrenmanlarda yükünü kademeli olarak artırmıştı. Sakatlığından önce Bundesliga'nın ilk sekiz maçının yedisinde ilk 11'de yer almıştı. Hafta sonu maça ilk 11'de başlayıp başlamayacağı belli değil.",
+     "Dönüş, Pazar günü saat 15:30'da ezeli rakip Borussia Dortmund'a karşı oynanacak Ruhr derbisinden hemen önce geldi. Schalke krizde: En dip nokta, kısa süre önce Paderborn'da alınan 1-8'lik yenilgi oldu."
+    ],
+    "d": "Ayak sorunları nedeniyle yaklaşık dört hafta ara veren stoper Timo Becker, Pazar günü oynanacak Dortmund derbisinden hemen önce yeniden takımla antrenman yaptı.",
+    "t": "Ruhr derbisi öncesi umut ışığı: Kaptan yardımcısı Becker Schalke antrenmanına döndü"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "623829031b90",
+   "rev": [
+    "Weekdays/months: Turkish text 'Kasım başından' is fine; 'Pazar günkü' is acceptable.",
+    "'Erzrivale' rendered as 'kemikli rakip' – unnatural; should be 'ezeli rakip'.",
+    "Teaser: 'Nach knapp vier Wochen' rendered as 'yaklaşık dört hafta' – acceptable; 'Pazar günkü' ungrammatical, should be 'Pazar günkü' → 'Pazar günü oynanacak'.",
+    "Headline 'Kaptan yardımcısı Becker Schalke antrenmanında' lacks 'döndü' (zurück) – meaning of return lost.",
+    "'Haberi “kicker” duyurdu' is fine but 'Das berichtet' ok."
+   ],
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Gelsenkirchen'deki Veltins-Arena"
+   }
+  },
+  "sofia-heizkrise-staatsanwaltschaft-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "Sofya Bölge Savcılığı, başkentte çok sayıda hanenin neden ısıtmasız ve sıcak sudan yoksun kaldığına ilişkin re'sen inceleme başlattı. Şimdiye kadar açılmış bir iddianame bulunmuyor.",
+     "Belediye yönetimine göre çarşamba günü 17.985 ısı değiştirici istasyonunun 733'ü ısısızdı; bunların 288'i arıza, 414'ü şebekedeki düşük basınç, 31'i planlı onarım nedeniyle devre dışıydı. Savunma Bakanı Dimitar Stoyanov, enerji dağıtım şirketi “Toplofikatsia Sofia”ya ekskavatör, damperli kamyon ve jeneratör teklif etti; ordunun en az Ocak ayı sonuna kadar yardım etmesi öngörülüyor. Stoyanov, “Kazı ekipmanı ve gerekli olan her şeyi sunuyoruz” dedi.",
+     "Mecliste GERB lideri Boyko Borisov, Belediye Başkanı Vasil Terziev'e “tam bir başarısızlık” dedi; “Vazrazhdane” partisi ise istifasını ve mali denetim kurumunca inceleme yapılmasını istedi. Terziev, devletten bu kış ek onarımlar için 20 milyon euro, gelecek yıl için 80 milyon euro talep etti. Gaz tedarikçisi “Bulgargaz”, faizlerin yeniden müzakere edilmesi yönündeki talepleri reddederek yalnızca yasal gecikme faizi işlediğini belirtti. Bölgesel ısıtma şirketinin Bulgargaz'a borcu 973 milyon euronun üzerinde."
+    ],
+    "d": "Bölge Savcılığı, Sofya'da binlerce kişinin neden ısıtmasız ve sıcak sudan yoksun kaldığını inceliyor. 733 ısı değiştirici istasyonu soğuk, ordu yardım ediyor, mecliste belediye başkanının istifası isteniyor.",
+    "t": "Sofya'da ısınma krizi: Savcılık ısınma kesintilerini re'sen inceliyor"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "651127442a2e",
+   "rev": [
+    "Typo 'Mmecliste' in paragraph 3",
+    "'sıcak susuz' is awkward and unclear; should be 'sıcak sudan yoksun'",
+    "Headline: 'kesintileri' is imprecise; 'Ausfälle' is better rendered as 'ısınma kesintilerini'",
+    "'Anklagen gibt es bislang nicht' is rendered as 'dava' (lawsuit); it should be 'iddianame' (indictment)",
+    "'Finanzkontrolle' was rendered as 'Sayıştay benzeri mali denetim kurumu', which adds 'benzeri' that is not in the source",
+    "Bulgargas's statement is correctly attributed, but the Turkish wording 'ona borcu' is ambiguous"
+   ],
+   "rev_dbg": [
+    6,
+    7,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Sofya'daki Adalet Sarayı"
+   }
+  },
+  "spd-111-thesen-grundsatzprogramm-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "SPD, yeni temel programına ilişkin ara durum olarak Salı günü “Yarın Üzerine 111 Tez”i sundu. 100’den fazla üyenin hazırladığı 156 sayfalık metnin 2007 tarihli “Hamburg Programı”nın yerini alması öngörülüyor; yeni programın Aralık 2027’de kabul edilmesi planlanıyor. Genel Sekreter Tim Klüssendorf tanıtımda şunları söyledi: “Geçmişi geride bırakmalıyız.” Klüssendorf, tezlerin açıkça henüz tamamlanmış bir program taslağı olmadığını ve çelişkiler içerdiğini belirtti.",
+     "İçerik olarak parti, konut, enerji, su ve sağlık gibi alanlarda daha aktif bir devlete ağırlık veriyor. Elektrik ve su şebekeleri gibi doğal tekellerin kamuya ait olması isteniyor: Metinde “Kritik altyapıyı yeniden kamunun eline ve demokratik denetim altına almak için mücadele edeceğiz” deniyor. Ayrıca şu ifade yer alıyor: “Milyarderlerin aşırı gücü demokrasiyi yok ediyor.” Büyük servetlerin daha fazla katkı sunması, yapay zekâdan elde edilen kazançların da kamu yararına daha fazla katkı sağlaması isteniyor.",
+     "SPD “demokratik sosyalizme” bağlılığını dile getiriyor, kendisini bir “hareket partisi” olarak görmek istiyor ve diğer taleplerin yanı sıra yasal ve özel sağlık sigortası arasındaki ayrımın aşılmasını istiyor. Dış politikada “Avrupa Birleşik Devletleri” için çağrıda bulunuyor. Bundestag grubunda bu çizgi yalnızca destek görmüyor: Adı verilmeyen bir milletvekili Tagesspiegel’e şunları söyledi: “Bunun yerine sola doğru bir yarış yürütüyoruz. Bunu akıllıca bulmuyorum.”"
+    ],
+    "d": "SPD, yeni temel programı için ara durum olarak 156 sayfalık bir metin sundu. Metin daha aktif bir devlet öngörüyor; Bundestag grubunda eleştiriler de dile getiriliyor.",
+    "t": "SPD 111 tez sundu: Şebekeler kamuya geçsin, milyarderlere savaş ilanı"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "58313734bd9b",
+   "rev": [
+    "Headline: \"Şebekeler kamuya geçsin\" and \"meydan okuma\" are unnatural; \"Kampfansage\" is better rendered as \"savaş ilanı\" with a natural structure",
+    "\"parti grubunda\" in the teaser is ambiguous; it should be \"Federal Meclis grubunda\" (Fraktion)",
+    "\"Federal Meclis\" is wrong for Bundestag; the standard Turkish rendering is \"Federal Meclis (Bundestag)\", or simply \"Bundestag grubu\"",
+    "\"Genel Sekreter\" should be lowercase after the preceding noun phrase? Fine, but \"yasal ve özel sağlık sigortası\" is better as \"yasal ve özel sağlık sigortası arasındaki ayrımın\"",
+    "\"Metin ... dayanıyor\": \"setzt auf\" is better rendered as \"daha aktif bir devlete ağırlık veriyor\"",
+    "The sentence \"Große Vermögen sollen stärker beitragen, Gewinne ... beitragen\" is fine in the draft",
+    "\"Avrupa Birleşik Devletleri için çağrı yapıyor\" is slightly awkward, so it was smoothed to \"çağrıda bulunuyor\""
+   ],
+   "rev_dbg": [
+    7,
+    6,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin’deki Willy-Brandt-Haus (Arşiv fotoğrafı)"
+   }
+  },
+  "supreme-court-ar15-verbote-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "Washington'daki Yüksek Mahkeme çarşamba günü, AR-15 gibi saldırı tüfeklerinin yasaklanmasının anayasanın ikinci ek maddesindeki silah bulundurma hakkını ihlal edip etmediğini görüştü. Dava konusu olanlar, 2013'teki Sandy Hook okul katliamının ardından sertleştirilen bir Connecticut yasası ile Chicago çevresindeki Cook County'nin 1993 tarihli bir yönetmeliği. Yaklaşık bir düzine eyalette benzer kurallar bulunuyor; AP haber ajansının bildirdiğine göre ABD nüfusunun yaklaşık üçte biri böyle bir yasağın geçerli olduğu yerlerde yaşıyor.",
+     "Avukat Peter Patterson davacılar adına, tüfeklerin “yaygın kullanımda” olduğunu ve milyonlarca Amerikalıya ait bulunduğunu savundu. Yargıç Sonia Sotomayor, bir yasama organının böyle bir silahı neden fazla tehlikeli olarak sınıflandırmaması gerektiğini sordu. Başyargıç John Roberts, bu tür silahın yüzyıl dönümünde yaygın olup olmadığını öğrenmek istedi; Patterson, bunun söz konusu tüfekler için geçerli olmadığını kabul etti.",
+     "Trump yönetimi davacıları destekliyor; yönetim adına Hükümet Başavukatı (Solicitor General) D. John Sauer yer aldı. Yasakları, diğerlerinin yanı sıra Başkan Joe Biden döneminde Yüksek Mahkeme'deki en üst düzey hükümet avukatı olan Elizabeth Prelogar savundu. Muhafazakârların çoğunlukta olduğu mahkemenin kararının Haziran sonuna veya Temmuz başına kadar açıklanması bekleniyor."
+    ],
+    "d": "ABD Yüksek Mahkemesi, Connecticut'taki ve Chicago çevresindeki yarı otomatik tüfek yasaklarını görüştü. Kararın Haziran sonuna veya Temmuz başına kadar açıklanması bekleniyor.",
+    "t": "AR-15 yasakları Yüksek Mahkeme'de: Sotomayor kuşkulu, Roberts üsteliyor"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "8bee9f43815a",
+   "rev": [
+    "\"Başsavcı Vekili\" is an incorrect rendering of Solicitor General (it is not an acting attorney general); replaced with the established \"ABD Hükümeti Başavukatı (Solicitor General)\"",
+    "\"Yargıç\" for Richterin at the Supreme Court is better rendered as \"Yüksek Mahkeme Yargıcı\"; minor, left as is except for the Solicitor General fix",
+    "\"Başyargıç John Roberts ... öğrenmek istedi\" is fine; indirect speech attributions are preserved"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Washington'daki Yüksek Mahkeme binası",
+    "kl": "ABD"
+   }
+  },
+  "tempelhof-schuesse-lokal-ferrum-2026-12-02-b1830": {
+   "L": {
+    "body": [
+     "Berlin-Tempelhof'ta çarşambaya karşı gece bir mekâna ateş açıldı. Polisin verdiği bilgiye göre birkaç tanık saat 4 civarında yüksek patlama sesleri duydu ve kısa süre sonra bir kişinin kaçtığını gördü; aynı anda bir otomobilin de uzaklaştığı iddia ediliyor. Görevliler cam cephede çok sayıda kurşun deliği tespit etti, kovanları ve mermi çekirdeklerini muhafaza altına aldı. Kimse yaralanmadı. Sokak, delil toplama çalışmaları nedeniyle zaman zaman kısmen trafiğe kapatıldı.",
+     "Soruşturmayı Eyalet Kriminal Dairesi'nin (LKA) özel yapılanma birimi “Ferrum” devraldı. Birim, Berlin'de silahlı şiddetin belirgin biçimde artması üzerine Kasım 2025'te kuruldu. Polisin verdiği bilgiye göre bu tür saldırıların arkasında sıklıkla iş insanlarına yönelik haraç talepleri bulunuyor.",
+     "Berliner Zeitung'a göre “Ferrum” 1 Aralık'a kadar 765'ten fazla soruşturma başlattı, 50'den fazla şüpheli tutuklu bulunuyor, 75 ateşli silah ele geçirildi. Habere göre polis, yılbaşından 23 Kasım'a kadar ateşli silahlarla işlenen 950 suç kaydetti. Tempelhof'taki saldırının faillerine ve arka planına ilişkin şimdiye kadar bir bilgi verilmedi."
+    ],
+    "d": "Bilinmeyen kişiler çarşambaya karşı gece Tempelhof'ta bir mekâna ateş açtı. Polise göre kimse yaralanmadı, cam cephede çok sayıda kurşun deliği bulundu.",
+    "t": "Tempelhof: Gece mekâna ateş açıldı – LKA özel birimi “Ferrum” soruşturuyor"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "9a31fa236298",
+   "rev": [
+    "Untranslated German word 'Landeskriminalamt' left in parentheses in body",
+    "'çarşambaya karşı gece' is unnatural for 'in der Nacht zu Mittwoch'; 'çarşambaya karşı' is acceptable but 'çarşamba gecesi' would change the meaning, so keep it",
+    "'saat 4 civarında' is fine; 'Besondere Aufbauorganisation' rendered as 'özel yapılanma birimi' is acceptable"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Berlin Polisi devriye aracı",
+    "kl": "Berlin"
+   }
+  },
+  "trump-genehmigungsgesetz-energie-2026-12-02-b2100": {
+   "L": {
+    "body": [
+     "ABD Başkanı Donald Trump perşembe günü izin süreçlerini hızlandırmayı amaçlayan kapsamlı bir yasayı imzalamayı planlıyor. Reuters'in haberine göre, bunu bir Beyaz Saray yetkilisi çarşamba günü duyurdu. “Bipartisan American Affordability and Jobs Act” (BAAJA), santraller, elektrik hatları, veri merkezleri ve diğer büyük projeler için çevresel incelemeleri sadeleştirmeyi hedefliyor; yenilenebilir ve fosil yakıta dayalı projelerin hepsi kapsama giriyor.",
+     "Temsilciler Meclisi yasayı salı günü 249'a karşı 176 oyla kabul etti; Senato ise yasayı daha kasım ayında 62'ye karşı 33 oyla onaylamıştı. CBS News'e göre 46 Demokrat lehte, 165 Demokrat aleyhte oy kullandı; on bir Cumhuriyetçi ise “hayır” oyu verdi. Veri merkezleri gelecekte yeni üretim ve şebeke kapasitesinin maliyetini kendileri karşılayacak. National Energy Dominance Council Direktörü Jared Agen, yasayı “erken bir Noel hediyesi” olarak nitelendirdi ve yasanın 1,5 trilyon dolardan fazla yatırımı harekete geçireceğini söyledi.",
+     "Sendikalar, temiz enerji sektörü ve fosil yakıt birlikleri düzenlemeyi destekledi. Temsilciler Meclisi'ndeki Demokrat grup yönetimi, birçok çevre grubu ve yerli kabileler ise karşı çıkıyor. Milletvekili Jared Huffman, yasanın “modern tarihin çevre koruma kurallarına yönelik en kapsamlı geri adımı” olarak hatırlanacağını söyledi."
+    ],
+    "d": "Beyaz Saray, BAAJA izin yasasının imzalanacağını duyurdu. Destekleyenler trilyonluk yatırımlar bekliyor, eleştirenler çevre korumasının zayıflatılacağı uyarısında bulunuyor.",
+    "t": "Santraller ve veri merkezleri daha hızlı kurulacak: Trump yasayı perşembe imzalıyor"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "37b43ceb925b",
+   "rev": [
+    "Paragraph 2: \"46 Demokrat lehte, 165 Demokrat aleyhte\" adds a word not in the German; the German says \"dafür und dagegen\" without repeating the party, which is a minor wording point, but it is correct",
+    "Paragraph 1: awkward \"Reuters haberine göre\" placement and the clause \"ikisi de kapsama giriyor\" are slightly unnatural.",
+    "Paragraph 3: \"Sendikalar ... destekledi\" is correct; the \"Direktörü\" title and the reported-speech attributions are fine."
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: ABD Başkanı Donald Trump",
+    "kl": "ABD"
+   }
+  },
+  "usa-repraesentantenhaus-epstein-akten-gesetz-2026-12-02-b1100": {
+   "L": {
+    "body": [
+     "ABD Temsilciler Meclisi, salı günü (yerel saatle) hayatını kaybetmiş cinsel suç hükümlüsü Jeffrey Epstein'a ilişkin dosyalarla ilgili bir yasayı daha 419'a 4 oyla kabul etti. Yasa, eyaletlerin başsavcılarının ve Epstein mağdurlarının, ek belgelerin açıklanması için federal hükûmete dava açmasına olanak tanıyacak. AP'ye göre Kongre üyeleri de Adalet Bakanlığı Epstein dosyalarını açıklamadığı takdirde bakanlığa dava açabilecek. Al Jazeera'nın aktardığına göre dört ret oyu Cumhuriyetçilerden geldi.",
+     "Girişimin sahibi, Mayıs ayında yeniden seçilme başvurusunda başarısız olan ve görevinde yalnızca birkaç hafta kalan Cumhuriyetçi Thomas Massie. Massie, Adalet Bakanlığı'nı geçen yılki yasayı tam olarak uygulamamakla suçluyor. Massie, “Muhtemelen üç milyon dosya daha görmedik” dedi. Girişimi eyaletlerin 17 başsavcısı destekliyor. AP'ye göre bakanlık, bazı bilgileri mağdurları korumaya yönelik mahkeme yasakları nedeniyle alıkoyduğunu belirtti.",
+     "Meclis Başkanı Mike Johnson girişimi “siyasi bir hamle” olarak nitelendirdi, ancak Cumhuriyetçi Parti yönetimi yasanın reddedilmesi çağrısında bulunmadı. Şimdi Senato'nun onay vermesi gerekiyor; ardından Başkan Donald Trump'ın yasayı imzalaması gerekecek. Trump, ilk Epstein yasasını geçen yıl imzalamıştı."
+    ],
+    "d": "Mağdurlar ve eyaletlerin başsavcıları, ek belgelerin açıklanması için hükûmete dava açabilecek. Girişimin sahibi Massie, yaklaşık üç milyon dosyanın yayımlanmadığını söyledi.",
+    "t": "Epstein dosyaları: ABD Temsilciler Meclisi ikinci yasayı 419'a 4 oyla kabul etti"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "1f244712483b",
+   "rev": [
+    "\"ölen cinsel suç hükümlüsü\" is ambiguous/wrong: Epstein is the deceased sex offender (\"verstorbenen Sexualstraftäter\"), and the draft reads as if he died on Tuesday; reworded.",
+    "\"Salı\" weekday capitalisation fixed per TDK.",
+    "\"Girişimci Massie\" in the teaser means \"entrepreneur\"; should be the initiator (girişimin sahibi).",
+    "\"Cumhuriyetçi yönetim\" is imprecise for \"Republikaner-Führung\"; should be party leadership.",
+    "Massie's statement \"wahrscheinlich ... nicht gesehen\" reads fine; \"yayımlanmadığını söyledi\" in the teaser kept as attributed.",
+    "Ministry's \"zurückgehalten\" was rendered as \"açıklamadığını\"; changed to \"alıkoyduğunu\" to keep the meaning of withholding."
+   ],
+   "rev_dbg": [
+    6,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Thomas Massie (Arşiv fotoğrafı)",
+    "kl": "ABD"
+   }
+  },
+  "wasraschdane-gesetz-auslaendische-agenten-2026-12-02-b1530": {
+   "L": {
+    "body": [
+     "Bulgaristan Parlamentosu çarşamba günü milliyetçi Vazrazhdane Partisi’nin “yabancı ajanların” kaydına ilişkin yasa tasarısını ilk okumada görüştü. BTA haber ajansının bildirdiğine göre, oturum süresi yetmediği için oylama yapılmadı. OFFNews’e göre oylama perşembe günü yapılacak. Parti lideri Kostadin Kostadinov, tasarıyı 1938 tarihli bir ABD yasasının kopyası olarak nitelendirdi. Kostadinov’a göre amaç, ulusal güvenliği sağlamak.",
+     "OFFNews ve Dnes.bg’nin verdiği bilgiye göre, yılda 1000 avro veya daha fazla yurt dışından para alan kişiler, medya kuruluşları ve örgütler Adalet Bakanlığı nezdindeki kamuya açık bir sicile kaydedilecek. AB fonları kapsam dışında. OFFNews’e göre ilgililer yayınlarını işaretlemek zorunda kalacak ve örneğin okullarda veya üniversitelerde çalışamayacak. OFFNews’e göre finansmanı bildirmeyenleri başlangıçta 700 ila 7.000 avro para cezası, tekrarı halinde 15.000 avroya kadar ceza bekliyor.",
+     "Alexander Simidchiev (Demokratik Bulgaristan), tasarının vatandaşlara yeni bir bilgi sunmadığını, yalnızca bir etiket getirdiğini söyledi. Simidchiev, Avrupa Adalet Divanı’nın AB hukukuyla bağdaşmadığına hükmettiği 2017 tarihli Macar yasasına işaret etti. Nikolay Denkov (Değişime Devam Ediyoruz) konunun mevcut üç yasayla zaten kapsandığını söyledi. Ivan Yanev (İlerici Bulgaristan) ise zararlı etkinin engellenmesini istihbarat servislerinin görevi olarak görüyor."
+    ],
+    "d": "Yılda 1000 avro veya daha fazla yurt dışından para alanların kayıt yaptırması öngörülüyor. Süre ilk okumadaki oylama için yetmedi; OFFNews’e göre oylama perşembe günü yapılacak.",
+    "t": "“Yabancı ajanlar”: Parlamento Vazrazhdane’nin yasa tasarısını görüştü – oylama ertelendi"
+   },
+   "at": "2026-12-03T15:12Z",
+   "h": "d4e5e6304882",
+   "rev_dbg": [
+    5,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Sofya’daki Ulusal Meclis binası"
+   }
+  },
+  "zwei-gueterzuege-entgleist-lakatnik-dalgopol-2026-12-02-b0800": {
+   "L": {
+    "body": [
+     "Bulgaristan'da çarşambaya bağlanan gece iki yük treni farklı yerlerde raydan çıktı. Devlet demiryolu altyapı şirketi NKSchI'nin açıklamasına göre kimse yaralanmadı; haberi BTA haber ajansı aktardı. Saat 23.56'da İskar Boğazı'nda, Sofya–Mezdra hattında Lakatnik ile Eliseyna arasında, “Ekspres Servis” işletmecisine ait bir trenin lokomotifi ve 28 vagonundan beşi raydan çıktı. Trende demir parçalar vardı. Görgü tanıklarına göre tren o sırada bir tünelden çıkıyordu. Trafik ikinci hat üzerinden sürüyor; medya haberlerine göre büyük gecikmeler yaşanıyor.",
+     "Saat 4.20'de ise Karnobat–Varna hattında Dalgopol ile Velichkovo arasında, amonyum nitrat taşıyan “Bulmarket” işletmecisine ait trenin 29 vagonundan 17'si raydan çıktı. NKSchI'nin açıklamasına göre yük güvenlik altına alındı. Hat kapalı: Karnobat ile Varna arasındaki yolcu trenleri Komunari, Smyadovo ve Shumen üzerinden yönlendiriliyor, Dalgopol ile Sindel arasında otobüs seferleri yapılıyor.",
+     "Kazanın nedeni hakkında henüz bilgi yok. Demiryolu kazalarını soruşturan devlet kurumunun bir temsilcisi, Dir.bg'ye göre bTV'ye yaptığı açıklamada nedenlerin ancak ölçümlerden sonra belirlenebileceğini söyledi. Kurtarma ekipleri hatları temizliyor. Novini.bg'ye göre İskar Boğazı'nda önceki günlerde de devrilen ağaçlar ve katener hasarı nedeniyle aksamalar yaşanmıştı. BTA'ya göre ayrıca salı akşamı Vladaya istasyonundaki bir yangın nedeniyle Gorna Banya–Pernik kesimi geçici olarak kapatılmıştı."
+    ],
+    "d": "İskar Boğazı'nda ve Dalgopol yakınlarında gece iki yük treni raydan çıktı. Kimse yaralanmadı, Karnobat–Varna hattı iki istasyon arasında kapalı.",
+    "t": "Bir gecede iki yük treni raydan çıktı – biri amonyum nitrat yüklüydü"
+   },
+   "at": "2026-12-03T15:13Z",
+   "h": "833962752715",
+   "rev": [
+    "Weekday capitalisation: \"Çarşamba'ya bağlanan gece\" and \"Salı akşamı\" should follow TDK (weekdays lower case)",
+    "Untranslated \"Servis\" in operator name \"Ekspres Servis\" (German transliteration of Bulgarian name); use \"Ekspres Servis\" -> established form \"Express Servis\"",
+    "Lok and five of 28 wagons: draft reads \"lokomotifi ve 28 vagonundan beşi\" which is correct; no change",
+    "Inconsistent transliteration: \"Velichkovo\" vs Turkish transliteration used for other names (Smyadovo, Shumen) – harmonised to Turkish-style forms",
+    "Teaser: \"Dalgopol yakınlarında\" fine; \"gece yük trenleri\" slightly clumsy, improved word order"
+   ],
+   "rev_dbg": [
+    5,
+    5,
+    0
+   ],
+   "x": {
+    "img.alt": "Bulgaristan'da yük treni (Sembolik fotoğraf)"
+   }
+  }
+ }
+}
