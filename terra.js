@@ -240,10 +240,11 @@ r.addEventListener('click',function(){var cr=typeof m.credit==='object'?(m.credi
 /* Direkter Stream (Radio Swiss Jazz, Genehmigung 02.12.2026): eigener Audio-Player, Stream unverändert, Sendername + Link */
 /* Nedy 03.12.2026: gleicher Kartenstil wie der Anti-Radio-Player (Kopfzeile, Bild links, Play-Knopf, Lautstärke, Senderlink) */
 var tl=String((m.g&&(m.g[L]||m.g.en))||'').split(' – '),host=String(m.site||'').replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
-var f=el('<div class="twr-rplayer"><button type="button" class="twr-rclose" aria-label="'+esc(t.x+': '+m.name)+'" title="'+esc(t.x)+'">×</button>'+(m.stream?'<div class="twj" style="--ac:'+esc(m.ac||'#ff2e88')+'"><div class="twj-h"><b>'+esc(m.name)+'</b><span class="twj-lv">● '+esc(t.live)+'</span></div>'
+var RX={de:'Radio schließen',bg:'Затвори радиото',en:'Close radio',es:'Cerrar radio',tr:'Radyoyu kapat'}[L]||'Close radio';
+var f=el('<div class="twr-rplayer">'+(m.stream?'<div class="twj" style="--ac:'+esc(m.ac||'#ff2e88')+'"><div class="twj-h"><b>'+esc(m.name)+'</b><span class="twj-lv">● '+esc(t.live)+'</span></div>'
 +'<div class="twj-b"><div class="twj-art" aria-hidden="true"><span>'+esc(m.emoji||'📻')+'</span></div><div class="twj-np"><small>'+esc(tl[1]||t.now)+'</small><strong>'+esc(tl[0]||m.name)+'</strong>'+(m.prog?'<a href="'+esc(m.prog[L]||m.prog.en||m.prog.de)+'" target="_blank" rel="noopener">'+esc((m.progt&&(m.progt[L]||m.progt.en))||'Playlist')+' ↗</a>':'')+'</div></div>'
 +'<div class="twj-c"><button type="button" class="twj-pp" aria-label="'+esc(t.pause)+'">❚❚</button><input type="range" class="twj-vol" min="0" max="1" step="0.01" value="0.8" aria-label="'+esc(t.vol)+'"><a href="'+esc(m.site)+'" target="_blank" rel="noopener">'+esc(host)+' ↗</a></div>'
-+'<audio preload="none" src="'+esc(m.stream)+'"></audio></div>':'<iframe src="'+esc(m.widget)+'" width="100%" height="'+(m.h||212)+'" style="border:0;display:block" title="'+esc(m.name)+' — live player" allow="autoplay"></iframe>')+'<p class="twr-cr"><a href="'+esc(m.site)+'" target="_blank" rel="noopener">'+esc(cr)+'</a></p></div>');
++'<audio preload="none" src="'+esc(m.stream)+'"></audio></div>':'<iframe src="'+esc(m.widget)+'" width="100%" height="'+(m.h||212)+'" style="border:0;display:block" title="'+esc(m.name)+' — live player" allow="autoplay"></iframe>')+'<div class="twr-rbar"><p class="twr-cr"><a href="'+esc(m.site)+'" target="_blank" rel="noopener">'+esc(cr)+'</a></p><button type="button" class="twr-rclose" aria-label="'+esc(RX+': '+m.name)+'">× '+esc(RX)+'</button></div></div>');
 f.querySelector('.twr-rclose').addEventListener('click',function(ev){ev.stopPropagation();vlShow()});/* Nedy 03.12.2026: einzelnes Radio schließen = ausschalten, Player bleibt offen */
 if(m.stream){au.pause();if(window.speechSynthesis)window.speechSynthesis.cancel();tvStop();
 var ja=f.querySelector('audio'),pp=f.querySelector('.twj-pp'),vo=f.querySelector('.twj-vol');ja.volume=0.8;
@@ -277,7 +278,7 @@ setMin(false);mb.addEventListener('click',function(){setMin(!V.classList.contain
 V.querySelector('.twr-h').addEventListener('click',function(ev){if(V.classList.contains('twr-min')&&!ev.target.closest('button'))setMin(false)});
 tb.addEventListener('click',function(){if(!V.hidden&&V.classList.contains('twr-min')){setMin(false);return}var o=V.hidden;if(o){if(!tvl){loadTV();tvl=true}else if(!V.querySelector('.twr-lrbox iframe'))vlShow()}else{tvStop();vlStop()}sh(V,tb,o)});
 V.querySelector('.twr-xx').addEventListener('click',function(){tvStop();vlStop();setMin(false);sh(V,tb,false)});   /* × beendet alles (Nedy 05.11.2026) */
-V.querySelector('.twr-popb').addEventListener('click',function(){tvStop();vlStop();window.open('/radio.html?l='+L+'&tv=1','twnlive','width=720,height=900')});
+V.querySelector('.twr-popb').addEventListener('click',function(){tvStop();vlStop();setMin(false);sh(V,tb,false);window.open('/radio.html?l='+L+'&tv=1','twnlive','width=720,height=900')});   /* Pop-out übernimmt: kleines Fenster schließen statt leer stehen lassen (Nedy 04.12.2026) */
 /* Artikel anhören – Gerätestimme (kostenlos) */
 var art=document.querySelector('article.article'),S=window.speechSynthesis;if(!art||!S||!window.SpeechSynthesisUtterance)return;
 var h1=art.querySelector('h1'),dek=art.querySelector('.dek');if(!h1)return;

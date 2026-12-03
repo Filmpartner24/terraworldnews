@@ -2075,10 +2075,11 @@ background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 26%,#0a1030),color
 .twj-vol{flex:1;min-width:60px;margin:0 14px;accent-color:var(--ac)}
 .twj-c a{flex:0 0 auto;padding-right:14px;font-size:14px;color:#ddd;text-decoration:none;white-space:nowrap}
 .twj-c a:hover{color:#fff}
-/* Einzelnes Live-Radio schließen (Nedy 03.12.2026) */
-.twr-rplayer{position:relative}
-.twr-rclose{position:absolute;top:-9px;right:-9px;z-index:3;width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:#111;color:#fff;font-size:16px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.5)}
-.twr-rclose:hover{background:#ff2e88}
+/* Einzelnes Live-Radio schließen (Nedy 03./04.12.2026): Knopf unter dem Player wie „× TV schließen“, im kleinen und im Pop-out-Player */
+.twr-rbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 8px}
+.twr-rbar .twr-cr{margin:0}
+.twr-rclose{flex:0 0 auto;padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+.twr-rclose:hover{background:#ff2e88;border-color:#ff2e88}
 .twr-rclose:focus-visible{outline:3px solid #3b5bff;outline-offset:2px}
 /* TERRA WORLD LIVE minimieren (Nedy 04.12.2026): nur Kopfzeile sichtbar, Inhalte bleiben geladen und spielen weiter */
 .twr-mnow{display:none}
