@@ -238,8 +238,18 @@ var VL=[];function vlShow(){var w=V.querySelector('.twr-lrw'),bx=V.querySelector
 bx.innerHTML='';VL.forEach(function(m){var r=el('<button type="button" class="twr-rrow" style="--c1:'+esc(m.c1||'#ff2e88')+';--c2:'+esc(m.c2||'#3b1f8a')+'"><span class="twr-ralb" aria-hidden="true">'+esc(m.emoji||'📻')+'</span><span class="twr-rtx"><b>'+esc(m.name)+'</b><small>'+esc((m.g&&(m.g[L]||m.g.en))||'')+'</small></span><span class="twr-rpl" aria-hidden="true">▶</span></button>');
 r.addEventListener('click',function(){var cr=typeof m.credit==='object'?(m.credit[L]||m.credit.en):m.credit;
 /* Direkter Stream (Radio Swiss Jazz, Genehmigung 02.12.2026): eigener Audio-Player, Stream unverändert, Sendername + Link */
-var f=el('<div class="twr-rplayer">'+(m.stream?'<p class="twr-rnow"><b>'+esc(m.emoji||'📻')+' '+esc(m.name)+'</b> · <span>'+esc(t.live)+'</span></p><audio class="twr-rau" controls autoplay preload="none" src="'+esc(m.stream)+'" style="width:100%;display:block"></audio>':'<iframe src="'+esc(m.widget)+'" width="100%" height="'+(m.h||212)+'" style="border:0;display:block" title="'+esc(m.name)+' — live player" allow="autoplay"></iframe>')+'<p class="twr-cr"><a href="'+esc(m.site)+'" target="_blank" rel="noopener">'+esc(cr)+'</a></p></div>');
-if(m.stream){au.pause();if(window.speechSynthesis)window.speechSynthesis.cancel();tvStop()}
+/* Nedy 03.12.2026: gleicher Kartenstil wie der Anti-Radio-Player (Kopfzeile, Bild links, Play-Knopf, Lautstärke, Senderlink) */
+var tl=String((m.g&&(m.g[L]||m.g.en))||'').split(' – '),host=String(m.site||'').replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
+var f=el('<div class="twr-rplayer">'+(m.stream?'<div class="twj" style="--ac:'+esc(m.ac||'#ff2e88')+'"><div class="twj-h"><b>'+esc(m.name)+'</b><span class="twj-lv">● '+esc(t.live)+'</span></div>'
++'<div class="twj-b"><div class="twj-art" aria-hidden="true"><span>'+esc(m.emoji||'📻')+'</span></div><div class="twj-np"><small>'+esc(tl[1]||t.now)+'</small><strong>'+esc(tl[0]||m.name)+'</strong>'+(m.prog?'<a href="'+esc(m.prog[L]||m.prog.en||m.prog.de)+'" target="_blank" rel="noopener">'+esc((m.progt&&(m.progt[L]||m.progt.en))||'Playlist')+' ↗</a>':'')+'</div></div>'
++'<div class="twj-c"><button type="button" class="twj-pp" aria-label="'+esc(t.pause)+'">❚❚</button><input type="range" class="twj-vol" min="0" max="1" step="0.01" value="0.8" aria-label="'+esc(t.vol)+'"><a href="'+esc(m.site)+'" target="_blank" rel="noopener">'+esc(host)+' ↗</a></div>'
++'<audio preload="none" src="'+esc(m.stream)+'"></audio></div>':'<iframe src="'+esc(m.widget)+'" width="100%" height="'+(m.h||212)+'" style="border:0;display:block" title="'+esc(m.name)+' — live player" allow="autoplay"></iframe>')+'<p class="twr-cr"><a href="'+esc(m.site)+'" target="_blank" rel="noopener">'+esc(cr)+'</a></p></div>');
+if(m.stream){au.pause();if(window.speechSynthesis)window.speechSynthesis.cancel();tvStop();
+var ja=f.querySelector('audio'),pp=f.querySelector('.twj-pp'),vo=f.querySelector('.twj-vol');ja.volume=0.8;
+var sync=function(){var p=ja.paused;pp.textContent=p?'▶':'❚❚';pp.setAttribute('aria-label',p?t.play:t.pause)};
+ja.addEventListener('play',sync);ja.addEventListener('pause',sync);
+pp.addEventListener('click',function(){if(ja.paused){ja.load();ja.play().catch(function(){})}else ja.pause()});
+vo.addEventListener('input',function(){ja.volume=+vo.value});setTimeout(function(){ja.play().then(sync).catch(sync)},0)}
 /* nur ein Live-Radio gleichzeitig: ist schon ein Player offen, Leiste neu aufbauen und dann diesen Sender öffnen */
 var i=VL.indexOf(m);if(V.querySelector('.twr-rplayer')){vlShow();var rr=V.querySelectorAll('.twr-lrbox .twr-rrow')[i];if(rr)rr.replaceWith(f)}else r.replaceWith(f)});bx.appendChild(r)})}
 function vlStop(){var x=V.querySelector('.twr-lrbox');if(x)x.innerHTML=''}

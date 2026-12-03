@@ -2055,3 +2055,23 @@ background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 26%,#0a1030),color
 .twr-tvp .twr-tvc{padding:6px 10px}
 .twr-tvp .twr-rrow{padding:6px 10px}.twr-tvp .twr-ralb{width:36px;height:36px}
 .twr-tvp .twr-ai{margin:8px 0 0;font-size:10.5px;line-height:1.35}
+/* TERRA WORLD RADIO: Karten-Player für direkte Streams im Stil des Anti-Radio-Widgets (Nedy 03.12.2026) */
+.twj{--ac:#ff2e88;border:2px solid #3b5bff;border-radius:4px;overflow:hidden;background:#0d0d10;color:#fff;box-shadow:0 0 0 1px rgba(255,46,136,.25)}
+.twj-h{display:flex;justify-content:space-between;align-items:center;background:#f2eee6;color:#111;padding:10px 16px}
+.twj-h b{font-size:13px;letter-spacing:.28em;text-transform:uppercase;font-weight:700}
+.twj-lv{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.12em;color:#111}
+.twj-lv::first-letter{color:var(--ac)}
+.twj-b{display:flex;gap:16px;align-items:center;padding:16px}
+.twj-art{flex:0 0 96px;height:96px;border:2px solid #e8e8e8;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,#1c1c20 0 7px,#2a2a30 7px 14px)}
+.twj-art span{font-size:40px;line-height:1}
+.twj-np{min-width:0;display:flex;flex-direction:column;gap:4px}
+.twj-np small{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;color:#bdbdc6}
+.twj-np strong{font-size:20px;line-height:1.2;font-weight:600;color:#fff}
+.twj-np a{font-size:13px;color:#b9b9c4;text-decoration:none}
+.twj-np a:hover{color:#fff;text-decoration:underline}
+.twj-c{display:flex;align-items:center;border-top:2px solid #2b2b33}
+.twj-pp{flex:0 0 64px;height:52px;border:0;background:var(--ac);color:#111;font-size:18px;font-weight:700;cursor:pointer}
+.twj-pp:focus-visible{outline:3px solid #3b5bff;outline-offset:-3px}
+.twj-vol{flex:1;min-width:60px;margin:0 14px;accent-color:var(--ac)}
+.twj-c a{flex:0 0 auto;padding-right:14px;font-size:14px;color:#ddd;text-decoration:none;white-space:nowrap}
+.twj-c a:hover{color:#fff}
