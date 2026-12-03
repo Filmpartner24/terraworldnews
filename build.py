@@ -3744,11 +3744,17 @@ def build():
         + 'User-agent: *\nAllow: /\nDisallow: /_arch/\nDisallow: /search/\n' + ''.join(f'Disallow: {pre(x)}search/\n' for x in act if x != 'bg') + f'\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/news-sitemap.xml\n')
     os.makedirs(os.path.join(OUT, '.well-known'), exist_ok=True)   # maschinenlesbarer TDM-Vorbehalt (W3C TDMRep)
     open(os.path.join(OUT, '.well-known', 'tdmrep.json'), 'w').write(json.dumps([{"location": "/*", "tdm-reservation": 1}]))
-    n = sum(1 for _ in glob.glob(OUT + '/**/*', recursive=True) if os.path.isfile(_))
+    n = count_files()
     print(f'built {len(urls)} pages, {n} files, languages: {act}')
     return n
 
 lang_extra.apply(globals())   # Türkisch + Spanisch: Tabellen ergänzen (seit 27.10.2026, Nedy)
+
+def count_files():
+    """Dateien im Webseiten-Paket. Kommen die Artikelfotos aus R2 (TWN_IMAGES_EXTERNAL=1, gesetzt in der GitHub Action;
+    tools/r2_images.py nimmt out/assets/news danach aus dem Paket), zählen sie nicht mit (Nedy 03.12.2026)."""
+    skip = os.path.join(OUT, 'assets', 'news') + os.sep if os.environ.get('TWN_IMAGES_EXTERNAL') == '1' else None
+    return sum(1 for _ in glob.glob(OUT + '/**/*', recursive=True) if os.path.isfile(_) and not (skip and _.startswith(skip)))
 
 FILE_LIMIT = 19500   # Cloudflare Pages: 20.000 Dateien je Veröffentlichung (95.000 am 08.11.2026 getestet → Cloudflare-Bau fehlgeschlagen, zurück)
 
@@ -3771,7 +3777,7 @@ def trim_static(n):
                 pages[slug] = open(fp, encoding='utf-8').read()
                 os.remove(fp)
             open(bp, 'w', encoding='utf-8').write(json.dumps(pages, ensure_ascii=False, separators=(',', ':')))
-        n = sum(1 for _ in glob.glob(OUT + '/**/*', recursive=True) if os.path.isfile(_))
+        n = count_files()
         print(f'Dateigrenze: Artikel vom {day} ins Archiv verschoben – jetzt {n} Dateien')
         if n <= FILE_LIMIT: break
     return n

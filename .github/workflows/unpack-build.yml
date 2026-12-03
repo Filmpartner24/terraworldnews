@@ -54,6 +54,8 @@ jobs:
       - name: Build site
         id: build
         if: ${{ steps.need.outputs.build == 'true' }}
+        env:
+          TWN_IMAGES_EXTERNAL: ${{ secrets.R2_ACCESS_KEY_ID != '' && '1' || '0' }}   # Fotos kommen aus R2 → zählen nicht zur Dateigrenze
         run: PYTHONHASHSEED=1 python3 build.py
       - name: Fotos nach R2 (bilder.terraworldnews.com) und aus dem Paket nehmen, wenn alle geprüft
         if: ${{ steps.build.outcome == 'success' }}
