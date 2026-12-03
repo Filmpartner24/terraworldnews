@@ -236,18 +236,23 @@ au.addEventListener('play',function(){if(R.querySelector('.twr-lrbox iframe'))lr
 var VL=[];function vlShow(){var w=V.querySelector('.twr-lrw'),bx=V.querySelector('.twr-lrbox');if(!VL.length){w.hidden=true;return}w.hidden=false;
 /* Kompakte Leiste (Nedy 16.11.2026: „Album links, Play rechts“); der offizielle Player des Senders lädt erst beim Klick */
 bx.innerHTML='';VL.forEach(function(m){var r=el('<button type="button" class="twr-rrow" style="--c1:'+esc(m.c1||'#ff2e88')+';--c2:'+esc(m.c2||'#3b1f8a')+'"><span class="twr-ralb" aria-hidden="true">'+esc(m.emoji||'📻')+'</span><span class="twr-rtx"><b>'+esc(m.name)+'</b><small>'+esc((m.g&&(m.g[L]||m.g.en))||'')+'</small></span><span class="twr-rpl" aria-hidden="true">▶</span></button>');
-r.addEventListener('click',function(){var f=el('<div class="twr-rplayer"><iframe src="'+esc(m.widget)+'" width="100%" height="'+(m.h||212)+'" style="border:0;display:block" title="'+esc(m.name)+' — live player" allow="autoplay"></iframe><p class="twr-cr"><a href="'+esc(m.site)+'" target="_blank" rel="noopener">'+esc(m.credit)+'</a></p></div>');r.replaceWith(f)});bx.appendChild(r)})}
+r.addEventListener('click',function(){var cr=typeof m.credit==='object'?(m.credit[L]||m.credit.en):m.credit;
+/* Direkter Stream (Radio Swiss Jazz, Genehmigung 02.12.2026): eigener Audio-Player, Stream unverändert, Sendername + Link */
+var f=el('<div class="twr-rplayer">'+(m.stream?'<p class="twr-rnow"><b>'+esc(m.emoji||'📻')+' '+esc(m.name)+'</b> · <span>'+esc(t.live)+'</span></p><audio class="twr-rau" controls autoplay preload="none" src="'+esc(m.stream)+'" style="width:100%;display:block"></audio>':'<iframe src="'+esc(m.widget)+'" width="100%" height="'+(m.h||212)+'" style="border:0;display:block" title="'+esc(m.name)+' — live player" allow="autoplay"></iframe>')+'<p class="twr-cr"><a href="'+esc(m.site)+'" target="_blank" rel="noopener">'+esc(cr)+'</a></p></div>');
+if(m.stream){au.pause();if(window.speechSynthesis)window.speechSynthesis.cancel();tvStop()}
+/* nur ein Live-Radio gleichzeitig: ist schon ein Player offen, Leiste neu aufbauen und dann diesen Sender öffnen */
+var i=VL.indexOf(m);if(V.querySelector('.twr-rplayer')){vlShow();var rr=V.querySelectorAll('.twr-lrbox .twr-rrow')[i];if(rr)rr.replaceWith(f)}else r.replaceWith(f)});bx.appendChild(r)})}
 function vlStop(){var x=V.querySelector('.twr-lrbox');if(x)x.innerHTML=''}
 function loadTV(){if(!window.fetch)return;fetch('/tv/channels.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(tv).catch(function(){});
 fetch('/radio/stations.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){VL=(d&&d.live)||[];vlShow()}).catch(function(){})}
 function tvStop(){V.querySelector('.twr-vid').innerHTML='<p class="twr-pick"><span aria-hidden="true">📺</span>'+esc(t.pick)+'</p>';V.querySelector('.twr-via').textContent='';V.classList.remove('twr-on');Array.prototype.forEach.call(V.querySelectorAll('.twr-tv .twr-card'),function(b){b.classList.remove('on')})}
 function tv(d){var box=V.querySelector('.twr-tv');box.innerHTML='';((d&&d.channels)||[]).forEach(function(c){if(!c.v)return;
 var b=el('<button type="button" class="twr-card twr-tvc" style="--c1:'+esc(c.c1)+';--c2:'+esc(c.c2)+'"><span class="e">📺</span><b>'+esc(String(c.name).replace(/\s+(English|Français|Español|Deutsch)$/,''))+'</b><small>'+esc(String(c.lang).toUpperCase())+'</small><em class="twr-lv">●</em></button>');
-b.addEventListener('click',function(){au.pause();if(window.speechSynthesis)window.speechSynthesis.cancel();if(V.querySelector('.twr-lrbox iframe'))vlShow();var sc=V.querySelector('.twr-scr');V.style.setProperty('--c1',c.c1);V.classList.add('twr-on');V.querySelector('.twr-via').textContent=t.via.replace('{n}',c.name);
+b.addEventListener('click',function(){au.pause();if(window.speechSynthesis)window.speechSynthesis.cancel();if(V.querySelector('.twr-lrbox iframe,.twr-lrbox audio'))vlShow();var sc=V.querySelector('.twr-scr');V.style.setProperty('--c1',c.c1);V.classList.add('twr-on');V.querySelector('.twr-via').textContent=t.via.replace('{n}',c.name);
 sc.querySelector('.twr-vid').innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(c.v)+'?autoplay=1&rel=0&playsinline=1" title="'+esc(c.name)+' – Live" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
 Array.prototype.forEach.call(box.querySelectorAll('.twr-card'),function(x){x.classList.toggle('on',x===b)})});box.appendChild(b)});
 }
-V.querySelector('.twr-tvx').addEventListener('click',tvStop);V.querySelector('.twr-big').addEventListener('click',function(){V.classList.toggle('twr-wide')});au.addEventListener('play',tvStop);
+V.querySelector('.twr-tvx').addEventListener('click',tvStop);V.querySelector('.twr-big').addEventListener('click',function(){V.classList.toggle('twr-wide')});au.addEventListener('play',tvStop);au.addEventListener('play',function(){if(V.querySelector('.twr-lrbox audio'))vlShow()});
 var btn=null;
 if(isPop){document.getElementById('radio').appendChild(V);loadTV();document.title=t.tvb;return}
 var tb=el('<button type="button" class="twr-b twr-b1" aria-expanded="false"><span aria-hidden="true">📡</span><span>'+esc(t.bl)+'</span></button>');
