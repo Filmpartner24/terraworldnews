@@ -2497,7 +2497,15 @@ def fb_league_card(k, l, today):
             f'<span class="fb-name">{e(lg["name"][l])}</span></div>'
             f'<div class="fb-card-txt">' + (f'<p class="fb-lead">{e(f["leader"])}: <b>{e(lead[0])}</b> · {lead[1][6]} {e(f["lead_pts"])}</p>' if lead else '') +
             (f'<p class="gr-meta">{e(f["md"].format(n=done[-1]))} ✓' + (f' · {e(f["next"])}: {e(f["md"].format(n=nxt))}' if nxt else '') + '</p>' if done else '') +
+            fb_cups_line(lg, l) +
             f'<span class="gr-more">{e(f["open"])}</span></div></a></article>')
+
+def fb_cups_line(lg, l):   # Hinweis auf der Ligakachel, dass die Ligaseite auch die Pokale enthält (Nedy 03.12.2026)
+    cs = [c['name'].get(l, c['name'].get('en', '')) for c in lg.get('cups', [])]
+    if not cs: return ''
+    lab = LX({'bg': '+ Купа' if len(cs) == 1 else '+ Купи', 'de': '+ Pokal' if len(cs) == 1 else '+ Pokale', 'en': '+ Cup' if len(cs) == 1 else '+ Cups',
+              'es': '+ Copa' if len(cs) == 1 else '+ Copas', 'tr': '+ Kupa' if len(cs) == 1 else '+ Kupalar'})[l]
+    return f'<p class="gr-meta fb-cups">🏆 <b>{e(lab)}:</b> {e(" · ".join(cs))}</p>'
 
 LIVEU = {'bg': dict(h='На живо', today='Мачове днес', src='Данни на живо: API-Football', ht='Полувреме', ft='Край', ns='', pen='дузпа', og='автогол'),
          'de': dict(h='Live', today='Spiele heute', src='Live-Daten: API-Football', ht='Halbzeit', ft='Ende', ns='', pen='Elfmeter', og='Eigentor'),
