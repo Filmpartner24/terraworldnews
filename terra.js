@@ -189,7 +189,7 @@ var html='<section class="twr'+(isPop?' twr-pop':'')+'" aria-label="'+esc(t.r)+'
 (isPop?'':'<button type="button" class="twr-popb">↗ '+esc(t.p)+' <small>'+esc(t.ph)+'</small></button>')+
 '<p class="twr-ai">'+esc(t.ai)+'</p><audio preload="none"></audio></section>';
 var V=el('<section class="twr twr-tvp'+(isPop?' twr-pop':'')+'" aria-label="'+esc(t.tvb)+'"'+(isPop?'':' hidden')+' style="--c1:#d4161c;--c2:#3b8bff"><div class="twr-glow" aria-hidden="true"></div>'+
-'<header class="twr-h"><div><b class="twr-brand">'+esc(t.tvb)+'</b><small class="twr-tag">'+esc(t.tvtag)+'</small><small class="twr-mnow"></small></div>'+(isPop?'':'<span class="twr-hb"><button type="button" class="twr-x twr-minb" aria-expanded="true">–</button><button type="button" class="twr-x twr-popb" title="'+esc(t.p+' – '+t.ph)+'" aria-label="'+esc(t.p)+'">↗</button><button type="button" class="twr-x twr-xx" aria-label="'+esc(t.x)+'">×</button></span>')+'</header>'+
+'<header class="twr-h"><div><b class="twr-brand">'+esc(t.tvb)+'</b><small class="twr-tag">'+esc(t.tvtag)+'</small><small class="twr-mnow"></small></div>'+(isPop?'<span class="twr-hb"><button type="button" class="twr-x twr-popx" aria-label="'+esc(t.x)+'" title="'+esc(t.x)+'">×</button></span>':'<span class="twr-hb"><button type="button" class="twr-x twr-minb" aria-expanded="true">–</button><button type="button" class="twr-x twr-popb" title="'+esc(t.p+' – '+t.ph)+'" aria-label="'+esc(t.p)+'">↗</button><button type="button" class="twr-x twr-xx" aria-label="'+esc(t.x)+'">×</button></span>')+'</header>'+
 '<div class="twr-scr"><div class="twr-vid"><p class="twr-pick"><span aria-hidden="true">📺</span>'+esc(t.pick)+'</p></div><div class="twr-scr-b"><small class="twr-via"></small><span><button type="button" class="twr-big">⤢ '+esc(t.big)+'</button> <button type="button" class="twr-tvx">× '+esc(t.tvx)+'</button></span></div></div>'+
 '<h3 class="twr-sh">'+esc(t.chs)+'</h3><div class="twr-tv"></div>'+'<div class="twr-lrw" hidden><h3 class="twr-sh">📻 '+esc(t.lr)+'</h3><div class="twr-lrbox"></div></div>'+
 '<p class="twr-ai">'+esc(t.yt)+' '+esc(t.lrn)+'</p></section>');
@@ -266,7 +266,7 @@ Array.prototype.forEach.call(box.querySelectorAll('.twr-card'),function(x){x.cla
 }
 V.querySelector('.twr-tvx').addEventListener('click',tvStop);V.querySelector('.twr-big').addEventListener('click',function(){V.classList.toggle('twr-wide')});au.addEventListener('play',tvStop);au.addEventListener('play',function(){if(V.querySelector('.twr-lrbox audio'))vlShow()});
 var btn=null;
-if(isPop){document.getElementById('radio').appendChild(V);loadTV();document.title=t.tvb;return}
+if(isPop){document.getElementById('radio').appendChild(V);V.querySelector('.twr-popx').addEventListener('click',function(){tvStop();vlStop();window.close()});   /* großer Player: eigenes × zum Schließen (Nedy 04.12.2026) */loadTV();document.title=t.tvb;return}
 var tb=el('<button type="button" class="twr-b twr-b1" aria-expanded="false"><span aria-hidden="true">📡</span><span>'+esc(t.bl)+'</span></button>');
 document.body.appendChild(tb);document.body.appendChild(V);var tvl=false;
 function sh(p,b,on){p.hidden=!on;b.setAttribute('aria-expanded',on?'true':'false')}
@@ -278,7 +278,7 @@ setMin(false);mb.addEventListener('click',function(){setMin(!V.classList.contain
 V.querySelector('.twr-h').addEventListener('click',function(ev){if(V.classList.contains('twr-min')&&!ev.target.closest('button'))setMin(false)});
 tb.addEventListener('click',function(){if(!V.hidden&&V.classList.contains('twr-min')){setMin(false);return}var o=V.hidden;if(o){if(!tvl){loadTV();tvl=true}else if(!V.querySelector('.twr-lrbox iframe'))vlShow()}else{tvStop();vlStop()}sh(V,tb,o)});
 V.querySelector('.twr-xx').addEventListener('click',function(){tvStop();vlStop();setMin(false);sh(V,tb,false)});   /* × beendet alles (Nedy 05.11.2026) */
-V.querySelector('.twr-popb').addEventListener('click',function(){tvStop();vlStop();setMin(false);sh(V,tb,false);window.open('/radio.html?l='+L+'&tv=1','twnlive','width=720,height=900')});   /* Pop-out übernimmt: kleines Fenster schließen statt leer stehen lassen (Nedy 04.12.2026) */
+V.querySelector('.twr-popb').addEventListener('click',function(){tvStop();vlShow();window.open('/radio.html?l='+L+'&tv=1','twnlive','width=720,height=900')});   /* Nedy 04.12.2026: kleines Fenster bleibt offen (Radio-Leisten bleiben da) und lässt sich selbst minimieren/schließen; der große Player wird nur von Hand geschlossen */
 /* Artikel anhören – Gerätestimme (kostenlos) */
 var art=document.querySelector('article.article'),S=window.speechSynthesis;if(!art||!S||!window.SpeechSynthesisUtterance)return;
 var h1=art.querySelector('h1'),dek=art.querySelector('.dek');if(!h1)return;
