@@ -35,8 +35,9 @@ jobs:
           git config user.email "media@filmpartner24.com"
           git add -A
           git diff --cached --quiet && exit 0
+          # Nur neue Inhalte/Fotos lösen Bau + Veröffentlichung aus, reine Arbeitsdateien (candidates/, bridge/) nicht (Nedy 03.12.2026)
+          if git diff --cached --name-only | grep -qvE '^(candidates|bridge)/'; then echo "changed=true" >> "$GITHUB_OUTPUT"; fi
           git commit -m "Update edition and photos"
-          echo "changed=true" >> "$GITHUB_OUTPUT"
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*5)); git pull --rebase -q || exit 1; done
           exit 1
       - name: Build site
@@ -44,6 +45,13 @@ jobs:
         # Gebaut wird auch, wenn die Action selbst Fotos nachgeladen hat (deren Commit startet keinen eigenen Lauf) – Nedy 03.12.2026
         if: ${{ steps.commit.outputs.changed == 'true' || !contains(github.event.head_commit.message, '[CF-Pages-Skip]') }}
         run: PYTHONHASHSEED=1 python3 build.py
+      - name: Fotos nach R2 (bilder.terraworldnews.com) und aus dem Paket nehmen, wenn alle geprüft
+        if: ${{ steps.build.outcome == 'success' }}
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+        run: python3 tools/r2_images.py
       - uses: actions/setup-node@v4
         if: ${{ steps.build.outcome == 'success' }}
         with: { node-version: '22' }
