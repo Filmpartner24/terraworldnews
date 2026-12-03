@@ -3145,7 +3145,9 @@ def build():
     act = active_langs(eds)
     ORG['knowsLanguage'] = act
     if os.path.exists(OUT): shutil.rmtree(OUT)
-    shutil.copytree(os.path.join(HERE, 'static'), OUT)
+    _ext = os.environ.get('TWN_IMAGES_EXTERNAL') == '1'   # Fotos kommen aus R2 → nicht ins Paket kopieren (spart Zeit; Nedy 03.12.2026)
+    shutil.copytree(os.path.join(HERE, 'static'), OUT,
+                    ignore=(lambda d, names: ['news'] if _ext and os.path.abspath(d) == os.path.join(HERE, 'static', 'assets') else []))
     shutil.copy(os.path.join(HERE, 'terra.js'), os.path.join(OUT, 'assets', 'terra.js'))
     shutil.copy(os.path.join(HERE, 'search.js'), os.path.join(OUT, 'assets', 'search.js'))
     # Versionierte Dateinamen (seit 07.10.2026): der Cloudflare-Cache ignoriert ?v= – neuer Name = garantiert frische Datei
@@ -3753,7 +3755,7 @@ lang_extra.apply(globals())   # Türkisch + Spanisch: Tabellen ergänzen (seit 2
 def count_files():
     """Dateien im Webseiten-Paket. Kommen die Artikelfotos aus R2 (TWN_IMAGES_EXTERNAL=1, gesetzt in der GitHub Action;
     tools/r2_images.py nimmt out/assets/news danach aus dem Paket), zählen sie nicht mit (Nedy 03.12.2026)."""
-    skip = os.path.join(OUT, 'assets', 'news') + os.sep if os.environ.get('TWN_IMAGES_EXTERNAL') == '1' else None
+    skip = os.path.join(OUT, 'assets', 'news') + os.sep if os.environ.get('TWN_IMAGES_EXTERNAL') == '1' else None   # (wird seit 03.12. gar nicht mehr kopiert; Schutz bleibt)
     return sum(1 for _ in glob.glob(OUT + '/**/*', recursive=True) if os.path.isfile(_) and not (skip and _.startswith(skip)))
 
 FILE_LIMIT = 19500   # Cloudflare Pages: 20.000 Dateien je Veröffentlichung (95.000 am 08.11.2026 getestet → Cloudflare-Bau fehlgeschlagen, zurück)

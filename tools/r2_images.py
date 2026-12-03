@@ -79,7 +79,7 @@ def public_ok(keys):
 
 def switch_output():
     import shutil
-    shutil.rmtree(os.path.join(OUT, 'assets', 'news'))
+    shutil.rmtree(os.path.join(OUT, 'assets', 'news'), ignore_errors=True)   # build.py kopiert sie seit 03.12. gar nicht mehr
     base = f'https://{HOST}/{PREFIX}/'
     ebase = base.replace('/', '\\/')
     repl = [('https:\\/\\/terraworldnews.com\\/assets\\/news\\/', ebase),
@@ -115,6 +115,34 @@ def switch_output():
     log(f'Umgestellt: {changed} Dateien umgeschrieben, Fotos aus dem Paket genommen, Weiterleitung gesetzt.')
 
 
+FILE_LIMIT = 19500   # wie build.py (Cloudflare: 20.000 Dateien je Veröffentlichung)
+
+
+def fallback(reason):
+    """R2 nicht nutzbar: Fotos wieder ins Paket legen – die neuesten zuerst, nur so viele, wie unter die
+    Dateigrenze passen. So geht die Seite trotzdem online (ältere Fotos fehlen dann vorübergehend)."""
+    import shutil
+    dst = os.path.join(OUT, 'assets', 'news')
+    if os.path.isdir(dst):
+        return   # Fotos liegen schon im Paket (ohne R2 gebaut)
+    n = sum(len(f) for _, _, f in os.walk(OUT))
+    budget = FILE_LIMIT - n
+    days = sorted((d for d in os.listdir(SRC) if os.path.isdir(os.path.join(SRC, d))), reverse=True)
+    copied = 0
+    for d in days:
+        files = os.listdir(os.path.join(SRC, d))
+        if copied + len(files) > budget:
+            break
+        shutil.copytree(os.path.join(SRC, d), os.path.join(dst, d))
+        copied += len(files)
+    for f in os.listdir(SRC):   # lose Dateien direkt in assets/news
+        p = os.path.join(SRC, f)
+        if os.path.isfile(p) and copied < budget:
+            os.makedirs(dst, exist_ok=True); shutil.copy(p, dst); copied += 1
+    total = sum(len(f) for _, _, f in os.walk(SRC))
+    log(f'::warning::NOTBETRIEB ({reason}): {copied} von {total} Fotos ins Paket gelegt (neueste zuerst), ältere fehlen bis R2 wieder geht.')
+
+
 def main():
     if not all(os.environ.get(k) for k in ('R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY', 'R2_ACCOUNT_ID')):
         log('R2-Secrets fehlen – Fotos bleiben im Paket.')
@@ -127,16 +155,18 @@ def main():
              '--cache-control', 'public, max-age=31536000, immutable'])
         loc, rem = local_files(), remote_files()
     except Exception as ex:
-        log('::warning::R2-Upload/Abfrage fehlgeschlagen – Fotos bleiben im Paket:', ex)
+        log('R2-Upload/Abfrage fehlgeschlagen:', ex)
+        fallback('R2 nicht erreichbar')
         return 0
     missing = [k for k, size in loc.items() if rem.get(k) != size]
     log(f'lokal {len(loc)} Fotos, in R2 {len(rem)}, fehlend/abweichend {len(missing)}')
     if missing:
-        log('::warning::Nicht alle Fotos in R2 – Fotos bleiben im Paket. Beispiele:', missing[:5])
+        log('Nicht alle Fotos in R2. Beispiele:', missing[:5])
+        fallback(f'{len(missing)} Fotos fehlen in R2')
         return 0
     sample = random.sample(sorted(loc), min(5, len(loc)))
     if not public_ok(sample):
-        log('::warning::bilder.terraworldnews.com liefert noch nicht aus – Fotos bleiben im Paket.')
+        fallback('bilder.terraworldnews.com liefert nicht aus')
         return 0
     switch_output()
     return 0
