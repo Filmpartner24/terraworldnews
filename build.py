@@ -3165,6 +3165,8 @@ def build():
         u = UI[l]
         items_l = [it for it in allitems if l in it]
         today = [it for it in latest['items'] if l in it]
+        if not today:   # Absicherung (Nedy 03.12.2026): fehlen z. B. TR/ES-Übersetzungen der neuesten Ausgabe, letzte Ausgabe mit Texten dieser Sprache nehmen statt abzustürzen
+            today = next(([it for it in d['items'] if l in it] for d in reversed(eds) if any(l in it for it in d['items'])), [])
         ticker = [{"t": it[l]['t'], "u": art_url(it, l), "time": it['time'], "b": it.get('live')} for it in sorted(today, key=lambda x: (bool(x.get('live')), x['time']), reverse=True)]
         TICKER[l] = ticker  # LIVE-Laufband auf allen Seiten
         # ---- home
