@@ -40,10 +40,20 @@ jobs:
           git commit -m "Update edition and photos"
           for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*5)); git pull --rebase -q || exit 1; done
           exit 1
+      - name: Muss veröffentlicht werden?
+        id: need
+        # Vergleich mit dem zuletzt veröffentlichten Stand (Tag "deployed") statt mit der Commit-Nachricht: so geht nichts
+        # verloren, wenn GitHub wartende Läufe abbricht (Nedy 03.12.2026). Reine Arbeitsdateien lösen keinen Bau aus.
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "build=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if git fetch -q --depth=1 origin "+refs/tags/deployed:refs/tags/deployed" 2>/dev/null; then
+            if git diff --name-only deployed HEAD | grep -qvE '^(candidates|bridge|analytics|guard)/'; then echo "build=true" >> "$GITHUB_OUTPUT"; fi
+          else
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Build site
         id: build
-        # Gebaut wird auch, wenn die Action selbst Fotos nachgeladen hat (deren Commit startet keinen eigenen Lauf) – Nedy 03.12.2026
-        if: ${{ steps.commit.outputs.changed == 'true' || !contains(github.event.head_commit.message, '[CF-Pages-Skip]') }}
+        if: ${{ steps.need.outputs.build == 'true' }}
         run: PYTHONHASHSEED=1 python3 build.py
       - name: Fotos nach R2 (bilder.terraworldnews.com) und aus dem Paket nehmen, wenn alle geprüft
         if: ${{ steps.build.outcome == 'success' }}
@@ -68,7 +78,8 @@ jobs:
             echo "::warning::CLOUDFLARE_API_TOKEN/CLOUDFLARE_ACCOUNT_ID fehlen - Seite gebaut, aber nicht hochgeladen."
             exit 0
           fi
-          npx --yes wrangler@4 pages deploy out --project-name="$CF_PAGES_PROJECT" --branch=main --commit-hash="$GITHUB_SHA" --commit-dirty=true
+          npx --yes wrangler@4 pages deploy out --project-name="$CF_PAGES_PROJECT" --branch=main --commit-hash="$(git rev-parse HEAD)" --commit-dirty=true
+          git tag -f deployed HEAD && git push -f -q origin refs/tags/deployed || echo "::warning::Tag deployed nicht gesetzt"
       - name: Restore Bing submission log
         if: ${{ steps.build.outcome == 'success' }}
         continue-on-error: true
