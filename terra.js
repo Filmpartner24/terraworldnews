@@ -189,7 +189,7 @@ var html='<section class="twr'+(isPop?' twr-pop':'')+'" aria-label="'+esc(t.r)+'
 (isPop?'':'<button type="button" class="twr-popb">↗ '+esc(t.p)+' <small>'+esc(t.ph)+'</small></button>')+
 '<p class="twr-ai">'+esc(t.ai)+'</p><audio preload="none"></audio></section>';
 var V=el('<section class="twr twr-tvp'+(isPop?' twr-pop':'')+'" aria-label="'+esc(t.tvb)+'"'+(isPop?'':' hidden')+' style="--c1:#d4161c;--c2:#3b8bff"><div class="twr-glow" aria-hidden="true"></div>'+
-'<header class="twr-h"><div><b class="twr-brand">'+esc(t.tvb)+'</b><small>'+esc(t.tvtag)+'</small></div>'+(isPop?'':'<span class="twr-hb"><button type="button" class="twr-x twr-popb" title="'+esc(t.p+' – '+t.ph)+'" aria-label="'+esc(t.p)+'">↗</button><button type="button" class="twr-x twr-xx" aria-label="'+esc(t.x)+'">×</button></span>')+'</header>'+
+'<header class="twr-h"><div><b class="twr-brand">'+esc(t.tvb)+'</b><small class="twr-tag">'+esc(t.tvtag)+'</small><small class="twr-mnow"></small></div>'+(isPop?'':'<span class="twr-hb"><button type="button" class="twr-x twr-minb" aria-expanded="true">–</button><button type="button" class="twr-x twr-popb" title="'+esc(t.p+' – '+t.ph)+'" aria-label="'+esc(t.p)+'">↗</button><button type="button" class="twr-x twr-xx" aria-label="'+esc(t.x)+'">×</button></span>')+'</header>'+
 '<div class="twr-scr"><div class="twr-vid"><p class="twr-pick"><span aria-hidden="true">📺</span>'+esc(t.pick)+'</p></div><div class="twr-scr-b"><small class="twr-via"></small><span><button type="button" class="twr-big">⤢ '+esc(t.big)+'</button> <button type="button" class="twr-tvx">× '+esc(t.tvx)+'</button></span></div></div>'+
 '<h3 class="twr-sh">'+esc(t.chs)+'</h3><div class="twr-tv"></div>'+'<div class="twr-lrw" hidden><h3 class="twr-sh">📻 '+esc(t.lr)+'</h3><div class="twr-lrbox"></div></div>'+
 '<p class="twr-ai">'+esc(t.yt)+' '+esc(t.lrn)+'</p></section>');
@@ -269,8 +269,14 @@ if(isPop){document.getElementById('radio').appendChild(V);loadTV();document.titl
 var tb=el('<button type="button" class="twr-b twr-b1" aria-expanded="false"><span aria-hidden="true">📡</span><span>'+esc(t.bl)+'</span></button>');
 document.body.appendChild(tb);document.body.appendChild(V);var tvl=false;
 function sh(p,b,on){p.hidden=!on;b.setAttribute('aria-expanded',on?'true':'false')}
-tb.addEventListener('click',function(){var o=V.hidden;if(o){if(!tvl){loadTV();tvl=true}else if(!V.querySelector('.twr-lrbox iframe'))vlShow()}else{tvStop();vlStop()}sh(V,tb,o)});
-V.querySelector('.twr-xx').addEventListener('click',function(){tvStop();vlStop();sh(V,tb,false)});   /* × beendet alles (Nedy 05.11.2026) */
+/* Minimieren (Nedy 04.12.2026): Fenster klein machen, laufendes Radio/TV spielt weiter (Elemente bleiben im Dokument) */
+var MN={de:['Minimieren','Wieder öffnen','Läuft'],bg:['Минимизирай','Отвори отново','В ефир'],en:['Minimize','Restore','Playing'],es:['Minimizar','Volver a abrir','Sonando'],tr:['Küçült','Yeniden aç','Çalıyor']}[L]||['Minimize','Restore','Playing'],mb=V.querySelector('.twr-minb');
+function nowName(){var j=V.querySelector('.twr-rplayer .twj-h b');if(j)return '📻 '+j.textContent;var f=V.querySelector('.twr-rplayer iframe');if(f)return '📻 '+String(f.title).replace(/\s+—.*$/,'');var v=V.querySelector('.twr-vid iframe');if(v)return '📺 '+String(v.title).replace(/\s+–\s*Live$/,'');return ''}
+function setMin(on){V.classList.toggle('twr-min',on);mb.textContent=on?'▢':'–';mb.setAttribute('aria-label',on?MN[1]:MN[0]);mb.title=on?MN[1]:MN[0];mb.setAttribute('aria-expanded',on?'false':'true');var n=on?nowName():'';V.querySelector('.twr-mnow').textContent=n?MN[2]+': '+n.replace(/^\S+\s/,''):''}
+setMin(false);mb.addEventListener('click',function(){setMin(!V.classList.contains('twr-min'))});
+V.querySelector('.twr-h').addEventListener('click',function(ev){if(V.classList.contains('twr-min')&&!ev.target.closest('button'))setMin(false)});
+tb.addEventListener('click',function(){if(!V.hidden&&V.classList.contains('twr-min')){setMin(false);return}var o=V.hidden;if(o){if(!tvl){loadTV();tvl=true}else if(!V.querySelector('.twr-lrbox iframe'))vlShow()}else{tvStop();vlStop()}sh(V,tb,o)});
+V.querySelector('.twr-xx').addEventListener('click',function(){tvStop();vlStop();setMin(false);sh(V,tb,false)});   /* × beendet alles (Nedy 05.11.2026) */
 V.querySelector('.twr-popb').addEventListener('click',function(){tvStop();vlStop();window.open('/radio.html?l='+L+'&tv=1','twnlive','width=720,height=900')});
 /* Artikel anhören – Gerätestimme (kostenlos) */
 var art=document.querySelector('article.article'),S=window.speechSynthesis;if(!art||!S||!window.SpeechSynthesisUtterance)return;

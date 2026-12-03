@@ -2080,3 +2080,12 @@ background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 26%,#0a1030),color
 .twr-rclose{position:absolute;top:-9px;right:-9px;z-index:3;width:26px;height:26px;border-radius:50%;border:2px solid #fff;background:#111;color:#fff;font-size:16px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.5)}
 .twr-rclose:hover{background:#ff2e88}
 .twr-rclose:focus-visible{outline:3px solid #3b5bff;outline-offset:2px}
+/* TERRA WORLD LIVE minimieren (Nedy 04.12.2026): nur Kopfzeile sichtbar, Inhalte bleiben geladen und spielen weiter */
+.twr-mnow{display:none}
+.twr-tvp.twr-min{width:min(380px,calc(100vw - 24px))!important;height:auto!important;max-height:none!important;overflow:hidden!important;padding-bottom:14px}
+.twr-tvp.twr-min>:not(.twr-h):not(.twr-glow){position:absolute!important;left:-10000px!important;top:0!important;width:480px!important;height:1px!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important}
+.twr-tvp.twr-min .twr-h{cursor:pointer;margin-bottom:0}
+.twr-tvp.twr-min .twr-tag{display:none}
+.twr-tvp.twr-min .twr-mnow{display:block;color:#ff7ab8;letter-spacing:.06em;text-transform:none}
+.twr-tvp.twr-min .twr-mnow:empty{display:none}
+.twr-tvp.twr-min .twr-mnow:empty+*{display:none}
