@@ -266,7 +266,7 @@ Array.prototype.forEach.call(box.querySelectorAll('.twr-card'),function(x){x.cla
 }
 V.querySelector('.twr-tvx').addEventListener('click',tvStop);V.querySelector('.twr-big').addEventListener('click',function(){V.classList.toggle('twr-wide')});au.addEventListener('play',tvStop);au.addEventListener('play',function(){if(V.querySelector('.twr-lrbox audio'))vlShow()});
 var btn=null;
-if(isPop){document.getElementById('radio').appendChild(V);V.querySelector('.twr-popx').addEventListener('click',function(){tvStop();vlStop();window.close()});   /* großer Player: eigenes × zum Schließen (Nedy 04.12.2026) */loadTV();document.title=t.tvb;return}
+if(isPop){document.getElementById('radio').appendChild(V);V.querySelector('.twr-popx').addEventListener('click',function(){tvStop();vlStop();var w=window;try{if(window.top!==window)w=window.top}catch(e){}w.close()});   /* großer Player: eigenes × zum Schließen (Nedy 04.12.2026) */loadTV();document.title=t.tvb;return}
 var tb=el('<button type="button" class="twr-b twr-b1" aria-expanded="false"><span aria-hidden="true">📡</span><span>'+esc(t.bl)+'</span></button>');
 document.body.appendChild(tb);document.body.appendChild(V);var tvl=false;
 function sh(p,b,on){p.hidden=!on;b.setAttribute('aria-expanded',on?'true':'false')}
@@ -278,7 +278,14 @@ setMin(false);mb.addEventListener('click',function(){setMin(!V.classList.contain
 V.querySelector('.twr-h').addEventListener('click',function(ev){if(V.classList.contains('twr-min')&&!ev.target.closest('button'))setMin(false)});
 tb.addEventListener('click',function(){if(!V.hidden&&V.classList.contains('twr-min')){setMin(false);return}var o=V.hidden;if(o){if(!tvl){loadTV();tvl=true}else if(!V.querySelector('.twr-lrbox iframe'))vlShow()}else{tvStop();vlStop()}sh(V,tb,o)});
 V.querySelector('.twr-xx').addEventListener('click',function(){tvStop();vlStop();setMin(false);sh(V,tb,false)});   /* × beendet alles (Nedy 05.11.2026) */
-V.querySelector('.twr-popb').addEventListener('click',function(){tvStop();vlShow();window.open('/radio.html?l='+L+'&tv=1','twnlive','width=720,height=900')});   /* Nedy 04.12.2026: kleines Fenster bleibt offen (Radio-Leisten bleiben da) und lässt sich selbst minimieren/schließen; der große Player wird nur von Hand geschlossen */
+/* Großer Player immer im Vordergrund (Nedy 04.12.2026): ein normales Pop-up rutscht beim Klick ins Hauptfenster nach hinten.
+   Chrome/Edge: Document Picture-in-Picture – bleibt über allen Fenstern; darin /radio.html als Rahmen. Andere Browser: normales Pop-up. */
+function openBig(){var u='/radio.html?l='+L+'&tv=1',pop=function(){window.open(u,'twnlive','width=720,height=900')};
+if(!window.documentPictureInPicture){pop();return}
+if(documentPictureInPicture.window){try{documentPictureInPicture.window.focus()}catch(e){}return}
+documentPictureInPicture.requestWindow({width:720,height:900}).then(function(w){var d=w.document;d.title=t.tvb;d.body.style.cssText='margin:0;background:#03050f;overflow:hidden';
+var f=d.createElement('iframe');f.src=u;f.title=t.tvb;f.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen');f.setAttribute('allowfullscreen','');f.style.cssText='border:0;width:100vw;height:100vh;display:block';d.body.appendChild(f)}).catch(pop)}
+V.querySelector('.twr-popb').addEventListener('click',function(){tvStop();vlShow();openBig()});   /* Nedy 04.12.2026: kleines Fenster bleibt offen (Radio-Leisten bleiben da) und lässt sich selbst minimieren/schließen; der große Player wird nur von Hand geschlossen */
 /* Artikel anhören – Gerätestimme (kostenlos) */
 var art=document.querySelector('article.article'),S=window.speechSynthesis;if(!art||!S||!window.SpeechSynthesisUtterance)return;
 var h1=art.querySelector('h1'),dek=art.querySelector('.dek');if(!h1)return;
