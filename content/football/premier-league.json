@@ -1343,7 +1343,10 @@
    "time": "20:00",
    "t1": "Liverpool FC",
    "t2": "Sunderland AFC",
-   "ft": null
+   "ft": [
+    2,
+    1
+   ]
   },
   {
    "r": 13,
@@ -1351,7 +1354,10 @@
    "time": "20:00",
    "t1": "Hull City AFC",
    "t2": "Nottingham Forest FC",
-   "ft": null
+   "ft": [
+    1,
+    1
+   ]
   },
   {
    "r": 13,
@@ -1359,7 +1365,10 @@
    "time": "20:00",
    "t1": "Chelsea FC",
    "t2": "Crystal Palace FC",
-   "ft": null
+   "ft": [
+    2,
+    1
+   ]
   },
   {
    "r": 13,
@@ -1367,7 +1376,10 @@
    "time": "20:00",
    "t1": "Aston Villa FC",
    "t2": "Everton FC",
-   "ft": null
+   "ft": [
+    2,
+    1
+   ]
   },
   {
    "r": 13,
@@ -1375,7 +1387,10 @@
    "time": "20:00",
    "t1": "Brentford FC",
    "t2": "Arsenal FC",
-   "ft": null
+   "ft": [
+    1,
+    1
+   ]
   },
   {
    "r": 13,
@@ -1394,7 +1409,10 @@
    "time": "20:00",
    "t1": "Manchester City FC",
    "t2": "Leeds United FC",
-   "ft": null
+   "ft": [
+    2,
+    0
+   ]
   },
   {
    "r": 13,
@@ -1402,7 +1420,10 @@
    "time": "20:00",
    "t1": "Newcastle United FC",
    "t2": "Manchester United FC",
-   "ft": null
+   "ft": [
+    2,
+    1
+   ]
   },
   {
    "r": 13,
@@ -1410,7 +1431,10 @@
    "time": "20:00",
    "t1": "AFC Bournemouth",
    "t2": "Brighton & Hove Albion FC",
-   "ft": null
+   "ft": [
+    0,
+    0
+   ]
   },
   {
    "r": 14,
@@ -3849,6 +3873,10 @@
   {
    "n": "Sky Sports – Coventry City v Ipswich Town 2:0 (01.12.2026)",
    "u": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/275388"
+  },
+  {
+   "n": "ESPN – Liverpool 2-1 Sunderland (02.12.2026)",
+   "u": "https://www.espn.com/soccer/report/_/gameId/401879219"
   }
  ]
 }
