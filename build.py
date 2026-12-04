@@ -307,7 +307,14 @@ _GG = {  # key: (DE, BG, EN, slug DE, slug BG, slug EN, Beschreibung DE, BG, EN)
 for _k, _v in _GG.items():
     SUB['de'][_k] = (_v[0], _v[3]); SUB['bg'][_k] = (_v[1], _v[4]); SUB['en'][_k] = (_v[2], _v[5])
     SUB_DESC[_k] = {'de': _v[6], 'bg': _v[7], 'en': _v[8]}
-LSUBS['games'] = GGEN
+GXTRA = ['g_special', 'g_exk']   # Nedy 04.12.2026: „Games Special“ und „TWN Exklusiv“ als eigene Kacheln neben dem 3×7-Raster
+for _k, _v in {'g_special': ('Games Special', 'Games Special', 'Games Special', 'games-special', 'games-special', 'games-special',
+                             'Games Special: große Hintergrund-Reportagen der Redaktion über Spiele, Studios und Menschen dahinter.', 'Games Special: големи репортажи на редакцията за игри, студиа и хората зад тях.', 'Games Special: in-depth features by our newsroom on games, studios and the people behind them.'),
+               'g_exk': ('TWN Exklusiv', 'TWN Ексклузивно', 'TWN Exclusive', 'twn-exklusiv', 'twn-ekskluzivno', 'twn-exclusive',
+                         'TWN Exklusiv: eigene Games-Artikel unserer Autorinnen und Autoren.', 'TWN Ексклузивно: собствени статии за игри от нашите автори.', 'TWN Exclusive: original games articles by our writers.')}.items():
+    SUB['de'][_k] = (_v[0], _v[3]); SUB['bg'][_k] = (_v[1], _v[4]); SUB['en'][_k] = (_v[2], _v[5])
+    SUB_DESC[_k] = {'de': _v[6], 'bg': _v[7], 'en': _v[8]}
+LSUBS['games'] = GGEN + GXTRA
 GAME_KW = {   # Schlagwörter (Titel, Teaser, 1. Absatz, Plattform-Angabe rv.pf); früheste Fundstelle bestimmt die Hauptkategorie
  'g_battleroyale': ['battle royale', 'battle-royale', 'fortnite', 'apex legends', 'pubg', 'warzone'],
  'g_horror': ['survival-horror', 'survival horror', 'horror', 'resident evil', 'silent hill', 'zombie', 'dead space', 'grusel', 'until dawn', 'outlast', 'alan wake'],
@@ -354,7 +361,7 @@ def games_cats(it):
 def g_genres(it):
     """Alle Kategorien einer Games-Meldung: Hauptkategorie ("sub") + weitere ("subs")."""
     g = [it['sub']] if it.get('sub') in GROW else []
-    return g + [x for x in (it.get('subs') or []) if x in GROW and x not in g]
+    return g + [x for x in (it.get('subs') or []) if x in GROW and x not in g] + (['g_special'] if it.get('special') else []) + (['g_exk'] if it.get('au') else [])
 # ---- TWN FILM (Nedy 28.10.2026): 21 Kategorien in 3 Reihen zu je 7 wie TWN MUSIC/GAMES. Feld "sub" = Hauptkategorie, "subs" = weitere.
 FROWS = [
  ({'de': 'Kino & Entertainment', 'bg': 'Кино и забавление', 'en': 'Cinema & entertainment'}, ['f_action', 'f_thriller', 'f_horror', 'f_scifi', 'f_fantasy', 'f_comedy', 'f_drama']),
@@ -1688,6 +1695,12 @@ def games_grid(l, cur=None):
             tiles += (f'<a class="mg{" on" if k == cur else ""}{" mg-0" if not n else ""}" href="{sub_url("games", k, l)}"' + (' aria-current="page"' if k == cur else '') +
                       f'><b>{e(SUB[l][k][0])}</b>' + (f'<span>{n}</span>' if n else '') + '</a>')
         rows += f'<div class="mg-row mg-r{i + 1}"><h3>{i + 1:02d} — {e(lab[l])}</h3><div class="mg-tiles">{tiles}</div></div>'
+    tiles = ''   # Games Special + TWN Exklusiv (Nedy 04.12.2026)
+    for k, ic in (('g_special', '★'), ('g_exk', '✍')):
+        n = sum(1 for x in pool if k in g_genres(x))
+        tiles += (f'<a class="mg mg-x{" on" if k == cur else ""}" href="{sub_url("games", k, l)}"' + (' aria-current="page"' if k == cur else '') +
+                  f'><b>{ic} {e(SUB[l][k][0])}</b>' + (f'<span>{n}</span>' if n else '') + '</a>')
+    rows += f'<div class="mg-row mg-rx"><h3>{e(LX({"bg": "TWN Специално", "de": "TWN Spezial", "en": "TWN Special", "es": "TWN Especial", "tr": "TWN Özel"})[l])}</h3><div class="mg-tiles">{tiles}</div></div>'
     allc = ' on' if cur is None else ''
     C = (GAMES.get('collage') or {}).get('photos') or []
     crl = (LX({'bg': 'Колаж в заглавието', 'de': 'Collage im Kopf', 'en': 'Header collage'})[l] + ': ' + ' · '.join(f'<a href="{e(x["page"])}" rel="noopener nofollow" target="_blank">{e(x["art"])}</a> ({e(x["lic"])})' for x in C)
@@ -1753,6 +1766,17 @@ def games_extras(l, its, day0, cat=None):
         else: mid += games_releases(l, day0, cat=cat, nmax=24)
         return top, mid
     mid = ''
+    # Games Special (Nedy 04.12.2026): bleibt ein halbes Jahr groß oben auf der Games-Seite stehen
+    cut180 = (d0 - _dg.timedelta(days=180)).isoformat()
+    sp = [x for x in allg if x.get('special') and x['date'] >= cut180 and l in x][:2]
+    if sp:
+        sc = ''
+        for x in sp:
+            bgimg = f' style="background-image:url({x["img"]["f"]})"' if x.get('img') else ''
+            sb = x['special'].get(l) or x['special'].get('en', '') if isinstance(x['special'], dict) else ''
+            sc += (f'<article class="gsp-card"><a href="{art_url(x, l)}"><div class="gsp-img"{bgimg}><span class="spx-badge">{e(sb)}</span></div>'
+                   f'<div class="gsp-c"><h3>{e(x[l]["t"])}</h3><p>{e(x[l]["d"])}</p>' + (f'<p class="gsp-au">{e(x["au"])}</p>' if x.get('au') else '') + '</div></a></article>')
+        mid += f'<section class="gsp"><h2 class="gp-h">★ {e(SUB[l]["g_special"][0])} <a class="mh-all" href="{sub_url("games", "g_special", l)}">{e(LX({"bg": "Всички →", "de": "Alle →", "en": "All →", "es": "Todos →", "tr": "Tümü →"})[l])}</a></h2>{sc}</section>'
     # 3 Games der Woche: höchster Kritiker-Schnitt (rv.num) der letzten 7 Tage
     cut7 = (d0 - _dg.timedelta(days=6)).isoformat()
     best = sorted([x for x in allg if x['date'] >= cut7 and isinstance((x.get('rv') or {}).get('num'), (int, float)) and l in x], key=lambda x: (-x['rv']['num'], x['date']))[:3]

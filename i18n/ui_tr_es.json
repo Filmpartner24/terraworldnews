@@ -553,6 +553,14 @@
    "bgtradition": [
     "Gelenek ve din",
     "gelenek-ve-din"
+   ],
+   "g_special": [
+    "Oyun Özel",
+    "oyun-ozel"
+   ],
+   "g_exk": [
+    "TWN Özel Yazılar",
+    "twn-ozel-yazilar"
    ]
   },
   "es": {
@@ -1027,6 +1035,14 @@
    "bgtradition": [
     "Tradición y religión",
     "tradicion-y-religion"
+   ],
+   "g_special": [
+    "Especial Games",
+    "especial-games"
+   ],
+   "g_exk": [
+    "TWN Exclusivo",
+    "twn-exclusivo-games"
    ]
   },
   "it": {
@@ -1205,6 +1221,14 @@
    "punk": [
     "Punk",
     "punk"
+   ],
+   "g_special": [
+    "Speciale Games",
+    "speciale-games"
+   ],
+   "g_exk": [
+    "TWN Esclusiva",
+    "twn-esclusiva-games"
    ]
   }
  },
@@ -4359,5 +4383,21 @@
   ],
   "tr": "Eyaletler ve şehirler: Hamburg’dan Bavyera’ya Almanya’nın eyalet ve büyük şehirlerinden haberler.",
   "es": "Estados y ciudades: noticias de los estados federados y grandes ciudades alemanas, de Hamburgo a Baviera."
+ },
+ {
+  "path": [
+   "SUB_DESC",
+   "g_special"
+  ],
+  "tr": "Oyun Özel: oyunlar, stüdyolar ve arkalarındaki insanlar üzerine kapsamlı dosyalarımız.",
+  "es": "Especial Games: reportajes en profundidad de nuestra redacción sobre juegos, estudios y las personas que los crean."
+ },
+ {
+  "path": [
+   "SUB_DESC",
+   "g_exk"
+  ],
+  "tr": "TWN Özel Yazılar: yazarlarımızın özgün oyun makaleleri.",
+  "es": "TWN Exclusivo: artículos de videojuegos originales de nuestros autores."
  }
 ]
