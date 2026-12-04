@@ -1776,7 +1776,7 @@ def games_extras(l, its, day0, cat=None):
             sb = x['special'].get(l) or x['special'].get('en', '') if isinstance(x['special'], dict) else ''
             sc += (f'<article class="gsp-card"><a href="{art_url(x, l)}"><div class="gsp-img"{bgimg}><span class="spx-badge">{e(sb)}</span></div>'
                    f'<div class="gsp-c"><h3>{e(x[l]["t"])}</h3><p>{e(x[l]["d"])}</p>' + (f'<p class="gsp-au">{e(x["au"])}</p>' if x.get('au') else '') + '</div></a></article>')
-        mid += f'<section class="gsp"><h2 class="gp-h">★ {e(SUB[l]["g_special"][0])} <a class="mh-all" href="{sub_url("games", "g_special", l)}">{e(LX({"bg": "Всички →", "de": "Alle →", "en": "All →", "es": "Todos →", "tr": "Tümü →"})[l])}</a></h2>{sc}</section>'
+        top += f'<section class="gsp"><h2 class="gp-h">★ {e(SUB[l]["g_special"][0])} <a class="gsp-all" href="{sub_url("games", "g_special", l)}">{e(LX({"bg": "Всички →", "de": "Alle →", "en": "All →", "es": "Todos →", "tr": "Tümü →"})[l])}</a></h2>{sc}</section>'
     # 3 Games der Woche: höchster Kritiker-Schnitt (rv.num) der letzten 7 Tage
     cut7 = (d0 - _dg.timedelta(days=6)).isoformat()
     best = sorted([x for x in allg if x['date'] >= cut7 and isinstance((x.get('rv') or {}).get('num'), (int, float)) and l in x], key=lambda x: (-x['rv']['num'], x['date']))[:3]
@@ -2151,6 +2151,8 @@ def games_page(l, its, day0, others, SX, kind='games', title=None, mgenre=None, 
         _srt = sorted(its, key=lambda x: (x['date'], x['time']), reverse=True)
         revs = [x for x in _srt if x.get('yt')][:4]
         news = [x for x in _srt if x not in revs][:9]
+    if kind == 'games' and not mgenre and title is None:   # Games-Startseite: Specials stehen im eigenen Block oben, nicht noch einmal als „Review“ (Nedy 04.12.2026)
+        revs = [x for x in revs if not x.get('special')]; news = [x for x in news if not x.get('special')]
     fests = []
     if kind in ('musik', 'film') and not (kind == 'film' and mgenre):  # Festivals (Musik Di + Fr, Film Mi + Sa, je 3 Artikel mit Video, Feld "fest"): eigener Block, neueste zuerst, letzte 7 Tage
         import datetime as _dfe

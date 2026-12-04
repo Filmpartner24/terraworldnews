@@ -2145,3 +2145,10 @@ background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 26%,#0a1030),color
 .gsp-c .gsp-au{color:#f9a8d4;font-size:14px}
 .gsp-card a:hover h3{color:#22e4ff}
 @media(max-width:700px){.gsp-card a{grid-template-columns:1fr}.gsp-img{min-height:0;aspect-ratio:16/9}}
+.gsp{margin:22px 0 10px}
+.gsp .spx-badge,.gsp-img .spx-badge{display:inline-block;padding:6px 12px;border-radius:4px;background:linear-gradient(90deg,#ff2fb4,#a855f7);color:#fff;font:700 13px/1 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+.gsp-all{margin-left:auto;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:none;color:#22e4ff;text-decoration:none}
+.gsp .gp-h{display:flex;align-items:center;gap:10px}
+.mg-rx .mg-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mg-x{min-height:64px}
+.mg-x b{font-size:15px}
