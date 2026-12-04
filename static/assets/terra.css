@@ -2090,3 +2090,7 @@ background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 26%,#0a1030),color
 .twr-tvp.twr-min .twr-mnow{display:block;color:#ff7ab8;letter-spacing:.06em;text-transform:none}
 .twr-tvp.twr-min .twr-mnow:empty{display:none}
 .twr-tvp.twr-min .twr-mnow:empty+*{display:none}
+/* Eigene Grafiken im Artikeltext (Nedy 04.12.2026) */
+.body .bfig{margin:1.6em 0;padding:0}
+.body .bfig img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid rgba(0,0,0,.08);background:#fff}
+.body .bfig figcaption{margin-top:.45em;font-size:.82em;color:#666;line-height:1.4}

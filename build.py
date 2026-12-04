@@ -3590,7 +3590,10 @@ def build():
             T = it[l]
             _b = T.get('body') or [T['d']]
             if isinstance(_b, str): _b = [p.strip() for p in _b.replace('\r', '').split('\n') if p.strip()]  # Schutz: Text als ein Block
-            paras = ''.join((f'<h2 class="bh">{e(p[3:])}</h2>' if p.startswith('## ') else f'<li>{e(p[2:])}</li>' if p.startswith('• ') else f'<p>{e(p)}</p>') for p in _b).replace('</li><li>', '</li>\n<li>')   # eigene Artikel: Zwischenüberschriften (## ) und Aufzählungen (• )
+            def _fig(p):   # eigene Grafiken im Text (Nedy 04.12.2026): "[[fig:/assets/…webp|Bildunterschrift]]"
+                src, _, cap = p[6:-2].partition('|')
+                return f'<figure class="bfig"><img src="{e(src.strip())}" alt="{e(cap.strip())}" width="1200" height="675" loading="lazy" decoding="async"><figcaption>{e(cap.strip())}</figcaption></figure>'
+            paras = ''.join((_fig(p) if p.startswith('[[fig:') and p.endswith(']]') else f'<h2 class="bh">{e(p[3:])}</h2>' if p.startswith('## ') else f'<li>{e(p[2:])}</li>' if p.startswith('• ') else f'<p>{e(p)}</p>') for p in _b).replace('</li><li>', '</li>\n<li>')   # eigene Artikel: Zwischenüberschriften (## ) und Aufzählungen (• )
             paras = re.sub(r'((?:<li>.*?</li>\n?)+)', r'<ul class="bl">\1</ul>', paras)
             trailer = ''
             for v in ([it['yt']] if isinstance(it.get('yt'), dict) else it.get('yt') or []):
