@@ -74,7 +74,7 @@ THEMENKACHELN (Nedy 31.10.2026) – JEDES neue Item bekommt ein Feld "hk" mit ge
 - welt: usa | nahost | ukraine | asien | afrika   (Video-Items zählen automatisch zu „im Video“)
 - europa: eu | wahlen | sicherheit | wirtschaft | gesellschaft
 - deutschland: bund | wirtschaft | laender   (Berlin/Oberfranken weiter über "sub")
-- bulgarien: politik | wirtschaft | justiz | regionen | meer
+- bulgarien: politik | wirtschaft | justiz | regionen | meer | tradition   (tradition = Unterpunkt „Tradition & Religion“: Feiertage, Heilige, Namenstage, Bräuche, Kirche – Nedy 04.12.2026)
 - wirtschaft: maerkte | konjunktur | banken | handel | bulgarien
 - energie: wind | strom | gas | speicher
 - auto: premiere | elektro | sport | branche | tech
