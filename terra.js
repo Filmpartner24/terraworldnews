@@ -297,3 +297,16 @@ var vs=S.getVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().inde
 parts.forEach(function(x,i){var u=new SpeechSynthesisUtterance(x);u.lang=lc;if(vs.length)u.voice=vs[0];u.rate=1.02;if(i===parts.length-1)u.onend=function(){on=false;b.textContent='🔊 '+t.a};S.speak(u)});
 on=true;b.textContent='⏹ '+t.s});
 window.addEventListener('pagehide',function(){S.cancel()})})();
+/* Lightbox für Bildergalerien im Artikel (Games Special, Nedy 04.12.2026) */
+(function(){var G=document.querySelectorAll('.bgal');if(!G.length)return;
+Array.prototype.forEach.call(G,function(g){var a=Array.prototype.slice.call(g.querySelectorAll('.bgal-i'));
+a.forEach(function(x,i){x.addEventListener('click',function(ev){ev.preventDefault();open(a,i)})})});
+function open(a,i){var o=document.createElement('div');o.className='twlb';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');
+o.innerHTML='<img alt=""><p></p><button type="button" class="lb-x" aria-label="Close">×</button><button type="button" class="lb-p" aria-label="Previous">‹</button><button type="button" class="lb-n" aria-label="Next">›</button>';
+var im=o.querySelector('img'),cp=o.querySelector('p'),last=document.activeElement;
+function show(k){i=(k+a.length)%a.length;im.src=a[i].getAttribute('href');im.alt=a[i].querySelector('img').alt;cp.textContent=a[i].getAttribute('data-cap')||''}
+function close(){document.removeEventListener('keydown',kd);o.remove();if(last&&last.focus)last.focus()}
+function kd(e){if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(i-1);else if(e.key==='ArrowRight')show(i+1)}
+o.querySelector('.lb-x').onclick=close;o.querySelector('.lb-p').onclick=function(){show(i-1)};o.querySelector('.lb-n').onclick=function(){show(i+1)};
+o.addEventListener('click',function(e){if(e.target===o)close()});document.addEventListener('keydown',kd);
+document.body.appendChild(o);show(i);o.querySelector('.lb-x').focus()}})();

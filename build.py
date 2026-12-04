@@ -2210,7 +2210,7 @@ def media_article(it, l, paras, facts, noadv, rel, side, SX):
                 f'</div>{kick(x, l)}<h3>{e(x[l]["t"])}</h3></a></article>')
     single = f'<p class="gr-single">{e(g["single"])}: <b>{e(rv["single"])}</b></p>' if rv.get('single') else ''
     html = (f'<div class="gp gp-{kind} ga"><div class="gp-head"><a class="gp-title ga-sec" href="{sec_home(kind, l, it.get('sub'))}">{e(SEC[l][kind][0])}</a>{gp_slogan(l)}</div>'
-            f'<div class="gp-main"><article class="gp-panel ga-panel">{kick(it, l)}' + (f'<div class="gr-score">{e(sc)}</div>' if sc else '') +
+            f'<div class="gp-main"><article class="gp-panel ga-panel{" spx" if it.get("special") else ""}">' + (f'<p class="spx-badge">{e(it["special"].get(l) or it["special"].get("en", ""))}</p>' if isinstance(it.get('special'), dict) else '') + f'{kick(it, l)}' + (f'<div class="gr-score">{e(sc)}</div>' if sc else '') +
             f'{(f'<p class="ov-line">{e(T["ov"])}</p>' if T.get("ov") else "")}<h1 class="ga-h1">{e(T["t"])}</h1>{(f'<p class="sub-h">{e(T["st"])}</p>' if T.get("st") else "")}' + (f'<p class="gr-meta">{e(meta)}</p>' if meta else '') + f'<p class="ga-dek">{e(T["d"])}</p>'
             f'<div class="byline meta ga-by"><span>{byline_html(it, l)}</span>{review_html(it, l)}<time datetime="{iso(it)}">{PUBL[l]}: {short_date(it["date"], l)}, {it["time"]}{(" " + u["hour"]) if u["hour"] else ""}</time><span>{u["read"].format(m=read_min(it, l))}</span></div>'
             f'{media}{single}{rv_box(it, l)}<div class="body ga-body">{paras}</div>{facts}{noadv}<div class="sources ga-src"><h2>{e(u["src"])}</h2><ul>{LI(it["src"])}</ul></div>'
@@ -3590,10 +3590,31 @@ def build():
             T = it[l]
             _b = T.get('body') or [T['d']]
             if isinstance(_b, str): _b = [p.strip() for p in _b.replace('\r', '').split('\n') if p.strip()]  # Schutz: Text als ein Block
-            def _fig(p):   # eigene Grafiken im Text (Nedy 04.12.2026): "[[fig:/assets/…webp|Bildunterschrift]]"
-                src, _, cap = p[6:-2].partition('|')
-                return f'<figure class="bfig"><img src="{e(src.strip())}" alt="{e(cap.strip())}" width="1200" height="675" loading="lazy" decoding="async"><figcaption>{e(cap.strip())}</figcaption></figure>'
-            paras = ''.join((_fig(p) if p.startswith('[[fig:') and p.endswith(']]') else f'<h2 class="bh">{e(p[3:])}</h2>' if p.startswith('## ') else f'<li>{e(p[2:])}</li>' if p.startswith('• ') else f'<p>{e(p)}</p>') for p in _b).replace('</li><li>', '</li>\n<li>')   # eigene Artikel: Zwischenüberschriften (## ) und Aufzählungen (• )
+            def _fig(p):   # Bausteine im Text (Nedy 04.12.2026): [[fig:src|Unterschrift]], [[pair:src|cap||src|cap]], [[gallery:src|cap;;…]], [[info:Titel||Label|Wert;;…]], [[box:Titel||Text]], [[cta:url|Text;;…]]
+                kind, _, arg = p[2:-2].partition(':')
+                def im(src, cap, cls=''):
+                    return f'<figure class="bfig{cls}"><img src="{e(src.strip())}" alt="{e(cap.strip())}" width="1200" height="675" loading="lazy" decoding="async"><figcaption>{e(cap.strip())}</figcaption></figure>'
+                if kind == 'fig':
+                    s, _, c = arg.partition('|'); return im(s, c)
+                if kind == 'pair':
+                    return '<div class="bpair">' + ''.join(im(*(x.split('|', 1) + [''])[:2]) for x in arg.split('||')) + '</div>'
+                if kind == 'gallery':
+                    its = [(x.split('|', 1) + [''])[:2] for x in arg.split(';;') if x.strip()]
+                    def _th(s):   # kleines Vorschaubild <name>-s.webp, falls vorhanden
+                        t = s.strip().replace('.webp', '-s.webp')
+                        return t if os.path.exists(os.path.join(HERE, 'static', t.lstrip('/'))) else s.strip()
+                    return '<div class="bgal">' + ''.join(f'<a class="bgal-i" href="{e(s.strip())}" data-cap="{e(c.strip())}"><img src="{e(_th(s))}" alt="{e(c.strip())}" width="640" height="360" loading="lazy" decoding="async"></a>' for s, c in its) + '</div>'
+                if kind == 'info':
+                    t, _, rows = arg.partition('||')
+                    dl = ''.join(f'<dt>{e(a.strip())}</dt><dd>{e(b.strip())}</dd>' for a, _, b in (r.partition('|') for r in rows.split(';;') if r.strip()))
+                    return f'<aside class="binfo"><h3>{e(t.strip())}</h3><dl>{dl}</dl></aside>'
+                if kind == 'box':
+                    t, _, txt = arg.partition('||')
+                    return f'<aside class="bbox"><h3>{e(t.strip())}</h3>' + ''.join(f'<p>{e(x.strip())}</p>' for x in txt.split(';;') if x.strip()) + '</aside>'
+                if kind == 'cta':
+                    return '<p class="bcta">' + ''.join(f'<a class="bcta-b" href="{e(u.strip())}" target="_blank" rel="noopener">{e(t.strip())} ↗</a>' for u, _, t in (x.partition('|') for x in arg.split(';;') if x.strip())) + '</p>'
+                return f'<p>{e(p)}</p>'
+            paras = ''.join((_fig(p) if p.startswith('[[') and p.endswith(']]') and ':' in p[:12] else f'<h2 class="bh">{e(p[3:])}</h2>' if p.startswith('## ') else f'<li>{e(p[2:])}</li>' if p.startswith('• ') else f'<p>{e(p)}</p>') for p in _b).replace('</li><li>', '</li>\n<li>')   # eigene Artikel: Zwischenüberschriften (## ) und Aufzählungen (• )
             paras = re.sub(r'((?:<li>.*?</li>\n?)+)', r'<ul class="bl">\1</ul>', paras)
             trailer = ''
             for v in ([it['yt']] if isinstance(it.get('yt'), dict) else it.get('yt') or []):
