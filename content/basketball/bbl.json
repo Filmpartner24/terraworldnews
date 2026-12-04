@@ -8,7 +8,7 @@
   "tr": "easyCredit BBL (Almanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-03",
+ "asof": "2026-12-04",
  "tables": [
   {
    "name": {},
@@ -43,6 +43,13 @@
      "pa": 803
     },
     {
+     "team": "SKYLINERS",
+     "w": 6,
+     "l": 3,
+     "pf": 785,
+     "pa": 757
+    },
+    {
      "team": "MHP RIESEN Ludwigsburg",
      "w": 6,
      "l": 4,
@@ -55,13 +62,6 @@
      "l": 4,
      "pf": 841,
      "pa": 828
-    },
-    {
-     "team": "SKYLINERS",
-     "w": 5,
-     "l": 3,
-     "pf": 695,
-     "pa": 673
     },
     {
      "team": "BMA365 Bamberg Baskets",
@@ -78,25 +78,11 @@
      "pa": 869
     },
     {
-     "team": "Fitness First Würzburg Baskets",
-     "w": 4,
-     "l": 5,
-     "pf": 745,
-     "pa": 763
-    },
-    {
      "team": "RASTA Vechta",
      "w": 4,
      "l": 6,
      "pf": 862,
      "pa": 903
-    },
-    {
-     "team": "ratiopharm ulm",
-     "w": 4,
-     "l": 6,
-     "pf": 829,
-     "pa": 858
     },
     {
      "team": "EWE Baskets Oldenburg",
@@ -111,6 +97,20 @@
      "l": 6,
      "pf": 847,
      "pa": 911
+    },
+    {
+     "team": "Fitness First Würzburg Baskets",
+     "w": 4,
+     "l": 6,
+     "pf": 829,
+     "pa": 853
+    },
+    {
+     "team": "ratiopharm ulm",
+     "w": 4,
+     "l": 6,
+     "pf": 829,
+     "pa": 858
     },
     {
      "team": "NINERS Chemnitz",
@@ -144,15 +144,6 @@
   }
  ],
  "matches": [
-  {
-   "t1": "NINERS Chemnitz",
-   "t2": "Basketball Löwen Braunschweig",
-   "date": "2026-11-15",
-   "ft": [
-    111,
-    79
-   ]
-  },
   {
    "t1": "Fitness First Würzburg Baskets",
    "t2": "RASTA Vechta",
@@ -238,7 +229,10 @@
    "t1": "SKYLINERS",
    "t2": "Fitness First Würzburg Baskets",
    "date": "2026-12-03",
-   "time": "18:30"
+   "ft": [
+    90,
+    84
+   ]
   },
   {
    "t1": "NINERS Chemnitz",
@@ -297,8 +291,16 @@
  ],
  "src": [
   {
-   "n": "easyCredit BBL – Tabelle (Letzte Aktualisierung 22.11.2026, 20:52 Uhr; Sonntagsergebnisse aus den Korbpunkten der Tabelle errechnet)",
+   "n": "easyCredit BBL – Tabelle (Letzte Aktualisierung 03.12.2026, 21:07 Uhr; abgerufen 04.12.2026)",
    "u": "https://www.easycredit-bbl.de/saison/tabelle"
+  },
+  {
+   "n": "SKYLINERS – SKYLINERS gewinnen umkämpftes Main-Derby gegen Würzburg (03.12.2026)",
+   "u": "https://www.frankfurt-skyliners.de/news-service/details/skyliners-gewinnen-umkaempftes-main-derby-gegen-wuerzburg"
+  },
+  {
+   "n": "Würzburg Baskets – 36 Freiwürfe weniger: Baskets verlieren mit 84:90 in Frankfurt (03.12.2026)",
+   "u": "https://www.wuerzburg-baskets.de/news/newsdetails/36-freiwuerfe-weniger-baskets-verlieren-mit-8490"
   },
   {
    "n": "easyCredit BBL – Spielpläne (abgerufen 23.11.2026)",
@@ -339,10 +341,6 @@
   {
    "n": "easyCredit BBL – Aktuelle Spiele, 11. Spieltag (abgerufen 02.12.2026)",
    "u": "https://www.easycredit-bbl.de/saison/aktuelle-spiele"
-  },
-  {
-   "n": "SKYLINERS – Würzburg zu Gast: SKYLINERS wollen nachlegen (02.12.2026)",
-   "u": "https://www.frankfurt-skyliners.de/news-service/details/wuerzburg-zu-gast-skyliners-wollen-nachlegen"
   }
  ],
  "img": {

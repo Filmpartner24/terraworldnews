@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-03",
+ "asof": "2026-12-04",
  "tables": [
   {
    "name": {
@@ -26,13 +26,13 @@
      "l": 5
     },
     {
-     "team": "Detroit Pistons",
+     "team": "Miami Heat",
      "w": 14,
      "l": 7
     },
     {
-     "team": "Miami Heat",
-     "w": 13,
+     "team": "Detroit Pistons",
+     "w": 14,
      "l": 7
     },
     {
@@ -57,16 +57,16 @@
     },
     {
      "team": "Cleveland Cavaliers",
-     "w": 9,
-     "l": 12
-    },
-    {
-     "team": "Chicago Bulls",
-     "w": 8,
+     "w": 10,
      "l": 12
     },
     {
      "team": "Toronto Raptors",
+     "w": 8,
+     "l": 13
+    },
+    {
+     "team": "Chicago Bulls",
      "w": 8,
      "l": 13
     },
@@ -78,7 +78,7 @@
     {
      "team": "Washington Wizards",
      "w": 7,
-     "l": 14
+     "l": 15
     },
     {
      "team": "Brooklyn Nets",
@@ -129,7 +129,7 @@
     },
     {
      "team": "Portland Trail Blazers",
-     "w": 14,
+     "w": 15,
      "l": 7
     },
     {
@@ -175,7 +175,7 @@
     {
      "team": "Utah Jazz",
      "w": 5,
-     "l": 17
+     "l": 18
     },
     {
      "team": "Sacramento Kings",
@@ -186,42 +186,6 @@
   }
  ],
  "matches": [
-  {
-   "t1": "Detroit Pistons",
-   "t2": "Memphis Grizzlies",
-   "date": "2026-12-02",
-   "ft": [
-    97,
-    89
-   ]
-  },
-  {
-   "t1": "Philadelphia 76ers",
-   "t2": "Denver Nuggets",
-   "date": "2026-12-02",
-   "ft": [
-    119,
-    103
-   ]
-  },
-  {
-   "t1": "Boston Celtics",
-   "t2": "Charlotte Hornets",
-   "date": "2026-12-02",
-   "ft": [
-    105,
-    99
-   ]
-  },
-  {
-   "t1": "Dallas Mavericks",
-   "t2": "Orlando Magic",
-   "date": "2026-12-02",
-   "ft": [
-    96,
-    104
-   ]
-  },
   {
    "t1": "Milwaukee Bucks",
    "t2": "New York Knicks",
@@ -288,20 +252,29 @@
   {
    "t1": "Miami Heat",
    "t2": "Washington Wizards",
-   "date": "2026-12-04",
-   "time": "01:30"
+   "date": "2026-12-03",
+   "ft": [
+    125,
+    121
+   ]
   },
   {
    "t1": "Chicago Bulls",
    "t2": "Cleveland Cavaliers",
-   "date": "2026-12-04",
-   "time": "02:00"
+   "date": "2026-12-03",
+   "ft": [
+    104,
+    116
+   ]
   },
   {
    "t1": "Portland Trail Blazers",
    "t2": "Utah Jazz",
-   "date": "2026-12-04",
-   "time": "04:00"
+   "date": "2026-12-03",
+   "ft": [
+    118,
+    109
+   ]
   },
   {
    "t1": "Atlanta Hawks",
@@ -314,28 +287,72 @@
    "t2": "San Antonio Spurs",
    "date": "2026-12-05",
    "time": "03:30"
+  },
+  {
+   "t1": "Detroit Pistons",
+   "t2": "Boston Celtics",
+   "date": "2026-12-06",
+   "time": "01:30"
+  },
+  {
+   "t1": "Portland Trail Blazers",
+   "t2": "Memphis Grizzlies",
+   "date": "2026-12-06",
+   "time": "04:00"
+  },
+  {
+   "t1": "Houston Rockets",
+   "t2": "Phoenix Suns",
+   "date": "2026-12-06",
+   "time": "21:30"
+  },
+  {
+   "t1": "Utah Jazz",
+   "t2": "Milwaukee Bucks",
+   "date": "2026-12-06",
+   "time": "23:00"
+  },
+  {
+   "t1": "Cleveland Cavaliers",
+   "t2": "Orlando Magic",
+   "date": "2026-12-07",
+   "time": "00:00"
+  },
+  {
+   "t1": "New York Knicks",
+   "t2": "Washington Wizards",
+   "date": "2026-12-07",
+   "time": "00:00"
+  },
+  {
+   "t1": "Minnesota Timberwolves",
+   "t2": "LA Clippers",
+   "date": "2026-12-07",
+   "time": "01:00"
+  },
+  {
+   "t1": "Oklahoma City Thunder",
+   "t2": "Los Angeles Lakers",
+   "date": "2026-12-07",
+   "time": "01:00"
   }
  ],
  "src": [
   {
-   "n": "ESPN – NBA Scoreboard 02.12.2026 (Endergebnisse, Daten-Schnittstelle, abgerufen 03.12.2026)",
-   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202"
-  },
-  {
-   "n": "ESPN – NBA Standings 2026-27 (Stand nach den Spielen vom 02.12.2026, abgerufen 03.12.2026)",
-   "u": "https://www.espn.com/nba/standings"
-  },
-  {
-   "n": "ESPN – NBA Scoreboard 03./04.12.2026 (Anwurfzeiten UTC, umgerechnet MEZ)",
+   "n": "ESPN – NBA Scoreboard 03.12.2026 (Endergebnisse, Daten-Schnittstelle, abgerufen 04.12.2026)",
    "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203"
   },
   {
-   "n": "AP/Bay News 9 – Magic 104-96 Mavericks (02.12.2026)",
-   "u": "https://baynews9.com/fl/tampa/sports/2026/12/03/franz-wagner-scores-26-points-for-magic-in-104-96-comeback-win-against-mavericks"
+   "n": "ESPN – NBA Scoreboard 02.12.2026 (Endergebnisse, abgerufen 03.12.2026)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261202"
   },
   {
-   "n": "ESPN – Lakers 129-123 Pelicans (02.12.2026)",
-   "u": "https://www.espn.com/nba/recap?gameId=401910081"
+   "n": "ESPN – NBA Standings 2026-27 (Stand nach den Spielen vom 03.12.2026, Daten-Schnittstelle, abgerufen 04.12.2026)",
+   "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  },
+  {
+   "n": "ESPN – NBA Scoreboard 04.–06.12.2026 (Anwurfzeiten UTC, umgerechnet MEZ)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205"
   }
  ],
  "img": {
