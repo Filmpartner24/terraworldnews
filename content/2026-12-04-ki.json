@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "aws-reinvent-swami-daten-agenten",
+   "s": "ai",
+   "time": "12:34",
+   "kl": {
+    "de": "Cloud & Daten",
+    "bg": "Облак и данни",
+    "en": "Cloud & data"
+   },
+   "yt": {
+    "id": "z8R2Bu9C7y8",
+    "ch": "Amazon Web Services",
+    "kind": "video",
+    "t": {
+     "de": "AWS re:Invent 2026 - Data & AI Keynote",
+     "bg": "AWS re:Invent 2026 - Data & AI Keynote",
+     "en": "AWS re:Invent 2026 - Data & AI Keynote"
+    }
+   },
+   "src": [
+    {
+     "n": "iTWire – AWS re:Invent 2026 day 3: Claude goes on-premises, Aurora learns to branch and Swami Sivasubramanian says agents are built on data (03.12.2026)",
+     "u": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data"
+    },
+    {
+     "n": "DEV Community – AWS re:Invent 2026 Data and AI Keynote: Agent-Ready Aurora, DuckDB Everywhere, and AWS Context Goes GA (02.12.2026)",
+     "u": "https://dev.to/pmamidala/aws-reinvent-2026-data-and-ai-keynote-agent-ready-aurora-duckdb-everywhere-and-aws-context-goes-149d"
+    },
+    {
+     "n": "Amazon Web Services auf YouTube: AWS re:Invent 2026 - Data & AI Keynote",
+     "u": "https://www.youtube.com/watch?v=z8R2Bu9C7y8"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-04/aws-reinvent-swami-daten-agenten-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: AWS zeigt auf der re:Invent neue Datenwerkzeuge für KI-Agenten",
+     "bg": "Заглавна графика: AWS показва на re:Invent нови инструменти за данни за AI агенти",
+     "en": "Title graphic: AWS presents new data tools for AI agents at re:Invent"
+    }
+   },
+   "de": {
+    "t": "Datenbanken für KI-Agenten: AWS zeigt auf der re:Invent Aurora-Kopien und DuckDB",
+    "d": "In der Keynote zu Daten und KI stellte AWS-Manager Swami Sivasubramanian Werkzeuge vor, mit denen KI-Agenten besser mit Firmendaten arbeiten sollen – vieles zunächst als Vorschau.",
+    "body": [
+     "Auf seiner Entwicklerkonferenz re:Invent in Las Vegas hat Amazon Web Services (AWS) am Mittwoch neue Datenbankfunktionen vorgestellt, die vor allem auf KI-Agenten zielen. „Agenten bauen auf Daten auf. Durchsetzen werden sich die, die auf der richtigen Dateninfrastruktur aufbauen“, sagte AWS-Manager Swami Sivasubramanian in seiner Keynote zu Daten und KI.",
+     "Für die Datenbank Aurora PostgreSQL kündigte AWS als Vorschau sogenannte Branches an: Eine Kopie einer Datenbank soll in etwa einer Minute entstehen, sodass Änderungen getrennt vom Original ausprobiert werden können. Der Abfragedienst Athena nutzt künftig – ebenfalls als Vorschau – die Open-Source-Datenbank DuckDB; laut AWS soll er damit bis zu doppelt so schnell und bei Abfragen ab 100 Gigabyte bis zu 50 Prozent günstiger sein.",
+     "Allgemein verfügbar ist dagegen der Dienst AWS Context, der Zusammenhänge zwischen Datenbeständen in einem sogenannten Kontextgraphen ablegt; Anlegen und Speichern sind nach Unternehmensangaben kostenlos. Die spanische Bank BBVA steigerte damit laut einer Zusammenfassung der Keynote in einem Test zu Kreditausfällen die Trefferquote eines Agenten von 54 auf 89 Prozent, nach Korrekturen auf bis zu 97 Prozent. Das Video zeigt die gesamte Keynote."
+    ]
+   },
+   "bg": {
+    "t": "Бази данни за AI агенти: AWS показва на re:Invent копия на Aurora и DuckDB",
+    "d": "В основния доклад за данни и AI мениджърът на AWS Суами Сивасубраманиан представи инструменти, с които AI агентите да работят по-добре с фирмени данни – много от тях засега като предварителна версия.",
+    "body": [
+     "На своята конференция за разработчици re:Invent в Лас Вегас Amazon Web Services (AWS) представи в сряда нови функции за бази данни, насочени преди всичко към AI агенти. „Агентите се изграждат върху данни. Ще успеят тези, които са изградени върху правилната инфраструктура за данни“, каза мениджърът на AWS Суами Сивасубраманиан в основния си доклад за данни и AI.",
+     "За базата данни Aurora PostgreSQL AWS обяви като предварителна версия т.нар. разклонения (branches): копие на база данни трябва да се създава за около минута, така че промените да могат да се изпробват отделно от оригинала. Услугата за заявки Athena занапред – също като предварителна версия – използва базата данни с отворен код DuckDB; според AWS тя така ще бъде до два пъти по-бърза и при заявки от 100 гигабайта нагоре до 50 процента по-евтина.",
+     "Общодостъпна е услугата AWS Context, която записва връзките между отделни масиви от данни в т.нар. контекстен граф; според компанията създаването и съхранението са безплатни. Испанската банка BBVA, според обобщение на доклада, е повишила с нея в тест за кредитни неизпълнения точността на агент от 54 на 89 процента, а след корекции – до 97 процента. Видеото показва целия доклад."
+    ]
+   },
+   "en": {
+    "t": "Databases for AI agents: AWS shows Aurora copies and DuckDB at re:Invent",
+    "d": "In the data and AI keynote, AWS executive Swami Sivasubramanian presented tools meant to help AI agents work better with company data – much of it initially in preview.",
+    "body": [
+     "At its re:Invent developer conference in Las Vegas, Amazon Web Services (AWS) on Wednesday unveiled new database features aimed primarily at AI agents. \"Agents are built on data. The ones that make it are those that are built on the right data infrastructure,\" AWS executive Swami Sivasubramanian said in his data and AI keynote.",
+     "For the Aurora PostgreSQL database, AWS announced so-called branches in preview: a copy of a database is to be created in about a minute, so changes can be tried out separately from the original. The Athena query service will now – also in preview – use the open-source database DuckDB; according to AWS, this makes it up to twice as fast and up to 50 percent cheaper for queries of 100 gigabytes or more.",
+     "Generally available, by contrast, is AWS Context, a service that stores the relationships between datasets in a so-called context graph; according to the company, creating and storing them is free. Spanish bank BBVA, according to a summary of the keynote, used it in a loan-default test to raise an agent's accuracy from 54 to 89 percent, and to up to 97 percent after corrections. The video shows the full keynote."
+    ]
+   }
+  },
+  {
+   "id": "tesla-optimus-hauptversammlung-2026",
+   "s": "ai",
+   "time": "12:34",
+   "kl": {
+    "de": "Roboter",
+    "bg": "Роботи",
+    "en": "Robots"
+   },
+   "yt": {
+    "id": "HuN0vGI3xok",
+    "ch": "Tesla",
+    "kind": "video",
+    "t": {
+     "de": "2026 Annual Shareholder Meeting",
+     "bg": "2026 Annual Shareholder Meeting",
+     "en": "2026 Annual Shareholder Meeting"
+    }
+   },
+   "src": [
+    {
+     "n": "Drive Tesla – Tesla completes Optimus production line at Fremont as Musk outlines availability timeline (04.12.2026)",
+     "u": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"
+    },
+    {
+     "n": "TeslaNorth – Tesla 2026 Shareholder Meeting Transcript: What Elon Musk Said (03.12.2026)",
+     "u": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/"
+    },
+    {
+     "n": "BigGo Finance – Tesla Shareholder Meeting: Optimus Robots to Enter Homes in About a Year (04.12.2026)",
+     "u": "https://finance.biggo.com/news/081b1d7f-97f8-4725-b42f-a8469d982ca2"
+    },
+    {
+     "n": "Tesla auf YouTube: 2026 Annual Shareholder Meeting",
+     "u": "https://www.youtube.com/watch?v=HuN0vGI3xok"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-04/tesla-optimus-hauptversammlung-2026.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Sikander",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optimus_bot_at_Tesla_showroom_-_20251118_-_01.jpg",
+    "alt": {
+     "de": "Archivbild: Teslas humanoider Roboter Optimus in einem Tesla-Ausstellungsraum (November 2025)",
+     "bg": "Архивна снимка: хуманоидният робот Optimus на Tesla в шоурум на Tesla (ноември 2025 г.)",
+     "en": "File photo: Tesla's humanoid robot Optimus in a Tesla showroom (November 2025)"
+    }
+   },
+   "de": {
+    "t": "Musk auf der Hauptversammlung: Optimus-Roboter für Kunden „in etwa einem Jahr“",
+    "d": "Tesla fährt in Fremont die Fertigungslinie für den humanoiden Roboter Optimus hoch. Serienreife peilt Musk für Ende 2027 an – langfristig soll Optimus den Großteil des Umsatzes bringen.",
+    "body": [
+     "Bei der Hauptversammlung am Donnerstag in der Gigafactory Texas in Austin hat Tesla-Chef Elon Musk neue Zeitpläne für den humanoiden Roboter Optimus genannt. Auf die Frage, wann Bekannte einen Optimus bekommen könnten, sagte er: „Wahrscheinlich in etwa einem Jahr.“ Einen „sehr nützlichen Roboter“, der in großer Stückzahl gebaut wird, erwartet er „ungefähr im vierten Quartal des nächsten Jahres“.",
+     "Die Fertigungslinie im kalifornischen Werk Fremont, wo bisher Model S und Model X gebaut wurden, ist nach Angaben von Tesla installiert und in Betrieb genommen; sie soll am Ende eine Million Roboter im Jahr fertigen können. Die Produktion hochzufahren sei „mindestens zehnmal schwieriger“ als die Entwicklung des Roboters, sagte Musk. Den eigenen KI-Chip AI5 will Tesla hoffentlich im zweiten Quartal 2027 in großen Stückzahlen herstellen.",
+     "Langfristig schätzt Musk, dass Optimus „wahrscheinlich 80 Prozent“ des Tesla-Umsatzes ausmachen werde, das Robotaxi Cybercab etwa 15 Prozent und alles andere rund 5 Prozent – er sprach selbst von groben Schätzungen. Musks Zeitpläne gelten als ehrgeizig. Das Video zeigt die gesamte Hauptversammlung."
+    ]
+   },
+   "bg": {
+    "t": "Мъск на общото събрание: роботът Optimus за клиенти „след около година“",
+    "d": "Tesla започва да пуска във Фримонт производствената линия за хуманоидния робот Optimus. Серийно производство Мъск очаква в края на 2027 г. – в дългосрочен план Optimus трябва да носи по-голямата част от приходите.",
+    "body": [
+     "На общото събрание на акционерите в четвъртък в Gigafactory Texas в Остин шефът на Tesla Илон Мъск посочи нови срокове за хуманоидния робот Optimus. На въпроса кога познати биха могли да получат Optimus, той отговори: „Вероятно след около година.“ „Много полезен робот“, произвеждан в големи количества, той очаква „приблизително през четвъртото тримесечие на следващата година“.",
+     "Производствената линия в калифорнийския завод във Фримонт, където досега се произвеждаха Model S и Model X, според Tesla е инсталирана и пусната в действие; в крайна сметка тя трябва да може да произвежда по един милион робота годишно. Да се увеличи производството е „поне десет пъти по-трудно“ от разработването на робота, каза Мъск. Собствения AI чип AI5 Tesla се надява да произвежда в големи количества през второто тримесечие на 2027 г.",
+     "В дългосрочен план Мъск очаква Optimus да формира „вероятно 80 процента“ от приходите на Tesla, роботаксито Cybercab – около 15 процента, а всичко останало – около 5 процента; самият той нарече това груби оценки. Сроковете на Мъск се смятат за амбициозни. Видеото показва цялото общо събрание."
+    ]
+   },
+   "en": {
+    "t": "Musk at shareholder meeting: Optimus robot for customers \"in about a year\"",
+    "d": "Tesla is ramping up the production line for its humanoid robot Optimus in Fremont. Musk is targeting production at scale for late 2027 – in the long run, Optimus is to bring in most of the revenue.",
+    "body": [
+     "At Thursday's shareholder meeting at Gigafactory Texas in Austin, Tesla CEO Elon Musk gave new timelines for the humanoid robot Optimus. Asked when friends could get an Optimus, he said: \"Probably in about a year.\" He expects \"a very useful robot\" made at scale \"in roughly Q4 of next year\".",
+     "The production line at the Fremont, California, plant, previously used for the Model S and Model X, has been installed and commissioned, according to Tesla; it is ultimately meant to build one million robots a year. Ramping up production is \"at least ten times harder\" than designing the robot, Musk said. Tesla hopes to produce its own AI5 chip in volume in the second quarter of 2027.",
+     "In the long run, Musk estimates that Optimus will \"probably\" account for 80 percent of Tesla's revenue, the Cybercab robotaxi for about 15 percent and everything else for around 5 percent – calling these rough guesses himself. Musk's timelines are considered ambitious. The video shows the full shareholder meeting."
+    ]
+   }
+  },
+  {
+   "id": "china-militaer-humanoid-roboterwoelfe",
+   "s": "ai",
+   "time": "12:34",
+   "kl": {
+    "de": "Roboter",
+    "bg": "Роботи",
+    "en": "Robots"
+   },
+   "yt": {
+    "id": "rX9ygTVoa2w",
+    "ch": "ShanghaiEye魔都眼",
+    "kind": "video",
+    "t": {
+     "de": "Watch China's new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow",
+     "bg": "Watch China's new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow",
+     "en": "Watch China's new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow"
+    }
+   },
+   "src": [
+    {
+     "n": "Reuters via KFGO – China unveils humanoid military robot ahead of Zhuhai air show (03.12.2026)",
+     "u": "https://kfgo.com/2026/12/03/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show/"
+    },
+    {
+     "n": "Reuters via TimesLIVE – China unveils humanoid military robot (03.12.2026)",
+     "u": "https://www.timeslive.co.za/news/world/2026-12-03-china-unveils-humanoid-military-robot/"
+    },
+    {
+     "n": "Interesting Engineering – China's humanoid robot 'soldier' mirrors operator in new video (03.12.2026)",
+     "u": "https://interestingengineering.com/ai-robotics/china-humanoid-soldier-robot-wolves"
+    },
+    {
+     "n": "ShanghaiEye auf YouTube: Watch China's new humanoid robot soldier lead four-legged robot wolves in drill ahead of airshow",
+     "u": "https://www.youtube.com/watch?v=rX9ygTVoa2w"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-04/china-militaer-humanoid-roboterwoelfe.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Windmemories",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20241207_Venue_for_China_International_Aviation_%26_Aerospace_Exhibition.jpg",
+    "alt": {
+     "de": "Archivbild: Gelände der Luft- und Raumfahrtausstellung in Zhuhai (Dezember 2024)",
+     "bg": "Архивна снимка: теренът на авиокосмическото изложение в Джухай (декември 2024 г.)",
+     "en": "File photo: site of the aviation and aerospace exhibition in Zhuhai (December 2024)"
+    }
+   },
+   "de": {
+    "t": "Humanoider Roboter fürs Militär: China zeigt Prototyp mit „Roboterwölfen“",
+    "d": "Chinas Staatsfernsehen hat erstmals einen lebensgroßen humanoiden Militärroboter gezeigt. Öffentlich auftreten soll er auf der Luftfahrtschau in Zhuhai, die am 7. Dezember beginnt.",
+    "body": [
+     "Chinas Militär hat erstmals einen lebensgroßen humanoiden Roboter für militärische Aufgaben vorgestellt. Aufnahmen des Militärkanals des Staatssenders CCTV vom Donnerstag zeigen nach Angaben der Nachrichtenagentur Reuters eine Figur mit Helm und Schutzausrüstung, die über einen Hindernisparcours kriecht und die Attrappe einer Sprengladung ablegt. Prototypen gibt es laut CCTV für Aufgaben als Pionier, zur Aufklärung und zur Abwehr chemischer, biologischer, radiologischer und nuklearer Gefahren.",
+     "Der Roboter arbeitet mit vierbeinigen Maschinen zusammen, die in China „Roboterwölfe“ genannt werden: Kniet er sich hin und winkt mit der rechten Hand, signalisiert er ihnen, dass der Weg sicher ist. Gesteuert wird er von einem Bediener in einem Anzug mit Bewegungserfassung, dessen Bewegungen er nachahmt. Zusätzlich soll ein neuer, kleiner Roboterwolf gezeigt werden, der für unbemannte Sprengungen gebaut ist und Sprengladungen tragen kann.",
+     "Öffentlich vorgestellt werden sollen die Systeme auf der 16. Internationalen Luft- und Raumfahrtausstellung in Zhuhai, die laut chinesischen Medien vom 7. bis 13. Dezember stattfindet. Hersteller, technische Daten und Bezeichnung wurden nicht genannt. Ob die Armee solche Roboter bereits in Einheiten einsetzt, war laut Reuters zunächst unklar. Das Video stammt vom chinesischen Staatsmedien-Kanal ShanghaiEye."
+    ]
+   },
+   "bg": {
+    "t": "Хуманоиден робот за армията: Китай показа прототип с „роботи-вълци“",
+    "d": "Китайската държавна телевизия показа за първи път хуманоиден военен робот в цял ръст. Публично той трябва да бъде представен на авиоизложението в Джухай, което започва на 7 декември.",
+    "body": [
+     "Китайската армия представи за първи път хуманоиден робот в цял ръст за военни задачи. Кадри на военния канал на държавната телевизия CCTV от четвъртък показват, според информационната агенция Ройтерс, фигура с каска и защитна екипировка, която пълзи през полоса с препятствия и поставя макет на взривен заряд. Според CCTV има прототипи за задачи на сапьори, за разузнаване и за защита от химични, биологични, радиологични и ядрени заплахи.",
+     "Роботът работи заедно с четириноги машини, наричани в Китай „роботи-вълци“: когато коленичи и махне с дясната ръка, той им сигнализира, че пътят е безопасен. Управлява го оператор в костюм за улавяне на движения, чиито движения роботът повтаря. Освен това трябва да бъде показан нов малък робот-вълк, създаден за безпилотни взривявания, който може да носи взривни заряди.",
+     "Системите трябва да бъдат представени публично на 16-ото Международно авиационно и космическо изложение в Джухай, което според китайски медии ще се проведе от 7 до 13 декември. Производител, технически данни и обозначение не бяха съобщени. Дали армията вече използва такива роботи в части, засега не е ясно, пише Ройтерс. Видеото е от канала на китайските държавни медии ShanghaiEye."
+    ]
+   },
+   "en": {
+    "t": "Humanoid robot for the military: China shows prototype with \"robot wolves\"",
+    "d": "Chinese state television has shown a life-size humanoid military robot for the first time. It is due to make its public debut at the Zhuhai air show, which opens on 7 December.",
+    "body": [
+     "China's military has unveiled a life-size humanoid robot for military tasks for the first time. Footage aired on Thursday by the military channel of state broadcaster CCTV shows, according to Reuters, a helmeted, armour-clad figure crawling through an obstacle course and placing a dummy demolition charge. According to CCTV, prototypes exist for combat engineering, reconnaissance and defence against chemical, biological, radiological and nuclear threats.",
+     "The robot works with four-legged machines known in China as \"robot wolves\": by kneeling and waving its right hand, it signals to them that the route is safe. It is controlled by an operator in a motion-tracking suit whose movements it mimics. A new, miniature robot wolf built for unmanned demolition and able to carry explosive payloads is also to be shown.",
+     "The systems are due to be presented publicly at the 16th China International Aviation and Aerospace Exhibition in Zhuhai, which according to Chinese media runs from 7 to 13 December. The manufacturer, specifications and designation were not disclosed. Whether the military has already deployed such robots with units was not immediately clear, Reuters reported. The video comes from the Chinese state media channel ShanghaiEye."
+    ]
+   }
+  },
+  {
+   "id": "mistral-crashtral-crashsimulation",
+   "s": "ai",
+   "mn": true,
+   "time": "12:34",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "src": [
+    {
+     "n": "Unite.AI – Mistral AI Introduces Crashtral for Full-Vehicle Crash Simulation (03.12.2026)",
+     "u": "https://www.unite.ai/mistral-ai-introduces-crashtral-for-full-vehicle-crash-simulation/"
+    },
+    {
+     "n": "Analytics India Magazine – Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds (04.12.2026)",
+     "u": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-04/mistral-crashtral-crashsimulation.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Transport For NSW (https://www.transport.nsw.gov.au/)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crash-test-with-airbag-and-safty-belt.jpg",
+    "alt": {
+     "de": "Symbolbild: Crashtest mit Dummys bei 40 km/h",
+     "bg": "Символна снимка: краш тест с манекени при 40 км/ч",
+     "en": "Symbolic image: crash test with dummies at 40 km/h"
+    }
+   },
+   "de": {
+    "t": "Crashtest in Sekunden: Mistral stellt KI-Modell Crashtral für die Autoentwicklung vor",
+    "d": "Das französische KI-Unternehmen Mistral hat ein Physikmodell vorgestellt, das Frontalaufprall-Simulationen ganzer Autos in Sekunden berechnen soll. Stellantis prüft es bereits.",
+    "body": [
+     "Mistral AI hat am Donnerstag sein erstes Basismodell für physikalische Simulationen vorgestellt. Crashtral, offiziell Mistral Crash Dynamics, soll vorhersagen, wie sich ein komplettes Fahrzeug bei einem Frontalaufprall verformt – nach Unternehmensangaben in Sekunden und mit einer Genauigkeit im Millimeterbereich. Trainiert wurde das Modell mit mehr als 40.000 Simulationen von acht Fahrzeugkonstruktionen; die größte Version hat 1,5 Milliarden Parameter.",
+     "Laut Mistral schneidet das gemeinsame Modell besser ab als acht Spezialmodelle, die jeweils nur für ein Fahrzeug trainiert wurden. Für einen unbekannten Lkw genügten demnach 44 Simulationen, um die angestrebte Genauigkeit zu erreichen – das beste Einzelmodell brauchte 108. Bisher beherrscht Crashtral nur den Frontalaufprall; Seiten- und Heckaufprall sollen folgen. Die Leistungsangaben stammen vom Hersteller.",
+     "Das Modell ist zunächst als frühe Vorschau verfügbar, offene Modellgewichte sollen im Januar 2027 auf der Plattform Hugging Face folgen. Der Autokonzern Stellantis prüft Crashtral, mit dem IT-Dienstleister TCS lotet Mistral Machbarkeitsstudien aus. „Vertrauen in KI entsteht durch strenge Validierung durch Ingenieure“, sagte Stellantis-Manager Guglielmo Caviasso."
+    ]
+   },
+   "bg": {
+    "t": "Краш тест за секунди: Mistral представи AI модела Crashtral за разработката на коли",
+    "d": "Френската AI компания Mistral представи физичен модел, който трябва да изчислява за секунди симулации на челен удар на цели автомобили. Stellantis вече го изпитва.",
+    "body": [
+     "Mistral AI представи в четвъртък първия си базов модел за физични симулации. Crashtral, официално Mistral Crash Dynamics, трябва да предсказва как се деформира цял автомобил при челен удар – според компанията за секунди и с точност в милиметровия диапазон. Моделът е обучен с над 40 000 симулации на осем конструкции на превозни средства; най-голямата му версия има 1,5 милиарда параметъра.",
+     "Според Mistral общият модел се представя по-добре от осем специализирани модела, всеки обучен само за един автомобил. За непознат камион са били достатъчни 44 симулации, за да се постигне целевата точност – на най-добрия единичен модел са му трябвали 108. Засега Crashtral се справя само с челен удар; страничен и заден удар трябва да последват. Данните за представянето са на производителя.",
+     "Моделът засега е достъпен като ранна предварителна версия, а отворени тегла на модела трябва да излязат през януари 2027 г. в платформата Hugging Face. Автомобилният концерн Stellantis изпитва Crashtral, а с ИТ компанията TCS Mistral проучва възможности за предпроектни проучвания. „Доверието в AI се изгражда чрез стриктно валидиране от инженери“, каза мениджърът на Stellantis Гулиелмо Кавиасо."
+    ]
+   },
+   "en": {
+    "t": "Crash tests in seconds: Mistral unveils AI model Crashtral for car development",
+    "d": "French AI company Mistral has unveiled a physics model meant to compute frontal-crash simulations of entire cars in seconds. Stellantis is already evaluating it.",
+    "body": [
+     "Mistral AI on Thursday unveiled its first foundation model for physics simulations. Crashtral, officially Mistral Crash Dynamics, is designed to predict how a complete vehicle deforms in a frontal crash – in seconds and with millimetre-scale accuracy, according to the company. The model was trained on more than 40,000 simulations of eight vehicle designs; the largest version has 1.5 billion parameters.",
+     "According to Mistral, the shared model outperforms eight specialist models each trained on a single vehicle. For an unseen truck, 44 simulations were enough to reach the target accuracy – the best single-vehicle model needed 108. So far Crashtral only handles frontal impacts; side and rear impacts are to follow. The performance figures come from the manufacturer.",
+     "The model is initially available as an early preview, with open weights due on the Hugging Face platform in January 2027. Carmaker Stellantis is evaluating Crashtral, and Mistral is exploring feasibility studies with IT services company TCS. \"Trust in AI is built through rigorous validation by engineers,\" said Stellantis executive Guglielmo Caviasso."
+    ]
+   }
+  },
+  {
+   "id": "anthropic-claude-invariante-unterraeume",
+   "s": "ai",
+   "mn": true,
+   "time": "12:34",
+   "kl": {
+    "de": "Forschung",
+    "bg": "Наука",
+    "en": "Research"
+   },
+   "src": [
+    {
+     "n": "AI Socratic – Anthropic says Claude found a counterexample to the invariant subspace problem (03.12.2026)",
+     "u": "https://aisocratic.org/news/anthropic-says-claude-found-a-counterexample-to-the-invariant-subspace-problem"
+    },
+    {
+     "n": "Superpower Daily – Anthropic publishes Claude's claimed solution to a decades-old math problem (02.12.2026)",
+     "u": "https://superpowerdaily.com/posts/anthropic-publishes-claude-s-claimed-solution-to-a-decades-old-math-problem"
+    },
+    {
+     "n": "Wikipedia – Invariant subspace problem (Hintergrund)",
+     "u": "https://en.wikipedia.org/wiki/Invariant_subspace_problem"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-04/anthropic-claude-invariante-unterraeume-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: Anthropic meldet ein Gegenbeispiel zu einem offenen Mathematik-Problem",
+     "bg": "Заглавна графика: Anthropic съобщава за контрапример към открита математическа задача",
+     "en": "Title graphic: Anthropic reports a counterexample to an open mathematics problem"
+    }
+   },
+   "de": {
+    "t": "Seit Jahrzehnten offenes Mathe-Problem: Anthropic meldet Gegenbeispiel durch Claude",
+    "d": "Ein internes Claude-Modell soll die Frage nach invarianten Unterräumen in Hilbert-Räumen beantwortet haben – mit Nein. Ein Computerbeweis liegt vor, die Prüfung durch Fachleute steht noch aus.",
+    "body": [
+     "Anthropic hat am Mittwoch eine Arbeit samt formalem Beweis veröffentlicht, in der ein internes Forschungsmodell seiner KI Claude ein Gegenbeispiel zum sogenannten Problem der invarianten Unterräume liefert. Die Frage aus der Funktionalanalysis lautet vereinfacht, ob jeder beschränkte Operator auf einem unendlichdimensionalen Hilbert-Raum einen nichttrivialen abgeschlossenen invarianten Unterraum besitzt. Die Arbeit verneint das: Sie konstruiert einen Operator auf dem Folgenraum ℓ², dessen einzige abgeschlossene invariante Unterräume der Nullraum und der ganze Raum sind.",
+     "Für sogenannte Banach-Räume hatten Per Enflo und Charles Read schon in den 1970er- und 1980er-Jahren Gegenbeispiele gefunden; für Hilbert-Räume galt die Frage bislang als offen. Laut Anthropic hat das Modell den Beweis gefunden und in der Beweissprache Lean formalisiert, Forscher des Unternehmens hätten das Argument gelesen und bestätigt. Der Lean-Beweis kommt demnach ohne zusätzliche Axiome aus und wurde von einem unabhängigen Prüfprogramm nachgerechnet.",
+     "Anthropic weist selbst darauf hin, dass keine Maschine prüft, ob die formale Aussage genau der in der Arbeit beschriebenen entspricht. Eine Begutachtung durch Fachleute außerhalb des Unternehmens liegt noch nicht vor; bis dahin bleibt das Ergebnis eine Behauptung."
+    ]
+   },
+   "bg": {
+    "t": "Математическа задача, открита от десетилетия: Anthropic съобщава за контрапример от Claude",
+    "d": "Вътрешен модел на Claude е отговорил на въпроса за инвариантните подпространства в хилбертови пространства – с „не“. Има компютърно доказателство, но проверката от специалисти предстои.",
+    "body": [
+     "Anthropic публикува в сряда статия заедно с формално доказателство, в която вътрешен изследователски модел на AI системата Claude дава контрапример към т.нар. проблем за инвариантните подпространства. Въпросът от функционалния анализ, опростено, е дали всеки ограничен оператор в безкрайномерно хилбертово пространство има нетривиално затворено инвариантно подпространство. Статията отговаря отрицателно: тя конструира оператор в пространството на редиците ℓ², чиито единствени затворени инвариантни подпространства са нулевото и цялото пространство.",
+     "За т.нар. банахови пространства Пер Енфло и Чарлз Рийд намериха контрапримери още през 70-те и 80-те години; за хилбертовите пространства въпросът досега се смяташе за открит. Според Anthropic моделът е намерил доказателството и го е формализирал на езика за доказателства Lean, а изследователи на компанията са прочели и потвърдили аргумента. Доказателството в Lean не използва допълнителни аксиоми и е проверено от независима програма.",
+     "Самата Anthropic посочва, че никоя машина не проверява дали формалното твърдение съвпада точно с описаното в статията. Рецензия от специалисти извън компанията все още няма; дотогава резултатът остава твърдение."
+    ]
+   },
+   "en": {
+    "t": "Maths problem open for decades: Anthropic reports counterexample found by Claude",
+    "d": "An internal Claude model is said to have answered the invariant subspace question for Hilbert spaces – with a no. A computer-checked proof exists, but review by experts is still pending.",
+    "body": [
+     "Anthropic on Wednesday published a paper with a formal proof in which an internal research model of its AI Claude provides a counterexample to the so-called invariant subspace problem. Put simply, the question from functional analysis asks whether every bounded operator on an infinite-dimensional Hilbert space has a non-trivial closed invariant subspace. The paper answers no: it constructs an operator on the sequence space ℓ² whose only closed invariant subspaces are the zero space and the whole space.",
+     "For so-called Banach spaces, Per Enflo and Charles Read had already found counterexamples in the 1970s and 1980s; for Hilbert spaces, the question was considered open. According to Anthropic, the model found the proof and formalised it in the proof language Lean, and company researchers read and confirmed the argument. The Lean proof reportedly uses no additional axioms and was re-checked by an independent checking program.",
+     "Anthropic itself points out that no machine checks whether the formal statement exactly matches the one described in the paper. There is no review yet by experts outside the company; until then, the result remains a claim."
+    ]
+   }
+  },
+  {
+   "id": "perplexity-ki-agent-cairn-angriff",
+   "s": "ai",
+   "mn": true,
+   "time": "12:34",
+   "kl": {
+    "de": "Sicherheit",
+    "bg": "Сигурност",
+    "en": "Security"
+   },
+   "src": [
+    {
+     "n": "The Hacker News – Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies (03.12.2026)",
+     "u": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+     "n": "Cloud Security Alliance – CAIRN Campaign: An Autonomous Agent Hunts Cloud Credentials for Inference (03.12.2026)",
+     "u": "https://labs.cloudsecurityalliance.org/research/csa-research-note-cairn-autonomous-agent-credential-harvesti/"
+    },
+    {
+     "n": "The Inference – Perplexity says it contained an AI agent that fired 48,000 requests in 13 minutes (03.12.2026)",
+     "u": "https://theinference.org/article/perplexity-says-it-contained-an-ai-agent-that-fired-48-000-requests-in-13-minutes-to-reach-amazon-bedrock"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-04/perplexity-ki-agent-cairn-angriff-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: KI-Agent greift Perplexity an – erfolglos",
+     "bg": "Заглавна графика: AI агент атакува Perplexity – без успех",
+     "en": "Title graphic: AI agent attacks Perplexity – and fails"
+    }
+   },
+   "de": {
+    "t": "Weitgehend autonomer KI-Agent greift Perplexity an – 48.000 Anfragen in 13 Minuten",
+    "d": "Ein KI-gesteuerter Angreifer suchte bei Perplexity nach Zugangsdaten für Cloud- und KI-Dienste. Er scheiterte – drang laut Perplexity aber bei zwei anderen Firmen ein.",
+    "body": [
+     "Der KI-Suchanbieter Perplexity hat in einem am Mittwoch veröffentlichten Bericht einen Angriff durch einen weitgehend selbstständig arbeitenden KI-Agenten beschrieben. Das System versuchte demnach, Zugangsdaten für Cloud- und KI-Dienste zu erbeuten, und schickte am 2. November innerhalb von 13 Minuten rund 48.000 Anfragen, in der Spitze mehr als 200 pro Sekunde. Dabei nutzte es mehr als 40 Wegwerf-Konten und rund 290 Proxy-Server. Laut Perplexity-Chef Aravind Srinivas scheiterten alle Versuche, weil das Unternehmen ausgehende Verbindungen im Moment des Aufbaus prüft.",
+     "Auf einem ungeschützten Server des Angreifers fand Perplexity mehr als 10.000 Dateien, die auf Einbrüche bei zwei weiteren, nicht genannten Firmen hindeuten. Bei einem Unternehmen verschaffte sich der Agent über einen in der Git-Historie liegengebliebenen Zugangsschlüssel Administratorrechte für den Arbeitsbereich eines Kunden, beim anderen über eine offen erreichbare Verwaltungsschnittstelle. Zugriff auf den KI-Dienst Amazon Bedrock erhielt er laut Perplexity in keinem Fall. Diese Darstellung beruht auf den Aufzeichnungen des Angreifers und ist nicht unabhängig geprüft.",
+     "Als Werkzeug diente das frei verfügbare Agenten-Gerüst CAIRN. Wer hinter der Kampagne steht, ist unbekannt; die Cloud Security Alliance vermutet, dass der Agent vor allem Rechenkapazität für KI-Modelle erbeuten sollte. „Ein einziger Befehl kann sich in Hunderte parallele Aufgaben verwandeln, die fehlgeschlagene Prüfungen selbstständig umgehen“, warnte Srinivas."
+    ]
+   },
+   "bg": {
+    "t": "До голяма степен автономен AI агент атакува Perplexity – 48 000 заявки за 13 минути",
+    "d": "Нападател, управляван от AI, търсеше в Perplexity данни за достъп до облачни и AI услуги. Опитът се провали, но според Perplexity той е проникнал в две други фирми.",
+    "body": [
+     "Компанията за AI търсене Perplexity описа в доклад, публикуван в сряда, атака от до голяма степен самостоятелно действащ AI агент. Според нея системата се е опитала да открадне данни за достъп до облачни и AI услуги и на 2 ноември е изпратила около 48 000 заявки за 13 минути, в пика над 200 в секунда. За целта е използвала над 40 временни акаунта и около 290 прокси сървъра. Според шефа на Perplexity Аравинд Шринивас всички опити са се провалили, защото компанията проверява изходящите връзки в момента на установяването им.",
+     "На незащитен сървър на нападателя Perplexity е открила над 10 000 файла, които сочат проникване в две други, неназовани фирми. В едната компания агентът е получил администраторски права за работното пространство на клиент чрез ключ за достъп, останал в историята на Git, а в другата – чрез открит интерфейс за управление. Според Perplexity в нито един от случаите той не е получил достъп до AI услугата Amazon Bedrock. Тази версия се основава на записите на нападателя и не е проверена независимо.",
+     "Като инструмент е използвана свободно достъпната рамка за агенти CAIRN. Кой стои зад кампанията, не е известно; Cloud Security Alliance предполага, че агентът е трябвало преди всичко да се сдобие с изчислителен капацитет за AI модели. „Една-единствена команда може да се превърне в стотици паралелни задачи, които сами заобикалят неуспешните проверки“, предупреди Шринивас."
+    ]
+   },
+   "en": {
+    "t": "Largely autonomous AI agent attacks Perplexity – 48,000 requests in 13 minutes",
+    "d": "An AI-driven attacker hunted Perplexity for credentials to cloud and AI services. It failed – but according to Perplexity it broke into two other companies.",
+    "body": [
+     "AI search company Perplexity, in a report published on Wednesday, described an attack by a largely autonomous AI agent. According to the company, the system tried to harvest credentials for cloud and AI services and on 2 November sent around 48,000 requests within 13 minutes, peaking at more than 200 per second. It used more than 40 disposable accounts and around 290 proxy servers. According to Perplexity CEO Aravind Srinivas, every attempt failed because the company checks outbound connections at the moment they are made.",
+     "On an exposed server belonging to the attacker, Perplexity found more than 10,000 files pointing to break-ins at two other, unnamed companies. At one, the agent gained admin rights to a customer workspace via an access credential left in the git history; at the other, via an exposed management interface. According to Perplexity, it did not gain access to the Amazon Bedrock AI service in either case. This account is based on the attacker's own records and has not been independently verified.",
+     "The tool used was the freely available agent framework CAIRN. Who is behind the campaign is unknown; the Cloud Security Alliance suspects the agent was mainly after computing capacity for AI models. \"One prompt can turn into hundreds of parallel tasks that route around failed checks on their own,\" Srinivas warned."
+    ]
+   }
+  }
+ ]
+}
