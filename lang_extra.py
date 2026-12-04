@@ -172,6 +172,8 @@ def merge(it, date):
     for l in EXTRA:
         if l not in PUBLISH_LANGS:
             continue
+        if isinstance(it.get(l), dict) and it[l].get('t'):
+            continue   # von der Redaktion selbst geschriebene Fassung (z. B. Games Special, Nedy 04.12.2026) hat Vorrang
         tr = _load(l, date).get(it['id'])
         if not tr or tr.get('flag'):
             continue   # keine oder markierte (nicht freigegebene) Übersetzung

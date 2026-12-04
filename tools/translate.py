@@ -536,6 +536,8 @@ def main():
             h = lang_extra.src_hash(it)
             need = []
             for l in langs:
+                if isinstance(it.get(l), dict) and it[l].get('t'):
+                    continue   # eigene Fassung der Redaktion vorhanden – nicht maschinell übersetzen (Nedy 04.12.2026)
                 fp = os.path.join(HERE, OUTD, l, f'{d["date"]}.json')
                 if fp not in store:
                     store[fp] = json.load(open(fp, encoding='utf-8')) if os.path.exists(fp) else {'date': d['date'], 'items': {}}
