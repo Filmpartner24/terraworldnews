@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "id": "google-medgemma-2-offene-medizin-modelle",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "yt": {
+    "id": "aZBP6Ay8YX4",
+    "ch": "Google for Developers",
+    "kind": "video",
+    "t": {
+     "de": "Introducing MedGemma 2",
+     "bg": "Introducing MedGemma 2",
+     "en": "Introducing MedGemma 2"
+    }
+   },
+   "src": [
+    {
+     "n": "SiliconANGLE – Google unveils MedGemma 2 to power AI agents in healthcare (04.12.2026)",
+     "u": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/"
+    },
+    {
+     "n": "Google for Developers – MedGemma, Health AI Developer Foundations (aktualisiert 03.12.2026)",
+     "u": "https://developers.google.com/health-ai-developer-foundations/medgemma"
+    },
+    {
+     "n": "Google AI Developers Forum – Introducing MedGemma 2 (04.12.2026)",
+     "u": "https://discuss.ai.google.dev/t/introducing-medgemma-2-our-most-advanced-open-model-for-healthcare/209597"
+    },
+    {
+     "n": "Google for Developers auf YouTube: Introducing MedGemma 2",
+     "u": "https://www.youtube.com/watch?v=aZBP6Ay8YX4"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-05/google-medgemma-2-offene-medizin-modelle.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Shixart1985",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Doctor_working_at_a_desk_using_a_computer_mouse_and_keyboard_in_a_medical_office_setting.jpg",
+    "alt": {
+     "de": "Symbolbild: Ärztin arbeitet in einer Praxis am Computer",
+     "bg": "Символна снимка: лекарка работи на компютър в кабинет",
+     "en": "Symbolic image: a doctor working at a computer in a medical office"
+    }
+   },
+   "de": {
+    "t": "KI-Helfer für die Klinik: Google gibt offenes Medizinmodell MedGemma 2 frei",
+    "d": "Die Modelle auf Basis von Gemma 4 können Patientendaten abfragen, klinische Werte berechnen und Quellen nennen. Für den Praxiseinsatz müssen Entwickler sie laut Google erst anpassen und prüfen.",
+    "body": [
+     "Google hat in dieser Woche MedGemma 2 veröffentlicht, die neue Generation seiner offenen KI-Modelle für Anwendungen im Gesundheitswesen. Sie bauen auf der Modellfamilie Gemma 4 auf und wurden laut dem Fachportal SiliconANGLE unter anderem mit anonymisierten Patientenakten, medizinischer Fachliteratur und diagnostischen Bildern nachtrainiert. Es gibt zwei Größen: ein Modell mit 26 Milliarden Parametern für leistungsstarke Rechner mit einer 80-Gigabyte-Grafikkarte und die kleinere Variante E4B, die auf einer einzelnen Grafikkarte mit 24 Gigabyte Speicher läuft; eine komprimierte Fassung ist für Smartphones und Tablets gedacht.",
+     "Neu ist vor allem, dass MedGemma 2 selbstständig Werkzeuge nutzen kann: Die Modelle können etwa freigegebene Patientendaten über Datenbankabfragen im Medizin-Datenstandard FHIR abrufen, klinische Punktwerte mit Python-Code in einer abgeschotteten Umgebung berechnen und Antworten mit Quellenangaben aus vorgelegten Leitlinien belegen. Verarbeitet werden Bilder aus Radiologie, Dermatologie, Augenheilkunde und Pathologie, klinische Texte und bei der kleinen Variante auch Audio.",
+     "Die Modelle stehen auf der Plattform Hugging Face und in Googles Cloud bereit. Google stellt klar, dass MedGemma kein klinisch geprüftes Produkt ist: Entwickler müssten die Modelle anpassen und ihre Leistung prüfen, bevor sie sie im Praxisbetrieb einsetzen. Das Video stellt MedGemma 2 vor."
+    ]
+   },
+   "bg": {
+    "t": "AI помощник за клиниката: Google пуска отворения медицински модел MedGemma 2",
+    "d": "Моделите на базата на Gemma 4 могат да извличат данни за пациенти, да изчисляват клинични показатели и да посочват източници. Според Google разработчиците трябва първо да ги адаптират и проверят.",
+    "body": [
+     "Google публикува тази седмица MedGemma 2 – новото поколение на своите отворени AI модели за приложения в здравеопазването. Те са изградени върху семейството модели Gemma 4 и според специализирания портал SiliconANGLE са допълнително обучени, наред с другото, с анонимизирани медицински досиета, медицинска литература и диагностични изображения. Има два размера: модел с 26 милиарда параметъра за мощни компютри с видеокарта с 80 гигабайта и по-малкият вариант E4B, който работи на една видеокарта с 24 гигабайта памет; компресирана версия е предназначена за смартфони и таблети.",
+     "Новото е преди всичко, че MedGemma 2 може самостоятелно да използва инструменти: моделите могат например да извличат разрешени данни за пациенти чрез заявки към бази данни в медицинския стандарт FHIR, да изчисляват клинични точкови оценки с код на Python в изолирана среда и да подкрепят отговорите си с цитати от предоставени насоки. Обработват се изображения от радиологията, дерматологията, офталмологията и патологията, клинични текстове, а при малкия вариант – и аудио.",
+     "Моделите са достъпни в платформата Hugging Face и в облака на Google. Google уточнява, че MedGemma не е клинично проверен продукт: разработчиците трябва да адаптират моделите и да проверят представянето им, преди да ги използват в реална работа. Видеото представя MedGemma 2."
+    ]
+   },
+   "en": {
+    "t": "AI helper for the clinic: Google releases open medical model MedGemma 2",
+    "d": "The models, based on Gemma 4, can query patient data, calculate clinical scores and cite sources. Google says developers must adapt and validate them before real-world use.",
+    "body": [
+     "Google this week released MedGemma 2, the new generation of its open AI models for healthcare applications. They are built on the Gemma 4 model family and, according to the trade site SiliconANGLE, were post-trained on anonymised patient records, medical literature and diagnostic images, among other data. There are two sizes: a 26-billion-parameter model for powerful machines with an 80-gigabyte graphics card and the smaller E4B variant, which runs on a single graphics card with 24 gigabytes of memory; a compressed version is aimed at smartphones and tablets.",
+     "The main new feature is that MedGemma 2 can use tools on its own: the models can, for example, retrieve authorised patient data through database queries in the FHIR medical data standard, calculate clinical scores with Python code in an isolated environment and back up answers with citations from supplied guidelines. They handle radiology, dermatology, ophthalmology and pathology images, clinical text and, in the smaller variant, audio.",
+     "The models are available on the Hugging Face platform and in Google's cloud. Google makes clear that MedGemma is not a clinical-grade product: developers need to adapt the models and validate their performance before using them in production. The video introduces MedGemma 2."
+    ]
+   }
+  },
+  {
+   "id": "google-pillowfort-spiele-baukasten",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "KI-Werkzeug",
+    "bg": "AI инструмент",
+    "en": "AI tool"
+   },
+   "yt": {
+    "id": "3Jp1vckrxhs",
+    "ch": "Google Labs",
+    "kind": "video",
+    "t": {
+     "de": "Meet Pillowfort",
+     "bg": "Meet Pillowfort",
+     "en": "Meet Pillowfort"
+    }
+   },
+   "src": [
+    {
+     "n": "Google Blog – Create 2D and 3D games with Google Labs' Pillowfort (03.12.2026)",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+    },
+    {
+     "n": "Google Labs auf YouTube: Meet Pillowfort",
+     "u": "https://www.youtube.com/watch?v=3Jp1vckrxhs"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-05/google-pillowfort-spiele-baukasten.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "TechEquity",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:VideoGame.jpg",
+    "alt": {
+     "de": "Symbolbild: Laptop mit einem Videospiel und Programmcode",
+     "bg": "Символна снимка: лаптоп с видеоигра и програмен код",
+     "en": "Symbolic image: laptop showing a video game and program code"
+    }
+   },
+   "de": {
+    "t": "Spiele per Skizze: Google Labs startet KI-Baukasten Pillowfort für 2D- und 3D-Games",
+    "d": "Mit dem Experiment Pillowfort sollen Nutzer Spiele aus einer Idee oder einer Zeichnung bauen und direkt im Bild verbessern. Zum Start ist es in sieben Ländern verfügbar – Deutschland ist nicht dabei.",
+    "body": [
+     "Google Labs hat am Donnerstag das Experiment Pillowfort vorgestellt, eine Arbeitsfläche im Browser, auf der Nutzer mithilfe von KI eigene 2D- und 3D-Spiele erstellen, verändern und teilen können. Das Werkzeug baut auf der Modellfamilie Gemini 4 auf. Als Ausgangspunkt dienen eine Idee in Textform, eine hochgeladene Skizze oder ein bestehendes Spiel, das weiterentwickelt wird.",
+     "Statt nur Befehle einzutippen, können Nutzer ein angehaltenes Spiel direkt bearbeiten: Sie umkreisen Stellen, zeichnen hinein oder heften Kommentare an, die die KI dann umsetzt. Laut Google übernimmt Pillowfort Routinearbeiten wie Grundeinrichtung, Programmcode und das Erzeugen von Grafiken, während die Nutzer die Kontrolle behalten. Hochgeladene Dateien werden nach Unternehmensangaben nicht zum Training der Modelle verwendet. Fertige Spiele lassen sich per Link teilen oder als ZIP-Datei herunterladen.",
+     "Erprobt haben Pillowfort unter anderem die Studios ustwo studios und plai. Zunächst steht das Experiment Nutzern ab 18 Jahren in den USA, Indien, Japan, Mexiko, Nigeria, Pakistan und auf den Philippinen offen; Interessierte in anderen Ländern können sich auf eine Warteliste setzen. Das Video stellt Pillowfort vor."
+    ]
+   },
+   "bg": {
+    "t": "Игри от скица: Google Labs пуска AI конструктора Pillowfort за 2D и 3D игри",
+    "d": "С експеримента Pillowfort потребителите могат да създават игри от идея или рисунка и да ги подобряват директно в картината. В началото е достъпен в седем държави – България не е сред тях.",
+    "body": [
+     "Google Labs представи в четвъртък експеримента Pillowfort – работна среда в браузъра, в която потребителите с помощта на AI могат да създават, променят и споделят собствени 2D и 3D игри. Инструментът е изграден върху семейството модели Gemini 4. За начало може да послужи идея в текстов вид, качена скица или съществуваща игра, която се доразвива.",
+     "Вместо само да въвеждат команди, потребителите могат да редактират директно спряна игра: ограждат места, рисуват върху нея или закачват коментари, които AI след това изпълнява. Според Google Pillowfort поема рутинната работа като първоначална настройка, програмен код и създаване на графики, а потребителите запазват контрола. Качените файлове по данни на компанията не се използват за обучение на моделите. Готовите игри могат да се споделят чрез линк или да се изтеглят като ZIP файл.",
+     "Pillowfort са изпробвали, наред с други, студията ustwo studios и plai. В началото експериментът е достъпен за потребители над 18 години в САЩ, Индия, Япония, Мексико, Нигерия, Пакистан и Филипините; желаещите от други държави могат да се запишат в списък с чакащи. Видеото представя Pillowfort."
+    ]
+   },
+   "en": {
+    "t": "Games from a sketch: Google Labs launches AI game builder Pillowfort for 2D and 3D",
+    "d": "With the Pillowfort experiment, users can build games from an idea or a drawing and refine them directly on screen. At launch it is available in seven countries.",
+    "body": [
+     "Google Labs on Thursday unveiled Pillowfort, an experimental browser-based canvas on which users can create, change and share their own 2D and 3D games with the help of AI. The tool is built on the Gemini 4 model family. Starting points can be an idea typed as text, an uploaded sketch or an existing game that is remixed.",
+     "Instead of only typing instructions, users can edit a paused game directly: they circle areas, draw on it or pin comments, which the AI then carries out. According to Google, Pillowfort handles routine work such as setup, code and asset generation while users stay in control. Google says uploaded files are not used to train its models. Finished games can be shared via a link or exported as a ZIP file.",
+     "Studios including ustwo studios and plai have tried out Pillowfort. Initially the experiment is open to users aged 18 and over in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines; people elsewhere can join a waitlist. The video introduces Pillowfort."
+    ]
+   }
+  },
+  {
+   "id": "nvidia-openshell-agenten-sicherheit",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "KI-Sicherheit",
+    "bg": "AI сигурност",
+    "en": "AI security"
+   },
+   "yt": {
+    "id": "c_D02NbFzhk",
+    "ch": "NVIDIA",
+    "kind": "video",
+    "t": {
+     "de": "Who Decides What an Agent Can Do?",
+     "bg": "Who Decides What an Agent Can Do?",
+     "en": "Who Decides What an Agent Can Do?"
+    }
+   },
+   "src": [
+    {
+     "n": "NVIDIA Blog – NVIDIA's Justin Boitano: Building the Technology Foundation for Safe, Secure Agents (01.12.2026)",
+     "u": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+    },
+    {
+     "n": "The Next Web – Nvidia unveils an AI agent server and Nemotron 4 Super, its next open model (01.12.2026)",
+     "u": "https://thenextweb.com/news/nvidia-vera-rtx-pro-server-openshell-ai-agents"
+    },
+    {
+     "n": "NVIDIA Blog – NVIDIA GTC Washington, D.C.: Building the Future of American Technology (30.11.–03.12.2026)",
+     "u": "https://blogs.nvidia.com/gtc-washington-dc-2026-news/"
+    },
+    {
+     "n": "NVIDIA auf YouTube: Who Decides What an Agent Can Do?",
+     "u": "https://www.youtube.com/watch?v=c_D02NbFzhk"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-05/nvidia-openshell-agenten-sicherheit.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Coolcaesar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+    "alt": {
+     "de": "Archivbild: Nvidia-Zentrale in Santa Clara, Kalifornien (2018)",
+     "bg": "Архивна снимка: централата на Nvidia в Санта Клара, Калифорния (2018)",
+     "en": "Archive image: Nvidia headquarters in Santa Clara, California (2018)"
+    }
+   },
+   "de": {
+    "t": "„Sicherheitsgurt für KI-Agenten“: Nvidia baut Kontrollsoftware OpenShell aus",
+    "d": "Auf seiner Konferenz GTC in Washington zeigte Nvidia, wie Unternehmen festlegen sollen, was KI-Agenten dürfen. Anthropic und CrowdStrike machen mit, dazu kommt ein neuer Server für Agenten.",
+    "body": [
+     "Nvidia hat auf seiner Konferenz GTC in Washington, D.C. (30. November bis 3. Dezember) neue Werkzeuge vorgestellt, mit denen Unternehmen KI-Agenten besser kontrollieren sollen. Im Mittelpunkt steht OpenShell, eine von Nvidia entwickelte Laufzeitsoftware, die Agenten von außen steuert: Unternehmen legen damit fest, auf welche Systeme, Daten und externen Dienste ein Agent zugreifen darf. Nvidia hat das Projekt der Open-Source-Stiftung Cloud Native Computing Foundation übergeben. „OpenShell ist der Dreipunktgurt für Agenten“, sagte Nvidia-Manager Justin Boitano – wie einst Volvo wolle man ihn der Branche frei zur Verfügung stellen.",
+     "Nach Nvidia-Angaben arbeiten Hunderte Organisationen mit OpenShell, darunter Anthropic: Beide Firmen zeigten, wie sich die Software mit selbst betriebenen Claude-Agenten verbinden lässt. Der Sicherheitsanbieter CrowdStrike hat sein Produkt Falcon Guardian eingebunden. Für schnelle Sicherheitsprüfungen setzt Nvidia zudem auf die Systeme Groq 3 LPX, auf denen Sicherheitsmodelle laut Hersteller bis zu 20-mal schneller laufen.",
+     "Außerdem kündigte Nvidia den Vera RTX PRO Server an, der Werkzeuge von KI-Agenten bei ausgewählten Aufgaben bis zu 200-mal schneller ausführen soll als reine x86-Server; Cisco, Dell, HPE und Lenovo wollen ihn ab dem ersten Halbjahr 2027 anbieten. Das nächste offene Modell Nemotron 4 Super zeigte Nvidia als Vorschau, erscheinen soll es Anfang 2027. Das Video erklärt, wie OpenShell funktioniert."
+    ]
+   },
+   "bg": {
+    "t": "„Предпазен колан за AI агенти“: Nvidia разширява софтуера за контрол OpenShell",
+    "d": "На конференцията си GTC във Вашингтон Nvidia показа как компаниите да определят какво могат AI агентите. Anthropic и CrowdStrike участват, добавя се и нов сървър за агенти.",
+    "body": [
+     "Nvidia представи на конференцията си GTC във Вашингтон (30 ноември – 3 декември) нови инструменти, с които компаниите да контролират по-добре AI агентите. В центъра е OpenShell – разработен от Nvidia софтуер за изпълнение, който управлява агентите отвън: с него компаниите определят до кои системи, данни и външни услуги има достъп даден агент. Nvidia предаде проекта на фондацията за отворен код Cloud Native Computing Foundation. „OpenShell е триточковият колан за агентите“, каза мениджърът на Nvidia Джъстин Бойтано – както някога Volvo, компанията искала да го предостави свободно на бранша.",
+     "По данни на Nvidia стотици организации работят с OpenShell, сред тях Anthropic: двете компании показаха как софтуерът се свързва със самостоятелно хоствани агенти Claude. Доставчикът на киберсигурност CrowdStrike е интегрирал своя продукт Falcon Guardian. За бързи проверки за сигурност Nvidia залага и на системите Groq 3 LPX, на които според производителя моделите за сигурност работят до 20 пъти по-бързо.",
+     "Освен това Nvidia обяви Vera RTX PRO Server, който при избрани задачи трябва да изпълнява инструментите на AI агентите до 200 пъти по-бързо от сървъри само с x86 процесори; Cisco, Dell, HPE и Lenovo ще го предлагат от първото полугодие на 2027 г. Следващият отворен модел Nemotron 4 Super беше показан като предварителна версия и се очаква в началото на 2027 г. Видеото обяснява как работи OpenShell."
+    ]
+   },
+   "en": {
+    "t": "A 'seatbelt for AI agents': Nvidia expands its OpenShell control software",
+    "d": "At its GTC conference in Washington, Nvidia showed how companies should decide what AI agents may do. Anthropic and CrowdStrike are on board, and there is a new server for agents.",
+    "body": [
+     "At its GTC conference in Washington, D.C. (30 November to 3 December), Nvidia presented new tools to help companies keep AI agents under control. At the centre is OpenShell, runtime software developed by Nvidia that governs agents from the outside: companies use it to set which systems, data and external services an agent may access. Nvidia has contributed the project to the open-source Cloud Native Computing Foundation. \"OpenShell is the three-point seatbelt for agents, and much like Volvo, we thought it was most important to freely license this to the industry,\" said Nvidia executive Justin Boitano.",
+     "According to Nvidia, hundreds of organisations work with OpenShell, including Anthropic: the two companies showed how the software connects with self-hosted Claude agents. Security firm CrowdStrike has integrated its Falcon Guardian product. For fast security checks, Nvidia is also promoting its Groq 3 LPX systems, on which it says safety and security models run up to 20 times faster.",
+     "Nvidia also announced the Vera RTX PRO Server, which is supposed to run AI agents' tools up to 200 times faster than x86-only servers on selected tasks; Cisco, Dell, HPE and Lenovo plan to offer it from the first half of 2027. Nvidia previewed its next open model, Nemotron 4 Super, which is due in early 2027. The video explains how OpenShell works."
+    ]
+   }
+  },
+  {
+   "id": "koenig-charles-ki-grundsaetze",
+   "s": "ai",
+   "mn": true,
+   "time": "12:35",
+   "kl": {
+    "de": "Regeln",
+    "bg": "Правила",
+    "en": "Rules"
+   },
+   "src": [
+    {
+     "n": "The Star (Reuters) – King Charles and tech giants set out principles for human-centred AI (04.12.2026)",
+     "u": "https://www.thestar.com.my/tech/tech-news/2026/12/04/king-charles-unveiling-039human-centered039-ai-principles-with-tech-giants"
+    },
+    {
+     "n": "3News – King Charles unveils 10 AI rules agreed with tech giants (04.12.2026)",
+     "u": "https://3news.com/tech/tech-giants-ten-ai-rules-king-charles"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-05/koenig-charles-ki-grundsaetze.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Ben Dance/Foreign, Commonwealth & Development Office",
+    "lic": "OGL 3",
+    "page": "https://commons.wikimedia.org/wiki/File:King_Charles_III_April_2025.jpg",
+    "alt": {
+     "de": "Archivbild: König Charles III. im April 2025 in Rom",
+     "bg": "Архивна снимка: крал Чарлз III през април 2025 г. в Рим",
+     "en": "Archive image: King Charles III in Rome in April 2025"
+    }
+   },
+   "de": {
+    "t": "König Charles stellt mit Tech-Konzernen zehn Grundsätze für menschenzentrierte KI vor",
+    "d": "Die freiwilligen „Dumfries House Principles“ entstanden mit Google DeepMind, OpenAI, Anthropic, Nvidia und anderen. Der König präsentierte sie am Freitag im Buckingham-Palast.",
+    "body": [
+     "König Charles III. hat am Freitag bei einem Empfang im Londoner Buckingham-Palast zehn Grundsätze für den Umgang mit künstlicher Intelligenz vorgestellt. Die sogenannten Dumfries House Principles wurden laut der Nachrichtenagentur Reuters gemeinsam mit Nvidia, OpenAI, Google DeepMind, Anthropic und weiteren Unternehmen erarbeitet; der ghanaische Sender 3News nennt außerdem Microsoft und Amazon. Den Anstoß gab ein Treffen, zu dem der König im September Technologie-Chefs nach Dumfries House in Schottland eingeladen hatte. Die Grundsätze sind freiwillig und kein Gesetz.",
+     "Dazu gehört laut 3News, an der Spitze der KI-Entwicklung umsichtig vorzugehen, Macht über KI kontrolliert und rechenschaftspflichtig zu halten und bei besonders folgenreichen Entscheidungen Menschen in der Verantwortung zu lassen. KI soll zudem von Grund auf sicher, ehrlich und transparent gebaut werden, Nutzen und Lasten fair verteilen und den Zugang zu Bildung erweitern – besonders für junge und benachteiligte Menschen.",
+     "Technischer Fortschritt und menschliche Werte seien „keine Gegensätze“, sondern könnten im Einklang miteinander entwickelt werden, sagte der König laut Reuters. „Die Entscheidungen werden unsere bleiben, die Folgen werden unsere bleiben, und die Zukunft wird letztlich von uns zu gestalten sein“, fügte er hinzu. An dem Empfang nahm auch Premierminister Andy Burnham teil."
+    ]
+   },
+   "bg": {
+    "t": "Крал Чарлз представи с технологични гиганти десет принципа за AI, ориентиран към човека",
+    "d": "Доброволните „Принципи от Дъмфрис Хаус“ са създадени с Google DeepMind, OpenAI, Anthropic, Nvidia и други. Кралят ги представи в петък в Бъкингамския дворец.",
+    "body": [
+     "Крал Чарлз III представи в петък на прием в Бъкингамския дворец в Лондон десет принципа за работа с изкуствения интелект. Т. нар. Принципи от Дъмфрис Хаус са разработени според агенция Ройтерс съвместно с Nvidia, OpenAI, Google DeepMind, Anthropic и други компании; ганайската медия 3News посочва също Microsoft и Amazon. Поводът е среща, на която кралят покани през септември ръководители от технологичния сектор в Дъмфрис Хаус в Шотландия. Принципите са доброволни и не са закон.",
+     "Според 3News сред тях е предпазливост в най-напредналите области на развитието на AI, контролирана и подотчетна власт върху AI и запазване на отговорността на хората при особено важни решения. AI трябва също така по замисъл да бъде безопасен, честен и прозрачен, да разпределя справедливо ползите и тежестите и да разширява достъпа до образование – особено за младите и хората в неравностойно положение.",
+     "Технологичният напредък и човешките ценности „не са противоположни сили“, а могат да се развиват в хармония, заяви кралят според Ройтерс. „Решенията ще останат наши, последствията ще останат наши, а бъдещето в крайна сметка ще бъде наше да го оформим“, добави той. На приема присъства и премиерът Анди Бърнам."
+    ]
+   },
+   "en": {
+    "t": "King Charles and tech giants unveil ten principles for human-centred AI",
+    "d": "The voluntary 'Dumfries House Principles' were developed with Google DeepMind, OpenAI, Anthropic, Nvidia and others. The King presented them at Buckingham Palace on Friday.",
+    "body": [
+     "King Charles III on Friday presented ten principles for dealing with artificial intelligence at a reception at Buckingham Palace in London. According to the Reuters news agency, the so-called Dumfries House Principles were developed together with Nvidia, OpenAI, Google DeepMind, Anthropic and other companies; Ghana's 3News also names Microsoft and Amazon. They grew out of a meeting in September to which the King invited technology leaders at Dumfries House in Scotland. The principles are voluntary and not law.",
+     "According to 3News, they include being prudent at the frontier of AI development, keeping power over AI checked and accountable, and keeping humans accountable for the highest-stakes decisions. AI should also be safe, honest and transparent by design, share benefits and burdens fairly and widen access to education, especially for young and disadvantaged people.",
+     "\"The principles ... reflect an understanding that technological progress and human values are not opposing forces, but can be developed in harmony with one another,\" the King said, according to Reuters. \"The decisions will remain ours; the consequences will remain ours; and the future, ultimately, will remain ours to shape,\" he added. Prime Minister Andy Burnham also attended the reception."
+    ]
+   }
+  },
+  {
+   "id": "cognition-devin-finanzierung-78-milliarden",
+   "s": "ai",
+   "mn": true,
+   "time": "12:35",
+   "kl": {
+    "de": "Finanzierung",
+    "bg": "Финансиране",
+    "en": "Funding"
+   },
+   "src": [
+    {
+     "n": "Cognition – Cognition at $78B: Building and Securing the World's Software (03.12.2026)",
+     "u": "https://cognition.com/blog/cognition-at-78b"
+    },
+    {
+     "n": "PYMNTS – Cognition Reaches $78 Billion Valuation in Third Funding Round This Year (03.12.2026)",
+     "u": "https://www.pymnts.com/news/investment-tracker/2026/cognition-reaches-78-billion-valuation-in-third-funding-round-this-year/"
+    },
+    {
+     "n": "Unite.AI – Cognition Raises Over $3B at $78B Valuation to Scale AI Agents (12/2026)",
+     "u": "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-05/cognition-devin-finanzierung-78-milliarden.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "ICPCNews",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scott_Wu_at_the_2016_ACM-ICPC_World_Finals.jpg",
+    "alt": {
+     "de": "Archivbild: Cognition-Mitgründer Scott Wu bei einem Programmierwettbewerb 2016",
+     "bg": "Архивна снимка: съоснователят на Cognition Скот У на състезание по програмиране през 2016 г.",
+     "en": "Archive image: Cognition co-founder Scott Wu at a programming contest in 2016"
+    }
+   },
+   "de": {
+    "t": "78 Milliarden Dollar wert: Devin-Entwickler Cognition sammelt über 3 Milliarden ein",
+    "d": "Das US-Start-up hinter dem KI-Programmieragenten Devin hat seinen Wert binnen drei Monaten erneut kräftig gesteigert. Der hochgerechnete Jahresumsatz liegt laut Firma bei über 1,4 Milliarden Dollar.",
+    "body": [
+     "Das US-Unternehmen Cognition, Entwickler des KI-Programmieragenten Devin, hat in einer neuen Finanzierungsrunde mehr als drei Milliarden Dollar eingesammelt. Die Investoren bewerten das Start-up dabei mit 78 Milliarden Dollar, wie Cognition am Donnerstag mitteilte. Angeführt wurde die Runde von den Wagniskapitalgebern Founders Fund, General Catalyst, Lightspeed, Khosla Ventures und Avenir.",
+     "Es ist bereits die dritte Finanzierungsrunde in diesem Jahr: Im Mai hatte Cognition bei einer Bewertung von 26 Milliarden Dollar mehr als eine Milliarde eingesammelt, im September bei 48 Milliarden Dollar mehr als zwei Milliarden. Seit September stieg der hochgerechnete Jahresumsatz nach Firmenangaben von knapp 900 Millionen auf über 1,4 Milliarden Dollar. Die Zahl der täglich übernommenen Code-Änderungen von Devin sei seither um 95 Prozent gestiegen; die US-Großbank Citi setze Devin bei 14.000 Entwicklern ein.",
+     "Als Schwerpunkte nennt Cognition KI-Agenten, die wie ein Team von Kollegen arbeiten, und die Absicherung von Software. Schon rund 20 Prozent der Devin-Sitzungen drehten sich um Sicherheitsaufgaben, schreibt das Unternehmen."
+    ]
+   },
+   "bg": {
+    "t": "Оценка от 78 млрд. долара: създателят на Devin Cognition набира над 3 млрд.",
+    "d": "Американският стартъп зад AI агента за програмиране Devin отново повиши силно стойността си за три месеца. Годишните приходи на база текущ темп са над 1,4 млрд. долара според компанията.",
+    "body": [
+     "Американската компания Cognition, разработчик на AI агента за програмиране Devin, набра в нов кръг на финансиране над три милиарда долара. Инвеститорите оценяват стартъпа на 78 милиарда долара, съобщи Cognition в четвъртък. Кръгът е воден от фондовете за рисков капитал Founders Fund, General Catalyst, Lightspeed, Khosla Ventures и Avenir.",
+     "Това е вече третият кръг на финансиране тази година: през май Cognition набра над един милиард при оценка от 26 милиарда долара, а през септември – над два милиарда при 48 милиарда долара. От септември годишните приходи на база текущ темп са нараснали по данни на компанията от близо 900 милиона на над 1,4 милиарда долара. Броят на ежедневно приеманите промени в кода от Devin се е увеличил оттогава с 95 процента; американската банка Citi използва Devin при 14 000 разработчици.",
+     "Като приоритети Cognition посочва AI агенти, които работят като екип от колеги, и защитата на софтуера. Вече около 20 процента от сесиите с Devin са свързани със задачи по сигурността, пише компанията."
+    ]
+   },
+   "en": {
+    "t": "Valued at $78 billion: Devin maker Cognition raises more than $3 billion",
+    "d": "The US start-up behind the AI coding agent Devin has again sharply increased its valuation within three months. The company says its revenue run rate now exceeds $1.4 billion.",
+    "body": [
+     "US company Cognition, developer of the AI coding agent Devin, has raised more than three billion dollars in a new funding round. Investors value the start-up at 78 billion dollars, Cognition announced on Thursday. The round was led by venture investors Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir.",
+     "It is already the third funding round this year: in May, Cognition raised more than one billion dollars at a valuation of 26 billion, and in September more than two billion at 48 billion. Since September, its revenue run rate has grown from nearly 900 million to more than 1.4 billion dollars, according to the company. Daily merged code changes by Devin have risen 95 percent since then, it says, and US bank Citi has deployed Devin across 14,000 engineers.",
+     "Cognition names its priorities as AI agents that work like a team of coworkers and securing software. Around 20 percent of Devin sessions already involve security work, the company writes."
+    ]
+   }
+  },
+  {
+   "id": "deepseek-offene-modelle-zurueckhalten",
+   "s": "ai",
+   "mn": true,
+   "time": "12:35",
+   "kl": {
+    "de": "KI-Sicherheit",
+    "bg": "AI сигурност",
+    "en": "AI safety"
+   },
+   "src": [
+    {
+     "n": "Cyber Security News – DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks (04.12.2026)",
+     "u": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-05/deepseek-offene-modelle-zurueckhalten-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: DeepSeek könnte Spitzenmodelle teils zurückhalten",
+     "bg": "Заглавна графика: DeepSeek може да задържа част от най-силните си модели",
+     "en": "Title graphic: DeepSeek may hold back some top models"
+    }
+   },
+   "de": {
+    "t": "Mehr Vorsicht bei offenen Modellen: DeepSeek könnte Spitzenmodelle teils zurückhalten",
+    "d": "Das chinesische KI-Unternehmen hat eine Risikorichtlinie veröffentlicht. Besonders leistungsfähige Modelle sollen nur nach zusätzlicher Prüfung zum Herunterladen freigegeben werden.",
+    "body": [
+     "Das chinesische KI-Unternehmen DeepSeek, bekannt für frei herunterladbare Sprachmodelle, will seine leistungsfähigsten Modelle künftig möglicherweise nicht mehr in jedem Fall offen veröffentlichen. Das geht laut dem Fachportal Cyber Security News aus einer im Dezember veröffentlichten Risikorichtlinie hervor. Offene Veröffentlichungen sollen damit nicht enden; ein konkretes Modell, das zurückgehalten wurde, hat DeepSeek bislang nicht genannt.",
+     "Die Richtlinie bewertet vier Risikobereiche getrennt: Cyberangriffe, chemische und biologische Gefahren, schädliche Manipulation und den Verlust menschlicher Kontrolle. Modelle, die das stärkste bereits frei verfügbare Vergleichsmodell erreichen oder übertreffen, aber unter den führenden nicht frei zugänglichen Systemen bleiben, werden zusätzlich geprüft; ihre Freigabe braucht die Zustimmung der Ethikkommission von DeepSeek. Für die höchste Stufe müssen Prüfer einen Sicherheitsabstand zur Schwelle für inakzeptable Schäden belegen.",
+     "Alle Kandidaten für eine offene Veröffentlichung werden demnach mit abgeschalteten Schutzfiltern getestet, weil die Filter des Online-Dienstes bei heruntergeladenen Modellen nicht greifen. Zu jedem allgemeinen Modell soll eine Modellkarte erscheinen. Die konkreten Testwerte, auf denen die Entscheidungen beruhen, legt die Richtlinie laut dem Bericht nicht offen."
+    ]
+   },
+   "bg": {
+    "t": "Повече предпазливост при отворените модели: DeepSeek може да задържа най-силните си",
+    "d": "Китайската AI компания публикува политика за рисковете. Особено мощните модели ще бъдат пускани за изтегляне само след допълнителна проверка.",
+    "body": [
+     "Китайската AI компания DeepSeek, известна със свободно изтегляемите си езикови модели, може в бъдеще да не публикува открито най-мощните си модели във всеки случай. Това следва според специализирания портал Cyber Security News от политика за рисковете, публикувана през декември. Отворените публикации няма да спрат; DeepSeek досега не е посочила конкретен модел, който е бил задържан.",
+     "Политиката оценява отделно четири области на риск: кибератаки, химически и биологични опасности, вредна манипулация и загуба на човешки контрол. Модели, които достигат или надминават най-силния вече свободно достъпен сравнителен модел, но остават под водещите затворени системи, минават допълнителна проверка; пускането им изисква одобрение от етичната комисия на DeepSeek. За най-високото ниво проверяващите трябва да докажат запас на сигурност до прага на неприемлива вреда.",
+     "Всички кандидати за открита публикация се тестват с изключени защитни филтри, тъй като филтрите на онлайн услугата не действат при изтеглените модели. За всеки модел с общо предназначение ще излиза карта на модела. Конкретните резултати от тестовете, на които се основават решенията, според публикацията не се оповестяват."
+    ]
+   },
+   "en": {
+    "t": "More caution with open models: DeepSeek may hold back some of its top models",
+    "d": "The Chinese AI company has published a risk policy. Particularly capable models are to be released for download only after additional review.",
+    "body": [
+     "Chinese AI company DeepSeek, known for its freely downloadable language models, may no longer release its most capable models openly in every case. That is according to a risk policy published in December, as reported by the trade site Cyber Security News. Open releases are not ending, and DeepSeek has not yet named any specific model it has withheld.",
+     "The policy assesses four risk areas separately: cyberattacks, chemical and biological harm, harmful manipulation and loss of human control. Models that match or exceed the strongest openly available reference model but remain below the leading controlled systems undergo additional review, and their release requires approval from DeepSeek's ethics committee. For the highest tier, reviewers must document a safety buffer below the threshold for unacceptable harm.",
+     "All candidates for open release are tested with service-level safeguards switched off, because the filters of the online service do not apply to downloaded weights. A model card is to be published with each general-purpose model. According to the report, the policy does not disclose the specific scores on which decisions are based."
+    ]
+   }
+  }
+ ]
+}
