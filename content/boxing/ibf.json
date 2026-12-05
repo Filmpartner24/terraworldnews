@@ -10,7 +10,7 @@
   "de": "International Boxing Federation",
   "en": "International Boxing Federation"
  },
- "asof": "2026-12-04",
+ "asof": "2026-12-05",
  "champions": [
   {
    "div": {
@@ -210,23 +210,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-04",
-   "place": "The Venue, Riad, Saudi-Arabien",
-   "f1": "Aaron McKenna",
-   "f2": "Jevgenijs Aleksejevs",
-   "div": {
-    "bg": "Средна категория",
-    "de": "Mittelgewicht",
-    "en": "Middleweight"
-   },
-   "title": {
-    "bg": "Световна титла на IBF",
-    "de": "IBF-WM",
-    "en": "IBF world title"
-   },
-   "note": "Hauptkampf Zuffa Boxing 14; beide beim offiziellen Wiegen 160 lb (UFC.com, 03.12.2026)"
-  },
-  {
    "date": "2026-12-19",
    "place": "Chase Center, San Francisco, USA",
    "f1": "Devin Haney",
@@ -262,6 +245,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-04",
+   "place": "The Venue, Riad, Saudi-Arabien",
+   "f1": "Aaron McKenna",
+   "f2": "Jevgenijs Aleksejevs",
+   "res": {
+    "bg": "единодушно съдийско решение (120-108, 120-108, 120-108)",
+    "de": "einstimmig nach Punkten (120-108, 120-108, 120-108)",
+    "en": "unanimous decision (120-108, 120-108, 120-108)"
+   },
+   "div": {
+    "bg": "Средна категория",
+    "de": "Mittelgewicht",
+    "en": "Middleweight"
+   },
+   "title": {
+    "bg": "Световна титла на IBF",
+    "de": "IBF-WM",
+    "en": "IBF world title"
+   }
+  },
   {
    "date": "2026-11-27",
    "place": "Ringerpalast, Ufa, Russland",
@@ -544,6 +548,14 @@
   {
    "n": "UFC.com, 03.12.2026",
    "u": "https://www.ufc.com/news/official-weigh-results-zuffa-boxing-14"
+  },
+  {
+   "n": "The Irish Times, 04.12.2026",
+   "u": "https://www.irishtimes.com/sport/boxing/2026/12/04/aaron-mckenna-defends-middleweight-world-title-with-unanimous-decision/"
+  },
+  {
+   "n": "RTÉ Sport, 04.12.2026",
+   "u": "https://www.rte.ie/sport/boxing/2026/1204/1601764-mckennas-first-title-defence-ends-in-comfortable-victory/"
   }
  ]
 }
