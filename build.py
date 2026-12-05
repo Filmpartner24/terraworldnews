@@ -1941,25 +1941,25 @@ def film_week(l, day0):
                   + f'<p>{e(r.get("country", ""))}' + (f' · {e(Z["dir"])}: {e(r["dir"])}' if r.get('dir') else '') + '</p>'
                   + (f'<a class="gr-more" href="{art_url(m, l)}">{e(Z["toart"])}</a>' if m and l in m else '') + '</article>')
     return f'<section class="mp-sow"><h2 class="gp-h">★ {e(Z["week"])} <small>{e(Z["week_n"])}</small></h2><div class="sow-grid">{cards}</div></section>'
-UTD = {'de': dict(kick='In eigener Sache · Startschuss für unsere Trilogie', tag='Bleib im Licht.', sub='Die Sci-Fi-Horror-Trilogie von Nedy John Cross',
+UTD = {'de': dict(kick='In eigener Sache · Startschuss für unsere Trilogie', tag='Bleib im Licht.', sub='Eine Sci-Fi-Horror-Trilogie in drei Teilen von Nedy John Cross',
                   intro='Unter den Bergen Bulgariens erwacht etwas. Die Drehbücher aller drei Teile sind fertig geschrieben – jetzt fällt der Startschuss für UNDER THE DARK. Vor uns liegt eine Reise über viele Jahre: drei Filme, drei Generationen, eine Welt ohne Licht. Eine internationale Koproduktion aus den USA, Deutschland und Bulgarien.',
                   parts=('Teil 1', 'Teil 2', 'Teil 3'), status='Projektstart · Drehbücher fertig · Teil 1 bis 3 in Entwicklung', cta='Zur Trilogie auf underthedark.com', more='Mehr erfahren', cr='Konzeptbilder: © 2026 Nedy John Cross', url='https://www.underthedark.com/de/'),
-       'bg': dict(kick='Наша продукция · Старт на нашата трилогия', tag='Остани в светлината.', sub='Научнофантастичната хорър трилогия на Неди Джон Крос',
+       'bg': dict(kick='Наша продукция · Старт на нашата трилогия', tag='Остани в светлината.', sub='Научнофантастична хорър трилогия в три части от Неди Джон Крос',
                   intro='Нещо се пробужда под планините на България. Сценариите и на трите части са завършени – сега даваме старт на UNDER THE DARK. Пред нас е пътуване, което ще продължи години: три филма, три поколения, един свят без светлина. Международна копродукция между САЩ, Германия и България.',
                   parts=('Част 1', 'Част 2', 'Част 3'), status='Старт на проекта · Сценариите са готови · Части 1 до 3 в разработка', cta='Към трилогията на underthedark.com', more='Научи повече', cr='Концептуални изображения: © 2026 Nedy John Cross', url='https://www.underthedark.com/bg/'),
-       'en': dict(kick='Our own production · The journey begins', tag='Stay in the light.', sub='The sci-fi horror trilogy by Nedy John Cross',
+       'en': dict(kick='Our own production · The journey begins', tag='Stay in the light.', sub='A sci-fi horror trilogy in three parts by Nedy John Cross',
                   intro='Something is waking beneath the mountains of Bulgaria. The screenplays for all three parts are finished – and now UNDER THE DARK officially gets under way. Ahead of us lies a journey of many years: three films, three generations, a world without light. An international co-production between the USA, Germany and Bulgaria.',
                   parts=('Part 1', 'Part 2', 'Part 3'), status='Project launch · Screenplays complete · Parts 1 to 3 in development', cta='Discover the trilogy at underthedark.com', more='Learn more', cr='Concept art: © 2026 Nedy John Cross', url='https://www.underthedark.com/')}
 def utd_banner(l):
     """UNDER THE DARK – Ankündigung der eigenen Trilogie auf der Film-Startseite, direkt unter dem Kategorie-Kasten (Nedy 05.12.2026)."""
     U = UTD[l]; ps = ('How It All Began', 'The Invasion', 'The Sun Warriors')
-    posters = ''.join(f'<figure class="utd-p utd-p{i}"><img src="/assets/film/utd-p{i}.webp" alt="UNDER THE DARK – {e(p)}" width="400" height="600" loading="lazy"><figcaption><b>{e(U["parts"][i - 1])}</b>{e(p)}</figcaption></figure>' for i, p in enumerate(ps, 1))
+    tri = ''.join(f'<span><b>{e(U["parts"][i])}</b>{e(p)}</span>' for i, p in enumerate(ps))
     return (f'<a class="utd" href="{U["url"]}" target="_blank" rel="noopener" aria-label="UNDER THE DARK – {e(U["cta"])}">'
             f'<div class="utd-txt"><p class="utd-kick"><span class="utd-dot"></span>{e(U["kick"])}</p>'
-            f'<img class="utd-logo" src="/assets/film/utd-logo.webp" alt="UNDER THE DARK" width="1020" height="400">'
-            f'<p class="utd-sub">{e(U["sub"])}</p><p class="utd-intro">{e(U["intro"])}</p>'
+            f'<img class="utd-logo" src="/assets/film/utd-logo.webp" alt="UNDER THE DARK" width="800" height="400">'
+            f'<p class="utd-sub">{e(U["sub"])}</p><p class="utd-tri">{tri}</p><p class="utd-intro">{e(U["intro"])}</p>'
             f'<p class="utd-st">{e(U["status"])}</p><span class="utd-more">{e(U["more"])} →</span></div>'
-            f'<div class="utd-ps">{posters}</div><p class="utd-cr">{e(U["cr"])}</p></a>')
+            f'<p class="utd-cr">{e(U["cr"])}</p></a>')
 def film_extras(l, its, day0, cat=None):
     """(oben, mitte, nach Festivals) für die Film-Seite."""
     Z = FZU[l]
