@@ -2153,7 +2153,7 @@ background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 26%,#0a1030),color
 .mg-x{min-height:64px}
 .mg-x b{font-size:15px}
 /* UNDER THE DARK – Trilogie-Ankündigung auf der Film-Seite (Nedy 05.12.2026) */
-.utd{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;margin:18px 0 22px;padding:30px 32px 38px;border-radius:14px;overflow:hidden;isolation:isolate;text-decoration:none;color:#e6f2ff;background:#05080d url(/assets/film/utd-bg.webp) center/cover no-repeat;box-shadow:0 0 0 1px #12324a,0 10px 40px rgba(0,0,0,.55),0 0 46px rgba(56,189,248,.18)}
+.utd{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;margin:18px 0 22px;padding:30px 32px 38px;border-radius:14px;overflow:hidden;isolation:isolate;text-decoration:none;color:#e6f2ff;background:#05080d url(/assets/film/utd-bg.webp) center/cover no-repeat;box-shadow:0 0 0 1px #12324a,0 10px 40px rgba(0,0,0,.55),0 0 46px rgba(56,189,248,.18)}
 .utd::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,6,11,.96) 0%,rgba(3,6,11,.82) 48%,rgba(3,6,11,.35) 100%),radial-gradient(circle at 20% 110%,rgba(56,189,248,.25),transparent 55%)}
 .utd::after{content:"";position:absolute;inset:0;border-radius:14px;padding:2px;background:linear-gradient(120deg,#0ea5e9,#e2e8f0,#ef4444,#0ea5e9);background-size:300% 100%;animation:utdglow 9s linear infinite;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 @keyframes utdglow{to{background-position:300% 0}}
@@ -2166,14 +2166,13 @@ background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 26%,#0a1030),color
 .utd-st{margin:12px 0 0;font-size:13px;font-weight:700;letter-spacing:.06em;color:#7dd3fc}
 .utd-cta{display:inline-block;margin-top:18px;padding:12px 22px;border-radius:999px;background:linear-gradient(90deg,#0284c7,#38bdf8);color:#fff;font-weight:800;font-size:14px;letter-spacing:.05em;box-shadow:0 6px 24px rgba(56,189,248,.45);transition:transform .2s}
 .utd:hover .utd-cta{transform:translateX(5px)}
-.utd-ps{display:flex;justify-content:center;align-items:flex-end;padding:10px 0}
-.utd-p{position:relative;margin:0 -14px;width:34%;transition:transform .35s}
-.utd-p img{display:block;width:100%;height:auto;border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.12)}
-.utd-p1{transform:rotate(-7deg) translateY(10px);z-index:1}.utd-p2{transform:scale(1.08);z-index:2}.utd-p3{transform:rotate(7deg) translateY(10px);z-index:1}
-.utd:hover .utd-p1{transform:rotate(-10deg) translate(-8px,6px)}.utd:hover .utd-p3{transform:rotate(10deg) translate(8px,6px)}.utd:hover .utd-p2{transform:scale(1.12)}
-.utd-p figcaption{margin-top:8px;text-align:center;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#cbd5e1}
-.utd-p figcaption b{display:block;color:#7dd3fc;font-size:10.5px}
+.utd-ps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start;padding:6px 0}
+.utd-p{position:relative;margin:0;transition:transform .3s}
+.utd-p img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 12px 30px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.12)}
+.utd-p:hover{transform:translateY(-4px)}
+.utd-p figcaption{margin-top:10px;text-align:center;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#e2e8f0;line-height:1.35}
+.utd-p figcaption b{display:block;color:#7dd3fc;font-size:11px;letter-spacing:.14em}
 .utd-cr{position:absolute;right:14px;bottom:8px;margin:0;font-size:11px;color:#94a3b8}
 @media (prefers-reduced-motion:reduce){.utd::after,.utd-dot{animation:none}.utd-p{transition:none}}
-@media (max-width:900px){.utd{grid-template-columns:1fr;padding:24px 18px 34px}.utd-ps{order:-1}.utd-p{width:30%}.utd-tag{font-size:22px}}
-@media (max-width:520px){.utd-intro{font-size:15px}.utd-p figcaption{display:none}.utd-p{margin:0 -10px}}
+@media (max-width:900px){.utd{grid-template-columns:1fr;padding:24px 18px 34px}.utd-ps{order:-1}.utd-tag{font-size:22px}}
+@media (max-width:520px){.utd-intro{font-size:15px}.utd-ps{gap:10px}.utd-p figcaption{font-size:10px}.utd-p figcaption b{font-size:9.5px}}

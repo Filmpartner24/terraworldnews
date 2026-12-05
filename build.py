@@ -1941,15 +1941,15 @@ def film_week(l, day0):
                   + f'<p>{e(r.get("country", ""))}' + (f' · {e(Z["dir"])}: {e(r["dir"])}' if r.get('dir') else '') + '</p>'
                   + (f'<a class="gr-more" href="{art_url(m, l)}">{e(Z["toart"])}</a>' if m and l in m else '') + '</article>')
     return f'<section class="mp-sow"><h2 class="gp-h">★ {e(Z["week"])} <small>{e(Z["week_n"])}</small></h2><div class="sow-grid">{cards}</div></section>'
-UTD = {'de': dict(kick='In eigener Sache · Eigenproduktion', tag='Bleib im Licht.', sub='Die Sci-Fi-Horror-Trilogie von Nedy John Cross',
-                  intro='Unter den Bergen Bulgariens erwacht etwas. Drei Filme, drei Generationen, eine Welt ohne Licht – eine internationale Koproduktion aus den USA, Deutschland und Bulgarien.',
-                  parts=('Teil 1', 'Teil 2', 'Teil 3'), status='In Entwicklung · Alle drei Drehbücher fertig', cta='Zur Trilogie auf underthedark.com', cr='Konzeptbilder: © 2026 Nedy John Cross', url='https://www.underthedark.com/de/'),
-       'bg': dict(kick='Наша продукция', tag='Остани в светлината.', sub='Научнофантастичната хорър трилогия на Неди Джон Крос',
-                  intro='Нещо се пробужда под планините на България. Три филма, три поколения, един свят без светлина – международна копродукция между САЩ, Германия и България.',
-                  parts=('Част 1', 'Част 2', 'Част 3'), status='В разработка · И трите сценария са готови', cta='Към трилогията на underthedark.com', cr='Концептуални изображения: © 2026 Nedy John Cross', url='https://www.underthedark.com/bg/'),
-       'en': dict(kick='Our own production', tag='Stay in the light.', sub='The sci-fi horror trilogy by Nedy John Cross',
-                  intro='Something is waking beneath the mountains of Bulgaria. Three films, three generations, a world without light – an international co-production between the USA, Germany and Bulgaria.',
-                  parts=('Part 1', 'Part 2', 'Part 3'), status='In development · All three screenplays complete', cta='Discover the trilogy at underthedark.com', cr='Concept art: © 2026 Nedy John Cross', url='https://www.underthedark.com/')}
+UTD = {'de': dict(kick='In eigener Sache · Startschuss für unsere Trilogie', tag='Bleib im Licht.', sub='Die Sci-Fi-Horror-Trilogie von Nedy John Cross',
+                  intro='Unter den Bergen Bulgariens erwacht etwas. Die Drehbücher aller drei Teile sind fertig geschrieben – jetzt fällt der Startschuss für UNDER THE DARK. Vor uns liegt eine Reise über viele Jahre: drei Filme, drei Generationen, eine Welt ohne Licht. Eine internationale Koproduktion aus den USA, Deutschland und Bulgarien.',
+                  parts=('Teil 1', 'Teil 2', 'Teil 3'), status='Projektstart · Drehbücher fertig · Teil 1 bis 3 in Entwicklung', cta='Zur Trilogie auf underthedark.com', cr='Konzeptbilder: © 2026 Nedy John Cross', url='https://www.underthedark.com/de/'),
+       'bg': dict(kick='Наша продукция · Старт на нашата трилогия', tag='Остани в светлината.', sub='Научнофантастичната хорър трилогия на Неди Джон Крос',
+                  intro='Нещо се пробужда под планините на България. Сценариите и на трите части са завършени – сега даваме старт на UNDER THE DARK. Пред нас е пътуване, което ще продължи години: три филма, три поколения, един свят без светлина. Международна копродукция между САЩ, Германия и България.',
+                  parts=('Част 1', 'Част 2', 'Част 3'), status='Старт на проекта · Сценариите са готови · Части 1 до 3 в разработка', cta='Към трилогията на underthedark.com', cr='Концептуални изображения: © 2026 Nedy John Cross', url='https://www.underthedark.com/bg/'),
+       'en': dict(kick='Our own production · The journey begins', tag='Stay in the light.', sub='The sci-fi horror trilogy by Nedy John Cross',
+                  intro='Something is waking beneath the mountains of Bulgaria. The screenplays for all three parts are finished – and now UNDER THE DARK officially gets under way. Ahead of us lies a journey of many years: three films, three generations, a world without light. An international co-production between the USA, Germany and Bulgaria.',
+                  parts=('Part 1', 'Part 2', 'Part 3'), status='Project launch · Screenplays complete · Parts 1 to 3 in development', cta='Discover the trilogy at underthedark.com', cr='Concept art: © 2026 Nedy John Cross', url='https://www.underthedark.com/')}
 def utd_banner(l):
     """UNDER THE DARK – Ankündigung der eigenen Trilogie auf der Film-Startseite, direkt unter dem Kategorie-Kasten (Nedy 05.12.2026)."""
     U = UTD[l]; ps = ('How It All Began', 'The Invasion', 'The Sun Warriors')
