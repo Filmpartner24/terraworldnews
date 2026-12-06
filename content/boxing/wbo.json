@@ -10,7 +10,7 @@
   "de": "World Boxing Organization",
   "en": "World Boxing Organization"
  },
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "champions": [
   {
    "div": {
@@ -30,7 +30,12 @@
    },
    "limit": "bis 90,7 kg (200 lb)",
    "name": "David Benavidez",
-   "country": "USA"
+   "country": "USA",
+   "note": {
+    "bg": "от 05.12.2026 държи и титлата на WBC",
+    "de": "seit 05.12.2026 auch WBC-Weltmeister",
+    "en": "also WBC champion since 05.12.2026"
+   }
   },
   {
    "div": {
@@ -215,23 +220,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-05",
-   "place": "Glendale (Arizona), USA",
-   "f1": "David Benavidez",
-   "f2": "Michał Cieślak",
-   "div": {
-    "bg": "Първа тежка категория",
-    "de": "Cruisergewicht",
-    "en": "Cruiserweight"
-   },
-   "title": {
-    "bg": "Обединителен мач (вкл. WBO)",
-    "de": "Vereinigungskampf (u. a. WBO-WM)",
-    "en": "Unification (incl. WBO title)"
-   },
-   "note": "Desert Diamond Arena; WBA-, WBO- und WBC-Titel; am 22.10.2026 offiziell angekündigt (Ring Magazine, MiddleEasy)"
-  },
-  {
    "date": "2026-12-12",
    "place": "Jekaterinburg (UMMC Arena), Russland",
    "f1": "Dmitry Bivol",
@@ -334,6 +322,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-05",
+   "place": "Glendale (Arizona), USA",
+   "f1": "David Benavidez",
+   "f2": "Michał Cieślak",
+   "res": {
+    "bg": "TKO 3. рунд (2:19), два нокдауна",
+    "de": "TKO 3. Runde (2:19), zwei Niederschläge",
+    "en": "TKO round 3 (2:19), two knockdowns"
+   },
+   "div": {
+    "bg": "Първа тежка категория",
+    "de": "Cruisergewicht",
+    "en": "Cruiserweight"
+   },
+   "title": {
+    "bg": "Обединителен мач (вкл. WBO)",
+    "de": "Vereinigungskampf (u. a. WBO-WM)",
+    "en": "Unification (incl. WBO title)"
+   }
+  },
   {
    "date": "2026-11-29",
    "place": "Ryogoku Kokugikan, Tokio, Japan",
@@ -463,6 +472,10 @@
   }
  ],
  "src": [
+  {
+   "n": "ESPN, 06.12.2026",
+   "u": "https://www.espn.com/boxing/story/_/id/50700194/david-benavidez-adds-third-cruiserweight-belt-calls-jai-opetaia"
+  },
   {
    "n": "Sky Sports, 25.11.2026",
    "u": "https://www.skysports.com/boxing/news/13614342/daniel-dubois-to-fight-joseph-parker-in-wbo-heavyweight-world-championship-clash-in-manchester-on-january-30"

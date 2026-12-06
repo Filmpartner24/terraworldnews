@@ -10,7 +10,7 @@
   "de": "World Boxing Council",
   "en": "World Boxing Council"
  },
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "champions": [
   {
    "div": {
@@ -34,12 +34,12 @@
     "en": "Cruiserweight"
    },
    "limit": "bis 90,7 kg (200 lb)",
-   "name": "Michał Cieślak",
-   "country": "Polen",
+   "name": "David Benavidez",
+   "country": "USA",
    "note": {
-    "bg": "Повишен от временен шампион през септември 2026; Ноел Микаелян е лишен от титлата",
-    "de": "Im September 2026 vom Interims-Champion befördert; Noel Mikaelian wurde der Titel aberkannt",
-    "en": "Elevated from interim champion in September 2026; Noel Mikaelian stripped"
+    "bg": "Спечели титлата на 05.12.2026 срещу Михал Чешлак; държи и WBA и WBO",
+    "de": "Titel am 05.12.2026 gegen Michał Cieślak gewonnen; hält auch WBA und WBO",
+    "en": "Won the title vs Michał Cieślak on 05.12.2026; also holds WBA and WBO"
    }
   },
   {
@@ -220,23 +220,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-05",
-   "place": "Glendale (Arizona), USA",
-   "f1": "David Benavidez",
-   "f2": "Michał Cieślak",
-   "div": {
-    "bg": "Крайцер категория",
-    "de": "Cruisergewicht",
-    "en": "Cruiserweight"
-   },
-   "title": {
-    "bg": "Обединителен мач (вкл. WBC)",
-    "de": "Vereinigungskampf (u. a. WBC-WM)",
-    "en": "Unification (incl. WBC title)"
-   },
-   "note": "Desert Diamond Arena; WBA-, WBO- und WBC-Titel; am 22.10.2026 offiziell angekündigt (Ring Magazine, MiddleEasy)"
-  },
-  {
    "date": "2026-12-19",
    "place": "Chase Center, San Francisco, USA",
    "f1": "Jesus Ramos Jr.",
@@ -289,6 +272,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-05",
+   "place": "Glendale (Arizona), USA",
+   "f1": "David Benavidez",
+   "f2": "Michał Cieślak",
+   "res": {
+    "bg": "TKO 3. рунд (2:19), два нокдауна",
+    "de": "TKO 3. Runde (2:19), zwei Niederschläge",
+    "en": "TKO round 3 (2:19), two knockdowns"
+   },
+   "div": {
+    "bg": "Крайцер категория",
+    "de": "Cruisergewicht",
+    "en": "Cruiserweight"
+   },
+   "title": {
+    "bg": "Обединителен мач (вкл. WBC)",
+    "de": "Vereinigungskampf (u. a. WBC-WM)",
+    "en": "Unification (incl. WBC title)"
+   }
+  },
   {
    "date": "2026-11-28",
    "place": "Merkur Spiel-Arena, Düsseldorf, Deutschland",
@@ -522,6 +526,10 @@
   }
  ],
  "src": [
+  {
+   "n": "ESPN, 06.12.2026",
+   "u": "https://www.espn.com/boxing/story/_/id/50700194/david-benavidez-adds-third-cruiserweight-belt-calls-jai-opetaia"
+  },
   {
    "n": "ESPN, 28.11.2026",
    "u": "https://africa.espn.com/boxing/story/_/id/50626164/agit-kabayel-nelson-hysa-defends-wbc-heavyweight-title"
