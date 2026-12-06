@@ -26,6 +26,34 @@
     "img.alt": "Kapak görseli: Benavidez, Cieślak'ı durdurdu"
    }
   },
+  "brentford-man-city-1-1-thiago-2026-12-06-b1100": {
+   "L": {
+    "body": [
+     "Manchester City cumartesi akşamı Premier Lig'de iki puan bıraktı. Brentford deplasmanında Erling Haaland, Jaidon Anthony'nin ceza sahasında Nico O'Reilly'ye faul yapmasının ardından devre arasından kısa süre önce penaltıdan takımını öne geçirdi. 88. dakikada Igor Thiago 1-1'lik beraberliği getirdi: El Hadji Malick Diouf'un ortası Marc Guéhi ve Rúben Dias'ın üzerinden aşarak Thiago'nun önüne düştü.",
+     "Böylece Enzo Maresca'nın takımı, lider Arsenal'e bir puana kadar yaklaşma fırsatını kaçırdı. Londra ekibi City'nin hâlâ üç puan önünde ve pazar günü Kuzey Londra derbisinde Tottenham deplasmanında oynayacak. Brentford altıncı sıraya yükseldi.",
+     "Maresca, Sky Sports'a göre “Genel olarak doğru yönde ilerlediğimizi düşünüyorum” dedi ve talihsiz bir andan söz etti. Brentford Teknik Direktörü Keith Andrews memnundu: “Bence çok iyi oynadık, ilk yarıda da.”"
+    ],
+    "d": "Haaland penaltıdan City'yi öne geçirdi, ancak Igor Thiago geç dakikada beraberliği buldu. Maresca, Arsenal'in önündeki farkı bir puana indirme fırsatını kaçırdı – sırada Spurs derbisi var.",
+    "t": "Thiago 88. dakikada attı: Man City, Brentford deplasmanında 1-1 berabere kaldı"
+   },
+   "at": "2026-12-06T09:04Z",
+   "h": "6b663b6cd998",
+   "rev": [
+    "Headline score format: 1:1 should be \"1-1\" (already fine), but teaser says Arsenal's lead \"bire indirme\" – ambiguous, clarified to Arsenal'in farkını bir puana indirme",
+    "\"Maresca, Sky Sports'a göre “...” dedi\" is awkward; changed to Sky Sports'a konuşan Maresca",
+    "\"Nordlondon-Derby\" capitalisation: Kuzey Londra derbisi",
+    "\"final skorunu getirdi\" is unnatural; replaced with 1-1'lik beraberliği getirdi",
+    "Teaser: \"vor dem Derby bei Spurs\" fine"
+   ],
+   "rev_dbg": [
+    5,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Brentford FC stadyumu"
+   }
+  },
   "burgas-nikulden-stadtfest-2026-12-06-b0800": {
    "L": {
     "body": [
@@ -52,6 +80,34 @@
    ],
    "x": {
     "img.alt": "Sembolik fotoğraf: Burgas'taki Aziz Kiril ve Metodi Katedrali"
+   }
+  },
+  "einkommensteuer-union-klingbeil-2026-12-06-b1100": {
+   "L": {
+    "body": [
+     "Koalisyondaki gelir vergisi reformu tartışmasında Birlik, topu Maliye Bakanı Lars Klingbeil'e (SPD) geri atıyor. Birlik grubunun maliye politikası sözcüsü Fritz Güntzler (CDU), dpa'ya yaptığı açıklamada topun “Klingbeil'de ve SPD'de” olduğunu söyledi. Güntzler'e göre Birlik, daha yüksek bir üst gelir vergisi oranına yalnızca üzerinde anlaşılan işgücü piyasası reformu da aynı anda kabul edilirse onay verecek: “Bu bir bütün paketti, herkesin yalnızca hoşuna giden şeyi aldığı bir büfe değil.”",
+     "Güntzler, taslağın gerekirse küçültülmesini önerdi: Anayasa hukuku açısından zorunlu olan indirimler, yani daha yüksek temel ve çocuk muafiyetleri ile çocuk parası, bu durumda “daha gelecek hafta” kabul edilebilirdi, dedi. Klingbeil, Birlik'i engellemeyi bırakmaya çağırmış ve böylece hayatın 1 Ocak'ta biraz daha uygun fiyatlı hale gelmesini istemişti.",
+     "SPD Meclis Grubu Başkan Yardımcısı Wiebke Esdar ise buna karşı çıkıyor: “Gelir vergisi reformu müzakereyle sonuçlandırıldı ve bu süreçte uzlaşmalar bulduk.” Esdar'a göre SPD bu uzlaşmalarda Birlik'e büyük ölçüde taviz verdi. Noel'den önceki son iki haftanın hâlâ değerlendirilmesi gerektiğini belirtti. Koalisyon, temmuz ayındaki koalisyon komitesi toplantısının ardından Ocak 2027'den itibaren vergi indirimleri yapılacağını duyurmuştu."
+    ],
+    "d": "Birlik, daha yüksek üst gelir vergisi oranını işgücü piyasası reformuna bağlıyor. Gerekirse yalnızca vergi indirimlerinin daha gelecek hafta kabul edilmesi öngörülüyor.",
+    "t": "Gelir vergisi: Birlik, topu Klingbeil'e atıyor ve paketin bölünmesini öneriyor"
+   },
+   "at": "2026-12-06T09:04Z",
+   "h": "96cff920190b",
+   "rev": [
+    "Month 'Temmuz' should be lowercase 'temmuz' per TDK convention",
+    "Teaser: 'Gerekirse yalnızca vergi indirimleri daha gelecek hafta kabul edilecek' states a plan as fact; the German says 'sollen' (should be adopted), so it needs a modal marker",
+    "Güntzler's proposal: 'kabul edilebilir' is a plain statement; add reporting marker ('edilebileceğini söyledi')",
+    "Klingbeil sentence: 'hayatın ... karşılanabilir hale gelmesini' is awkward; 'bezahlbarer' should be 'daha ödenebilir/uygun fiyatlı'",
+    "'Noel'den önceki son iki haftanın hâlâ değerlendirilmesi gerektiğini belirtti' is fine but the subject is implicit; kept"
+   ],
+   "rev_dbg": [
+    5,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Federal Meclis genel kurul salonu"
    }
   },
   "f16-hormus-friendly-fire-2026-12-06-b0800": {
@@ -104,6 +160,91 @@
     "img.alt": "Sembolik fotoğraf: Eintracht Frankfurt stadyumu"
    }
   },
+  "hannover-hertha-3-3-torwart-weinkauf-2026-12-06-b1100": {
+   "L": {
+    "body": [
+     "2. Bundesliga'da Hannover 96 ile Hertha BSC arasındaki cumartesi akşamı maçı, inişli çıkışlı geçen bir karşılaşmanın ardından 3-3 sona erdi. Deplasmana gelen Berlinli lider, 18 dakika sonra boş kaleye yaklaşık 25 metreden vuran Josip Brekalo ve Jón Dagur Thorsteinsson'un golleriyle 2-0 öne geçti.",
+     "Devre arasından sonra Ime Okon bir kornerin ardından farkı 1-2'ye indirdi, ancak yalnızca bir dakika sonra Oluwaseun Adewumi eski farkı yeniden sağladı. Stefán Teitur Thórdarson 86. dakikada Hannover'i yeniden yaklaştırdı. Uzatmaların ilerleyen dakikalarında Hertha kalecisi Marius Gersbeck, Mustapha Bundu'nun serbest vuruşunu çıkardı; geri dönen topu ileri çıkmış olan 96 kalecisi Leo Weinkauf kısa mesafeden ağlara gönderip beraberliği getirdi.",
+     "Hertha Teknik Direktörü Stefan Leitl, geç yenen golün ardından oyuncuların tavrına tepki gösterdi: “38 puanımız var, bu harika. Ve çocuklarım başları öne eğik tribüne doğru yürüyor.” Leitl, rbb'ye göre takımının bir kupa haftasının ardından yorgun olduğunu söyledi."
+    ],
+    "d": "Hertha, Hannover deplasmanında 2-0 ve 3-1 öndeydi, ardından 96 geri döndü. Uzatmaların beşinci dakikasında kaleci Leo Weinkauf 3-3'ü getiren golü attı.",
+    "t": "Kaleci uzatmalarda attı: Hannover, lider Hertha ile 3-3 berabere kaldı"
+   },
+   "at": "2026-12-06T09:04Z",
+   "h": "4544345745b0",
+   "rev": [
+    "Typo: 'döndüyü' should be 'döneni' (rebound ball: 'dönen top').",
+    "Quote: 'Und meine Jungs' rendered as 'Ama'; the German 'Und' should be 'Ve'.",
+    "Quote: 'schleichen' present tense; 'sinsice yürüyor' is clumsy; better 'kuyruklarını sallayarak/başları öne eğik tribüne yürüyor'.",
+    "Attribution sentence awkward: 'laut rbb' should be a direct attribution.",
+    "'Bundesliga' fine as proper name.",
+    "'geç yenen gol' ambiguous; should be 'geç gelen gol'.",
+    "'Devre arasından sonra' ungrammatical; should be 'Devre arasından sonra' → 'Devreden sonra'."
+   ],
+   "rev_dbg": [
+    7,
+    5,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Hannover'de stadyum"
+   }
+  },
+  "hegseth-pentagon-budget-2026-12-06-b1100": {
+   "L": {
+    "body": [
+     "ABD Savaş Bakanı Pete Hegseth, Kongre'yi Başkan Donald Trump'ın talep ettiği 2027 yılı için 1,5 trilyon dolarlık askeri bütçeyi onaylamaya çağırdı. Hegseth, Kaliforniya'nın Simi Valley kentinde düzenlenen Reagan Ulusal Savunma Forumu'nda cumartesi günü yaptığı konuşmada, Reuters'e göre bu tutarı mutlak asgari olarak nitelendirdi. Paranın özellikle mühimmat stokları, insansız hava araçları, gemi inşası ve yapay zekâya aktarılması planlanıyor. Kongre 2026 için 901 milyar dolar onaylamıştı.",
+     "Hegseth bütçeyi savunma sanayisiyle ilişkilendirdi: “If we don't have the resources, the companies will not invest” – yani kaynak olmazsa şirketlerin yatırım yapmayacağını söyledi. İran'a karşı yürütülen savaş, ABD'nin belirli mühimmat stoklarını gözle görülür biçimde azalttı; özellikle Körfez'deki üslerin korunması için kullanılan önleyici füzeler çok sayıda tüketildi. Bütçe uzmanları ise kamu borcunun daha da artması konusunda uyarıyor.",
+     "Konuşma hassas bir döneme denk geliyor: Federal kurumların finansmanı 11 Aralık'ta sona eriyor. Her iki parti de kapanmayı önleyebileceği konusunda iyimser görünüyor. Ancak Demokratlar İran savaşı için şartlar talep ediyor; örneğin operasyonların sona ermesine ilişkin bir oylama ve mühimmat ödeneklerinin yalnızca savunma silahlarıyla sınırlandırılması isteniyor. Ukrayna ise Ağustos'tan beri Hegseth'in 60 Patriot önleyici füzesinin satın alınmasına onay vermesini bekliyor."
+    ],
+    "d": "ABD Savaş Bakanı Pete Hegseth, Kongre'yi Trump'ın 2027 askeri bütçesini onaylamaya çağırdı. Olası kapanmaya az kalmışken Demokratlar İran savaşına ayrılacak kaynakları sınırlamak istiyor.",
+    "t": "Hegseth: Pentagon için 1,5 trilyon dolar mutlak asgari tutar"
+   },
+   "at": "2026-12-06T09:04Z",
+   "h": "f772cbc08ea5",
+   "rev": [
+    "\"Stützpunkte\" was translated as \"üstlerin\" (wrong word); it should be \"üslerin\"",
+    "\"zuversichtlich\" was rendered as \"güvenli görünüyor\" (\"seem safe\"); it should be \"kapanmayı önleyebileceklerinden emin\"",
+    "\"Gelder begrenzen\" in the teaser: \"kaynakları\" is acceptable, but \"Olası kapanmaya az kalmışken\" is fine",
+    "\"Ağustos'tan\" – month capitalisation is correct per TDK, no change needed"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı: Pete Hegseth",
+    "kl": "ABD"
+   }
+  },
+  "lichtenberg-tram-unfall-fussgaengerin-tot-2026-12-06-b1100": {
+   "L": {
+    "body": [
+     "Berlin-Lichtenberg'de meydana gelen tramvay kazasından yaklaşık bir hafta sonra 70 yaşındaki yaya kadın hastanede öldü. Polisin verdiği bilgiye göre kadına 25 Kasım'da Fennpfuhl semtindeki Weißenseer Weg'de bir yaya geçidinde tramvay çarpmış ve kadın yaşamsal tehlike oluşturan kafa yaralanmaları almıştı. Kadın 3 Aralık akşamı öldü.",
+     "3 No'lu Polis Müdürlüğü'nün (Doğu) trafik suçlarından sorumlu uzman komiserliği kazanın nasıl meydana geldiğine ilişkin soruşturmayı devraldı; polisin açıklamasına göre soruşturma henüz tamamlanmadı.",
+     "Almanya Trafik Kulübü'nün (VCD) sayımına göre kadın, bu yıl Berlin trafiğinde hayatını kaybeden on ikinci yaya oldu. VCD, 2026'da Berlin'de şimdiye kadar toplam 41 trafik ölümü kaydetti."
+    ],
+    "d": "Yaya kadına Weißenseer Weg'de tramvay çarpmıştı. VCD'ye göre kadın, Berlin'de bu yıl hayatını kaybeden on ikinci yaya oldu.",
+    "t": "Lichtenberg: 70 yaşındaki kadın tramvay kazasından bir hafta sonra öldü"
+   },
+   "at": "2026-12-06T09:04Z",
+   "h": "cd5f1fa72fd7",
+   "rev": [
+    "\"Weißenseer Weg\" is a street name (proper name), so it stays as is.",
+    "VCD (Verkehrsclub Deutschland) was rendered as \"Almanya Trafik Kulübü\"; it is an organization name, so a more accurate rendering is added.",
+    "\"Ein Fachkommissariat ... der Polizeidirektion 3\": \"Polis Müdürlüğü 3\" is unnatural wording, so it is corrected to \"3 No'lu Polis Dairesi\"."
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Berlin'de tramvay",
+    "kl": "Berlin"
+   }
+  },
   "mercedes-werke-einigung-2026-12-06-b0800": {
    "L": {
     "body": [
@@ -146,6 +287,32 @@
     "img.alt": "Sembolik fotoğraf: Bilgisayarda şifreleme"
    }
   },
+  "pflegegrad-antraege-anstieg-2026-12-06-b1100": {
+   "L": {
+    "body": [
+     "Bakım reformunun yürürlüğe girmesinden önce büyük bakım sigortaları, bakım derecesi başvurularında belirgin bir artış kaydediyor. dpa'nın yaptığı bir ankete göre Ekim'den bu yana artış yüzde olarak çift haneli; bu, bir önceki yılın aynı dönemine kıyasla on binlerce başvuru fazla demek. Barmer'de başvuru sayısı Kasım ayında yüzde 62 artarak 59.300'e yükseldi, DAK ise Ağustos'tan bu yana üst bakım derecesine geçiş başvurularında yüzde 46 artış kaydetti.",
+     "Arka plan: CDU/CSU ile SPD'den oluşan koalisyon, tasarruf yasasını Noel'den önce kabul etmek istiyor. 1 Ocak 2027'den itibaren yeni sınıflandırmalarda daha yüksek eşikler geçerli olacak; 31 Aralık'a kadar ulaşan başvurular ise hâlâ eski hukuka göre incelenecek. Halihazırda sınıflandırılmış olanlar mevcut haklarını koruyor. AOK Federal Birliği, Kasım ayında tüm sigortalar genelinde 100.000'in çok üzerinde ek başvuru yapıldığını tahmin ediyor.",
+     "DAK Başkanı Andreas Storm, ilk taslakların ve planlanan kesintilerin bakıma muhtaç kişiler ile yakınları arasında “güçlü bir belirsizliğe” yol açtığını söyledi. DAK, tüm bakım sigortası için bu yıl yaklaşık 200 milyon avro ek maliyet bekliyor. Ancak her başvuru kabul edilmiyor."
+    ],
+    "d": "Büyük sigortalarda Ekim'den bu yana başvurular çift haneli oranda arttı. Neden: 1 Ocak'tan itibaren daha sıkı eşikler geçerli; belirleyici olan başvuru tarihi.",
+    "t": "Bakım reformu öncesi: Bakım sigortaları bakım derecesi başvurularında yoğun artış bildirdi"
+   },
+   "at": "2026-12-06T09:04Z",
+   "h": "a6fc1b045154",
+   "rev": [
+    "\"Siyah-kırmızı koalisyon\" is a literal rendering of \"schwarz-rote Koalition\"; the usual Turkish is \"kara-kırmızı\" or \"CDU/CSU-SPD koalisyonu\"",
+    "\"Verunsicherung\" rendered as \"belirsizlik\" (uncertainty) instead of \"tedirginlik/güvensizlik\"; minor, left unchanged",
+    "\"Bestandsschutz\" rendered as \"mevcut haklarını koruyor\", which is acceptable"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Bakımevi"
+   }
+  },
   "rausch-afd-nato-euro-2026-12-06-b0800": {
    "L": {
     "body": [
@@ -165,6 +332,32 @@
    ],
    "x": {
     "img.alt": "Sembolik fotoğraf: Magdeburg'da Domplatz'daki Saksonya-Anhalt Eyalet Meclisi"
+   }
+  },
+  "sofia-mladost-brand-wohnblock-2026-12-06-b1100": {
+   "L": {
+    "body": [
+     "Sofya'nın Mladost 1 semtinde pazar sabahı çıkan daire yangınında bir kadın hayatını kaybetti. Kurtarma ekiplerinin verdiği bilgiye göre ihbar saat 08:18'de alındı; yangın, sekiz katlı bir apartmanın beşinci katındaki bir dairede çıktı. Sofya Acil Durum Merkezi sözcüsüne göre kadının öldüğü olay yerinde tespit edildi.",
+     "Yedi yaşındaki çocuk ağır durumda Pirogov Acil Durum Hastanesi'ne kaldırıldı. Beşinci kattan atlayan bir erkek ile yanık yaraları olan 17 yaşındaki bir genç “Sveta Anna” kliniğine, 78 yaşındaki bir kadın ise Pirogov Yanık Kliniği'ne götürüldü. İtfaiyenin verdiği bilgiye göre, dumanla kaplanan üst katlardan 20'den fazla sakin güvenli bir yere çıkarıldı.",
+     "Olay yerine yedi ambulans, dört yangın söndürme aracı ve bir merdivenli araç gönderildi. Yangın söndürüldü. Yetkililere göre yangının nedeni henüz belirsiz."
+    ],
+    "d": "Mladost 1 semtinde pazar sabahı beşinci kattaki bir daire yanarak kullanılamaz hale geldi. Bir kadın öldü, aralarında iki reşit olmayanın da bulunduğu dört kişi hastaneye kaldırıldı.",
+    "t": "Sofya'da apartman yangını: Bir kadın öldü, 7 yaşındaki çocuk ağır durumda"
+   },
+   "at": "2026-12-06T09:04Z",
+   "h": "8980f127572e",
+   "rev": [
+    "Teaser: 'vier Menschen kamen ins Krankenhaus' – 'ikisi reşit olmayan dört kişi' is awkward; made it clearer",
+    "Body: 'Yangın şu anda söndürüldü' slightly unnatural; 'Yangın söndürüldü' is better",
+    "Last sentence lacked a subject; 'Yangının nedeni' added"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: Bulgaristan'da bir itfaiye aracı"
    }
   },
   "wegner-boeller-verkaufsverbot-bundesweit-2026-12-06-b0800": {
@@ -194,6 +387,27 @@
    "x": {
     "img.alt": "Sembolik fotoğraf: Berlin'deki Kızıl Belediye (Rotes Rathaus)",
     "kl": "Berlin"
+   }
+  },
+  "youtube-ki-musik-abo-2026-12-06-b1100": {
+   "L": {
+    "body": [
+     "YouTube, tamamen yapay zekâ tarafından üretilen müzik parçalarını müzik aboneliklerinden yapılan ödemelerin dışında bırakıyor. Google'a bağlı şirket, resmi blogunda yaptığı açıklamada değişikliğin şu anda kademeli olarak hayata geçirildiğini bildirdi. Ücretli abonelerin parasının bu sayede daha çok insan sanatçılara gitmesi hedefleniyor. Bu bir yasak değil: Axios'a göre bu tür parçalar platformda kalıyor ve potansiyel olarak reklam geliri elde etmeyi sürdürebiliyor.",
+     "YouTube aynı zamanda, platformu katılımcı sanatçıların şarkı sesini taklit eden yapay zekâ içerikleri için otomatik olarak tarayan bir araç da devreye alıyor. Bir eşleşme bulunduğunda sanatçılar, kaldırma talebinde bulunup bulunmayacaklarına ya da içeriği yayında bırakıp bırakmayacaklarına kendileri karar veriyor. Yapay zekânın önemli rol oynadığı şarkılar YouTube'da ve YouTube Music'te etiketlenecek; düşük kaliteli yapay zekâ parçalarının ise daha az önerilmesi planlanıyor.",
+     "YouTube'un müzik yöneticisi Waleed Diab, Axios'a yaptığı açıklamada “The first thing you need to do is provide control and choice” (“Yapılması gereken ilk şey kontrol ve seçim imkânı sunmaktır”) dedi; önce kontrol ve seçim özgürlüğünün söz konusu olduğunu belirtti. Diab, Google'ın Lyria'sı gibi yapay zekâ araçlarını kullananların ise temelde eli boş kalmaması gerektiğini söyledi. Yayın platformu Tidal ise Kasım ayında, tamamen yapay zekâyla üretilmiş müziği 9 Aralık'tan itibaren yasaklayacağını duyurmuştu."
+    ],
+    "d": "Tamamen yapay zekâyla üretilen parçalar artık müzik aboneliklerinin gelir havuzundan pay almayacak. Yeni bir araç ayrıca şarkıcıların seslerinin yapay zekâ kopyalarını otomatik olarak arıyor.",
+    "t": "YouTube, tamamen yapay zekâyla üretilen şarkıları müzisyen abonelik gelirinden çıkarıyor"
+   },
+   "at": "2026-12-06T09:04Z",
+   "h": "4733cc2fe1d3",
+   "rev_dbg": [
+    3,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: YouTube'un San Bruno'daki merkezi"
    }
   }
  }
