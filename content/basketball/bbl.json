@@ -8,7 +8,7 @@
   "tr": "easyCredit BBL (Almanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "tables": [
   {
    "name": {},
@@ -22,18 +22,18 @@
      "pa": 701
     },
     {
+     "team": "ROSTOCK SEAWOLVES",
+     "w": 8,
+     "l": 3,
+     "pf": 978,
+     "pa": 888
+    },
+    {
      "team": "VET-CONCEPT Gladiators Trier",
      "w": 7,
      "l": 2,
      "pf": 868,
      "pa": 781
-    },
-    {
-     "team": "ROSTOCK SEAWOLVES",
-     "w": 7,
-     "l": 3,
-     "pf": 890,
-     "pa": 801
     },
     {
      "team": "Telekom Baskets Bonn",
@@ -43,18 +43,18 @@
      "pa": 803
     },
     {
+     "team": "MHP RIESEN Ludwigsburg",
+     "w": 7,
+     "l": 4,
+     "pf": 959,
+     "pa": 935
+    },
+    {
      "team": "SKYLINERS",
      "w": 6,
      "l": 3,
      "pf": 785,
      "pa": 757
-    },
-    {
-     "team": "MHP RIESEN Ludwigsburg",
-     "w": 6,
-     "l": 4,
-     "pf": 871,
-     "pa": 854
     },
     {
      "team": "SYNTAINICS MBC",
@@ -79,10 +79,17 @@
     },
     {
      "team": "RASTA Vechta",
+     "w": 5,
+     "l": 6,
+     "pf": 972,
+     "pa": 1005
+    },
+    {
+     "team": "ratiopharm ulm",
      "w": 4,
      "l": 6,
-     "pf": 862,
-     "pa": 903
+     "pf": 829,
+     "pa": 858
     },
     {
      "team": "EWE Baskets Oldenburg",
@@ -94,30 +101,23 @@
     {
      "team": "Veolia Towers Hamburg",
      "w": 4,
-     "l": 6,
-     "pf": 847,
-     "pa": 911
+     "l": 7,
+     "pf": 949,
+     "pa": 1021
     },
     {
      "team": "Fitness First Würzburg Baskets",
      "w": 4,
-     "l": 6,
-     "pf": 829,
-     "pa": 853
-    },
-    {
-     "team": "ratiopharm ulm",
-     "w": 4,
-     "l": 6,
-     "pf": 829,
-     "pa": 858
+     "l": 7,
+     "pf": 910,
+     "pa": 941
     },
     {
      "team": "NINERS Chemnitz",
      "w": 4,
-     "l": 6,
-     "pf": 901,
-     "pa": 879
+     "l": 7,
+     "pf": 988,
+     "pa": 967
     },
     {
      "team": "Basketball Löwen Braunschweig",
@@ -144,33 +144,6 @@
   }
  ],
  "matches": [
-  {
-   "t1": "Fitness First Würzburg Baskets",
-   "t2": "RASTA Vechta",
-   "date": "2026-11-20",
-   "ft": [
-    91,
-    97
-   ]
-  },
-  {
-   "t1": "Science City Jena",
-   "t2": "ROSTOCK SEAWOLVES",
-   "date": "2026-11-21",
-   "ft": [
-    67,
-    86
-   ]
-  },
-  {
-   "t1": "Basketball Löwen Braunschweig",
-   "t2": "BMA365 Bamberg Baskets",
-   "date": "2026-11-21",
-   "ft": [
-    75,
-    82
-   ]
-  },
   {
    "t1": "VET-CONCEPT Gladiators Trier",
    "t2": "NINERS Chemnitz",
@@ -238,19 +211,28 @@
    "t1": "NINERS Chemnitz",
    "t2": "ROSTOCK SEAWOLVES",
    "date": "2026-12-05",
-   "time": "16:00"
+   "ft": [
+    87,
+    88
+   ]
   },
   {
    "t1": "MHP RIESEN Ludwigsburg",
    "t2": "Fitness First Würzburg Baskets",
    "date": "2026-12-05",
-   "time": "18:30"
+   "ft": [
+    88,
+    81
+   ]
   },
   {
    "t1": "RASTA Vechta",
    "t2": "Veolia Towers Hamburg",
    "date": "2026-12-05",
-   "time": "20:00"
+   "ft": [
+    110,
+    102
+   ]
   },
   {
    "t1": "SYNTAINICS MBC",
@@ -291,8 +273,24 @@
  ],
  "src": [
   {
-   "n": "easyCredit BBL – Tabelle (Letzte Aktualisierung 03.12.2026, 21:07 Uhr; abgerufen 04.12.2026)",
+   "n": "easyCredit BBL – Tabelle (Letzte Aktualisierung 06.12.2026, 01:17 Uhr; abgerufen 06.12.2026)",
    "u": "https://www.easycredit-bbl.de/saison/tabelle"
+  },
+  {
+   "n": "easyCredit BBL – Aktuelle Spiele, 11. Spieltag (abgerufen 06.12.2026)",
+   "u": "https://www.easycredit-bbl.de/saison/aktuelle-spiele"
+  },
+  {
+   "n": "news.de – NINERS Chemnitz gegen ROSTOCK SEAWOLVES 87:88 n. V. (05.12.2026)",
+   "u": "https://www.news.de/sport/860247082/niners-chemnitz-rostock-seawolves-bbl-ergebnisse-2026-punkte-und-tabelle-spielbericht-zur-basketball-bundesliga-am-05-12-2026-in-chemnitz/1/"
+  },
+  {
+   "n": "news.de – RASTA Vechta gegen Veolia Towers Hamburg 110:102 (05.12.2026)",
+   "u": "https://www.news.de/sport/860247181/rasta-vechta-veolia-towers-hamburg-bbl-ergebnisse-2026-punkte-und-tabelle-spielbericht-zur-basketball-bundesliga-am-05-12-2026-in-vechta/1/"
+  },
+  {
+   "n": "news.de – MHP RIESEN Ludwigsburg gegen Würzburg Baskets 88:81 (05.12.2026)",
+   "u": "https://www.news.de/sport/860247112/mhp-riesen-ludwigsburg-fitness-first-wuerzburg-baskets-bbl-ergebnisse-2026-punkte-und-tabelle-spielbericht-zur-basketball-bundesliga-am-05-12-2026-in-ludwigsburg/1/"
   },
   {
    "n": "SKYLINERS – SKYLINERS gewinnen umkämpftes Main-Derby gegen Würzburg (03.12.2026)",
@@ -301,26 +299,6 @@
   {
    "n": "Würzburg Baskets – 36 Freiwürfe weniger: Baskets verlieren mit 84:90 in Frankfurt (03.12.2026)",
    "u": "https://www.wuerzburg-baskets.de/news/newsdetails/36-freiwuerfe-weniger-baskets-verlieren-mit-8490"
-  },
-  {
-   "n": "easyCredit BBL – Spielpläne (abgerufen 23.11.2026)",
-   "u": "https://www.easycredit-bbl.de/saison/spielplaene_liga-pokalspiele"
-  },
-  {
-   "n": "easyCredit BBL – 17:4-Start in die zweite Hälfte: Bayern gewinnt erneut Finals-Neuauflage gegen Berlin (22.11.2026)",
-   "u": "https://easycredit-bbl.de/de/n/news/2026/november/174-start-in-die-zweite-haelfte-bayern-gewinnt-erneut-finals-neuauflage-gegen-berlin"
-  },
-  {
-   "n": "FC Bayern Basketball – Spielbericht ALBA BERLIN – FC Bayern (22.11.2026)",
-   "u": "https://fcbayern.com/basketball/de/news/spielberichte/2026-27/11/alba-berlin---fc-bayern-basketball"
-  },
-  {
-   "n": "basketball-world.news – Braunschweig gegen Bamberg 75:82 (21.11.2026)",
-   "u": "https://www.basketball-world.news/spiel/braunschweig-gegen-bamberg-2026-bbl-5254061/bericht"
-  },
-  {
-   "n": "Radio Frankfurt – SKYLINERS siegen bei Oldenburg 86:74 (21.11.2026)",
-   "u": "https://radiofrankfurt.de/skyliners-siegen-bei-oldenburg-8674-erfolg-zum-abschluss-vor-der-fiba-pause/"
   },
   {
    "n": "Telekom Baskets Bonn – Spielplan (Bonn–Ulm 22.11. 18:30, Bayern–Bonn 06.12. 18:00)",

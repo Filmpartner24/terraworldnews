@@ -8,7 +8,7 @@
   "tr": "Liga Endesa (İspanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "tables": [
   {
    "name": {},
@@ -22,18 +22,18 @@
      "pa": 769
     },
     {
+     "team": "La Laguna Tenerife",
+     "w": 8,
+     "l": 2,
+     "pf": 883,
+     "pa": 797
+    },
+    {
      "team": "Valencia Basket",
      "w": 7,
      "l": 2,
      "pf": 934,
      "pa": 824
-    },
-    {
-     "team": "La Laguna Tenerife",
-     "w": 7,
-     "l": 2,
-     "pf": 791,
-     "pa": 719
     },
     {
      "team": "Barça",
@@ -43,11 +43,25 @@
      "pa": 838
     },
     {
+     "team": "Río Breogán",
+     "w": 6,
+     "l": 4,
+     "pf": 1049,
+     "pa": 1024
+    },
+    {
      "team": "Casademont Zaragoza",
      "w": 6,
-     "l": 3,
-     "pf": 816,
-     "pa": 785
+     "l": 4,
+     "pf": 910,
+     "pa": 885
+    },
+    {
+     "team": "Surne Bilbao",
+     "w": 6,
+     "l": 4,
+     "pf": 920,
+     "pa": 914
     },
     {
      "team": "Kosner Baskonia",
@@ -64,20 +78,6 @@
      "pa": 744
     },
     {
-     "team": "Río Breogán",
-     "w": 5,
-     "l": 4,
-     "pf": 949,
-     "pa": 930
-    },
-    {
-     "team": "Surne Bilbao",
-     "w": 5,
-     "l": 4,
-     "pf": 804,
-     "pa": 812
-    },
-    {
      "team": "UCAM Murcia",
      "w": 4,
      "l": 5,
@@ -92,18 +92,18 @@
      "pa": 910
     },
     {
-     "team": "Monbus Obradoiro",
-     "w": 4,
-     "l": 5,
-     "pf": 806,
-     "pa": 865
-    },
-    {
      "team": "FIATC Girona",
      "w": 4,
      "l": 5,
      "pf": 786,
      "pa": 854
+    },
+    {
+     "team": "Monbus Obradoiro",
+     "w": 4,
+     "l": 6,
+     "pf": 908,
+     "pa": 981
     },
     {
      "team": "Asisa Joventut",
@@ -136,41 +136,14 @@
     {
      "team": "iLERNA Lleida",
      "w": 1,
-     "l": 8,
-     "pf": 842,
-     "pa": 950
+     "l": 9,
+     "pf": 920,
+     "pa": 1042
     }
    ]
   }
  ],
  "matches": [
-  {
-   "t1": "Surne Bilbao",
-   "t2": "UCAM Murcia",
-   "date": "2026-11-15",
-   "ft": [
-    76,
-    84
-   ]
-  },
-  {
-   "t1": "Recoletas Salud San Pablo Burgos",
-   "t2": "Unicaja",
-   "date": "2026-11-21",
-   "ft": [
-    71,
-    94
-   ]
-  },
-  {
-   "t1": "Kids&Us Manresa",
-   "t2": "MoraBanc Andorra",
-   "date": "2026-11-21",
-   "ft": [
-    90,
-    86
-   ]
-  },
   {
    "t1": "UCAM Murcia",
    "t2": "Casademont Zaragoza",
@@ -238,19 +211,28 @@
    "t1": "iLERNA Lleida",
    "t2": "La Laguna Tenerife",
    "date": "2026-12-05",
-   "time": "18:00"
+   "ft": [
+    78,
+    92
+   ]
   },
   {
    "t1": "Monbus Obradoiro",
    "t2": "Surne Bilbao",
    "date": "2026-12-05",
-   "time": "19:30"
+   "ft": [
+    102,
+    116
+   ]
   },
   {
    "t1": "Casademont Zaragoza",
    "t2": "Río Breogán",
    "date": "2026-12-05",
-   "time": "21:00"
+   "ft": [
+    94,
+    100
+   ]
   },
   {
    "t1": "Kids&Us Manresa",
@@ -291,12 +273,8 @@
  ],
  "src": [
   {
-   "n": "Unicaja Baloncesto – Clasificación Liga Endesa 2026/27 (nach dem 9. Spieltag, abgerufen 23.11.2026)",
-   "u": "https://www.unicajabaloncesto.com/clasificacion/ver/id/7"
-  },
-  {
-   "n": "ACB – Partidos Liga Endesa, Jornada 9 (abgerufen 23.11.2026)",
-   "u": "https://acb.com/es/liga/partidos"
+   "n": "ACB – Clasificación Liga Endesa 2026/27 (nach den Samstagsspielen des 10. Spieltags, abgerufen 06.12.2026)",
+   "u": "https://acb.com/es/liga/clasificacion"
   },
   {
    "n": "Blog de Basket – Jornada 9 de Liga Endesa: triunfos locales antes del parón (22.11.2026)",
