@@ -1405,21 +1405,33 @@
    "t1": "THW Kiel",
    "t2": "HBW Balingen-Weilstetten",
    "date": "2026-12-05",
-   "time": "18:00"
+   "time": "18:00",
+   "ft": [
+    28,
+    18
+   ]
   },
   {
    "r": 15,
    "t1": "HC Erlangen",
    "t2": "Füchse Berlin",
    "date": "2026-12-05",
-   "time": "19:00"
+   "time": "19:00",
+   "ft": [
+    29,
+    41
+   ]
   },
   {
    "r": 15,
    "t1": "SG Flensburg-Handewitt",
    "t2": "MT Melsungen",
    "date": "2026-12-05",
-   "time": "20:00"
+   "time": "20:00",
+   "ft": [
+    35,
+    33
+   ]
   },
   {
    "r": 15,
@@ -1585,6 +1597,69 @@
    "t2": "Bergischer HC",
    "date": "2026-12-20",
    "time": "18:00"
+  },
+  {
+   "r": 18,
+   "t1": "ThSV Eisenach",
+   "t2": "HSG Wetzlar",
+   "date": "2026-12-22",
+   "time": "19:00"
+  },
+  {
+   "r": 18,
+   "t1": "HSV Hamburg",
+   "t2": "TSV Hannover-Burgdorf",
+   "date": "2026-12-22",
+   "time": "19:00"
+  },
+  {
+   "r": 18,
+   "t1": "HC Erlangen",
+   "t2": "SC Magdeburg",
+   "date": "2026-12-22",
+   "time": "19:00"
+  },
+  {
+   "r": 18,
+   "t1": "THW Kiel",
+   "t2": "Frisch Auf Göppingen",
+   "date": "2026-12-22",
+   "time": "20:00"
+  },
+  {
+   "r": 18,
+   "t1": "VfL Gummersbach",
+   "t2": "Füchse Berlin",
+   "date": "2026-12-22",
+   "time": "20:00"
+  },
+  {
+   "r": 18,
+   "t1": "SG Flensburg-Handewitt",
+   "t2": "Bergischer HC",
+   "date": "2026-12-23",
+   "time": "19:00"
+  },
+  {
+   "r": 18,
+   "t1": "TBV Lemgo",
+   "t2": "SG BBM Bietigheim",
+   "date": "2026-12-23",
+   "time": "19:00"
+  },
+  {
+   "r": 18,
+   "t1": "TVB 1898 Stuttgart",
+   "t2": "HBW Balingen-Weilstetten",
+   "date": "2026-12-23",
+   "time": "20:00"
+  },
+  {
+   "r": 18,
+   "t1": "MT Melsungen",
+   "t2": "Rhein-Neckar-Löwen",
+   "date": "2026-12-23",
+   "time": "20:00"
   }
  ],
  "cups": [],
@@ -1640,6 +1715,10 @@
   {
    "n": "Calovo – HBL Spielplan",
    "u": "https://www.calovo.de/sport/handball/hbl/spielplan"
+  },
+  {
+   "n": "calovo – HBL Spielplan",
+   "u": "https://calovo.de/sport/handball/hbl/spielplan"
   }
  ]
 }

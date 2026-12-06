@@ -1453,7 +1453,10 @@
    "time": "15:00",
    "t1": "Manchester United FC",
    "t2": "Coventry City FC",
-   "ft": null
+   "ft": [
+    3,
+    1
+   ]
   },
   {
    "r": 14,
@@ -1461,7 +1464,10 @@
    "time": "15:00",
    "t1": "Leeds United FC",
    "t2": "Ipswich Town FC",
-   "ft": null
+   "ft": [
+    2,
+    1
+   ]
   },
   {
    "r": 14,
@@ -1477,7 +1483,10 @@
    "time": "15:00",
    "t1": "Chelsea FC",
    "t2": "Liverpool FC",
-   "ft": null
+   "ft": [
+    3,
+    0
+   ]
   },
   {
    "r": 14,
@@ -1485,7 +1494,10 @@
    "time": "15:00",
    "t1": "Brentford FC",
    "t2": "Manchester City FC",
-   "ft": null
+   "ft": [
+    1,
+    1
+   ]
   },
   {
    "r": 14,
@@ -1493,7 +1505,10 @@
    "time": "15:00",
    "t1": "AFC Bournemouth",
    "t2": "Hull City AFC",
-   "ft": null
+   "ft": [
+    0,
+    2
+   ]
   },
   {
    "r": 14,
@@ -1501,7 +1516,10 @@
    "time": "15:00",
    "t1": "Aston Villa FC",
    "t2": "Crystal Palace FC",
-   "ft": null
+   "ft": [
+    3,
+    3
+   ]
   },
   {
    "r": 14,
@@ -1509,7 +1527,10 @@
    "time": "15:00",
    "t1": "Nottingham Forest FC",
    "t2": "Brighton & Hove Albion FC",
-   "ft": null
+   "ft": [
+    0,
+    0
+   ]
   },
   {
    "r": 14,
@@ -3735,28 +3756,28 @@
       "de": "Viertelfinale",
       "en": "Quarter-finals"
      },
-     "date": "2026-12-14/2026-12-20",
+     "date": "2026-12-15/2026-12-17",
      "matches": [
       {
-       "date": "2026-12-14/2026-12-20",
+       "date": "2026-12-17",
        "team1": "Fleetwood Town",
        "team2": "Everton FC",
        "ft": null
       },
       {
-       "date": "2026-12-14/2026-12-20",
+       "date": "2026-12-15",
        "team1": "Manchester City FC",
        "team2": "Bradford City",
        "ft": null
       },
       {
-       "date": "2026-12-14/2026-12-20",
+       "date": "2026-12-16",
        "team1": "Crystal Palace FC",
        "team2": "Sunderland AFC",
        "ft": null
       },
       {
-       "date": "2026-12-14/2026-12-20",
+       "date": "2026-12-16",
        "team1": "Liverpool FC",
        "team2": "AFC Bournemouth",
        "ft": null
@@ -3775,7 +3796,9 @@
     "https://dave.sport/news/carabao-cup-results-fourth-round/",
     "https://www.skysports.com/football/news/13604028/everton-3-1-newcastle-toffees-see-off-visitors-to-set-up-carabao-cup-quarter-final-with-fleetwood-town",
     "https://hayters.com/carabao-cup-quarter-final-draw-in-full-fleetwood-handed-another-home-tie/",
-    "https://www.themag.co.uk/2026/10/newcastle-united-or-everton-get-fleetwood-town-in-carabao-cup-quarter-final-draw/"
+    "https://www.themag.co.uk/2026/10/newcastle-united-or-everton-get-fleetwood-town-in-carabao-cup-quarter-final-draw/",
+    "https://www.fleetwoodtownfc.com/everton-quarter-final-date-confirmed/",
+    "https://www.live-footballontv.com/carabao-cup-on-tv.html"
    ]
   },
   {
@@ -3884,6 +3907,34 @@
   {
    "n": "ESPN – Spurs 1-1 Fulham (3 Dec 2026)",
    "u": "https://www.espn.com/soccer/report/_/gameId/401878749"
+  },
+  {
+   "n": "Sportschau – Chelsea 3:0 Liverpool (05.12.2026)",
+   "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153547/chelsea-fc_liverpool-fc/blitztabelle"
+  },
+  {
+   "n": "Sportschau – Aston Villa 3:3 Crystal Palace (05.12.2026)",
+   "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153538/aston-villa_crystal-palace/blitztabelle"
+  },
+  {
+   "n": "Sportschau – Nottingham Forest 0:0 Brighton (05.12.2026)",
+   "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153562/nottingham-forest_brighton--hove-albion/blitztabelle"
+  },
+  {
+   "n": "Sky Sport – Man United 3:1 Coventry (05.12.2026)",
+   "u": "https://sport.sky.de/fussball/man-united-vs-coventry/tabelle/559580"
+  },
+  {
+   "n": "Sky Sport – Leeds 2:1 Ipswich (05.12.2026)",
+   "u": "https://sport.sky.de/fussball/leeds-vs-ipswich/tabelle/559579"
+  },
+  {
+   "n": "t-online – Bournemouth 0:2 Hull (05.12.2026)",
+   "u": "https://www.t-online.de/sport/live-ticker/fussball/premier-league/sdc_fm-58653/bournemouth-hull-premier-league-im-liveticker.html"
+  },
+  {
+   "n": "theScore – Brentford 1:1 Man City (05.12.2026)",
+   "u": "https://www.thescore.com/epl/event/98401"
   }
  ]
 }
