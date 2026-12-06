@@ -11,7 +11,7 @@
   "de": "Ultimate Fighting Championship",
   "en": "Ultimate Fighting Championship"
  },
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "champions": [
   {
    "div": {
@@ -135,39 +135,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-05",
-   "place": "Riad, Saudi-Arabien",
-   "f1": "Israel Adesanya",
-   "f2": "Roman Kopylov",
-   "div": {
-    "bg": "Средна категория",
-    "de": "Mittelgewicht",
-    "en": "Middleweight"
-   },
-   "title": {
-    "bg": "UFC Fight Night (Рияд) – главен двубой (5 рунда)",
-    "de": "UFC Fight Night (Riad) – Hauptkampf (5 Runden)",
-    "en": "UFC Fight Night (Riyadh) – main event (5 rounds)"
-   },
-   "note": "Kopylov ersetzt den erkrankten Sharabutdin Magomedov (UFC, 03.12.2026)"
-  },
-  {
-   "date": "2026-12-05",
-   "place": "Riad, Saudi-Arabien",
-   "f1": "Ian Machado Garry",
-   "f2": "Yaroslav Amosov",
-   "div": {
-    "bg": "Полусредна категория",
-    "de": "Weltergewicht",
-    "en": "Welterweight"
-   },
-   "title": {
-    "bg": "UFC Fight Night (Рияд) – съглавен двубой (5 рунда)",
-    "de": "UFC Fight Night (Riad) – Co-Hauptkampf (5 Runden)",
-    "en": "UFC Fight Night (Riyadh) – co-main event (5 rounds)"
-   }
-  },
   {
    "date": "2026-12-12",
    "place": "Las Vegas, USA",
@@ -320,6 +287,48 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-05",
+   "place": "Riad, Saudi-Arabien",
+   "f1": "Roman Kopylov",
+   "f2": "Israel Adesanya",
+   "res": {
+    "bg": "единодушно съдийско решение (49-46, 48-47, 48-47)",
+    "de": "einstimmige Punktentscheidung (49-46, 48-47, 48-47)",
+    "en": "unanimous decision (49-46, 48-47, 48-47)"
+   },
+   "div": {
+    "bg": "Средна категория",
+    "de": "Mittelgewicht",
+    "en": "Middleweight"
+   },
+   "title": {
+    "bg": "UFC Fight Night (Рияд) – главен двубой",
+    "de": "UFC Fight Night (Riad) – Hauptkampf",
+    "en": "UFC Fight Night (Riyadh) – main event"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "place": "Riad, Saudi-Arabien",
+   "f1": "Ian Machado Garry",
+   "f2": "Yaroslav Amosov",
+   "res": {
+    "bg": "технически нокаут (удари), 4-ти рунд (3:48)",
+    "de": "TKO (Schläge), 4. Runde (3:48)",
+    "en": "TKO (punches), round 4 (3:48)"
+   },
+   "div": {
+    "bg": "Полусредна категория",
+    "de": "Weltergewicht",
+    "en": "Welterweight"
+   },
+   "title": {
+    "bg": "UFC Fight Night (Рияд) – съглавен двубой",
+    "de": "UFC Fight Night (Riad) – Co-Hauptkampf",
+    "en": "UFC Fight Night (Riyadh) – co-main event"
+   }
+  },
   {
    "date": "2026-11-21",
    "place": "Ali Bin Hamad al-Attiyah Arena, Al Rayyan, Katar",
@@ -575,6 +584,14 @@
  ],
  "src": [
   {
+   "n": "HEAVY via Yahoo Sports – Kopylov upsets Adesanya (06.12.2026)",
+   "u": "https://sports.yahoo.com/mma/articles/roman-kopylov-upsets-former-champion-005053818.html"
+  },
+  {
+   "n": "MMA Junkie via Yahoo Sports – UFC Saudi Arabia results (05.12.2026)",
+   "u": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-results-ian-211013756.html"
+  },
+  {
    "n": "UFC – Updates To UFC Saudi Arabia (03.12.2026)",
    "u": "https://www.ufc.com/news/updates-ufc-saudi-arabia"
   },
@@ -589,162 +606,6 @@
   {
    "n": "ESPN – Harrison submits Nunes at UFC 334 (15.11.2026)",
    "u": "https://www.espn.com/mma/story/_/id/50487730/kayla-harrison-submits-amanda-nunes-retain-title-ufc-334"
-  },
-  {
-   "n": "theScore – Adesanya-Magomedov, Garry-Amosov to headline UFC Saudi Arabia (07.11.2026)",
-   "u": "https://www.thescore.com/mma/news/3648497/adesanya-magomedov-garry-amosov-to-headline-ufc-saudi-arabia"
-  },
-  {
-   "n": "Sherdog – UFC Vegas 124 play-by-play & results (07.11.2026)",
-   "u": "https://www.sherdog.com/news/news/UFC-Vegas-124-CortesAcosta-vs-Walker-playbyplay-results-round-scoring-203525"
-  },
-  {
-   "n": "UFC – Rankings/Champions",
-   "u": "https://www.ufc.com/rankings"
-  },
-  {
-   "n": "UFC – Athletes",
-   "u": "https://www.ufc.com/athletes"
-  },
-  {
-   "n": "UFC – Events",
-   "u": "https://www.ufc.com/events"
-  },
-  {
-   "n": "UFC 331",
-   "u": "https://www.ufc.com/event/cryptocom-ufc-331"
-  },
-  {
-   "n": "UFC 330",
-   "u": "https://www.ufc.com/event/ufc-330"
-  },
-  {
-   "n": "UFC 329",
-   "u": "https://www.ufc.com/event/ufc-329"
-  },
-  {
-   "n": "UFC Fight Night 26.09.2026",
-   "u": "https://www.ufc.com/event/ufc-fight-night-september-26-2026"
-  },
-  {
-   "n": "UFC 333",
-   "u": "https://www.ufc.com/event/ufc-333"
-  },
-  {
-   "n": "UFC 334",
-   "u": "https://www.ufc.com/event/ufc-334"
-  },
-  {
-   "n": "UFC – Mackenzie Dern",
-   "u": "https://www.ufc.com/athlete/mackenzie-dern"
-  },
-  {
-   "n": "Uncrowned/Yahoo Sports (20.09.2026) – Gane befördert",
-   "u": "https://sports.yahoo.com/mma/article/ciryl-gane-vs-josh-hokit-set-for-ufc-334-gane-promoted-to-undisputed-heavyweight-champ-after-all-025139800.html"
-  },
-  {
-   "n": "Uncrowned/Yahoo Sports (05.09.2026) – Shevchenko legt Titel nieder",
-   "u": "https://sports.yahoo.com/mma/article/ufc-332-injured-valentina-shevchenko-vacates-title-natalia-silva-vs-wang-cong-headlines-for-vacant-belt-202450352.html"
-  },
-  {
-   "n": "UFC – Viewer's Guide UFC 332",
-   "u": "https://www.ufc.com/news/viewers-guide-ufc-332-silva-vs-wang-paramount-cbs"
-  },
-  {
-   "n": "Cageside Press – UFC 332: Silva vs. Wang (03.10.2026)",
-   "u": "https://cagesidepress.com/2026/10/03/ufc-332-natalia-silva-takes-early-lead-fends-off-wang-cong-to-claim-flyweight-gold/"
-  },
-  {
-   "n": "Cageside Press – UFC 335 (03.10.2026)",
-   "u": "https://cagesidepress.com/2026/10/03/charles-oliveira-vs-diego-lopes-bmf-title-fight-tops-ufc-335/"
-  },
-  {
-   "n": "theScore – UFC 335",
-   "u": "https://www.thescore.com/mma/news/3614702/oliveira-lopes-pereira-pavlovich-set-for-ufc-335"
-  },
-  {
-   "n": "UFC – Fight Night: Allen vs Duncan",
-   "u": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
-  },
-  {
-   "n": "UFC – Buckley vs. Malott",
-   "u": "https://www.ufc.com/news/pivotal-welterweight-bout-between-joaquin-buckley-and-mike-malott-headlines-ufc-return"
-  },
-  {
-   "n": "Cageside Press, 14.09.2026",
-   "u": "https://cagesidepress.com/2026/09/14/brian-ortega-out-renato-moicano-gets-tom-nolan-in-ufc-vegas-123/"
-  },
-  {
-   "n": "UFC Fight Night 07.11.2026",
-   "u": "https://www.ufc.com/event/ufc-fight-night-november-07-2026"
-  },
-  {
-   "n": "Heavy, 29.09.2026",
-   "u": "https://heavy.com/sports/ufc/jiri-prochazka-battles-navajo-stirling-qatar/"
-  },
-  {
-   "n": "MMA Sucka – UFC Vegas 124",
-   "u": "https://mmasucka.com/news/ufc-vegas-124-main-event-set-between-brady-bonfim/"
-  },
-  {
-   "n": "bet365 News, 29.09.2026 – UFC Qatar",
-   "u": "https://news.bet365.com/en-gb/article/ufc-qatar-jiri-prochazka-vs-navajo-stirling-fight-date-venue-ring-walk-time-undercard-tale-of-the-tape-and-more/2026092913460348753"
-  },
-  {
-   "n": "Sherdog – UFC Vegas 122 Ergebnisse (10.10.2026)",
-   "u": "https://www.sherdog.com/news/news/UFC-Vegas-122-Allen-vs-Duncan-playbyplay-results-round-scoring-203155"
-  },
-  {
-   "n": "MMA Junkie (via Yahoo Sports) – UFC Edmonton Ergebnisse (18.10.2026)",
-   "u": "https://sports.yahoo.com/articles/ufc-edmonton-results-mike-malott-030813656.html"
-  },
-  {
-   "n": "theScore – UFC 333 results (24.10.2026)",
-   "u": "https://www.thescore.com/mma/news/3628920/ufc-333-volkanovski-vs-evloev-results-analysis"
-  },
-  {
-   "n": "Sherdog – Dana White blasts Islam Makhachev's inactivity (25.10.2026)",
-   "u": "https://www.sherdog.com/news/news/Dana-White-blasts-Islam-Makhachevs-inactivity-after-UFC-title-delay-203340"
-  },
-  {
-   "n": "F4W – Kavanagh calls for Joshua Van title fight (24.10.2026)",
-   "u": "https://www.f4wonline.com/news/ufc/ufc-333-flyweight-scores-impressive-knockout-calls-joshua-van-title-fight/"
-  },
-  {
-   "n": "Cageside Press – Salkilld vs. Saint-Denis headline UFC Sydney (27.10.2026)",
-   "u": "https://cagesidepress.com/2026/10/27/quillan-salkilld-vs-benoit-saint-denis-set-to-headline-ufc-sydney-on-feb-6/"
-  },
-  {
-   "n": "Sherdog – Report: Johnny Walker lands UFC Vegas 124 main event (30.10.2026)",
-   "u": "https://www.sherdog.com/news/news/Report-Johnny-Walker-lands-UFC-Vegas-124-main-event-after-late-shakeup-203417"
-  },
-  {
-   "n": "Uncrowned/Yahoo Sports – UFC Vegas 123 results (01.11.2026)",
-   "u": "https://sports.yahoo.com/mma/article/ufc-vegas-123-results-tom-nolan-makes-the-most-of-controversial-referee-stand-up-knocks-out-renato-moicano-050855367.html"
-  },
-  {
-   "n": "Cageside Press – Robert Whittaker Meets Bogdan Guskov in UFC Sydney Co-Headliner (01.11.2026)",
-   "u": "https://cagesidepress.com/2026/11/01/robert-whittaker-meets-bogdan-guskov-in-ufc-sydney-co-headliner/"
-  },
-  {
-   "n": "CBS Sports – UFC 334 weigh-in results (13.11.2026)",
-   "u": "https://www.cbssports.com/ufc/news/ufc-334-weigh-in-results-ciryl-gane-josh-hokit-kayla-harrison-amanda-nunes/"
-  },
-  {
-   "n": "MMA Junkie via Yahoo Sports – UFC early 2027 schedule revealed (15.11.2026)",
-   "u": "https://sports.yahoo.com/articles/ufc-early-2027-schedule-revealed-013038371.html"
-  },
-  {
-   "n": "UFC.com – Fight By Fight Preview: UFC Fight Night Procházka vs Stirling (16.11.2026)",
-   "u": "https://www.ufc.com/news/fight-by-fight-preview-ufc-fight-night-prochazka-vs-stirling-qatar"
-  },
-  {
-   "n": "UFC.com – UFC 336 Toronto (17.11.2026)",
-   "u": "https://www.ufc.com/news/ufc-returns-to-toronto-with-world-championship-doubleheader-ufc-336"
-  },
-  {
-   "n": "UFC.com – UFC Qatar Main Card Results (21.11.2026)",
-   "u": "https://www.ufc.com/news/ufc-qatar-results-prochazka-vs-stirling"
   }
  ]
 }

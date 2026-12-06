@@ -11,7 +11,7 @@
   "de": "OKTAGON MMA",
   "en": "OKTAGON MMA"
  },
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "champions": [
   {
    "div": {
@@ -151,22 +151,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-05",
-   "place": "Westfalenhalle, Dortmund, Deutschland",
-   "f1": "Kasim Aras",
-   "f2": "Ty Flores",
-   "div": {
-    "bg": "Тежка категория",
-    "de": "Schwergewicht",
-    "en": "Heavyweight"
-   },
-   "title": {
-    "bg": "OKTAGON 99 – главен мач (5 рунда)",
-    "de": "OKTAGON 99 – Hauptkampf (5 Runden)",
-    "en": "OKTAGON 99 – main event (5 rounds)"
-   }
-  },
-  {
    "date": "2026-12-29",
    "place": "O2 Arena, Prag, Tschechien",
    "f1": "Krzysztof Jotko",
@@ -181,9 +165,63 @@
     "de": "OKTAGON 100 – Titelvereinigung",
     "en": "OKTAGON 100 – title unification"
    }
+  },
+  {
+   "date": "2026-12-29",
+   "place": "O2 Arena, Prag, Tschechien",
+   "f1": "Ivan Buchinger",
+   "f2": "Gökhan Aksu",
+   "div": {
+    "bg": "Лека категория",
+    "de": "Leichtgewicht",
+    "en": "Lightweight"
+   },
+   "title": {
+    "bg": "OKTAGON 100 – мач за временната титла",
+    "de": "OKTAGON 100 – Kampf um den Interimstitel",
+    "en": "OKTAGON 100 – interim title fight"
+   }
+  },
+  {
+   "date": "2027-03-06",
+   "place": "Mustang Aréna, Ostrava, Tschechien",
+   "f1": "Will Fleury",
+   "f2": "Lazar Todev",
+   "div": {
+    "bg": "Тежка категория",
+    "de": "Schwergewicht",
+    "en": "Heavyweight"
+   },
+   "title": {
+    "bg": "OKTAGON 104 – реванш за титлата",
+    "de": "OKTAGON 104 – Titelkampf (Rückkampf)",
+    "en": "OKTAGON 104 – title fight (rematch)"
+   },
+   "note": "Fleury gewann das erste Duell bei OKTAGON 68 (März 2025) einstimmig nach Punkten"
   }
  ],
  "results": [
+  {
+   "date": "2026-12-05",
+   "place": "Westfalenhalle, Dortmund, Deutschland",
+   "f1": "Kasim Aras",
+   "f2": "Ty Flores",
+   "res": {
+    "bg": "единодушно съдийско решение след 5 рунда",
+    "de": "einstimmige Punktentscheidung nach 5 Runden",
+    "en": "unanimous decision after 5 rounds"
+   },
+   "div": {
+    "bg": "Тежка категория",
+    "de": "Schwergewicht",
+    "en": "Heavyweight"
+   },
+   "title": {
+    "bg": "OKTAGON 99 – главен мач",
+    "de": "OKTAGON 99 – Hauptkampf",
+    "en": "OKTAGON 99 – main event"
+   }
+  },
   {
    "date": "2026-11-07",
    "place": "Hannover, Deutschland",
@@ -271,6 +309,18 @@
  ],
  "src": [
   {
+   "n": "Ringside24 – OKTAGON 99: Aras besiegt Flores (06.12.2026)",
+   "u": "https://ringside24.com/de/news/mma/261401-oktagon-99-aras-besiegt-flores-nach-punkten"
+  },
+  {
+   "n": "Ringside24 – OKTAGON 104: Fleury vs. Todev (05.12.2026)",
+   "u": "https://ringside24.com/de/news/mma/261390-oktagon-104-fleury-todev-rueckkampf-ostrava"
+  },
+  {
+   "n": "Ringside24 – OKTAGON 100: Aksu vs. Buchinger (05.12.2026)",
+   "u": "https://ringside24.com/de/news/mma/261391-oktagon-100-buchinger-aksu-interimstitel-prag"
+  },
+  {
    "n": "MiddleEasy – Zhumagulov vacates OKTAGON flyweight title (02.12.2026)",
    "u": "https://middleeasy.com/mma-news/zhalgas-zhumagulov-vacates-oktagon-flyweight-title-contract/"
   },
@@ -285,86 +335,6 @@
   {
    "n": "OKTAGON MMA – Events",
    "u": "https://oktagonmma.com/en/events/"
-  },
-  {
-   "n": "OKTAGON – Profil Makhmud Muradov",
-   "u": "https://oktagonmma.com/en/fighters/makhmud-muradov/"
-  },
-  {
-   "n": "OKTAGON – Profil Krzysztof Jotko",
-   "u": "https://oktagonmma.com/en/fighters/krzysztof-jotko/"
-  },
-  {
-   "n": "OKTAGON – Profil Lucia Szabová",
-   "u": "https://oktagonmma.com/en/fighters/lucia-szabova/"
-  },
-  {
-   "n": "OKTAGON – Profil Mateusz Legierski",
-   "u": "https://oktagonmma.com/en/fighters/mateusz-legierski/"
-  },
-  {
-   "n": "OKTAGON – Profil Igor Severino",
-   "u": "https://oktagonmma.com/en/fighters/igor-severino/"
-  },
-  {
-   "n": "OKTAGON 96 München",
-   "u": "https://oktagonmma.com/en/events/oktagon-96-munich/"
-  },
-  {
-   "n": "OKTAGON 95 Karlovy Vary",
-   "u": "https://oktagonmma.com/en/events/oktagon-95-karlovy-vary/"
-  },
-  {
-   "n": "OKTAGON 92 Prag",
-   "u": "https://oktagonmma.com/en/events/oktagon-92-prague/"
-  },
-  {
-   "n": "Sherdog – OKTAGON 92",
-   "u": "https://www.sherdog.com/events/Oktagon-MMA-Oktagon-92-Szabova-vs-Pudilova-111479"
-  },
-  {
-   "n": "Cageside Press – OKTAGON 92",
-   "u": "https://cagesidepress.com/2026/08/01/oktagon-92-szabova-vs-pudilova-full-results/"
-  },
-  {
-   "n": "Combat Press – OKTAGON 91",
-   "u": "https://combatpress.com/2026/07/oktagon-91-jotko-vs-engizek-results-and-video/"
-  },
-  {
-   "n": "Combat Press – OKTAGON 94",
-   "u": "https://combatpress.com/2026/09/oktagon-94-kozma-submits-eckerlin-vemola-tkos-vosgrone/"
-  },
-  {
-   "n": "Refresher – Muradov vs. Jotko bei OKTAGON 100 (26.09.2026)",
-   "u": "https://refresher.cz/211790-Muradov-vyzve-Jotka-v-O2-arene-OKTAGON-miri-take-do-Rakouska-a-na-stadion-pro-60-tisic-divaku"
-  },
-  {
-   "n": "Sportnet (SME), 16.10.2026",
-   "u": "https://sportnet.sme.sk/spravy/mma-zapas-kincl-humburger-zruseny-oktagon-95-2026"
-  },
-  {
-   "n": "OKTAGON MMA – Ergebnisse OKTAGON 95 (17.10.2026)",
-   "u": "https://oktagonmma.com/cs/blog/vysledky-oktagonu-95-narkun-uskrtil-skvora-juracek-se-vratil-ve-velkem-stylu/"
-  },
-  {
-   "n": "Ringside24 – OKTAGON 96: Klinkhammer verletzt (27.10.2026)",
-   "u": "https://ringside24.com/de/news/mma/259879-oktagon-96-klinkhammer-verletzt-ayari-gegen-gogoladze"
-  },
-  {
-   "n": "OKTAGON MMA – Výsledky OKTAGONu 96 (31.10.2026)",
-   "u": "https://oktagonmma.com/en/blog/vysledky-oktagonu-96-gogoladze-prezil-peklo-a-welterova-vaha-ma-noveho-sampiona/"
-  },
-  {
-   "n": "RDX Sports – OKTAGON 97 weigh-ins (06.11.2026)",
-   "u": "https://blogs.rdxsports.com/oktagon-97-weigh-ins-igor-severino-and-max-holzer-hit-championship-weight-for-title-tussle-in-hannover/"
-  },
-  {
-   "n": "OKTAGON MMA – OKTAGON 98: Třinec (Eventseite, abgerufen 14.11.2026)",
-   "u": "https://oktagonmma.com/en/events/148/"
-  },
-  {
-   "n": "FightBook MMA – Kasim Aras vs. Ty Flores Headlines OKTAGON 99 in Dortmund (04.11.2026)",
-   "u": "https://www.fightbookmma.com/kasim-aras-ty-flores-oktagon-99-dortmund/"
   }
  ]
 }
