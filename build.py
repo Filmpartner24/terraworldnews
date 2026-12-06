@@ -2337,7 +2337,12 @@ def fb_state(lg, today):
     # Nächster Spieltag = Spieltag des frühesten noch offenen Spiels ab heute (Nedy 16.11.2026: ein verlegtes Nachholspiel
     # des 10. Spieltags im Dezember ließ die Parwa Liga „14. Spieltag ✓ · Nächster Spieltag: 10.“ anzeigen)
     op = [(m.get('date', ''), r) for r, ms in rs.items() for m in ms if m.get('ft') is None and m.get('status') != 'postponed']
-    fut = [x for x in op if x[0] >= (today or '')]
+    # Offene Spiele der letzten 3 Tage zählen mit (Nedy 06.12.2026: openfootball datiert alle Spiele eines Spieltags auf
+    # den ersten Tag – liefen Sonntagsspiele noch, verschwand der 12. Spieltag: weder „abgeschlossen“ noch „nächster“)
+    import datetime as _d
+    try: lim = (_d.date.fromisoformat(today) - _d.timedelta(days=3)).isoformat() if today else ''
+    except Exception: lim = today or ''
+    fut = [x for x in op if x[0] >= lim]
     nxt = min(fut)[1] if fut else (min(r for _, r in op) if op else None)
     return rs, done, nxt
 
