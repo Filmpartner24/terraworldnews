@@ -8,7 +8,7 @@
   "tr": "Liga Endesa (İspanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-06",
+ "asof": "2026-12-07",
  "tables": [
   {
    "name": {},
@@ -16,10 +16,17 @@
    "rows": [
     {
      "team": "Real Madrid",
-     "w": 9,
+     "w": 10,
      "l": 0,
-     "pf": 933,
-     "pa": 769
+     "pf": 1049,
+     "pa": 847
+    },
+    {
+     "team": "Valencia Basket",
+     "w": 8,
+     "l": 2,
+     "pf": 1035,
+     "pa": 911
     },
     {
      "team": "La Laguna Tenerife",
@@ -29,18 +36,18 @@
      "pa": 797
     },
     {
-     "team": "Valencia Basket",
-     "w": 7,
-     "l": 2,
-     "pf": 934,
-     "pa": 824
+     "team": "Kosner Baskonia",
+     "w": 6,
+     "l": 4,
+     "pf": 928,
+     "pa": 869
     },
     {
      "team": "Barça",
      "w": 6,
-     "l": 3,
-     "pf": 871,
-     "pa": 838
+     "l": 4,
+     "pf": 955,
+     "pa": 929
     },
     {
      "team": "Río Breogán",
@@ -64,39 +71,25 @@
      "pa": 914
     },
     {
-     "team": "Kosner Baskonia",
-     "w": 5,
-     "l": 4,
-     "pf": 829,
-     "pa": 772
-    },
-    {
      "team": "Unicaja",
      "w": 5,
-     "l": 4,
-     "pf": 797,
-     "pa": 744
+     "l": 5,
+     "pf": 884,
+     "pa": 845
+    },
+    {
+     "team": "FIATC Girona",
+     "w": 5,
+     "l": 5,
+     "pf": 877,
+     "pa": 938
     },
     {
      "team": "UCAM Murcia",
      "w": 4,
-     "l": 5,
-     "pf": 787,
-     "pa": 803
-    },
-    {
-     "team": "Leyma Coruña",
-     "w": 4,
-     "l": 5,
-     "pf": 853,
-     "pa": 910
-    },
-    {
-     "team": "FIATC Girona",
-     "w": 4,
-     "l": 5,
-     "pf": 786,
-     "pa": 854
+     "l": 6,
+     "pf": 884,
+     "pa": 902
     },
     {
      "team": "Monbus Obradoiro",
@@ -106,32 +99,32 @@
      "pa": 981
     },
     {
-     "team": "Asisa Joventut",
-     "w": 3,
+     "team": "Leyma Coruña",
+     "w": 4,
      "l": 6,
-     "pf": 812,
-     "pa": 814
+     "pf": 936,
+     "pa": 1014
     },
     {
      "team": "Kids&Us Manresa",
-     "w": 3,
+     "w": 4,
      "l": 6,
-     "pf": 794,
-     "pa": 894
+     "pf": 898,
+     "pa": 977
+    },
+    {
+     "team": "Asisa Joventut",
+     "w": 3,
+     "l": 7,
+     "pf": 890,
+     "pa": 900
     },
     {
      "team": "Recoletas Salud San Pablo Burgos",
-     "w": 2,
+     "w": 3,
      "l": 7,
-     "pf": 802,
-     "pa": 838
-    },
-    {
-     "team": "MoraBanc Andorra",
-     "w": 1,
-     "l": 8,
-     "pf": 777,
-     "pa": 862
+     "pf": 888,
+     "pa": 916
     },
     {
      "team": "iLERNA Lleida",
@@ -139,65 +132,18 @@
      "l": 9,
      "pf": 920,
      "pa": 1042
+    },
+    {
+     "team": "MoraBanc Andorra",
+     "w": 1,
+     "l": 9,
+     "pf": 855,
+     "pa": 978
     }
    ]
   }
  ],
  "matches": [
-  {
-   "t1": "UCAM Murcia",
-   "t2": "Casademont Zaragoza",
-   "date": "2026-11-21",
-   "ft": [
-    72,
-    74
-   ]
-  },
-  {
-   "t1": "Monbus Obradoiro",
-   "t2": "FIATC Girona",
-   "date": "2026-11-22",
-   "ft": [
-    91,
-    81
-   ]
-  },
-  {
-   "t1": "Surne Bilbao",
-   "t2": "Kosner Baskonia",
-   "date": "2026-11-22",
-   "ft": [
-    84,
-    80
-   ]
-  },
-  {
-   "t1": "Leyma Coruña",
-   "t2": "iLERNA Lleida",
-   "date": "2026-11-22",
-   "ft": [
-    113,
-    100
-   ]
-  },
-  {
-   "t1": "Valencia Basket",
-   "t2": "Río Breogán",
-   "date": "2026-11-22",
-   "ft": [
-    129,
-    111
-   ]
-  },
-  {
-   "t1": "La Laguna Tenerife",
-   "t2": "Barça",
-   "date": "2026-11-22",
-   "ft": [
-    94,
-    82
-   ]
-  },
   {
    "t1": "Real Madrid",
    "t2": "Asisa Joventut",
@@ -238,40 +184,62 @@
    "t1": "Kids&Us Manresa",
    "t2": "Leyma Coruña",
    "date": "2026-12-06",
-   "time": "12:00"
+   "ft": [
+    104,
+    83
+   ]
   },
   {
    "t1": "FIATC Girona",
    "t2": "Barça",
    "date": "2026-12-06",
-   "time": "12:00"
+   "ft": [
+    91,
+    84
+   ]
   },
   {
    "t1": "Real Madrid",
    "t2": "MoraBanc Andorra",
    "date": "2026-12-06",
-   "time": "12:30"
+   "ft": [
+    116,
+    78
+   ]
   },
   {
    "t1": "Recoletas Salud San Pablo Burgos",
    "t2": "Asisa Joventut",
    "date": "2026-12-06",
-   "time": "17:00"
+   "ft": [
+    86,
+    78
+   ]
   },
   {
    "t1": "Kosner Baskonia",
    "t2": "UCAM Murcia",
    "date": "2026-12-06",
-   "time": "18:00"
+   "ft": [
+    99,
+    97
+   ]
   },
   {
    "t1": "Unicaja",
    "t2": "Valencia Basket",
    "date": "2026-12-06",
-   "time": "19:00"
+   "ft": [
+    87,
+    101
+   ]
   }
  ],
  "src": [
+  {
+   "n": "ACB – Clasificación Liga Endesa 2026/27 (nach dem 10. Spieltag, mit Ergebnissen J. 10, abgerufen 07.12.2026)",
+   "u": "https://acb.com/es/liga/clasificacion"
+  },
   {
    "n": "ACB – Clasificación Liga Endesa 2026/27 (nach den Samstagsspielen des 10. Spieltags, abgerufen 06.12.2026)",
    "u": "https://acb.com/es/liga/clasificacion"
