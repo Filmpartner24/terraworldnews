@@ -1,14 +1,14 @@
 {
  "season": "2026",
- "round": 22,
- "updated": "2026-12-05",
+ "round": 23,
+ "updated": "2026-12-07",
  "drivers": [
   {
    "pos": 1,
    "name": "Andrea Kimi Antonelli",
    "nat": "Italian",
    "team": "Mercedes",
-   "pts": 427.0,
+   "pts": 442.0,
    "wins": 10
   },
   {
@@ -16,39 +16,39 @@
    "name": "Max Verstappen",
    "nat": "Dutch",
    "team": "Red Bull",
-   "pts": 316.0,
-   "wins": 4
+   "pts": 341.0,
+   "wins": 5
   },
   {
    "pos": 3,
    "name": "George Russell",
    "nat": "British",
    "team": "Mercedes",
-   "pts": 282.0,
+   "pts": 294.0,
    "wins": 3
   },
   {
    "pos": 4,
-   "name": "Lewis Hamilton",
-   "nat": "British",
-   "team": "Ferrari",
-   "pts": 275.0,
-   "wins": 1
-  },
-  {
-   "pos": 5,
    "name": "Lando Norris",
    "nat": "British",
    "team": "McLaren",
-   "pts": 274.0,
+   "pts": 284.0,
    "wins": 3
+  },
+  {
+   "pos": 5,
+   "name": "Lewis Hamilton",
+   "nat": "British",
+   "team": "Ferrari",
+   "pts": 283.0,
+   "wins": 1
   },
   {
    "pos": 6,
    "name": "Charles Leclerc",
    "nat": "Monegasque",
    "team": "Ferrari",
-   "pts": 256.0,
+   "pts": 262.0,
    "wins": 1
   },
   {
@@ -56,7 +56,7 @@
    "name": "Oscar Piastri",
    "nat": "Australian",
    "team": "McLaren",
-   "pts": 182.0,
+   "pts": 200.0,
    "wins": 0
   },
   {
@@ -64,7 +64,7 @@
    "name": "Isack Hadjar",
    "nat": "French",
    "team": "Red Bull",
-   "pts": 126.0,
+   "pts": 130.0,
    "wins": 0
   },
   {
@@ -80,7 +80,7 @@
    "name": "Pierre Gasly",
    "nat": "French",
    "team": "Alpine F1 Team",
-   "pts": 52.0,
+   "pts": 54.0,
    "wins": 0
   },
   {
@@ -104,7 +104,7 @@
    "name": "Oliver Bearman",
    "nat": "British",
    "team": "Haas F1 Team",
-   "pts": 23.0,
+   "pts": 24.0,
    "wins": 0
   },
   {
@@ -208,25 +208,25 @@
   {
    "pos": 1,
    "name": "Mercedes",
-   "pts": 709.0,
+   "pts": 736.0,
    "wins": 13
   },
   {
    "pos": 2,
    "name": "Ferrari",
-   "pts": 531.0,
+   "pts": 545.0,
    "wins": 2
   },
   {
    "pos": 3,
    "name": "Red Bull",
-   "pts": 456.0,
-   "wins": 4
+   "pts": 485.0,
+   "wins": 5
   },
   {
    "pos": 4,
    "name": "McLaren",
-   "pts": 456.0,
+   "pts": 484.0,
    "wins": 3
   },
   {
@@ -238,13 +238,13 @@
   {
    "pos": 6,
    "name": "Alpine F1 Team",
-   "pts": 87.0,
+   "pts": 89.0,
    "wins": 0
   },
   {
    "pos": 7,
    "name": "Haas F1 Team",
-   "pts": 31.0,
+   "pts": 32.0,
    "wins": 0
   },
   {
@@ -522,7 +522,9 @@
    "locality": "Abu Dhabi",
    "country": "UAE",
    "date": "2026-12-06",
-   "time": "13:00"
+   "time": "13:00",
+   "winner": "Max Verstappen",
+   "winner_team": "Red Bull"
   }
  ],
  "src": [
