@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Face Robot which Imitates Human Musculoskeletal Skin System and Its Evaluation on Basic Movement of Facial Expression</title>
+  <meta name="description" content="An anatomically inspired face robot with 65 muscles and silicone skin. A two-stage evaluation of 47 FACS Action Units explores how muscle motion becomes facial expression.">
+  <link rel="canonical" href="https://haraduka.github.io/musculoskeletal-face/">
+  <meta property="og:url" content="https://haraduka.github.io/musculoskeletal-face/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="A Face Robot which Imitates Human Musculoskeletal Skin System">
+  <meta property="og:description" content="65 muscles. 47 target Action Units. A layered anatomical approach to robotic facial expression.">
+  <meta property="og:image" content="https://haraduka.github.io/musculoskeletal-face/assets/img/kaneko-banner.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="960">
+  <meta property="og:image:height" content="540">
+  <meta property="og:image:alt" content="Musculoskeletal face robot research banner">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Face Robot which Imitates Human Musculoskeletal Skin System">
+  <meta name="twitter:description" content="65 muscles. 47 target Action Units. A layered anatomical approach to robotic facial expression.">
+  <meta name="twitter:image" content="https://haraduka.github.io/musculoskeletal-face/assets/img/kaneko-banner.png">
+  <meta name="twitter:image:alt" content="Musculoskeletal face robot research banner">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#abstract">Skip to content</a>
+    <header>
+      <h1>A Face Robot which Imitates<br class="desktop-break"> Human Musculoskeletal Skin System<span>and Its Evaluation on Basic Movement of Facial Expression</span></h1>
+      <p class="subtitle">IEEE-RAS International Conference on Humanoid Robots (Humanoids 2026)</p>
+      <ul class="authors" aria-label="Authors">
+        <li>Shun Kaneko<sup>1</sup></li><li>Shunnosuke Yoshimura<sup>1</sup></li><li>Akihiro Miki<sup>1</sup></li><li><a href="https://haraduka.github.io/">Kento Kawaharazuka</a><sup>1,2</sup></li><li>Kei Okada<sup>1</sup></li>
+      </ul>
+      <p class="affiliation"><sup>1</sup> Department of Mechano-Informatics &nbsp; <sup>2</sup> AI Center<br>Graduate School of Information Science and Technology, The University of Tokyo</p>
+      <nav class="resources" aria-label="Research resources">
+        <a class="button" href="assets/paper.pdf">Paper PDF <span aria-hidden="true">↗</span></a>
+        <a class="button" href="https://arxiv.org/abs/2611.32413">arXiv <span aria-hidden="true">↗</span></a>
+        <a class="button" href="#video">YouTube <span aria-hidden="true">▶</span></a>
+        <a class="button" href="#bibtex">BibTeX <span aria-hidden="true">{ }</span></a>
+      </nav>
+    </header>
+  <main>
+      <figure><img src="assets/img/robot_overview.png" alt="Overview of the anatomical face robot, showing the bone, muscle, and skin layers" fetchpriority="high"><figcaption>Reconstructing facial expression through the interaction of bone, muscle, and skin.</figcaption></figure>
+    <section aria-labelledby="abstract">
+      <h2 id="abstract">Abstract</h2>
+      <!-- ABSTRACT START -->
+      <p>Facial robots require many coordinated, small-amplitude motions, but accommodating these motions in a compact face remains difficult. This paper presents an anatomically inspired facial-robot platform that reproduces the layered organization of the human facial musculoskeletal system. The platform comprises bone, muscle, and skin components whose geometry, shape, and attachment locations are derived from three-dimensional anatomical data. Wire-driven, compliant muscle components are routed through PTFE tubes, allowing actuation to be placed away from the face. We describe the selection and fabrication of 65 muscles (34 muscle types) required to reproduce the 47 target action units (AUs) in the Facial Action Coding System (FACS). We then evaluate the reproducibility of individual AUs in two stages: muscle actuation without skin and actuation after the silicone skin is attached. Forty of the 47 target AUs were reproduced with the muscle components, and 30 were reproduced after skin attachment. These results demonstrate the feasibility of reproducing a broad range of FACS facial expressions using an anatomically inspired musculoskeletal structure. The proposed platform provides a foundation for the systematic development and evaluation of future anatomically inspired facial robots.</p>
+      <!-- ABSTRACT END -->
+      <dl class="results">
+        <div><dt>65</dt><dd>individual muscles<br>34 muscle types</dd></div>
+        <div><dt>40<span>/47</span></dt><dd>target AUs reproduced<br>without skin</dd></div>
+        <div><dt>30<span>/47</span></dt><dd>target AUs reproduced<br>with skin</dd></div>
+      </dl>
+    </section>
+    <section aria-labelledby="video">
+      <h2 id="video">Video</h2>
+      <p>See the assembled platform and examples of manually actuated facial movements.</p>
+      <div class="video-card">
+      <h3>Face Robot: Design and Facial Movements</h3>
+      <iframe class="youtube-video" src="https://www.youtube.com/embed/eRuoUJ056uc" title="Face Robot: Design and Facial Movements" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <p class="note"><a href="https://www.youtube.com/watch?v=eRuoUJ056uc">Watch on YouTube</a></p>
+      </div>
+    </section>
+    <section aria-labelledby="anatomy">
+      <h2 id="anatomy">From human anatomy to a robotic face</h2>
+      <p>The Facial Action Coding System (FACS) links facial muscle activity to visible Action Units (AUs). To target 47 AUs, the platform implements 34 muscle types, totaling 65 individual muscles. Geometry and attachment locations are derived from three-dimensional anatomical data.</p>
+      <figure><img src="assets/img/muscles.png" alt="Anatomical arrangement of the 34 selected muscle types" loading="lazy"><figcaption>Muscle selection and placement follow the anatomical muscle–AU correspondence.</figcaption></figure>
+    </section>
+    <section aria-labelledby="design">
+      <h2 id="design">A layered musculoskeletal structure</h2>
+      <div class="design-grid">
+        <article><h3>Bone</h3><p>Five assemblies—head, jaw, tongue, neck, and shoulder—provide the structural foundation and attachment locations.</p><img src="assets/img/bone_component.png" alt="Fabricated bone assemblies and eyeball components" loading="lazy"></article>
+        <article><h3>Muscle</h3><p>Wire-driven TPU components combine a fixing part with a compliant zigzag contracting part. PTFE tubes route the actuation wires away from the face.</p><img src="assets/img/muscle_component.png" alt="Fabricated muscle components with anatomical numbering" loading="lazy"></article>
+      </div>
+      <h3>From anatomical geometry to a compliant muscle</h3>
+      <p>Fixing and contracting parts are generated separately and combined to preserve anatomical shape while enabling contraction.</p>
+      <figure><img src="assets/img/muscle_making_overview.png" alt="Workflow from anatomical muscle geometry to fixing parts, contracting parts, and the assembled muscle" loading="lazy"></figure>
+      <h3>Silicone skin</h3>
+      <p>The skin is cast in sections and joined after demolding. Small connectors couple the silicone surface to the muscle wires, transferring the underlying contractions to visible facial movement.</p>
+      <figure class="narrow"><img src="assets/img/skin_component.png" alt="Silicone skin components and their attachment connector locations" loading="lazy"></figure>
+    </section>
+    <section aria-labelledby="evaluation">
+      <h2 id="evaluation">Two stages of expression evaluation</h2>
+      <p>Each actuation wire was pulled manually. An AU was counted as reproduced when its intended motion was clearly observed. This qualitative evaluation separates the capability of the muscle structure from the effects of skin attachment.</p>
+      <h3>01 · Muscle movement without skin</h3>
+      <p>The muscle components reproduced <strong>40 of 47 target AUs</strong>, including eyebrow, jaw, eye, and tongue movements.</p>
+      <figure><img src="assets/img/muscle_movement_test.png" alt="Example frames of facial muscle movement tests before attaching skin" loading="lazy"><figcaption>Examples from the muscle-only evaluation.</figcaption></figure>
+      <h3>02 · Facial movement with skin</h3>
+      <p>After attaching the skin, <strong>30 of 47 target AUs</strong> remained visibly reproducible. The platform also produced chin protrusion, nasolabial folds, nasal wrinkles, and wrinkles around the mouth.</p>
+      <figure><img src="assets/img/skin_attached_test.png" alt="Example frames of facial movements after attaching silicone skin" loading="lazy"><figcaption>Examples from the assembled facial platform. These images illustrate motion rather than displacement measurements.</figcaption></figure>
+      <h3>What limits the remaining movements?</h3>
+      <p>Limitations include the absence of pneumatic actuation for cheek puffing, anatomical attachment constraints, insufficient lip compliance, skin coupling around the eyes, tongue length, and interference between the jaw and wire tubes. Quantitative and perceptual evaluation, coordinated multi-AU expressions, and remote motor actuation remain future work.</p>
+    </section>
+    <section aria-labelledby="bibtex">
+      <h2 id="bibtex">BibTeX</h2>
+      <pre><code>@inproceedings{kaneko2026face,
+  title = {{A Face Robot which Imitates Human Musculoskeletal Skin System
+            and Its Evaluation on Basic Movement of Facial Expression}},
+  author = {Shun Kaneko and Shunnosuke Yoshimura and Akihiro Miki
+            and Kento Kawaharazuka and Kei Okada},
+  booktitle = {Proceedings of the IEEE-RAS International Conference on Humanoid Robots},
+  year = {2026},
+  eprint = {2611.32413},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2611.32413}
+}</code></pre>
+    </section>
+    <section id="contact"><h2>Contact</h2><p>For questions about this work, contact Shun Kaneko at<br><a href="mailto:kaneko@jsk.imi.i.u-tokyo.ac.jp">kaneko@jsk.imi.i.u-tokyo.ac.jp</a>.</p></section>
+  </main>
+  <footer>Musculoskeletal Face Robot · The University of Tokyo</footer>
+</body>
+</html>
