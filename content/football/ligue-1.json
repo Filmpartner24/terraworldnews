@@ -1203,7 +1203,10 @@
    "time": "",
    "t1": "ES Troyes AC",
    "t2": "Olympique Lyonnais",
-   "ft": null
+   "ft": [
+    1,
+    2
+   ]
   },
   {
    "r": 13,
@@ -1244,7 +1247,10 @@
    "time": "",
    "t1": "Olympique de Marseille",
    "t2": "OGC Nice",
-   "ft": null
+   "ft": [
+    1,
+    0
+   ]
   },
   {
    "r": 13,
@@ -1252,7 +1258,10 @@
    "time": "",
    "t1": "Stade Rennais FC 1901",
    "t2": "Stade Brestois 29",
-   "ft": null
+   "ft": [
+    4,
+    3
+   ]
   },
   {
    "r": 13,
@@ -3190,6 +3199,14 @@
   {
    "n": "Sportschau – Paris FC 0:0 Le Mans (05.12.2026)",
    "u": "https://www.sportschau.de/live-und-ergebnisse/fussball/frankreich-ligue-1/ma12132277/paris-fc_le-mans-fc/blitztabelle"
+  },
+  {
+   "n": "Ouest-France/AFP – Ligue 1, 13. Spieltag: Ergebnisse und Tabelle",
+   "u": "https://www.ski-nordique.net/ligue-1-20262027-classement-j13-le-psg-file-senvole-lom-bat-nice-et-monte-sur-le-podium.6751885-581149.html"
+  },
+  {
+   "n": "Lensois.com – Marseille – Nice 1:0 (06.12.2026)",
+   "u": "https://www.lensois.com/l1-j13-au-bout-de-la-soiree-marseille-bat-nice-et-prend-la-2e-place/"
   }
  ]
 }

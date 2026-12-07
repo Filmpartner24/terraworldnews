@@ -1445,7 +1445,10 @@
    "time": "15:00",
    "t1": "Tottenham Hotspur FC",
    "t2": "Arsenal FC",
-   "ft": null
+   "ft": [
+    1,
+    1
+   ]
   },
   {
    "r": 14,
@@ -1475,7 +1478,10 @@
    "time": "15:00",
    "t1": "Newcastle United FC",
    "t2": "Sunderland AFC",
-   "ft": null
+   "ft": [
+    0,
+    1
+   ]
   },
   {
    "r": 14,
@@ -1538,7 +1544,10 @@
    "time": "15:00",
    "t1": "Everton FC",
    "t2": "Fulham FC",
-   "ft": null
+   "ft": [
+    2,
+    2
+   ]
   },
   {
    "r": 15,
@@ -3935,6 +3944,18 @@
   {
    "n": "theScore – Brentford 1:1 Man City (05.12.2026)",
    "u": "https://www.thescore.com/epl/event/98401"
+  },
+  {
+   "n": "Sky Sports – Tottenham 1:1 Arsenal (06.12.2026)",
+   "u": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583"
+  },
+  {
+   "n": "Sports Mole – Everton 2:2 Fulham (06.12.2026)",
+   "u": "https://www.sportsmole.co.uk/football/premier-league/everton-vs-fulham_game_264089.html"
+  },
+  {
+   "n": "101 Great Goals – Newcastle 0:1 Sunderland (06.12.2026)",
+   "u": "https://www.101greatgoals.com/match-reports/newcastle-0-1-sunderland-report-result-goals/"
   }
  ]
 }

@@ -1274,7 +1274,10 @@
    "time": "12:45",
    "t1": "Arda Kardzhali",
    "t2": "Dunav Ruse",
-   "ft": null
+   "ft": [
+    0,
+    1
+   ]
   },
   {
    "r": 17,
@@ -1282,7 +1285,10 @@
    "time": "15:15",
    "t1": "Lokomotiv Plovdiv",
    "t2": "Levski Sofia",
-   "ft": null
+   "ft": [
+    1,
+    1
+   ]
   },
   {
    "r": 17,
@@ -1290,7 +1296,10 @@
    "time": "17:45",
    "t1": "Spartak Varna",
    "t2": "Botev Plovdiv",
-   "ft": null
+   "ft": [
+    0,
+    2
+   ]
   },
   {
    "r": 17,
@@ -1298,6 +1307,118 @@
    "time": "18:00",
    "t1": "Ludogorets Razgrad",
    "t2": "Cherno More Varna",
+   "ft": null
+  },
+  {
+   "r": 18,
+   "date": "2027-02-13",
+   "time": "",
+   "t1": "Botev Plovdiv",
+   "t2": "Ludogorets Razgrad",
+   "ft": null
+  },
+  {
+   "r": 18,
+   "date": "2027-02-13",
+   "time": "",
+   "t1": "Levski Sofia",
+   "t2": "Slavia Sofia",
+   "ft": null
+  },
+  {
+   "r": 18,
+   "date": "2027-02-13",
+   "time": "",
+   "t1": "Dunav Ruse",
+   "t2": "Lokomotiv Plovdiv",
+   "ft": null
+  },
+  {
+   "r": 18,
+   "date": "2027-02-13",
+   "time": "",
+   "t1": "Cherno More Varna",
+   "t2": "CSKA 1948",
+   "ft": null
+  },
+  {
+   "r": 18,
+   "date": "2027-02-13",
+   "time": "",
+   "t1": "Septemvri Sofia",
+   "t2": "Spartak Varna",
+   "ft": null
+  },
+  {
+   "r": 18,
+   "date": "2027-02-13",
+   "time": "",
+   "t1": "Botev Vratsa",
+   "t2": "CSKA Sofia",
+   "ft": null
+  },
+  {
+   "r": 18,
+   "date": "2027-02-13",
+   "time": "",
+   "t1": "Lokomotiv Sofia",
+   "t2": "Arda Kardzhali",
+   "ft": null
+  },
+  {
+   "r": 19,
+   "date": "2027-02-20",
+   "time": "",
+   "t1": "Botev Plovdiv",
+   "t2": "Botev Vratsa",
+   "ft": null
+  },
+  {
+   "r": 19,
+   "date": "2027-02-20",
+   "time": "",
+   "t1": "Dunav Ruse",
+   "t2": "Cherno More Varna",
+   "ft": null
+  },
+  {
+   "r": 19,
+   "date": "2027-02-20",
+   "time": "",
+   "t1": "CSKA Sofia",
+   "t2": "Lokomotiv Sofia",
+   "ft": null
+  },
+  {
+   "r": 19,
+   "date": "2027-02-20",
+   "time": "",
+   "t1": "Slavia Sofia",
+   "t2": "Ludogorets Razgrad",
+   "ft": null
+  },
+  {
+   "r": 19,
+   "date": "2027-02-20",
+   "time": "",
+   "t1": "CSKA 1948",
+   "t2": "Septemvri Sofia",
+   "ft": null
+  },
+  {
+   "r": 19,
+   "date": "2027-02-20",
+   "time": "",
+   "t1": "Arda Kardzhali",
+   "t2": "Lokomotiv Plovdiv",
+   "ft": null
+  },
+  {
+   "r": 19,
+   "date": "2027-02-20",
+   "time": "",
+   "t1": "Spartak Varna",
+   "t2": "Levski Sofia",
    "ft": null
   }
  ],
@@ -2056,6 +2177,26 @@
   {
    "n": "Sportal.bg – програма 1/8-финали Купа на България",
    "u": "https://sportal.bg/news-2026103015555391165"
+  },
+  {
+   "n": "Сега – Първа лига, XVII кръг: резултати и класиране",
+   "u": "https://www.segabg.com/category-sport/purva-liga-hvii-krug-rezultati-i-klasirane-video-reportazhi-0"
+  },
+  {
+   "n": "Sportal.bg – Арда – Дунав 0:1 (06.12.2026)",
+   "u": "https://sportal.bg/news-2026120609335379946"
+  },
+  {
+   "n": "Topsport.bg – Локомотив Пловдив – Левски 1:1 (06.12.2026)",
+   "u": "https://topsport.bg/parva-liga/lokomotiv-plovdiv-i-levski-zavarshiha-naravno-v-mach-ot-parva-liga.html"
+  },
+  {
+   "n": "Fakti.bg – Спартак Варна – Ботев Пловдив 0:2 (06.12.2026)",
+   "u": "https://fakti.bg/sport/1108505-botev-plovdiv-pobedi-spartak-varna-s-2-0-krai-moreto"
+  },
+  {
+   "n": "Parvaliga.bg – програма (XVIII–XIX кръг)",
+   "u": "https://parvaliga.bg/programa/"
   }
  ]
 }
