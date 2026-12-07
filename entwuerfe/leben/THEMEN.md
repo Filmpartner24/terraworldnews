@@ -57,3 +57,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-12-02 – Weniger Netto ab Januar? Was die neuen Beitragsgrenzen in DE und BG bedeuten – Entwurf
 - 2026-12-03 – Mit Kindern über die Grenze: Welche Papiere sie zu Weihnachten brauchen – in DE und BG – Entwurf
 - 2026-12-04 – Handy unterm Weihnachtsbaum: So wird das erste Smartphone in DE und BG kindersicher – Entwurf
+- 2026-12-07 – Ratenkauf und „Später zahlen“: Neue Kreditregeln in Deutschland – Bulgarien hängt zurück – Entwurf
