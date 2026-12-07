@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "id": "flexion-fuse-roboter-training",
+   "s": "ai",
+   "time": "12:45",
+   "kl": {
+    "de": "Robotik",
+    "bg": "Роботика",
+    "en": "Robotics"
+   },
+   "yt": {
+    "id": "uWEvAeAvPbQ",
+    "ch": "Flexion",
+    "kind": "video",
+    "t": {
+     "de": "FUSE: A New Post-Training Paradigm for Robot Learning",
+     "bg": "FUSE: A New Post-Training Paradigm for Robot Learning",
+     "en": "FUSE: A New Post-Training Paradigm for Robot Learning"
+    }
+   },
+   "src": [
+    {
+     "n": "Flexion – FUSE: A New Post-Training Paradigm for Robot Learning (03.12.2026)",
+     "u": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+    },
+    {
+     "n": "Humanoids Daily – Flexion Reveals FUSE, a Simulation 'Skill Factory' (03.12.2026)",
+     "u": "https://www.humanoidsdaily.com/news/flexion-fuse-skill-engine-robot-post-training"
+    },
+    {
+     "n": "Flexion auf YouTube: FUSE: A New Post-Training Paradigm for Robot Learning",
+     "u": "https://www.youtube.com/watch?v=uWEvAeAvPbQ"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-07/flexion-fuse-roboter-training.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "RuinDig/Yuki Uchida",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan-Mobility-Show-2025-RuinDig_0563.jpg",
+    "alt": {
+     "de": "Symbolbild: Humanoider Roboter Unitree G1 auf der Japan Mobility Show 2025 in Tokio",
+     "bg": "Символна снимка: хуманоидният робот Unitree G1 на Japan Mobility Show 2025 в Токио",
+     "en": "Symbolic image: Unitree G1 humanoid robot at the Japan Mobility Show 2025 in Tokyo"
+    }
+   },
+   "de": {
+    "t": "Übung macht den Roboter: Flexion bringt Maschinen neue Fähigkeiten in Tagen bei",
+    "d": "Das Zürcher Start-up Flexion lässt Roboter mit dem System FUSE in der Simulation üben – rund 300 Roboterjahre pro Tag. In eigenen Tests gelangen laut Flexion 98 Prozent von 800 Versuchen.",
+    "body": [
+     "Das Zürcher Robotik-Start-up Flexion hat am 3. Dezember sein Trainingssystem FUSE (Flexion Unified Skill Engine) vorgestellt. Statt jede Fähigkeit einzeln von Hand zu entwickeln, lernen Roboter dort per bestärkendem Lernen (Reinforcement Learning) in einer Simulation. Nach Angaben des Unternehmens kommen so täglich rund 300 Roboterjahre an Übungszeit zusammen. Habe es Anfang des Jahres noch einige Monate gedauert, einem Roboter eine neue Fähigkeit beizubringen, seien es heute Tage.",
+     "2026 sind so laut Flexion bereits 91 Fähigkeiten entstanden – 51 neue und 40 Übertragungen auf andere Roboter; sie laufen auf mehr als 15 Plattformen, darunter Humanoide, mobile Greifroboter und fest montierte Arme. Bei acht ausgewählten Fähigkeiten, vom Gehen über unebenes Gelände bis zum Öffnen von Türen, gelangen 98 Prozent von insgesamt 800 Versuchen mit echten Robotern; gelernt wurden alle acht ausschließlich in der Simulation. Das Training laufe 1,7- bis 4,8-mal schneller als mit Nvidias Simulationssoftware Isaac Lab und PhysX.",
+     "Flexion baut selbst keine Roboter; seine Software läuft unter anderem auf Humanoiden des chinesischen Herstellers Unitree. Gegründet wurde das Unternehmen von früheren Forschern der ETH Zürich und von Nvidia, Chef ist Nikita Rudin. Zusammen mit FUSE startete Flexion die Version 1.5 seines KI-Modells Reflect. Das Video des Unternehmens stellt FUSE vor."
+    ]
+   },
+   "bg": {
+    "t": "Упражнението прави робота: Flexion учи машините на нови умения за дни",
+    "d": "Цюрихският стартъп Flexion кара роботи да се упражняват в симулация със системата FUSE – около 300 робото-години на ден. В собствени тестове успешни са 98% от 800 опита, твърди Flexion.",
+    "body": [
+     "Цюрихският стартъп за роботика Flexion представи на 3 декември своята система за обучение FUSE (Flexion Unified Skill Engine). Вместо всяко умение да се разработва поотделно на ръка, роботите се учат в нея чрез обучение с подкрепление (reinforcement learning) в симулация. Според компанията така всеки ден се натрупват около 300 робото-години упражнения. Ако в началото на годината е отнемало няколко месеца да се научи робот на ново умение, днес това става за дни.",
+     "По данни на Flexion през 2026 г. така вече са създадени 91 умения – 51 нови и 40 пренесени на други роботи; те работят на над 15 платформи, сред тях хуманоиди, мобилни роботи с хващачи и неподвижни роботизирани ръце. При осем избрани умения – от ходене по неравен терен до отваряне на врати – успешни са били 98% от общо 800 опита с истински роботи; и осемте са научени изцяло в симулация. Обучението вървяло 1,7 до 4,8 пъти по-бързо, отколкото със симулационния софтуер на Nvidia Isaac Lab и PhysX.",
+     "Flexion сама не произвежда роботи; софтуерът ѝ работи наред с другото на хуманоиди на китайския производител Unitree. Компанията е основана от бивши изследователи от ETH Цюрих и от Nvidia, неин изпълнителен директор е Никита Рудин. Заедно с FUSE Flexion пусна версия 1.5 на своя ИИ модел Reflect. Видеото на компанията представя FUSE."
+    ]
+   },
+   "en": {
+    "t": "Practice makes the robot: Flexion teaches machines new skills in days, not months",
+    "d": "Zurich start-up Flexion has robots practise in simulation with its FUSE system – around 300 robot-years a day. In its own tests, 98 percent of 800 attempts succeeded, Flexion says.",
+    "body": [
+     "Zurich robotics start-up Flexion presented its training system FUSE (Flexion Unified Skill Engine) on December 3. Instead of building each skill by hand, robots learn through reinforcement learning in a simulation. According to the company, this adds up to around 300 robot-years of practice every day. Teaching a robot a new skill took a couple of months at the start of the year; today it takes days, Flexion says.",
+     "According to Flexion, 91 skills have been produced this way in 2026 – 51 new ones and 40 ports to other robots; they run on more than 15 platforms, including humanoids, mobile manipulators and fixed arms. For eight selected skills, from walking over rough terrain to opening doors, 98 percent of a total of 800 attempts with real robots succeeded; all eight were learned entirely in simulation. Training runs 1.7 to 4.8 times faster than with Nvidia's simulation software Isaac Lab and PhysX, the company says.",
+     "Flexion does not build robots itself; its software runs on humanoids from Chinese manufacturer Unitree, among others. The company was founded by former researchers from ETH Zurich and Nvidia, and its CEO is Nikita Rudin. Alongside FUSE, Flexion launched version 1.5 of its AI model Reflect. The company's video presents FUSE."
+    ]
+   }
+  },
+  {
+   "id": "rai-umv-roboterfahrrad-trail",
+   "s": "ai",
+   "time": "12:45",
+   "kl": {
+    "de": "Forschung",
+    "bg": "Изследване",
+    "en": "Research"
+   },
+   "yt": {
+    "id": "dx8HOOTfwDE",
+    "ch": "RAI Institute",
+    "kind": "video",
+    "t": {
+     "de": "High-Speed Autonomous Off-Road Navigation: Trail Racing with UMV",
+     "bg": "High-Speed Autonomous Off-Road Navigation: Trail Racing with UMV",
+     "en": "High-Speed Autonomous Off-Road Navigation: Trail Racing with UMV"
+    }
+   },
+   "src": [
+    {
+     "n": "RAI Institute – Trailblazing: Achieving High-Speed, Autonomous Navigation on Unstructured Trails (01.12.2026)",
+     "u": "https://rai-inst.com/resources/blog/trailblazing-achieving-high-speed-autonomous-navigation-on-unstructured-trails/"
+    },
+    {
+     "n": "Interesting Engineering – Robot bike conquers rugged mountain trails (02.12.2026)",
+     "u": "https://interestingengineering.com/ai-robotics/robot-bike-conquers-rugged-mountain"
+    },
+    {
+     "n": "RAI Institute auf YouTube: High-Speed Autonomous Off-Road Navigation: Trail Racing with UMV",
+     "u": "https://www.youtube.com/watch?v=dx8HOOTfwDE"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-07/rai-umv-roboterfahrrad-trail.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Bureau of Land Management (mypubliclands)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:-mypubliclandsroadtrip_2016-_Get_Outdoors_Baby,_Discovery_Hill_(28505333124).jpg",
+    "alt": {
+     "de": "Symbolbild: Mountainbiker auf einem Hügelkamm (Idaho, USA)",
+     "bg": "Символна снимка: планински колоездачи на хребет (Айдахо, САЩ)",
+     "en": "Symbolic image: mountain bikers on a ridge (Idaho, USA)"
+    }
+   },
+   "de": {
+    "t": "Ohne Fahrer bergab: KI-Roboterfahrrad rast über Zürcher Mountainbike-Trail",
+    "d": "Das RAI Institute hat seinem Roboterrad UMV beigebracht, selbstständig über Steine, Wellen und Sprünge zu fahren – im Schnitt 2,3-mal so schnell wie zuvor ferngesteuert.",
+    "body": [
+     "Das Robotik-Forschungsinstitut RAI Institute (Robotics and AI Institute) hat ein zweirädriges Roboterfahrrad selbstständig über einen Mountainbike-Trail fahren lassen. Auf dem Allmend-Trail in Zürich legte das Ultra Mobility Vehicle (UMV) in sechs Fahrten insgesamt 946 Meter zurück – über Steinfelder, Bodenwellen, Sprünge und steile Abfahrten. Im Schnitt fuhr es 3,26 Meter pro Sekunde, in der Spitze mehr als 5 Meter pro Sekunde, also mehr als 18 km/h. Das ist laut Institut 2,3-mal so schnell wie bei früheren Tests, in denen ein Mensch das Rad fernsteuerte.",
+     "Anders als üblich trennt das System Routenplanung und Steuerung nicht: Eine einzige, per bestärkendem Lernen trainierte KI-Steuerung entscheidet zugleich, wohin und wie das Rad fährt. Kamera und Lidar-Sensoren erfassen den Weg 30-mal pro Sekunde, ein Bildmodell schätzt ein, welche Flächen befahrbar sind. In einer Halle fuhr das Rad 130 Runden am Stück, in einem Hindernisparcours übersprang es eine 1,2 Meter breite Lücke.",
+     "Als mögliche Anwendungen nennt das Institut schnelle Such- und Rettungseinsätze, die Kontrolle von Feldern und Wäldern sowie Lieferungen auf unbefestigten Wegen. Noch hat das System Schwächen: Seine Geländekarte hält weiches Gestrüpp mitunter für ein festes Hindernis und übersieht dünne Hindernisse wie Wurzeln. Das Video des Instituts zeigt die Fahrten."
+    ]
+   },
+   "bg": {
+    "t": "Без колоездач по склона: ИИ робот-велосипед препуска по планинска писта в Цюрих",
+    "d": "RAI Institute научи робота-велосипед UMV сам да минава през камъни, вълни и скокове – средно 2,3 пъти по-бързо, отколкото при дистанционно управление досега.",
+    "body": [
+     "Изследователският институт за роботика RAI Institute (Robotics and AI Institute) накара двуколесен робот-велосипед самостоятелно да кара по писта за планинско колоездене. На пистата Allmend в Цюрих Ultra Mobility Vehicle (UMV) измина общо 946 метра в шест спускания – през каменни участъци, неравности, скокове и стръмни спускания. Средната му скорост е била 3,26 метра в секунда, а максималната – над 5 метра в секунда, или над 18 км/ч. Според института това е 2,3 пъти по-бързо, отколкото при по-ранни тестове, в които човек е управлявал велосипеда дистанционно.",
+     "За разлика от обичайното системата не разделя планирането на маршрута от управлението: един-единствен ИИ контролер, обучен чрез обучение с подкрепление, решава едновременно накъде и как да се движи велосипедът. Камера и лидарни сензори сканират пътя 30 пъти в секунда, а модел за изображения преценява кои повърхности са проходими. В зала велосипедът направи 130 обиколки без прекъсване, а на препятствия прескочи пролука от 1,2 метра.",
+     "Като възможни приложения институтът посочва бързи издирвателно-спасителни операции, проверка на ниви и гори, както и доставки по черни пътища. Системата все още има слабости: картата ѝ на терена понякога приема мека растителност за твърдо препятствие и пропуска тънки препятствия като корени. Видеото на института показва спусканията."
+    ]
+   },
+   "en": {
+    "t": "No rider, all downhill: AI robot bike races down a Zurich mountain bike trail",
+    "d": "The RAI Institute has taught its UMV robot bike to ride over rocks, waves and jumps on its own – on average 2.3 times faster than earlier remote-controlled runs.",
+    "body": [
+     "The Robotics and AI Institute (RAI Institute) has had a two-wheeled robot bicycle ride a mountain bike trail on its own. On the Allmend trail in Zurich, the Ultra Mobility Vehicle (UMV) covered a total of 946 metres in six runs – over rock beds, pump-track waves, jumps and steep descents. It averaged 3.26 metres per second and peaked at more than 5 metres per second, or more than 18 km/h. According to the institute, that is 2.3 times faster than earlier tests in which a human steered the bike remotely.",
+     "Unlike conventional setups, the system does not separate route planning from control: a single AI controller trained with reinforcement learning decides both where and how the bike rides. A camera and lidar sensors map the trail 30 times a second, and an image model judges which surfaces can be ridden. Indoors, the bike completed 130 laps in a row, and on an obstacle course it jumped a 1.2-metre gap.",
+     "The institute names fast search-and-rescue missions, inspection of farmland and forests, and deliveries on unpaved roads as possible applications. The system still has weaknesses: its terrain map sometimes mistakes soft vegetation for a solid obstacle and misses thin obstacles such as tree roots. The institute's video shows the runs."
+    ]
+   }
+  },
+  {
+   "id": "verne-ardan-arbeitsroboter",
+   "s": "ai",
+   "time": "12:45",
+   "kl": {
+    "de": "Roboter",
+    "bg": "Робот",
+    "en": "Robot"
+   },
+   "yt": {
+    "id": "qyqNz66EOIQ",
+    "ch": "Verne",
+    "kind": "video",
+    "t": {
+     "de": "Meet Ardan",
+     "bg": "Meet Ardan",
+     "en": "Meet Ardan"
+    }
+   },
+   "src": [
+    {
+     "n": "Robotics Tomorrow – Verne Robotics introduces Ardan, the robot you'll want to hug (30.11.2026)",
+     "u": "https://www.roboticstomorrow.com/news/2026/11/30/verne-robotics-introduces-ardan-the-robot-youll-want-to-hug-pairing-approachable-design-with-frontier-physical-ai/27450/"
+    },
+    {
+     "n": "Designboom – Heirloom designs Ardan, a non-humanoid workplace robot (30.11.2026)",
+     "u": "https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/"
+    },
+    {
+     "n": "IEEE Spectrum – Video Friday: The Robot You'll Want to Hug (04.12.2026)",
+     "u": "https://spectrum.ieee.org/video-friday-general-purpose-robot"
+    },
+    {
+     "n": "Verne auf YouTube: Meet Ardan",
+     "u": "https://www.youtube.com/watch?v=qyqNz66EOIQ"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-07/verne-ardan-arbeitsroboter.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Caio.st.oliveira",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bra%C3%A7o_rob%C3%B3tico_colaborativo_Universal_Robots_UR3_no_Laborat%C3%B3rio_de_Investiga%C3%A7%C3%A3o_e_Inova%C3%A7%C3%A3o,_CeDRI,_Bragan%C3%A7a.jpg",
+    "alt": {
+     "de": "Symbolbild: Kollaborativer Roboterarm in einer Arbeitszelle (nicht Ardan)",
+     "bg": "Символна снимка: колаборативна роботизирана ръка в работна клетка (не Ardan)",
+     "en": "Symbolic image: a collaborative robot arm in a workcell (not Ardan)"
+    }
+   },
+   "de": {
+    "t": "Roboter zum Knuddeln: Start-up Verne stellt Arbeitsroboter Ardan für Betriebe vor",
+    "d": "Statt auf einen Humanoiden setzt Verne Robotics auf runde Formen in Pink und Gelb. Beschäftigte sollen Ardan Aufgaben vormachen, Kunden sollen ihn 2027 bekommen.",
+    "body": [
+     "Das Start-up Verne Robotics aus dem Silicon Valley hat auf der Cloud-Konferenz AWS re:Invent in Las Vegas seinen Arbeitsroboter Ardan vorgestellt. Er soll in Fabriken, Lagerräumen von Geschäften, Reinräumen und Laboren Dinge heben, sortieren, ablegen und verpacken. Gestaltet hat ihn das Designbüro Heirloom – bewusst nicht als Humanoid, sondern mit runden Formen in Pink, Gelb und Terrakotta, ohne sichtbare Augen oder Beine. Bisherige Hilfsroboter hätten oft menschenähnliche Formen gehabt, die bedrohlich und unheimlich wirkten, sagte Heirloom-Gründer Jack Godfrey Wood.",
+     "Neue Aufgaben lernt Ardan, indem Beschäftigte sie mit Kameras und Handgreifern vormachen. Die Daten fließen in ein gemeinsames KI-Modell von Verne, das nach Firmenangaben mit mehr als zwei Millionen Bewegungsabläufen trainiert wurde. Der Zulieferer von Halbleitermaterialien Delphon testet bereits Roboter von Verne; vom ersten Aufzeichnen der Daten bis zur selbstständigen Produktion seien nur drei Wochen vergangen, sagte Delphon-Betriebschef Pradeep Mishra.",
+     "Verne will die Roboter im Abonnement samt Wartung und Software anbieten; bei Kunden soll Ardan 2027 ankommen. Unterstützt wird das Start-up vom Gründerprogramm Y Combinator und dem Investor Standard Capital. Mit Ardan bringe man modernste physische KI in ganz normale Betriebe, sagte Mitgründer und Chef Neil Nie. Das Video des Unternehmens stellt den Roboter vor."
+    ]
+   },
+   "bg": {
+    "t": "Робот за гушкане: стартъпът Verne представи работния робот Ardan за фирми",
+    "d": "Вместо хуманоид Verne Robotics залага на обли форми в розово и жълто. Служителите ще показват задачите на Ardan, а клиентите трябва да го получат през 2027 г.",
+    "body": [
+     "Стартъпът Verne Robotics от Силициевата долина представи на облачната конференция AWS re:Invent в Лас Вегас своя работен робот Ardan. Той трябва да вдига, сортира, поставя и опакова предмети във фабрики, складови помещения на магазини, чисти стаи и лаборатории. Дизайнът е на студиото Heirloom – умишлено не като хуманоид, а с обли форми в розово, жълто и теракота, без видими очи или крака. Досегашните роботи помощници често имали човекоподобни форми, които изглеждали заплашително и зловещо, каза основателят на Heirloom Джак Годфри Ууд.",
+     "Ardan научава нови задачи, като служителите му ги показват с камери и ръчни хващачи. Данните постъпват в общ ИИ модел на Verne, обучен по данни на компанията с над два милиона двигателни последователности. Доставчикът на материали за полупроводници Delphon вече тества роботи на Verne; от първото записване на данните до самостоятелното производство минали само три седмици, каза главният оперативен директор на Delphon Прадийп Мишра.",
+     "Verne иска да предлага роботите по абонамент заедно с поддръжка и софтуер; Ardan трябва да стигне до клиентите през 2027 г. Стартъпът е подкрепен от програмата за основатели Y Combinator и инвеститора Standard Capital. С Ardan компанията внася най-модерния физически ИИ в съвсем обикновени предприятия, каза съоснователят и изпълнителен директор Нийл Ни. Видеото на компанията представя робота."
+    ]
+   },
+   "en": {
+    "t": "A robot to hug: start-up Verne unveils Ardan, a work robot for everyday businesses",
+    "d": "Instead of a humanoid, Verne Robotics bets on rounded shapes in pink and yellow. Staff are meant to show Ardan its tasks, and customers are due to get it in 2027.",
+    "body": [
+     "Silicon Valley start-up Verne Robotics has unveiled its work robot Ardan at the AWS re:Invent cloud conference in Las Vegas. It is designed to lift, sort, place and pack items in factories, retail backrooms, cleanrooms and laboratories. Design studio Heirloom shaped it deliberately not as a humanoid but with rounded forms in pink, yellow and terracotta, with no visible eyes or legs. Support robots have so far often taken humanlike forms that felt threatening and creepy, said Heirloom founder Jack Godfrey Wood.",
+     "Ardan learns new tasks when staff demonstrate them using cameras and handheld grippers. The data feeds a shared AI model run by Verne, which the company says was trained on more than two million physical episodes. Semiconductor materials supplier Delphon is already piloting Verne robots; it took just three weeks to go from initial data capture to autonomous production, said Delphon COO Pradeep Mishra.",
+     "Verne plans to offer the robots as a subscription including service and software; Ardan is due to arrive at customer sites in 2027. The start-up is backed by the Y Combinator founder programme and investor Standard Capital. With Ardan, the company is bringing frontier physical AI to everyday businesses, said co-founder and CEO Neil Nie. The company's video introduces the robot."
+    ]
+   }
+  },
+  {
+   "id": "amazon-far-1-robotermodell",
+   "s": "ai",
+   "mn": true,
+   "time": "12:45",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "src": [
+    {
+     "n": "Amazon FAR – FAR-1: a robotics-native omni model (04.12.2026)",
+     "u": "https://far.amazon/blog/far-1-base/"
+    },
+    {
+     "n": "Robotsbeat – Amazon FAR-1 Robotics Model Already Powers About 500 Robots (05.12.2026)",
+     "u": "https://robotsbeat.com/amazon-far-1-robotics-model-500-production-robots/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-07/amazon-far-1-robotermodell.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Geni",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amazon_warehouse_robot_2020.JPG",
+    "alt": {
+     "de": "Archivbild: Transportroboter von Amazon Robotics (2020)",
+     "bg": "Архивна снимка: транспортен робот на Amazon Robotics (2020)",
+     "en": "Archive image: an Amazon Robotics transport robot (2020)"
+    }
+   },
+   "de": {
+    "t": "Amazon zeigt Roboter-KI FAR-1: Modell steuert schon rund 500 Roboter im Betrieb",
+    "d": "Amazons Robotik-Forschungslabor FAR hat ein Basismodell vorgestellt, das Objekte, Tiefe und Räume erfasst. 2027 soll es auf zehnmal so viele Roboter kommen.",
+    "body": [
+     "Amazons Forschungslabor für Robotik, Amazon FAR (Frontier AI & Robotics), hat am 4. Dezember sein KI-Basismodell FAR-1 vorgestellt. Es soll Robotern helfen, ihre Umgebung zu erfassen: Objekte erkennen und abgrenzen, Tiefe und räumliche Beziehungen einschätzen und darüber nachdenken. Das Modell hat 62 Milliarden Parameter – einen Bildteil mit zusammen zwei Milliarden und ein 60 Milliarden Parameter großes Mixture-of-Experts-Modell, das Text, Bilder, Segmentierungen und Tiefenkarten sowohl verarbeiten als auch ausgeben kann.",
+     "Gemeinsam mit der Konzernsparte Amazon Robotics hat Amazon FAR-1 nach eigenen Angaben bereits in rund 500 Roboter im laufenden Betrieb gebracht; im kommenden Jahr soll der Einsatz um eine Größenordnung wachsen. Für schnelle Reaktionen kann allein der Bildteil laufen, für schwierigere Aufgaben wird das große Modell zugeschaltet. Nach Angaben von Amazon reagiert das optimierte System auf ein neues Kamerabild in unter 200 Millisekunden mit einer kurzen Antwort.",
+     "Bei Aufgaben wie der Segmentierung von Objekten mit offenem Vokabular und der Tiefenschätzung aus mehreren Blickwinkeln setzt FAR-1 laut Amazon neue Bestwerte; die Ergebnisse stammen vom Unternehmen selbst. Einen öffentlichen Download, einen Preis oder einen Termin für externe Entwickler nannte Amazon nicht. Künftig wolle man die Modelle allgemein verfügbar machen, heißt es im Blog des Labors."
+    ]
+   },
+   "bg": {
+    "t": "Amazon показа ИИ за роботи FAR-1: моделът вече управлява около 500 работещи робота",
+    "d": "Изследователската лаборатория за роботика на Amazon FAR представи базов модел, който разпознава обекти, дълбочина и пространство. През 2027 г. роботите с него ще са десет пъти повече.",
+    "body": [
+     "Изследователската лаборатория за роботика на Amazon, Amazon FAR (Frontier AI & Robotics), представи на 4 декември своя базов ИИ модел FAR-1. Той трябва да помага на роботите да възприемат средата си: да разпознават и очертават обекти, да преценяват дълбочина и пространствени отношения и да разсъждават за тях. Моделът има 62 милиарда параметъра – част за изображения с общо два милиарда и Mixture-of-Experts модел с 60 милиарда параметъра, който може както да обработва, така и да генерира текст, изображения, сегментации и карти на дълбочината.",
+     "Заедно с подразделението Amazon Robotics компанията по собствени данни вече е внедрила FAR-1 в около 500 робота в реална експлоатация; през следващата година използването му трябва да нарасне с порядък. За бързи реакции може да работи само частта за изображения, а при по-трудни задачи се включва големият модел. Според Amazon оптимизираната система може да отговори кратко на нов кадър от камерата за под 200 милисекунди.",
+     "При задачи като сегментиране на обекти с отворен речник и оценка на дълбочината от няколко гледни точки FAR-1 поставя нови рекорди според Amazon; резултатите са на самата компания. Публично изтегляне, цена или срок за външни разработчици Amazon не съобщи. В бъдеще моделите трябвало да станат общодостъпни, пише в блога на лабораторията."
+    ]
+   },
+   "en": {
+    "t": "Amazon unveils robot AI FAR-1: the model already runs around 500 working robots",
+    "d": "Amazon's robotics research lab FAR has presented a base model that perceives objects, depth and space. In 2027 it is set to reach ten times as many robots.",
+    "body": [
+     "Amazon's robotics research lab, Amazon FAR (Frontier AI & Robotics), presented its AI base model FAR-1 on December 4. It is meant to help robots perceive their surroundings: recognising and outlining objects, judging depth and spatial relationships, and reasoning about them. The model has 62 billion parameters – a vision part totalling two billion and a 60-billion-parameter mixture-of-experts model that can both take in and output text, images, segmentation and depth maps.",
+     "Together with its Amazon Robotics division, Amazon says it has already shipped FAR-1 to around 500 robots in production; deployment is to grow by an order of magnitude next year. For fast reactions, the vision part can run on its own, while the large model is added for harder tasks. According to Amazon, the optimised system can respond to a fresh camera image with a short answer in under 200 milliseconds.",
+     "On tasks such as open-vocabulary segmentation and multi-view depth estimation, FAR-1 sets new records, according to Amazon; the results are the company's own. Amazon did not announce a public download, a price or a date for outside developers. The lab says in its blog that it hopes to make its models generally available in the future."
+    ]
+   }
+  },
+  {
+   "id": "minimax-m4-huawei-chips",
+   "s": "ai",
+   "mn": true,
+   "time": "12:45",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "src": [
+    {
+     "n": "MiniMax – MiniMax M4: The Intelligence Frontier Under Compute Constraints (Dezember 2026)",
+     "u": "https://minimax.io/blog/m4"
+    },
+    {
+     "n": "The Next Web – MiniMax shares jump 19% as its M4 model targets Huawei's AI chips (03.12.2026)",
+     "u": "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips"
+    },
+    {
+     "n": "TechNode – MiniMax launches M4 flagship model with million-token context and domestic chip support (04.12.2026)",
+     "u": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-07/minimax-m4-huawei-chips-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: MiniMax bringt KI-Modell M4",
+     "bg": "Заглавна графика: MiniMax пуска ИИ модела M4",
+     "en": "Title graphic: MiniMax launches AI model M4"
+    }
+   },
+   "de": {
+    "t": "2,7 Billionen Parameter: Chinas MiniMax bringt KI-Modell M4 für Huawei-Chips",
+    "d": "Das neue Spitzenmodell des Shanghaier Unternehmens läuft laut MiniMax effizient auf chinesischen Chips wie Huaweis Ascend 950DT. Die Aktie stieg in Hongkong um 19 Prozent.",
+    "body": [
+     "Das Shanghaier KI-Unternehmen MiniMax hat in der vergangenen Woche sein neues Spitzenmodell M4 vorgestellt. Es hat 2,74 Billionen Parameter, von denen pro Token 66 Milliarden aktiv sind, verarbeitet Eingaben von bis zu einer Million Token und ist multimodal. Nach Angaben des Unternehmens läuft M4 auch auf chinesischen Chips effizient – auf Huaweis Ascend 950DT und dem Zhenwu M890 der Alibaba-Chipsparte T-Head. Dazu wird ein Großteil des Zwischenspeichers auf SSD-Speicher ausgelagert.",
+     "Laut der Nachrichtenagentur Bloomberg, auf die sich The Next Web beruft, ist M4 das erste große chinesische Modell, seit die USA im November den Fernzugriff auf Nvidia-Chips eingeschränkt haben. Bloomberg konnte die Angabe von MiniMax nicht überprüfen, M4 gehöre zu den besten offenen Modellen Chinas für Programmierung und KI-Agenten. Die in Hongkong notierte MiniMax-Aktie schloss nach der Vorstellung 19 Prozent höher, berichtete The Next Web.",
+     "Über die Programmierschnittstelle kostet M4 0,80 Dollar pro Million eingegebener und 3,10 Dollar pro Million ausgegebener Token. Die Modellgewichte hofft MiniMax nach Sicherheitsprüfungen in den kommenden Wochen freigeben zu können. In der allgemeinen Version sind bestimmte Fähigkeiten im Bereich Cybersicherheit abgeschwächt; eine eigene Cyber-Version soll nur an zugelassene Sicherheitsforschungseinrichtungen gehen."
+    ]
+   },
+   "bg": {
+    "t": "2,7 трилиона параметъра: китайската MiniMax пуска ИИ модела M4 за чиповете на Huawei",
+    "d": "Новият водещ модел на компанията от Шанхай работи ефективно на китайски чипове като Ascend 950DT на Huawei, твърди MiniMax. Акцията поскъпна с 19% в Хонконг.",
+    "body": [
+     "Шанхайската ИИ компания MiniMax представи миналата седмица новия си водещ модел M4. Той има 2,74 трилиона параметъра, от които при всеки токен са активни 66 милиарда, обработва входни данни с дължина до един милион токена и е мултимодален. Според компанията M4 работи ефективно и на китайски чипове – на Ascend 950DT на Huawei и на Zhenwu M890 на чиповото подразделение на Alibaba T-Head. За целта голяма част от междинната памет се изнася в SSD памет.",
+     "Според агенция Bloomberg, цитирана от The Next Web, M4 е първият голям китайски модел, откакто САЩ ограничиха през ноември дистанционния достъп до чиповете на Nvidia. Bloomberg не е могла да провери твърдението на MiniMax, че M4 е сред най-добрите отворени модели на Китай за програмиране и ИИ агенти. Котираната в Хонконг акция на MiniMax затвори с 19% по-високо след представянето, съобщи The Next Web.",
+     "През програмния интерфейс M4 струва 0,80 долара за милион входни и 3,10 долара за милион изходни токена. MiniMax се надява да публикува теглата на модела след проверки за безопасност през следващите седмици. В общата версия определени способности в областта на киберсигурността са отслабени; отделна кибер версия ще бъде предоставяна само на одобрени изследователски институции по сигурност."
+    ]
+   },
+   "en": {
+    "t": "2.7 trillion parameters: China's MiniMax launches AI model M4 built for Huawei chips",
+    "d": "The Shanghai company's new flagship runs efficiently on Chinese chips such as Huawei's Ascend 950DT, MiniMax says. Its shares rose 19 percent in Hong Kong.",
+    "body": [
+     "Shanghai AI company MiniMax presented its new flagship model M4 last week. It has 2.74 trillion parameters, 66 billion of which are active per token, handles inputs of up to one million tokens and is multimodal. According to the company, M4 also runs efficiently on Chinese chips – Huawei's Ascend 950DT and the Zhenwu M890 from Alibaba's chip unit T-Head. To do so, much of the cache is offloaded to SSD storage.",
+     "According to Bloomberg, as cited by The Next Web, M4 is the first major Chinese model since the United States limited remote access to Nvidia chips in November. Bloomberg could not verify MiniMax's claim that M4 is among China's best open models for coding and AI agents. Hong Kong-listed MiniMax shares closed 19 percent higher after the launch, The Next Web reported.",
+     "Through the API, M4 costs $0.80 per million input tokens and $3.10 per million output tokens. MiniMax hopes to release the model weights after safety evaluations in the coming weeks. The general version has certain cybersecurity capabilities attenuated; a dedicated cyber edition is to go only to compliant security research institutions."
+    ]
+   }
+  },
+  {
+   "id": "datology-finanzierung-100-millionen",
+   "s": "ai",
+   "mn": true,
+   "time": "12:45",
+   "kl": {
+    "de": "Finanzierung",
+    "bg": "Финансиране",
+    "en": "Funding"
+   },
+   "src": [
+    {
+     "n": "Reuters via WKZO – AI data startup Datology raises $100 million at $1 billion valuation (07.12.2026)",
+     "u": "https://wkzo.com/2026/12/07/ai-data-startup-datology-raises-100-million-at-1-billion-valuation/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-07/datology-finanzierung-100-millionen.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Carl Lender from Sunrise, USA",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+    "alt": {
+     "de": "Symbolbild: Serverschränke in einem Rechenzentrum",
+     "bg": "Символна снимка: сървърни шкафове в център за данни",
+     "en": "Symbolic image: server racks in a data centre"
+    }
+   },
+   "de": {
+    "t": "Bessere Daten statt mehr Rechenkraft: Datology sammelt 100 Millionen Dollar ein",
+    "d": "Das US-Start-up bereitet Trainingsdaten für KI-Modelle auf und ist nun eine Milliarde Dollar wert. Zu den Kunden zählen laut Reuters zwei der größten US-Techkonzerne.",
+    "body": [
+     "Das US-Start-up DatologyAI hat in einer Finanzierungsrunde 100 Millionen Dollar eingesammelt und wird nun mit einer Milliarde Dollar bewertet. Das berichtete die Nachrichtenagentur Reuters am Montag. Angeführt wurde die sogenannte Series-B-Runde von Bain Capital Ventures und New Enterprise Associates; neu dabei sind Battery Ventures und HRT Ventures, frühere Geldgeber wie Amplify Partners, Felicis und Radical Ventures stiegen erneut ein.",
+     "Datology wählt die Daten aus, mit denen KI-Modelle trainiert werden, und bereitet sie auf. Je nach Fall sinke der Rechenaufwand für das Training dadurch um das 10- bis 150-Fache, sagt Firmenchef Ari Morcos. Zu den Kunden gehören laut Morcos zwei Konzerne aus der Gruppe der „Magnificent Seven“, der sieben größten US-Techfirmen, die er aus Vertragsgründen nicht nennen darf, außerdem die Handelsfirma Hudson River Trading – zugleich Investor – sowie Thomson Reuters, für dessen Rechtsmodell Thomson-1 Datology die Daten aufbereitete.",
+     "Gegründet wurde das Unternehmen 2023 von früheren Forschern von Meta und DeepMind. Zu Jahresbeginn lag der wiederkehrende Umsatz knapp unter drei Millionen Dollar. Mit dem Geld will Datology mehr Rechenkapazität kaufen, die Belegschaft von rund 75 Beschäftigten bis Ende 2027 etwa verdoppeln und sein Angebot auf Video-, Audio- und Robotikdaten ausweiten."
+    ]
+   },
+   "bg": {
+    "t": "По-добри данни вместо повече изчислителна мощ: Datology набра 100 млн. долара",
+    "d": "Американският стартъп подготвя данни за обучение на ИИ модели и вече се оценява на един милиард долара. Сред клиентите му според Reuters са два от най-големите технологични концерни в САЩ.",
+    "body": [
+     "Американският стартъп DatologyAI набра 100 милиона долара в кръг на финансиране и вече се оценява на един милиард долара. Това съобщи агенция Reuters в понеделник. Кръгът от серия B е воден от Bain Capital Ventures и New Enterprise Associates; нови инвеститори са Battery Ventures и HRT Ventures, а досегашни като Amplify Partners, Felicis и Radical Ventures участват отново.",
+     "Datology подбира и подготвя данните, с които се обучават ИИ моделите. В зависимост от случая това намалява изчислителните разходи за обучение от 10 до 150 пъти, твърди изпълнителният директор Ари Моркос. Сред клиентите според Моркос са две компании от групата „Великолепната седморка“ на най-големите американски технологични фирми, които той не може да назове по договорни причини, както и търговската фирма Hudson River Trading – която е и инвеститор – и Thomson Reuters, за чийто правен модел Thomson-1 Datology е подготвила данните.",
+     "Компанията е основана през 2023 г. от бивши изследователи на Meta и DeepMind. В началото на годината повтарящите се приходи са били малко под три милиона долара. С парите Datology иска да купи повече изчислителен капацитет, да удвои приблизително персонала си от около 75 души до края на 2027 г. и да разшири дейността си към видео, аудио и данни за роботика."
+    ]
+   },
+   "en": {
+    "t": "Better data instead of more compute: Datology raises $100 million",
+    "d": "The US start-up curates training data for AI models and is now valued at $1 billion. According to Reuters, its customers include two of the largest US tech companies.",
+    "body": [
+     "US start-up DatologyAI has raised $100 million in a funding round and is now valued at $1 billion, Reuters reported on Monday. The Series B round was co-led by Bain Capital Ventures and New Enterprise Associates; Battery Ventures and HRT Ventures are new investors, while existing backers such as Amplify Partners, Felicis and Radical Ventures returned.",
+     "Datology selects and curates the data used to train AI models. Depending on the case, this cuts the compute needed for training by 10 to 150 times, CEO Ari Morcos says. According to Morcos, its customers include two members of the 'Magnificent Seven', the largest US tech companies, which contracts bar him from naming, as well as trading firm Hudson River Trading – which is also an investor – and Thomson Reuters, for whose legal model Thomson-1 Datology curated the data.",
+     "The company was founded in 2023 by former Meta and DeepMind researchers. At the start of the year, its recurring revenue was just under $3 million. Datology plans to use the money for more compute, to roughly double its staff of about 75 by the end of 2027, and to expand into video, audio and robotics data."
+    ]
+   }
+  }
+ ]
+}
