@@ -27,6 +27,35 @@
     "img.alt": "Münih'teki Allianz Arena (Arşiv fotoğrafı)"
    }
   },
+  "berlin-mariendorf-autodieb-flucht-polizist-2026-12-08-b1530": {
+   "L": {
+    "body": [
+     "Berlin Polisi, tehlikeli bir kaçış nedeniyle kimliği belirsiz bir erkek hakkında soruşturma yürütüyor. Polisin verdiği bilgiye göre memurlar pazar akşamı saat 19.45 sıralarında Mariendorf'taki Ullstein Caddesi'nde, adamın park halindeki bir karavana girmeye çalıştığını gözlemledi. Adam, izlendiğini fark etmiş görünerek bir kamyonetle uzaklaştı.",
+     "Şehir otoyolunun Grade Caddesi bağlantı noktasında polisler aracı kısa süreliğine durdurabildi. Ancak sürücü, kısmen ters şeritten ve çok yüksek hızla kaçtı ve bu sırada bir memurun ayağının üzerinden geçti. Polis memuru hafif yaralandı ve görevine devam etti. Kamyonet, Podbielskiallee'de park halindeki bir otomobile çarptı, ardından izi kayboldu.",
+     "Polise göre kaçış aracında bulunan plakalar geçen yıl başka bir eyalette çalınmıştı. Soruşturma, diğer suçların yanı sıra nitelikli hırsızlığa teşebbüs, yasa dışı araç yarışı, görevliye fiilen saldırı, belgede sahtecilik ve kazadan sonra olay yerinden kaçma şüphesiyle yürütülüyor."
+    ],
+    "d": "Mariendorf'ta kimliği belirsiz bir kişinin bir karavana girmeye çalıştığı belirtiliyor. Kaçarken bir polis memurunu hafif yaraladı ve bir otomobile çarptı. Şüpheli hâlâ firarda.",
+    "t": "Şehir otoyolunda firar: Araç hırsızlığı şüphelisi polis memurunun ayağının üzerinden geçti"
+   },
+   "at": "2026-12-08T14:13Z",
+   "h": "26b2597a7986",
+   "rev": [
+    "Untranslated street-name suffix 'straße' in Ullsteinstraße and Gradestraße (generic part should be translated: Ullstein Caddesi / Grade Caddesi)",
+    "Teaser: 'Hâlâ firarda' lacks explicit subject (he is still on the run), clarified",
+    "Body 3: 'Soruşturma ... suçlamalarıyla yürütülüyor' is wordy and repeats 'suçlamalar'; 'unter anderem wegen' should be simplified",
+    "Teaser: 'soll ... versucht haben' hedge is kept via 'belirtiliyor', fine; 'Wagen' in sentence 2 translated as 'araç' acceptable",
+    "Body 2: 'Gegenfahrbahn' means oncoming lane; 'ters şeritten' is fine but 'teils' was rendered as 'kısmen' correctly"
+   ],
+   "rev_dbg": [
+    5,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf",
+    "kl": "Berlin"
+   }
+  },
   "berlin-senat-expo-2035-bewerbung-2026-12-08-b0800": {
    "L": {
     "body": [
@@ -87,6 +116,59 @@
     "kl": "Berlin"
    }
   },
+  "bulgarien-vier-planungsregionen-ausschuss-2026-12-08-b1530": {
+   "L": {
+    "body": [
+     "Bulgaristan, planlama bölgelerinde yeni bir yapılanmaya gidiyor. Parlamentonun Bölgesel Politika, Mekânsal Planlama ve Yerel Yönetimler Komisyonu, Salı günü Bölgesel Kalkınma Yasası'nda yapılan değişiklikleri ikinci okumada onayladı; haberi Darik ve BTA duyurdu. Altı yerine bundan sonra dört planlama bölgesi olacak: Başkent Bölgesi, Kuzey Bölgesi, Doğu Bölgesi ve Güney Bölgesi. Yeni düzenleme AB'nin istatistik sınıflandırması NUTS'a bağlı ve 1 Ocak 2027'den itibaren geçerli olacak.",
+     "Başkent Bölgesi, Sofya Belediyesi'nin sınırlarını kapsıyor. Darik'e göre Kuzey Bölgesi'nde Vidin'den Silistre'ye kadar on bir il, Doğu Bölgesi'nde Dobriç, Varna, Şumen, Burgaz, Sliven ve Yambol, Güney Bölgesi'nde ise diğerlerinin yanı sıra Filibe, Stara Zagora, Blagoevgrad ve Haskovo yer alıyor. Bölgesel kalkınma kurullarının sayısı altıdan dörde düşüyor; il ve belediyelerin sınırları değişmiyor.",
+     "Komisyon, hükümetin önerdiği Sofya'ya yönelik özel düzenlemeyi metinden çıkardı ve GERB milletvekili Nikolay Nankov'un bölgelerin, örneğin Kuzey Bölgesi'nin “Tuna Moesiası” olarak yeniden adlandırılmasına ilişkin önerisini reddetti. Yasanın Genel Kurul'da hâlâ kesin olarak kabul edilmesi gerekiyor; birinci okumada Kasım ayında 127 milletvekili lehte oy kullanmıştı."
+    ],
+    "d": "Parlamento Bölgesel Politika Komisyonu, altı planlama bölgesinin dörde indirilmesini ikinci okumada onayladı. İl ve belediye sınırları değişmeyecek.",
+    "t": "Yeni harita: Bulgaristan'da 2027'den itibaren yalnızca dört planlama bölgesi olacak"
+   },
+   "at": "2026-12-08T14:12Z",
+   "h": "72686bbc71f5",
+   "rev": [
+    "\"Moesia\" rendered as \"Moesia'sı\" – the German \"Donau-Mösien\" is better rendered with the Turkish established form \"Tuna Moesiası\" (Moesia is a Latin name, so a possessive suffix is awkward)",
+    "\"Kasım ayında\" is fine; \"Yasanın Genel Kurul'da hâlâ nihai olarak kabul edilmesi gerekiyor\" is slightly awkward, so it was smoothed"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf"
+   }
+  },
+  "bvb-inter-personalsorgen-training-2026-12-08-b1530": {
+   "L": {
+    "body": [
+     "Borussia Dortmund, Şampiyonlar Ligi lig aşamasının altıncı haftası öncesinde birkaç oyuncu konusunda endişe yaşıyor. SPORT1'in bilgisine göre salı günkü son antrenmanda, Schalke deplasmanında 1-0 kazanılan Ruhr derbisinde de kadroda yer almayan Konstantinos Karetsas, Waldemar Anton ve Daniel Svensson yoktu. Buna göre Anton hasta, Svensson ise kalçasına darbe aldı; SPORT1'e göre Svensson'un kısa sürede oynayabilmesi için hâlâ umut var.",
+     "Maximilian Beier de antrenmana katılmadı; maçta oynayıp oynayamayacağı başlangıçta belirsizdi. Schalke maçında hastalığı nedeniyle forma giyemeyen Julian Ryerson ise takım antrenmanına geri döndü ve yeniden bir seçenek olabilir. Teknik direktör Niko Kovač'ın öğleden sonra düzenlenen basın toplantısında kadro durumu hakkında açıklama yapması bekleniyordu.",
+     "BVB, çarşamba günü saat 21:00'de Signal Iduna Park'ta Inter'i konuk edecek. UEFA'nın bilgilerine göre İtalyan ekibinde Carlos Augusto, Alessandro Bastoni ve Hakan Çalhanoğlu oynayamayacak."
+    ],
+    "d": "Borussia Dortmund, çarşamba günü oynanacak Inter Milan ile Şampiyonlar Ligi iç saha maçı öncesinde eksiklerle karşı karşıya. Karetsas, Anton, Svensson ve Beier antrenmana katılmadı.",
+    "t": "BVB Inter maçı öncesi: Son antrenmanda dört oyuncu yok – Ryerson geri döndü"
+   },
+   "at": "2026-12-08T14:12Z",
+   "h": "18b1c9b6cba6",
+   "rev": [
+    "Weekday capitalisation: TDK writes weekdays in lowercase (Çarşamba/Salı → çarşamba/salı)",
+    "Headline: 'Inter maçı öncesi' is a clumsy rendering; 'Inter Milan' used in the teaser but the German has 'Inter Mailand' (fine). Headline unchanged.",
+    "Score format: Turkish '1-0' vs German '1:0' – acceptable, left as is",
+    "Wording: 'Svensson'un kısa sürede oynayabilmesi' is slightly off from 'kurzfristigen Einsatz', but acceptable",
+    "'başlangıçta belirsizdi' for 'zunächst offen' is acceptable"
+   ],
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı"
+   }
+  },
   "bverfg-aktienverluste-verrechnung-2026-12-08-b0800": {
    "L": {
     "body": [
@@ -141,6 +223,35 @@
    ],
    "x": {
     "img.alt": "Karlsruhe'deki Federal Anayasa Mahkemesi (Arşiv fotoğrafı)"
+   }
+  },
+  "fury-joshua-maske-grippe-cardiff-2026-12-08-b1530": {
+   "L": {
+    "body": [
+     "Tyson Fury, Anthony Joshua ile yapacağı ağır sıklet maçı öncesinde garantiye alıyor: AP haber ajansının aktardığına göre İngiliz boksör ve ekibi pazartesi günü Cardiff'teki otellerine maskeyle girdi. Fury, grip ve diğer solunum yolu hastalıkları nedeniyle “çok endişeli” olduğunu söyledi. Gerekli önlemleri aldığını ve bulaşmış olabilecek herkesten uzak durduğunu belirtti. İngiltere'de grip nedeniyle hastaneye yatışların sayısı, NHS'ye göre kasım sonunda yılın bu dönemi için rekor seviyedeydi.",
+     "Fury sportif açıdan kendinden emin görünüyor. AP'ye konuşan Fury, ilk raundun ardından ne yapması gerektiğini bileceğini söyledi: “Kesinlikle erken biten bir akşam bekliyorum.” Joshua'nın çenesinden, kalbinden ve cesaretinden yararlanmak istediğini de ifade etti. Joshua'nın promotörü Eddie Hearn'ün, Fury'nin antrenman maçında iki kez yere düştüğü yönündeki iddiasına ilişkin ise yalnızca bunun önemsiz olduğunu söyledi.",
+     "Cardiff'teki Principality Stadium'da yapılacak maç, Almanya saatiyle cumartesiyi pazara bağlayan gece, İngiltere saatiyle cumartesi sabahının erken saatlerinde başlayacak. Maçta WBA unvanı söz konusu; kazanan üçüncü kez ağır sıklet dünya şampiyonu olacak."
+    ],
+    "d": "Tyson Fury ve ekibi, bulaş endişesiyle Cardiff'te maske taktı. Fury, Anthony Joshua ile yapacağı WBA maçı öncesinde “erken biten bir akşam” öngörüyor.",
+    "t": "Grip dalgası korkusu: Fury, Joshua maçı için Cardiff'e maskeyle geldi"
+   },
+   "at": "2026-12-08T14:13Z",
+   "h": "51842a566a43",
+   "rev": [
+    "Dönem yanlış: 'falls sie sich angesteckt hätten' koşul/olasılık; taslakta 'bulaşmış olabilecek herkesten' kabaca doğru ama 'hatte' anlamı korunmuş, sorun yok",
+    "Başlıkta ve teaserda 'erken bir akşam' deyimi 'erken biten bir akşam' olarak verilmiş; kabul edilebilir",
+    "Teaser'da Fury'nin sözü 'öngörüyor' ile verilmiş, 'duyuruyor' anlamı hafifçe zayıf ama sorun değil",
+    "'Joshua'nın menajeri' yerine organizatör/promotör daha doğru",
+    "Cumartesi/pazar gece ifadesi: Almanca 'Nacht zu Sonntag' = cumartesiyi pazara bağlayan gece; doğru. Ancak 'İngiltere saatiyle cumartesi sabahının erken saatleri' doğru",
+    "Teaserda tırnak işareti Türkçe konvansiyona uygun değil: “ ” yerine tırnak kabul edilebilir"
+   ],
+   "rev_dbg": [
+    6,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı"
    }
   },
   "ki-agenten-allianz-openai-nvidia-microsoft-2026-12-08-b1100": {
@@ -277,6 +388,76 @@
     "img.alt": "Arşiv fotoğrafı: Manchester'daki Old Trafford Stadyumu"
    }
   },
+  "merz-zaesur-steinmeier-siegmund-2026-12-08-b1530": {
+   "L": {
+    "body": [
+     "Federal Başbakan Friedrich Merz (CDU), Ulrich Siegmund’un (AfD) Saksonya-Anhalt Başbakanlığına seçilmesine tepki gösterdi. Merz, t-online’a göre yaptığı açıklamada “Bugün birçok insan endişeli. Bazıları korku içinde” dedi. dpa’nın bildirdiğine göre Merz aynı zamanda bununla “demokrasinin oylanarak görevden alınmadığını” vurguladı. dpa’ya göre Merz bu sırada Siegmund’un adını anmadı.",
+     "Merz’e göre, “Hükümeti devralmak, ülkemizin kamu yararı açısından büyük bir sorumluluğu da beraberinde getiriyor”. Merz, “Sistemimizin kurallarına uyalım. Aynı şeyi yeni eyalet hükümetinden de bekliyoruz” dedi.",
+     "Yeşiller Meclis Grubu Başkanı Katharina Dröge, Magdeburg’daki ikinci tur oylamadan önce Merz’i sert biçimde eleştirmişti: ZDF’ye göre Dröge, “Başbakan ortadan kayboluyor, söyleyecek söz bulamıyor, saklanıyor” dedi. Seçimi “sert bir kopuş” olarak nitelendirdi. ZDF’nin bildirdiğine göre Magdeburg’daki CDU’li milletvekilleri, gruplarının oybirliğiyle Zieschang’a oy verdiğini temin etti; seçim gizli oyla yapılıyor."
+    ],
+    "d": "Başbakan Merz, AfD’li siyasetçinin Magdeburg’daki seçilmesinin ardından açıklama yaptı: Birçok insan endişeli olduğunu söyledi. Yeni eyalet hükümetinin kurallara uymasını beklediklerini belirtti.",
+    "t": "Merz, Siegmund seçiminin ardından: “Demokrasi oylanarak görevden alınmış değil”"
+   },
+   "at": "2026-12-08T14:13Z",
+   "h": "ea5bf7d85cb0",
+   "rev_dbg": [
+    8,
+    9,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı"
+   }
+  },
+  "nvidia-10q-verzoegerung-kontrollschwaechen-2026-12-08-b1530": {
+   "L": {
+    "body": [
+     "Yapay zekâ çip şirketi Nvidia, geciken zorunlu raporuyla borsada tedirginliğe yol açtı. Şirket, geçen cuma günü ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC), üçüncü mali çeyreğe ilişkin 10-Q formu için erteleme talebinde bulundu. The Motley Fool'un aktardığına göre Nvidia bu kapsamda mali raporlamaya ilişkin iç kontrollerde önemli zayıflıkları açıkladı; buna göre önceki mali tabloların büyük olasılıkla düzeltilmesi gerekmeyecek. Raporun artık 9 Aralık'a kadar sunulması gerekiyor.",
+     "Hisse pazartesi günü New York'ta 130,87 dolardan kapandı; düşüş yüzde 5,72 oldu. Motley Fool'a göre fiyat üzerinde, hedef fiyatını 240 dolardan 190 dolara indiren ancak al tavsiyesini koruyan Citigroup da baskı yarattı. Nvidia'nın üç aylık finansal sonuçlarını ise zaten 17 Kasım'da açıklamıştı.",
+     "Finans Direktörü Colette Kress geçen hafta bir konferansta, risklerin üzerinde biraz daha çalışmak gerektiğini, ancak raporun süresi içinde teslim edilmesini beklemeye devam ettiklerini söyledi. Analiz kuruluşu Futurum Group'un başkanı Daniel Newman ise X'te, hiçbir açıklamanın gecikmeyi iyi ya da normal gösteremeyeceğini yazdı."
+    ],
+    "d": "Çip şirketi Nvidia, üç aylık raporunu ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) sunmayı erteledi ve mali kontrollerdeki zayıflıkları açıkladı. Hisse pazartesi günü yüzde 5,7 değer kaybetti.",
+    "t": "Geciken üç aylık rapor: Nvidia iç kontrollerdeki zayıflıkları açıkladı"
+   },
+   "at": "2026-12-08T14:13Z",
+   "h": "84018cfc42fd",
+   "rev": [
+    "Teaser says the report 'sunacağı' (to be submitted) was postponed, which is a tense/meaning shift; the German says the quarterly report was postponed.",
+    "Weekday 'Cuma' and 'Pazartesi' should be lowercase per TDK when used generically? Actually TDK capitalises only when part of a proper name, so lowercase is needed.",
+    "'Nvidia'nın üç aylık finansal sonuçlarını ise 17 Kasım'da açıklamıştı' - 'ise' adds contrast not in German; 'bereits' (already) is lost.",
+    "The SEC rendering is clumsy with a redundant parenthesis."
+   ],
+   "rev_dbg": [
+    4,
+    5,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf"
+   }
+  },
+  "pentagon-kanada-manoever-ausschluss-2026-12-08-b1530": {
+   "L": {
+    "body": [
+     "New York Times'ın haberine göre ABD Savunma Bakanlığı, Kanada silahlı kuvvetlerini ABD liderliğindeki bazı askeri tatbikatların ve savaş oyunlarının dışında tutmaya hazırlanıyor. Gazete, iç belgelere dayandığını belirtiyor. Habere göre Pentagon Basın Servisi Müdürü Albay Alexandra Weiskopf, 3 Aralık tarihli bir e-postada, seçilmiş bölgesel komutanlıkların Kanada'nın ABD tarafından düzenlenen tatbikatlara katılımını sonlandıracağını, ayrıntıların ise gizli olarak sınıflandırıldığını yazdı.",
+     "Belgelerden hangi tatbikatların etkilendiği anlaşılmıyor. Habere göre ortak NATO görevleri ile Kuzey Amerika Hava Savunma Komutanlığı NORAD'ın operasyonları bu adımdan etkilenmeyecek. 23 Kasım tarihli bir Pentagon belgesi, adımı Kanada'nın savunma harcamalarının yetersiz olmasına ve yetenek açıklarına ilişkin uzun süredir devam eden kaygılarla gerekçelendiriyor. Weiskopf, sızdırılan e-postalar hakkında yorum yapmak istemedi.",
+     "Plan, Savunma Bakanı Pete Hegseth'in 13 Kasım tarihli ve ABD'li askerlerin Kanadalı kurumların sosyal etkinliklerine katılmasını yasaklayan talimatının devamı niteliğinde. Arka planda, iki ülke arasındaki gerilimler yer alıyor; bunlar arasında, ABD'nin F-35'inin İsveç yapımı Gripen ile yarıştığı, 88'e kadar savaş uçağına ilişkin Kanada'nın kararı da bulunuyor. Kanada hükümetinden başlangıçta bir açıklama gelmedi."
+    ],
+    "d": "New York Times'a göre ABD Savunma Bakanlığı, Kanadalı askerleri seçilmiş tatbikatlardan uzak tutmaya yönelik planlar hazırladı. NATO ve NORAD operasyonlarının etkilenmemesi öngörülüyor.",
+    "t": "Rapor: Pentagon, Kanada ordusunu bazı ABD tatbikatlarının dışında tutmayı planlıyor"
+   },
+   "at": "2026-12-08T14:12Z",
+   "h": "b35cb2e533ea",
+   "rev_dbg": [
+    4,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf",
+    "kl": "ABD"
+   }
+  },
   "rayski-gaz-zabrana-zavedeniya-2026-12-08-b1100": {
    "L": {
     "body": [
@@ -353,6 +534,32 @@
    ],
    "x": {
     "img.alt": "Arşiv fotoğrafı: Sevilla'daki Ramón Sánchez-Pizjuán Stadyumu"
+   }
+  },
+  "siegmund-ministerpraesident-gewaehlt-2026-12-08-b1530": {
+   "L": {
+    "body": [
+     "Saksonya-Anhalt, AfD'li bir başbakana sahip olan ilk eyalet oldu. Eyalet meclisinin açıklamasına göre meclis, Salı günü olağanüstü oturumda Ulrich Siegmund'u ikinci turda 44 “evet” oyuyla seçti. Mutlak çoğunluk 83 oyun 42'siydi. AfD grubunun 39 sandalyesi bulunuyor; dolayısıyla Siegmund diğer gruplardan da oy aldı.",
+     "Eyalet meclisinin verdiği bilgiye göre Siegmund ilk turda 41 oy aldı; CDU adayı Tamara Zieschang 26, Sol Parti adayı Eva von Angern ise 10 oy aldı, altı oy çekimser kaldı. CDU, SPD ve Yeşiller Zieschang'ı birlikte desteklemişti. 90 dakikalık aranın ardından hemen ikinci tura geçildi.",
+     "Eyalet meclisine göre yemin töreninden hemen önce yangın alarmı verildi ve bina tahliye edildi. Ardından Eyalet Meclisi Başkanı Tobias Rausch (AfD), Siegmund'a görev yemini ettirdi; eyalet meclisinin verdiği bilgiye göre törende AfD ve BSW milletvekilleri hazır bulundu. Yeni eyalet hükümetinin nasıl oluşacağı henüz belli değil."
+    ],
+    "d": "Magdeburg'daki eyalet meclisi Ulrich Siegmund'u 44 oyla Saksonya-Anhalt Başbakanı seçti. Gereken oy sayısı 42'ydi. AfD grubunun 39 sandalyesi var.",
+    "t": "İlk AfD'li hükümet başkanı: Siegmund ikinci turda başbakan seçildi"
+   },
+   "at": "2026-12-08T14:12Z",
+   "h": "5884f38005e6",
+   "rev": [
+    "Landtag translated as 'eyalet meclisi' but then 'Meclis Başkanı' for Landtagspräsident – inconsistent; should be 'Eyalet Meclisi Başkanı'",
+    "Ministerpräsident rendered as 'başbakan' (acceptable, established usage); no change",
+    "Headline length ok"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Arşiv fotoğrafı"
    }
   },
   "trump-iran-ende-des-weges-vance-2026-12-08-b0800": {
