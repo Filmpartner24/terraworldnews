@@ -1102,7 +1102,10 @@
   {
    "date": "2026-12-09",
    "time": "18:45",
-   "ft": null,
+   "ft": [
+    0,
+    0
+   ],
    "r": 6,
    "t1": "Real Betis Balompié",
    "t2": "Como 1907"
@@ -1110,7 +1113,10 @@
   {
    "date": "2026-12-09",
    "time": "18:45",
-   "ft": null,
+   "ft": [
+    0,
+    3
+   ],
    "r": 6,
    "t1": "ŠK Slovan Bratislava",
    "t2": "FC Shakhtar Donetsk"
@@ -1497,16 +1503,27 @@
   {
    "pos": 4,
    "team": "Como 1907",
-   "p": 5,
+   "p": 6,
    "w": 4,
-   "d": 0,
+   "d": 1,
    "l": 1,
    "gf": 20,
    "ga": 6,
-   "pts": 12
+   "pts": 13
   },
   {
    "pos": 5,
+   "team": "Real Betis Balompié",
+   "p": 6,
+   "w": 4,
+   "d": 1,
+   "l": 1,
+   "gf": 10,
+   "ga": 6,
+   "pts": 13
+  },
+  {
+   "pos": 6,
    "team": "Liverpool FC",
    "p": 5,
    "w": 4,
@@ -1514,17 +1531,6 @@
    "l": 1,
    "gf": 17,
    "ga": 10,
-   "pts": 12
-  },
-  {
-   "pos": 6,
-   "team": "Real Betis Balompié",
-   "p": 5,
-   "w": 4,
-   "d": 0,
-   "l": 1,
-   "gf": 10,
-   "ga": 6,
    "pts": 12
   },
   {
@@ -1661,6 +1667,17 @@
   },
   {
    "pos": 19,
+   "team": "FC Shakhtar Donetsk",
+   "p": 6,
+   "w": 2,
+   "d": 1,
+   "l": 3,
+   "gf": 7,
+   "ga": 5,
+   "pts": 7
+  },
+  {
+   "pos": 20,
    "team": "VfB Stuttgart",
    "p": 5,
    "w": 2,
@@ -1671,7 +1688,7 @@
    "pts": 7
   },
   {
-   "pos": 20,
+   "pos": 21,
    "team": "Atlético de Madrid",
    "p": 5,
    "w": 2,
@@ -1682,7 +1699,7 @@
    "pts": 7
   },
   {
-   "pos": 21,
+   "pos": 22,
    "team": "Viking FK",
    "p": 6,
    "w": 2,
@@ -1693,7 +1710,7 @@
    "pts": 7
   },
   {
-   "pos": 22,
+   "pos": 23,
    "team": "SSC Napoli",
    "p": 6,
    "w": 2,
@@ -1704,7 +1721,7 @@
    "pts": 7
   },
   {
-   "pos": 23,
+   "pos": 24,
    "team": "RB Leipzig",
    "p": 6,
    "w": 2,
@@ -1715,7 +1732,7 @@
    "pts": 7
   },
   {
-   "pos": 24,
+   "pos": 25,
    "team": "FK Bodø/Glimt",
    "p": 5,
    "w": 2,
@@ -1726,7 +1743,7 @@
    "pts": 7
   },
   {
-   "pos": 25,
+   "pos": 26,
    "team": "AS Roma",
    "p": 6,
    "w": 1,
@@ -1737,7 +1754,7 @@
    "pts": 6
   },
   {
-   "pos": 26,
+   "pos": 27,
    "team": "LASK",
    "p": 5,
    "w": 2,
@@ -1748,7 +1765,7 @@
    "pts": 6
   },
   {
-   "pos": 27,
+   "pos": 28,
    "team": "FC Porto",
    "p": 5,
    "w": 2,
@@ -1757,17 +1774,6 @@
    "gf": 7,
    "ga": 7,
    "pts": 6
-  },
-  {
-   "pos": 28,
-   "team": "FC Shakhtar Donetsk",
-   "p": 5,
-   "w": 1,
-   "d": 1,
-   "l": 3,
-   "gf": 4,
-   "ga": 5,
-   "pts": 4
   },
   {
    "pos": 29,
@@ -1849,12 +1855,12 @@
   {
    "pos": 36,
    "team": "ŠK Slovan Bratislava",
-   "p": 5,
+   "p": 6,
    "w": 0,
    "d": 0,
-   "l": 5,
+   "l": 6,
    "gf": 1,
-   "ga": 19,
+   "ga": 22,
    "pts": 0
   }
  ],
