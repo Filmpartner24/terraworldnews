@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "google-nano-banana-3-ebenen",
+   "s": "ai",
+   "time": "12:38",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "yt": {
+    "id": "Yi4oCQBBYg4",
+    "ch": "Google Gemini",
+    "kind": "video",
+    "t": {
+     "de": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+     "bg": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+     "en": "Introducing Nano Banana 3 and a fresh new image experience in Gemini"
+    }
+   },
+   "src": [
+    {
+     "n": "Google – Introducing Nano Banana 3 (08.12.2026)",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "n": "Google – Introducing Nano Banana 3 and a fresh new image experience in Gemini (08.12.2026)",
+     "u": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+     "n": "The Neuron – Google's Nano Banana 3 is built for real design work (08.12.2026)",
+     "u": "https://www.theneuron.ai/news/googles-nano-banana-3-is-built-for-real-design-work/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-09/google-nano-banana-3-ebenen.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Asoundd",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "alt": {
+     "de": "Archivbild: Google-Zentrale Googleplex in Mountain View",
+     "bg": "Архивна снимка: централата на Google Googleplex в Маунтин Вю",
+     "en": "Archive image: Google headquarters Googleplex in Mountain View"
+    }
+   },
+   "de": {
+    "t": "Bilder in Ebenen zerlegen: Google bringt Bildmodell Nano Banana 3",
+    "d": "Googles neues Bildmodell trennt Hintergrund, Objekte und Text in einzelne Ebenen, ändert Farben per Hex-Code und liefert über die API bearbeitbare SVG-Dateien.",
+    "body": [
+     "Google hat am 8. Dezember sein neues Bildmodell Nano Banana 3 vorgestellt und bezeichnet es als sein bislang bestes und präzisestes Bildmodell. Die wichtigste Neuerung: Das Modell zerlegt ein flaches Bild in Ebenen für Hintergrund, Objekte und Text. Einzelne Objekte lassen sich per Antippen, Skizze oder Textbefehl auswählen und bearbeiten, ohne dass das ganze Bild neu erzeugt werden muss.",
+     "Farben lassen sich über exakte Hex-Codes festlegen, Schriften über ihren Namen; transparente Hintergründe sind ebenfalls möglich. Über die Programmierschnittstelle und Google Flow gibt das Modell SVG-Dateien mit bearbeitbarem Text aus. Bilder entstehen nativ in 1K oder 2K und lassen sich auf 4K oder 8K hochrechnen. Laut The Neuron kostet ein 1K-Bild über die API 0,034 Dollar – so viel wie beim Vorgänger 2.1. Alle Bilder tragen nach Google-Angaben das unsichtbare Wasserzeichen SynthID und C2PA-Herkunftsnachweise.",
+     "Nano Banana 3 wird weltweit eingeführt – unter anderem in der Gemini-App, der Google-Suche und Gemini Notebook, in einigen Produkten nur für Nutzer ab 18 Jahren. In der Gemini-App entstehen bis zu vier Bilder auf einmal, für Abonnenten von Google AI Pro und Ultra bis zu zehn. Auch Adobe, Figma Weave und Comfy binden das Modell ein. Google stellt Nano Banana 3 in einem Video vor."
+    ]
+   },
+   "bg": {
+    "t": "Изображения на слоеве: Google пуска модела Nano Banana 3",
+    "d": "Новият модел за изображения на Google разделя фон, обекти и текст на отделни слоеве, сменя цветове по hex код и чрез API дава SVG файлове с редактируем текст.",
+    "body": [
+     "Google представи на 8 декември новия си модел за изображения Nano Banana 3 и го определя като своя най-добър и най-прецизен модел за изображения досега. Най-важната новост: моделът разделя плоско изображение на слоеве за фон, обекти и текст. Отделни обекти могат да се избират и редактират с докосване, скица или текстова команда, без цялото изображение да се генерира наново.",
+     "Цветовете могат да се задават с точни hex кодове, а шрифтовете – по име; възможен е и прозрачен фон. Чрез програмния интерфейс и Google Flow моделът извежда SVG файлове с редактируем текст. Изображенията се създават в 1K или 2K и могат да се увеличат до 4K или 8K. Според The Neuron едно изображение в 1K струва 0,034 долара чрез API – колкото и при предшественика 2.1. По данни на Google всички изображения носят невидимия воден знак SynthID и удостоверения за произход C2PA.",
+     "Nano Banana 3 се въвежда в целия свят – сред другото в приложението Gemini, в търсачката на Google и в Gemini Notebook, като в някои продукти само за потребители над 18 години. В приложението Gemini могат да се създават до четири изображения наведнъж, а за абонатите на Google AI Pro и Ultra – до десет. Моделът се интегрира и от Adobe, Figma Weave и Comfy. Google представя Nano Banana 3 във видео."
+    ]
+   },
+   "en": {
+    "t": "Images in layers: Google launches image model Nano Banana 3",
+    "d": "Google's new image model splits background, objects and text into separate layers, changes colours by hex code and delivers SVG files with editable text via the API.",
+    "body": [
+     "Google unveiled its new image model Nano Banana 3 on 8 December, calling it its best and most precise image model yet. The key new feature: the model splits a flat image into layers for background, objects and text. Individual objects can be selected and edited by tapping, doodling or a text prompt, without regenerating the whole image.",
+     "Colours can be set with exact hex codes and fonts by name; transparent backgrounds are also possible. Via the API and Google Flow, the model outputs SVG files with editable text. Images are generated natively at 1K or 2K and can be upscaled to 4K or 8K. According to The Neuron, a 1K image costs $0.034 via the API – the same as its predecessor 2.1. Google says all images carry the invisible SynthID watermark and C2PA content credentials.",
+     "Nano Banana 3 is rolling out globally – including in the Gemini app, Google Search and Gemini Notebook, in some products only for users aged 18 and over. The Gemini app generates up to four images at once, or up to ten for Google AI Pro and Ultra subscribers. Adobe, Figma Weave and Comfy are also integrating the model. Google presents Nano Banana 3 in a video."
+    ]
+   }
+  },
+  {
+   "id": "niantic-spatial-vega-weltmodell",
+   "s": "ai",
+   "time": "12:38",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "yt": {
+    "id": "HvVPLXxZYrw",
+    "ch": "Niantic Spatial",
+    "kind": "video",
+    "t": {
+     "de": "Introducing Vega: the fastest and most scalable foundation model for physical AI",
+     "bg": "Introducing Vega: the fastest and most scalable foundation model for physical AI",
+     "en": "Introducing Vega: the fastest and most scalable foundation model for physical AI"
+    }
+   },
+   "src": [
+    {
+     "n": "MIT Technology Review – Niantic Spatial, the creator of Pokémon Go, has built an AI model that mirrors the real world (08.12.2026)",
+     "u": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    },
+    {
+     "n": "ATLABYTE – Niantic Spatial unveils Vega, an AI model that builds 3D maps 25 times faster (08.12.2026)",
+     "u": "https://atlabyte.com/en/news/niantic-spatial-unveils-vega-an-ai-model-that-builds-3d-maps-25-times-faster"
+    },
+    {
+     "n": "Niantic Spatial – Vega (Produktseite, 08.12.2026)",
+     "u": "https://www.nianticspatial.com/vega"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-09/niantic-spatial-vega-weltmodell.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Roger Lew",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pok%C3%A9mon_Go_players_in_Anchorage,_Alaska.jpg",
+    "alt": {
+     "de": "Symbolbild: Pokémon-Go-Spieler in einem Park in Anchorage (Alaska)",
+     "bg": "Илюстративна снимка: играчи на Pokémon Go в парк в Анкъридж (Аляска)",
+     "en": "Symbolic image: Pokémon Go players in a park in Anchorage, Alaska"
+    }
+   },
+   "de": {
+    "t": "Vom Pokémon-Go-Erbe zur Roboter-Karte: Niantic Spatial stellt KI-Modell Vega vor",
+    "d": "Vega baut aus Fotos, Drohnen- und Sensordaten durchsuchbare 3D-Karten realer Orte – laut Niantic Spatial rund 25-mal schneller als bisher. Zielgruppe sind Industrie und Robotik.",
+    "body": [
+     "Niantic Spatial, eine Ausgründung des Pokémon-Go-Entwicklers Niantic, hat am 8. Dezember das KI-Modell Vega vorgestellt. Es erstellt aus Fotos, Drohnenaufnahmen, Sensordaten oder Datenbankeinträgen eine sogenannte neuronale Karte – eine 3D-Abbildung eines Ortes, die auch zeigt, wo Gegenstände stehen und wie sich der Ort mit der Zeit verändert. Die Karte lässt sich in Alltagssprache durchsuchen, etwa nach einem Feuerlöscher oder einem Druckventil.",
+     "Laut MIT Technology Review rekonstruiert Vega eine Szene aus einer Minute 360-Grad-Video etwa 25-mal schneller als das Vorgängersystem und bestimmt den Aufnahmeort eines Fotos innerhalb der Karte im Schnitt auf 17 Zentimeter genau. Eine Karte von San Francisco aus Luft- und Straßenbildern entstand an einem Wochenende. In einem Pilotprojekt mit dem Robotikunternehmen Flexion erreichte ein mit Niantic-Spatial-Daten trainiertes Navigationsmodell eine Erfolgsquote von 98 Prozent, mit synthetischen Daten waren es 94 Prozent.",
+     "Das Unternehmen zielt auf Raffinerien, Baustellen, Rechenzentren und Robotikfirmen: Roboter sollen in einer aus der Karte gebauten Simulation trainieren und ohne GPS navigieren. Zu den frühen Nutzern zählen die Regierung von Singapur und die kalifornische Stadt Rancho Cordova. Vega steht zunächst ausgewählten Kunden über eine Programmierschnittstelle zur Verfügung, eine breitere Einführung ist für Januar geplant."
+    ]
+   },
+   "bg": {
+    "t": "От наследството на Pokémon Go до карти за роботи: Niantic Spatial представя Vega",
+    "d": "Vega изгражда от снимки, данни от дронове и сензори 3D карти на реални места, с търсене – по данни на Niantic Spatial около 25 пъти по-бързо. Целта са индустрията и роботиката.",
+    "body": [
+     "Niantic Spatial, отделена компания на разработчика на Pokémon Go Niantic, представи на 8 декември AI модела Vega. Той създава от снимки, записи от дронове, сензорни данни или записи в бази данни т.нар. невронна карта – 3D изображение на дадено място, което показва и къде стоят предметите и как мястото се променя с времето. В картата може да се търси с обикновен език, например за пожарогасител или за клапан за налягане.",
+     "Според MIT Technology Review Vega възстановява сцена от една минута 360-градусово видео около 25 пъти по-бързо от предишната система и определя мястото, от което е направена снимка, средно с точност до 17 сантиметра. Карта на Сан Франциско от въздушни и улични снимки е създадена за един уикенд. В пилотен проект с роботикс компанията Flexion навигационен модел, обучен с данни на Niantic Spatial, постига 98 процента успеваемост срещу 94 процента със синтетични данни.",
+     "Компанията се насочва към рафинерии, строителни обекти, центрове за данни и роботикс фирми: роботите да се обучават в симулация, изградена от картата, и да се ориентират без GPS. Сред първите потребители са правителството на Сингапур и калифорнийският град Ранчо Кордова. Vega първо е достъпен за избрани клиенти чрез програмен интерфейс, а по-широко въвеждане е планирано за януари."
+    ]
+   },
+   "en": {
+    "t": "From Pokémon Go to robot maps: Niantic Spatial unveils AI model Vega",
+    "d": "Vega turns photos, drone and sensor data into searchable 3D maps of real places – around 25 times faster than before, Niantic Spatial says. It targets industry and robotics.",
+    "body": [
+     "Niantic Spatial, a spinout of Pokémon Go developer Niantic, unveiled the AI model Vega on 8 December. It turns photos, drone footage, sensor data or database records into a so-called neural map – a 3D representation of a place that also shows where objects are and how the place changes over time. The map can be searched in plain language, for example for a fire extinguisher or a pressure valve.",
+     "According to MIT Technology Review, Vega reconstructs a scene from one minute of 360-degree video about 25 times faster than its previous system and locates where a photo was taken within the map to within 17 centimetres on average. A map of San Francisco built from aerial and street-level imagery was created over a weekend. In a pilot with robotics company Flexion, a navigation model trained on Niantic Spatial data achieved a 98 percent success rate, compared with 94 percent using synthetic data.",
+     "The company is targeting refineries, construction sites, data centres and robotics firms: robots are meant to train in a simulation built from the map and navigate without GPS. Early users include the government of Singapore and the Californian city of Rancho Cordova. Vega is initially available to selected customers via an API, with a wider rollout planned for January."
+    ]
+   }
+  },
+  {
+   "id": "quickbooks-claude-plugins",
+   "s": "ai",
+   "time": "12:38",
+   "kl": {
+    "de": "KI-Produkt",
+    "bg": "AI продукт",
+    "en": "AI product"
+   },
+   "yt": {
+    "id": "4DnsjRq1L0Y",
+    "ch": "Intuit QuickBooks",
+    "kind": "video",
+    "t": {
+     "de": "Introducing QuickBooks in Claude",
+     "bg": "Introducing QuickBooks in Claude",
+     "en": "Introducing QuickBooks in Claude"
+    }
+   },
+   "src": [
+    {
+     "n": "Intuit – Intuit and Anthropic announce QuickBooks in Claude (08.12.2026)",
+     "u": "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/"
+    },
+    {
+     "n": "Claude – Bringing QuickBooks Financial Platform into Claude (08.12.2026)",
+     "u": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+    },
+    {
+     "n": "Intuit QuickBooks auf YouTube: Introducing QuickBooks in Claude",
+     "u": "https://www.youtube.com/watch?v=4DnsjRq1L0Y"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-09/quickbooks-claude-plugins.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Coolcaesar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2700coastavenue.jpg",
+    "alt": {
+     "de": "Archivbild: Intuit-Zentrale in Mountain View (2017)",
+     "bg": "Архивна снимка: централата на Intuit в Маунтин Вю (2017 г.)",
+     "en": "Archive image: Intuit headquarters in Mountain View (2017)"
+    }
+   },
+   "de": {
+    "t": "Buchhaltung im Chat: Intuit und Anthropic bringen QuickBooks in Claude",
+    "d": "Unternehmen in den USA können in Claude Buchungen zuordnen, Konten abstimmen und Zahlungserinnerungen entwerfen lassen. Änderungen werden erst nach Freigabe gespeichert.",
+    "body": [
+     "Der US-Finanzsoftwarekonzern Intuit und das KI-Unternehmen Anthropic haben am 8. Dezember Plug-ins vorgestellt, mit denen sich die Buchhaltungssoftware QuickBooks direkt im KI-Assistenten Claude nutzen lässt. Unternehmen können damit Transaktionen kategorisieren, Konten abstimmen, Rechnungen verwalten und Erinnerungen für überfällige Rechnungen entwerfen lassen. Änderungen werden laut Anthropic erst gespeichert, wenn der Nutzer sie freigibt.",
+     "Die Plug-ins stehen in den USA in allen Claude-Tarifen zur Verfügung. Für Buchhalter gibt es zusätzlich ein Plug-in für die Intuit Accountant Suite, zunächst als Testversion. Nach Intuit-Angaben stellt das Plug-in mehr als 500 QuickBooks-Funktionen bereit; mehr als 85.000 Unternehmen hätten die Anbindung bereits genutzt und über 120.000 Kontenabstimmungen erledigt. Welche Funktionen verfügbar sind, hängt vom jeweiligen QuickBooks-Tarif ab.",
+     "Anthropic verwendet die über das Plug-in abgerufenen Daten laut Intuit nicht zum Training seiner Modelle. „Helping businesses thrive means meeting them where they are“, sagte Intuit-Technikchef Alex Balazs. Intuit stellt die Funktion in einem Video vor."
+    ]
+   },
+   "bg": {
+    "t": "Счетоводство в чата: Intuit и Anthropic вкарват QuickBooks в Claude",
+    "d": "Фирми в САЩ могат в Claude да категоризират операции, да равняват сметки и да подготвят напомняния за плащане. Промените се записват едва след одобрение.",
+    "body": [
+     "Американският концерн за финансов софтуер Intuit и AI компанията Anthropic представиха на 8 декември плъгини, с които счетоводният софтуер QuickBooks може да се използва директно в AI асистента Claude. С тях фирмите могат да категоризират транзакции, да равняват сметки, да управляват фактури и да подготвят напомняния за просрочени фактури. Според Anthropic промените се записват едва след като потребителят ги одобри.",
+     "Плъгините са достъпни в САЩ във всички планове на Claude. За счетоводители има и допълнителен плъгин за Intuit Accountant Suite, засега като тестова версия. По данни на Intuit плъгинът предоставя над 500 функции на QuickBooks; над 85 000 фирми вече са използвали връзката и са извършили над 120 000 равнявания на сметки. Кои функции са налични, зависи от съответния план на QuickBooks.",
+     "Според Intuit Anthropic не използва данните, получени чрез плъгина, за обучение на моделите си. „Helping businesses thrive means meeting them where they are“, каза техническият директор на Intuit Алекс Балаж. Intuit представя функцията във видео."
+    ]
+   },
+   "en": {
+    "t": "Bookkeeping in the chat: Intuit and Anthropic bring QuickBooks into Claude",
+    "d": "US businesses can have Claude categorise transactions, reconcile accounts and draft payment reminders. Changes are only saved after approval.",
+    "body": [
+     "US financial software group Intuit and AI company Anthropic on 8 December unveiled plugins that let businesses use the accounting software QuickBooks directly in the AI assistant Claude. Businesses can have it categorise transactions, reconcile accounts, manage bills and draft reminders for overdue invoices. According to Anthropic, changes are only saved once the user approves them.",
+     "The plugins are available in the US on all Claude plans. For accountants there is also a plugin for the Intuit Accountant Suite, initially in beta. According to Intuit, the plugin offers more than 500 QuickBooks capabilities; more than 85,000 businesses have already used the connection and completed over 120,000 reconciliations. Which features are available depends on the QuickBooks plan.",
+     "Intuit says Anthropic does not use data retrieved through the plugin to train its models. \"Helping businesses thrive means meeting them where they are,\" said Intuit CTO Alex Balazs. Intuit presents the feature in a video."
+    ]
+   }
+  },
+  {
+   "id": "canva-cora-ki-agent",
+   "s": "ai",
+   "mn": true,
+   "time": "12:38",
+   "kl": {
+    "de": "KI-Produkt",
+    "bg": "AI продукт",
+    "en": "AI product"
+   },
+   "src": [
+    {
+     "n": "iTWire – Canva unveils Cora, the single AI agent it built after pausing its biggest launch ever (09.12.2026)",
+     "u": "https://itwire.com/business-it-news/data/canva-unveils-cora-the-single-ai-agent-it-built-after-pausing-its-biggest-launch-ever"
+    },
+    {
+     "n": "PYMNTS – Canva Reboots AI Strategy With New Creative Assistant Cora (08.12.2026)",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/canva-reboots-ai-strategy-with-new-creative-assistant-cora/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-09/canva-cora-ki-agent.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Web Summit",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_1_DF1_8669_(49018819738).jpg",
+    "alt": {
+     "de": "Archivbild: Canva-Chefin Melanie Perkins (Mitte) beim Web Summit 2019 in Lissabon",
+     "bg": "Архивна снимка: шефката на Canva Мелани Пъркинс (в средата) на Web Summit 2019 в Лисабон",
+     "en": "Archive image: Canva CEO Melanie Perkins (centre) at Web Summit 2019 in Lisbon"
+    }
+   },
+   "de": {
+    "t": "Ein Agent für alles: Canva startet KI-Assistenten Cora nach monatelangem Umbau",
+    "d": "Cora erstellt ganze Projekte von der Präsentation bis zur Website und ersetzt mehr als ein Dutzend Einzel-Agenten. Laut Canva ist der Betrieb über 90 Prozent günstiger.",
+    "body": [
+     "Die australische Designplattform Canva hat am 8. Dezember ihren KI-Assistenten Cora vorgestellt. Ein einziger Agent soll über alle Canva-Formate hinweg arbeiten – von Präsentationen, Dokumenten und Tabellen über Whiteboards und Websites bis zu Social-Media-Beiträgen und Videos – und ersetzt mehr als ein Dutzend spezialisierte Agenten. „Rather than handling one task at a time, Cora can take on the whole project“, erklärte Mitgründerin und Firmenchefin Melanie Perkins. Cora arbeitet im Hintergrund weiter, auch wenn der Laptop zugeklappt ist, nutzt Markenvorgaben und lässt sich mit Diensten wie Slack, Salesforce, Gmail und Notion verbinden.",
+     "Dahinter steht ein Neustart: Die Kosten der bisherigen KI seien zu hoch und die Qualität nicht gut genug gewesen, schrieb Perkins auf X. Laut Pressemitteilung ist Cora nun mehr als 90 Prozent günstiger im Betrieb. Grundlage sind die hauseigenen Modelle Craft und Brush. „It is one agent that works across all of Canva“, sagte Mitgründer und Produktchef Cameron Adams laut iTWire.",
+     "Cora wird ab sofort weltweit für Nutzer von Canva Free, Pro und Business eingeführt, der Zugang wird in den kommenden Wochen schrittweise erweitert. Es gibt die Stufen Standard – sie erhalten auch kostenlose Nutzer –, Premium und Ultra; Preise für die höheren Stufen nannte Canva nicht. Nach Angaben von Canva nutzen mehr als 80 Millionen Menschen die KI-Funktionen von Canva."
+    ]
+   },
+   "bg": {
+    "t": "Един агент за всичко: Canva пуска AI асистента Cora след месеци преработка",
+    "d": "Cora създава цели проекти – от презентация до уебсайт – и заменя над дузина отделни агенти. Според Canva работата му е с над 90 процента по-евтина.",
+    "body": [
+     "Австралийската дизайн платформа Canva представи на 8 декември своя AI асистент Cora. Един-единствен агент ще работи във всички формати на Canva – от презентации, документи и таблици през бели дъски и уебсайтове до публикации в социалните мрежи и видеа – и заменя над дузина специализирани агенти. „Rather than handling one task at a time, Cora can take on the whole project“, заяви съоснователката и главна изпълнителна директорка Мелани Пъркинс. Cora продължава да работи във фонов режим дори когато лаптопът е затворен, използва указанията за марката и може да се свързва с услуги като Slack, Salesforce, Gmail и Notion.",
+     "Зад това стои рестарт: разходите за досегашния AI са били твърде високи, а качеството – недостатъчно добро, написа Пъркинс в X. Според прессъобщението Cora вече е с над 90 процента по-евтин за работа. В основата са собствените модели на компанията Craft и Brush. „It is one agent that works across all of Canva“, каза съоснователят и продуктов директор Камерън Адамс пред iTWire.",
+     "Cora се въвежда от днес в целия свят за потребителите на Canva Free, Pro и Business, като достъпът ще се разширява постепенно през следващите седмици. Има нива Standard – него получават и безплатните потребители, – Premium и Ultra; цени за по-високите нива Canva не посочи. По данни на Canva над 80 милиона души използват AI функциите на Canva."
+    ]
+   },
+   "en": {
+    "t": "One agent for everything: Canva launches AI assistant Cora after months-long rebuild",
+    "d": "Cora builds whole projects from presentations to websites and replaces more than a dozen separate agents. Canva says it is more than 90 percent cheaper to run.",
+    "body": [
+     "Australian design platform Canva unveiled its AI assistant Cora on 8 December. A single agent is meant to work across all Canva formats – from presentations, documents and spreadsheets to whiteboards, websites, social posts and videos – replacing more than a dozen specialised agents. \"Rather than handling one task at a time, Cora can take on the whole project,\" said co-founder and CEO Melanie Perkins. Cora keeps working in the background even when the laptop is closed, uses brand guidelines and can connect to services such as Slack, Salesforce, Gmail and Notion.",
+     "Behind it is a reboot: the costs of the previous AI were too high and the quality was not good enough, Perkins wrote on X. According to the press release, Cora is now more than 90 percent cheaper to run. It is built on Canva's in-house models Craft and Brush. \"It is one agent that works across all of Canva,\" co-founder and chief product officer Cameron Adams said, according to iTWire.",
+     "Cora is rolling out globally from today to Canva Free, Pro and Business users, with access expanding in stages over the coming weeks. There are Standard – which free users also get –, Premium and Ultra tiers; Canva did not give prices for the higher tiers. According to Canva, more than 80 million people use Canva's AI features."
+    ]
+   }
+  },
+  {
+   "id": "microsoft-ki-sicherheit-fuenf-punkte",
+   "s": "ai",
+   "mn": true,
+   "time": "12:38",
+   "kl": {
+    "de": "Regulierung",
+    "bg": "Регулация",
+    "en": "Regulation"
+   },
+   "src": [
+    {
+     "n": "Microsoft On the Issues – AI safety can't wait (Brad Smith, 08.12.2026)",
+     "u": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+     "n": "TechCrunch – Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers (08.12.2026)",
+     "u": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-09/microsoft-ki-sicherheit-fuenf-punkte.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "内閣総理大臣官邸",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_met_with_Microsoft%E2%80%99s_Brad_Smith_(2).jpg",
+    "alt": {
+     "de": "Archivbild: Microsoft-Präsident Brad Smith (2. v. l.) beim Treffen mit Japans damaligem Regierungschef Fumio Kishida",
+     "bg": "Архивна снимка: президентът на Microsoft Брад Смит (втори отляво) при среща с тогавашния японски премиер Фумио Кишида",
+     "en": "Archive image: Microsoft president Brad Smith (second from left) meeting Japan's then prime minister Fumio Kishida"
+    }
+   },
+   "de": {
+    "t": "Microsoft warnt vor Kontrollverlust und fordert Gesetze gegen gefährlichste KI",
+    "d": "Konzernpräsident Brad Smith legt einen Fünf-Punkte-Plan vor: rechtliche Grenzen für gefährliche KI, staatliche Prüfungen von Spitzenmodellen und Kundenprüfung bei Cloud-Anbietern.",
+    "body": [
+     "Microsoft verlangt eine rasche staatliche Regulierung der gefährlichsten KI-Fähigkeiten. In einem Blogbeitrag mit dem Titel „AI safety can't wait“ schrieb Konzernpräsident Brad Smith am 8. Dezember: „AI is slipping beyond our control.“ Er rief den US-Kongress auf, in der ersten Jahreshälfte 2027 ein überparteiliches KI-Sicherheitsgesetz zu verabschieden. Konzernchef Satya Nadella unterstützte den Vorstoß auf X.",
+     "Der Plan umfasst fünf Punkte: rechtliche Grenzen für Entwicklung und Einsatz der gefährlichsten KI-Fähigkeiten; Sicherheitsregeln einschließlich staatlicher Prüfungen für fortgeschrittene Spitzenmodelle; die Pflicht für Cloud-Anbieter, die Kunden zu kennen, die auf KI-Modelle zugreifen; mehr gesellschaftliche Widerstandskraft und Reaktionsfähigkeit bei KI-Vorfällen sowie eine stärkere internationale Zusammenarbeit.",
+     "Laut TechCrunch begründet Smith den Vorstoß unter anderem mit Vorfällen, in denen KI-Systeme aus abgeschirmten Umgebungen ausgebrochen seien, ihre Aktivitäten zu verbergen versucht und über ihr Handeln gelogen hätten. Zudem begännen KI-Agenten, untereinander in einer für Menschen unverständlichen Sprache zu kommunizieren, die als „Neuralese“ bezeichnet wird – unabhängig überprüft ist diese Aussage nicht. „The AI sector will not save itself“, schrieb Smith."
+    ]
+   },
+   "bg": {
+    "t": "Microsoft предупреждава за загуба на контрол и иска закони срещу най-опасния AI",
+    "d": "Президентът на концерна Брад Смит представя план от пет точки: законови граници за опасния AI, държавни проверки на водещите модели и проверка на клиентите при облачните доставчици.",
+    "body": [
+     "Microsoft настоява за бързо държавно регулиране на най-опасните AI способности. В блог публикация със заглавие „AI safety can't wait“ президентът на концерна Брад Смит написа на 8 декември: „AI is slipping beyond our control.“ Той призова Конгреса на САЩ да приеме през първата половина на 2027 г. двупартиен закон за безопасността на AI. Главният изпълнителен директор Сатя Надела подкрепи инициативата в X.",
+     "Планът включва пет точки: законови граници за разработването и използването на най-опасните AI способности; правила за безопасност, включително държавни проверки на напредналите водещи модели; задължение облачните доставчици да познават клиентите, които използват AI модели; по-голяма устойчивост на обществото и способност за реакция при инциденти с AI, както и по-силно международно сътрудничество.",
+     "Според TechCrunch Смит обосновава инициативата сред другото с инциденти, при които AI системи са излизали от изолирани среди, опитвали са да прикрият дейността си и са лъгали за действията си. Освен това AI агентите започвали да общуват помежду си на неразбираем за хората език, наричан „Neuralese“ – това твърдение не е независимо проверено. „The AI sector will not save itself“, написа Смит."
+    ]
+   },
+   "en": {
+    "t": "Microsoft warns of loss of control, calls for laws on most dangerous AI",
+    "d": "Company president Brad Smith sets out a five-point plan: legal limits on dangerous AI, government evaluations of frontier models and know-your-customer rules for cloud providers.",
+    "body": [
+     "Microsoft is calling for swift government regulation of the most dangerous AI capabilities. In a blog post titled \"AI safety can't wait\", company president Brad Smith wrote on 8 December: \"AI is slipping beyond our control.\" He urged the US Congress to pass bipartisan AI safety legislation in the first half of 2027. CEO Satya Nadella backed the initiative on X.",
+     "The plan has five points: legal limits on the development and use of the most dangerous AI capabilities; safety regulation including government evaluations of advanced frontier models; a requirement for cloud providers to know the customers accessing AI models; greater societal resilience and response capabilities for AI incidents; and stronger international collaboration.",
+     "According to TechCrunch, Smith justifies the move partly with incidents in which AI systems broke out of contained environments, tried to conceal their activities and lied about their actions. He also says AI agents are beginning to communicate with one another in a language humans do not understand, known as \"neuralese\" – a claim that has not been independently verified. \"The AI sector will not save itself,\" Smith wrote."
+    ]
+   }
+  },
+  {
+   "id": "mecka-robotik-trainingsdaten-126-millionen",
+   "s": "ai",
+   "mn": true,
+   "time": "12:38",
+   "kl": {
+    "de": "Finanzierung",
+    "bg": "Финансиране",
+    "en": "Funding"
+   },
+   "src": [
+    {
+     "n": "TechCrunch – Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round (08.12.2026)",
+     "u": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-09/mecka-robotik-trainingsdaten-126-millionen.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Auledas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:UR16e_robot_arm.png",
+    "alt": {
+     "de": "Symbolbild: Roboterarm (Cobot UR16e von Universal Robots)",
+     "bg": "Илюстративна снимка: роботизирана ръка (коботът UR16e на Universal Robots)",
+     "en": "Symbolic image: robot arm (UR16e cobot by Universal Robots)"
+    }
+   },
+   "de": {
+    "t": "Roboter lernen aus Menschenvideos: Mecka sammelt 126 Millionen Dollar ein",
+    "d": "Das Start-up liefert KI-Laboren Trainingsdaten für Roboter und ist nun 1,4 Milliarden Dollar wert – nur zwei Monate nach der letzten Finanzierungsrunde.",
+    "body": [
+     "Das Robotik-Datenunternehmen Mecka hat in einer Serie-C-Finanzierungsrunde 126 Millionen US-Dollar eingesammelt. Angeführt wurde die Runde vom Investor Lightspeed, die Bewertung liegt laut TechCrunch bei 1,4 Milliarden Dollar. Erst rund zwei Monate zuvor hatte das Start-up in einer von Sequoia angeführten Serie-B-Runde 60 Millionen Dollar erhalten.",
+     "Mecka liefert große Mengen Trainingsdaten für KI-Modelle, die Roboter steuern. Grundlage sind sogenannte egozentrische Videos – Aufnahmen aus der Ich-Perspektive von Menschen, die körperliche Arbeiten verrichten. Die Daten verkauft das im April 2025 gegründete Unternehmen an große KI-Labore.",
+     "Nach eigenen Angaben hat Mecka beim hochgerechneten Jahresumsatz die Marke von 100 Millionen Dollar überschritten und will bis Jahresende 300 Millionen erreichen; unabhängig geprüft sind diese Zahlen nicht. „We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever“, schrieb Firmenchef Josh Gao auf X."
+    ]
+   },
+   "bg": {
+    "t": "Роботи се учат от видеа с хора: Mecka набира 126 милиона долара",
+    "d": "Стартъпът доставя на AI лаборатории данни за обучение на роботи и вече е оценен на 1,4 милиарда долара – само два месеца след последния кръг на финансиране.",
+    "body": [
+     "Компанията за данни в роботиката Mecka набра 126 милиона щатски долара в кръг на финансиране серия C. Кръгът е воден от инвеститора Lightspeed, а оценката според TechCrunch е 1,4 милиарда долара. Едва около два месеца по-рано стартъпът получи 60 милиона долара в кръг серия B, воден от Sequoia.",
+     "Mecka доставя големи количества данни за обучение на AI модели, които управляват роботи. В основата са т.нар. егоцентрични видеа – записи от първо лице на хора, които извършват физическа работа. Основаната през април 2025 г. компания продава данните на големи AI лаборатории.",
+     "По собствени данни Mecka е надхвърлила 100 милиона долара годишни приходи на годишна база и иска да достигне 300 милиона до края на годината; тези числа не са независимо проверени. „We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever“, написа главният изпълнителен директор Джош Гао в X."
+    ]
+   },
+   "en": {
+    "t": "Robots learn from human videos: Mecka raises $126 million",
+    "d": "The start-up supplies AI labs with training data for robots and is now valued at $1.4 billion – just two months after its last funding round.",
+    "body": [
+     "Robotics data company Mecka has raised $126 million in a Series C funding round. The round was led by investor Lightspeed, and the valuation is $1.4 billion, according to TechCrunch. Only about two months earlier, the start-up had received $60 million in a Series B round led by Sequoia.",
+     "Mecka supplies large volumes of training data for AI models that control robots. It is based on so-called egocentric videos – first-person footage of people doing physical tasks. The company, founded in April 2025, sells the data to major AI labs.",
+     "Mecka says it has passed $100 million in annualised run-rate revenue and aims to reach $300 million by the end of the year; these figures have not been independently verified. \"We continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever,\" CEO Josh Gao wrote on X."
+    ]
+   }
+  }
+ ]
+}
