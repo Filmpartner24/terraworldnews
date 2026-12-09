@@ -59,3 +59,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-12-04 – Handy unterm Weihnachtsbaum: So wird das erste Smartphone in DE und BG kindersicher – Entwurf
 - 2026-12-07 – Ratenkauf und „Später zahlen“: Neue Kreditregeln in Deutschland – Bulgarien hängt zurück – Entwurf
 - 2026-12-08 – Lichterkette, Türkranz, Treppenhaus: Was bei Weihnachtsdeko in DE und BG erlaubt ist – Entwurf
+- 2026-12-09 – Weihnachtsfeier im Job: Wann du versichert bist – und was in DE und BG steuerfrei bleibt – Entwurf
