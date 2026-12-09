@@ -1,6 +1,80 @@
 {
  "date": "2026-12-09",
  "items": {
+  "afd-verbot-wissenschaftler-irrweg-2026-12-09-b1100": {
+   "L": {
+    "body": [
+     "Ocho académicos de ciencias políticas, de seguridad y jurídicas se han pronunciado en una carta abierta en contra de un proceso de ilegalización de AfD. El debate sobre la ilegalización sería «parte del problema» y «un camino equivocado», según se afirma en la carta, de acuerdo con la agencia Deutsche Presse-Agentur. Entre los firmantes figura el experto en seguridad Peter R. Neumann. El debate había cobrado nuevo impulso tras la elección de Ulrich Siegmund como primer ministro presidente de AfD en Sajonia-Anhalt; varios estados quieren que se examinen las posibilidades de éxito de una ilegalización.",
+     "Los autores sostienen que una ilegalización no eliminaría las causas del éxito del partido y ahorraría la autocrítica a los partidos democráticos. AfD podría presentarse como víctima de los partidos establecidos. Además, el partido, según los autores, presentaría una solicitud fallida como una «absolución del más alto tribunal», con independencia de la fundamentación del tribunal.",
+     "Los firmantes advierten asimismo del riesgo de radicalización de votantes que no se sienten representados políticamente y del daño a la imagen de Alemania en el extranjero. Neumann escribió en X: «La exclusión política puede conducir a la radicalización y, en casos extremos, a la violencia»."
+    ],
+    "d": "Tras la elección de Siegmund como ministro presidente, investigadores advierten en una carta abierta que una solicitud de ilegalización podría fortalecer a AfD, sobre todo si fracasa en Karlsruhe.",
+    "t": "«Un camino equivocado»: ocho académicos desaconsejan un proceso de ilegalización de AfD"
+   },
+   "at": "2026-12-09T09:03Z",
+   "h": "0851db29b716",
+   "rev": [
+    "Teaser: «jefe de gobierno» is imprecise for Ministerpräsident; use «primer ministro del estado federado»/«ministro presidente»",
+    "Body: «jefe de gobierno de AfD» is imprecise; it should be the first AfD Ministerpräsident",
+    "Body: «según la carta, de acuerdo con la agencia Deutsche Presse-Agentur» is clumsy and the indirect speech is rendered as fact",
+    "«una solicitud fracasada» should be «una solicitud fallida/rechazada»; «según los autores» is added but harmless",
+    "Bundesverfassungsgericht rendered as «Tribunal Constitucional Federal»; the established Spanish name is «Tribunal Constitucional Federal», correct"
+   ],
+   "rev_dbg": [
+    5,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Tribunal Constitucional Federal en Karlsruhe (Foto de archivo)"
+   }
+  },
+  "anthropic-claude-kryptografie-verbot-2026-12-09-b1100": {
+   "L": {
+    "body": [
+     "Anthropic ha endurecido sus políticas de uso: el modelo de IA Claude ya no puede emplearse para desarrollar métodos nuevos o mejorados para romper sistemas de cifrado muy extendidos. La norma se aplica desde el martes a todos los usuarios, también a los participantes del programa de verificación cibernética, y, según TechCrunch, se aplica técnicamente en los modelos Mythos 5.2, Opus 5.5 y Fable 5.2.",
+     "Según The Next Web, siguen permitidos, por ejemplo, la incorporación de cifrado en aplicaciones y la corrección de errores en código criptográfico. Anthropic admite que también podría bloquearse trabajo legítimo, como la investigación matemática relacionada con la criptografía; según la empresa, se vería afectado menos del 0,006 por ciento de las sesiones de Opus.",
+     "El motivo son debilidades en las matemáticas de algunos sistemas de cifrado que Anthropic y OpenAI habían encontrado de forma independiente al probar modelos no publicados. En una declaración conjunta del 5 de diciembre, ambas empresas afirmaron que los hallazgos no suponían un peligro inmediato para el público y que no afectaban a los estándares poscuánticos de la agencia estadounidense NIST. La NSA había instado el 2 de diciembre a migrar con rapidez a dichos sistemas."
+    ],
+    "d": "La empresa de IA endurece sus normas de uso: Claude ya no podrá ayudar a romper criptografía extendida. El motivo son debilidades matemáticas descubiertas al probar modelos de IA.",
+    "t": "Anthropic prohíbe a Claude desarrollar nuevos ataques contra el cifrado habitual"
+   },
+   "at": "2026-12-09T09:03Z",
+   "h": "c0c693209402",
+   "rev": [
+    "Teaser: 'descubiertas por modelos de IA' no coincide con el original; las debilidades las encontraron Anthropic y OpenAI al probar modelos no publicados, no los modelos de IA mismos",
+    "Indirect speech 'no suponían... no afectaban' was attributed with 'afirmaron', which is acceptable; no change needed"
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen de portada de TERRA WORLD NEWS: IA"
+   }
+  },
+  "aston-villa-psg-remis-pacho-2026-12-09-b1100": {
+   "L": {
+    "body": [
+     "El Aston Villa dejó escapar por poco la victoria ante el vigente campeón, el Paris Saint-Germain, en la sexta jornada de la Liga de Campeones. Ante 36.244 espectadores en Villa Park, Leon Goretzka adelantó a los locales en el minuto 35 tras una pared con Johan Manzambi. Willian Pacho cabeceó el 1-1 en el minuto 89, según Sky Sports el único disparo a puerta del PSG. Antes se habían anulado por fuera de juego sendos goles de Ferran Torres (PSG) y Nicolas Jackson (Villa).",
+     "«Se siente como una derrota. Creo que fuimos el mejor equipo, pero si no eres letal, te castigan», dijo el capitán del Villa, John McGinn. El entrenador Unai Emery afirmó que su equipo habría merecido la victoria; el técnico del PSG, Luis Enrique, se mostró satisfecho con el punto.",
+     "El Villa realizó 20 disparos y cayó al noveno puesto con 10 puntos, fuera de las plazas de acceso directo a los octavos de final. El empate puso fin a una racha de doce victorias consecutivas como local en competiciones europeas. El PSG es tercero con 14 puntos y suma nueve partidos sin perder ante equipos ingleses en la Liga de Campeones."
+    ],
+    "d": "Leon Goretzka adelanta al Villa y Willian Pacho empata de cabeza en el minuto 89 con el único tiro a puerta del PSG. El Villa queda fuera del top 8 de la Liga de Campeones.",
+    "t": "Pacho rescata al PSG al final: el Aston Villa, frustrado tras el 1-1 ante el campeón"
+   },
+   "at": "2026-12-09T09:03Z",
+   "h": "03c67c1842f4",
+   "rev_dbg": [
+    0,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Villa Park en Birmingham (Foto de archivo)"
+   }
+  },
   "barcelona-manchester-city-2-1-2026-12-09-b0800": {
    "L": {
     "body": [
@@ -113,6 +187,107 @@
     "img.alt": "Edificio de la Asamblea Nacional en Sofía (foto de archivo)"
    }
   },
+  "glatteis-unfaelle-deutschland-2026-12-09-b1100": {
+   "L": {
+    "body": [
+     "La lluvia engelada provocó el miércoles por la mañana un peligroso hielo en el suelo en partes de Alemania. El Servicio Meteorológico Alemán (DWD) emitió para Renania-Palatinado y el Sarre una alerta por fenómenos meteorológicos adversos por alto riesgo de hielo, de nivel tres de cuatro, que está vigente hasta el mediodía. Las zonas más afectadas son la Eifel, el Hunsrück y el Sarre. El DWD aconsejó evitar en lo posible permanecer al aire libre y desplazarse en coche.",
+     "La policía informó de numerosos accidentes: en Alta Franconia contabilizó solo por la mañana unas 85 intervenciones relacionadas con el tiempo, y la A9 entre Bayreuth/Kulmbach y Pegnitz fue cerrada temporalmente tras varios accidentes. En la A3, en el Spessart, una furgoneta chocó contra un camión y dos personas resultaron heridas. En el Sarre se registraron hasta primera hora de la mañana 22 accidentes por hielo con dos heridos leves, y en el noreste de Baden-Wurtemberg unos diez. En Turingia volcó un vehículo esparcidor de sal cerca de Römhild.",
+     "Según el DWD, a lo largo del día la lluvia engelada puede extenderse al norte de Baden-Wurtemberg, a la Baja Franconia y a las zonas de media montaña del este. En la mitad sur nieva, en parte con fuerza en el Allgäu. Desde el oeste, la situación debería ir mejorando poco a poco por la tarde con la llegada de aire más templado."
+    ],
+    "d": "El DWD advierte de hielo de nivel 3 de 4 en Renania-Palatinado y el Sarre. En Baviera, el Sarre y Baden-Wurtemberg se produjeron numerosos accidentes por la mañana.",
+    "t": "Lluvia engelada paraliza carreteras: decenas de accidentes y cierres en la A9 y la A3"
+   },
+   "at": "2026-12-09T09:03Z",
+   "h": "5df990449820",
+   "rev": [
+    "Hunsrück and Eifel are proper names (regions); Hunsrück kept as a proper name, but Spanish usage prefers 'la Eifel' and 'el Hunsrück' with articles",
+    "'Mittelgebirge' rendered 'montañas medias' – acceptable, but 'cordilleras de media montaña' is more natural",
+    "'In Thüringen' sentence fine"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Carretera invernal en Alemania (imagen simbólica)"
+   }
+  },
+  "huthi-rakete-kingdom-tower-riad-2026-12-09-b1100": {
+   "L": {
+    "body": [
+     "Los rebeldes hutíes de Yemen alcanzaron en la madrugada del miércoles la Kingdom Tower de Riad, uno de los rascacielos más conocidos de la capital saudí. Según la Defensa Civil saudí, 13 personas resultaron heridas: siete saudíes y seis extranjeros, entre ellos sirios, egipcios, indios y yemeníes. Un reportero de AFP observó hacia la 1.20 hora local explosiones y un impacto en la parte inferior del edificio de 99 plantas. Los escaparates de los alrededores se rompieron.",
+     "La coalición militar liderada por Arabia Saudí afirmó que su defensa aérea había interceptado varios misiles dirigidos contra Riad, pero que una torre había sufrido daños materiales. El príncipe Alwaleed bin Talal, presidente de la propietaria Kingdom Holding, ordenó comenzar al día siguiente la reparación de los «grandes daños». El martes, los hutíes habían declarado la torre «objetivo legítimo» y habían pedido su evacuación.",
+     "Según Euronews, es el tercer ataque hutí contra Riad en menos de una semana; el domingo, un dron dañó la Faisaliah Tower. Desde el colapso de una tregua en julio, ambos bandos libran combates casi a diario. El Ministerio de Sanidad hutí informó de ocho muertos en un ataque aéreo saudí contra una central eléctrica en Saná. Según AFP, diplomáticos occidentales hablaron de un nuevo nivel de escalada."
+    ],
+    "d": "A pesar de la defensa aérea, un proyectil de los hutíes impactó de madrugada en la Kingdom Tower, de 99 plantas. Es el tercer ataque a la capital saudí en una semana.",
+    "t": "Un proyectil hutí alcanza la emblemática Kingdom Tower de Riad: 13 heridos"
+   },
+   "at": "2026-12-09T09:03Z",
+   "h": "2af67cc99117",
+   "rev_dbg": [
+    4,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Kingdom Centre en Riad (Foto de archivo)"
+   }
+  },
+  "leipzig-remis-manchester-united-2026-12-09-b1100": {
+   "L": {
+    "body": [
+     "El RB Leipzig logró un 1-1 (0-1 al descanso) en el campo del Manchester United en la jornada 6 de la fase de liga de la Champions League. Mason Mount adelantó a los locales en el minuto 33 tras un pase de Joshua Zirkzee, y Ridle Baku igualó en el minuto 63 tras un pase de Brajan Gruda. Antes, Antonio Nusa y Gruda habían estrellado sendos balones en el larguero; en el otro área, Bruno Fernandes también se topó con el larguero ya en el tramo final.",
+     "«Tuvimos muchas ocasiones. No estamos satisfechos, porque queríamos ganar este partido a toda costa», dijo Gruda. El entrenador Martín Demichelis declaró a la Sportschau: «Hoy hemos hecho un partidazo, hemos tenido 28 disparos a puerta. Eso ya significa algo».",
+     "Tras la primera noche de la jornada, el Leipzig está en el puesto 23 con 7 puntos y el United en el 17 con 8 puntos. Los 24 primeros alcanzan como mínimo los play-offs. El 20 de enero el Leipzig recibe al Shakhtar Donetsk y el 27 de enero juega en casa del Feyenoord. En la Bundesliga, el sábado visita al 1. FC Köln."
+    ],
+    "d": "Ridle Baku igualó en el minuto 63, mientras Nusa y Gruda solo hallaron el larguero. Con 7 puntos, el RB Leipzig sigue sin tener asegurada la fase eliminatoria de la Champions League.",
+    "t": "Dos veces el larguero en Old Trafford: el Leipzig empata 1-1 en casa del Manchester United"
+   },
+   "at": "2026-12-09T09:03Z",
+   "h": "7b569eca83aa",
+   "rev": [
+    "\"Trafford\" flagged as untranslated, but it is part of the proper name Old Trafford, so it stays",
+    "Title: \"Latte\" means crossbar, and \"palos\" (posts) is imprecise; \"larguero\" is used in the body",
+    "Inconsistency: \"Mánchester\" in the alt text versus \"Manchester\" elsewhere; Spanish usage accepts both, but unified for consistency",
+    "\"super Spiel\" rendered as \"partido superior\", which is unnatural; changed to \"un partidazo\"",
+    "\"Torschüsse\" rendered as \"disparos a puerta\"; German \"Torschüsse\" is shots on goal in general, so \"disparos a puerta\" is acceptable and left unchanged"
+   ],
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Old Trafford en Manchester (Foto de archivo)"
+   }
+  },
+  "menschenhandel-prozess-berlin-2026-12-09-b1100": {
+   "L": {
+    "body": [
+     "Una mujer de 41 años debe responder ante el Tribunal Regional de Berlín por trata de seres humanos agravada y maltrato agravado de personas bajo su custodia. Según la acusación, en abril de 2015 pagó 3.000 euros en Serbia a los padres de una niña que entonces tenía diez años y llevó a la menor a Berlín para que trabajara en las tareas domésticas. La acusada está en prisión preventiva desde principios de julio; rige la presunción de inocencia.",
+     "Durante unos tres años y medio, la niña habría cocinado, lavado, limpiado y cuidado de los hijos de la mujer en una casa de Spandau, sin escuela, sin contacto con otros niños y sin poder salir de la casa. La mujer, además, la habría golpeado, amenazado de muerte y presionado para mantener actos sexuales con uno de sus hijos, con quien debía casarse más adelante. Durante las visitas de los servicios de menores, la niña habría sido encerrada en el desván.",
+     "La policía encontró a la niña, que entonces tenía 14 años, en octubre de 2018 durante una intervención en la casa. Según la acusación, la joven, que hoy tiene 22 años, sufre graves secuelas psicológicas, entre ellas un trastorno de estrés postraumático. La defensa anunció que la acusada se pronunciaría más adelante con detalle. Hasta el 11 de enero están fijadas otras cuatro jornadas del juicio."
+    ],
+    "d": "Juicio en el Tribunal Regional de Berlín: una mujer de 41 años habría comprado a una niña de diez años en Serbia y la habría explotado y maltratado durante tres años y medio en Spandau.",
+    "t": "¿Comprada por 3.000 euros? Una berlinesa habría tenido a una niña como esclava doméstica"
+   },
+   "at": "2026-12-09T09:03Z",
+   "h": "e04f8d30367e",
+   "rev": [
+    "Indirect speech: 'La defensa anunció que la acusada declarará' reads as a plain fact; it needs a conditional/reporting marker.",
+    "Ambiguous placement: 'niña que entonces tenía diez años en Serbia' could be read as the girl being ten in Serbia; the original says the parents were in Serbia."
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Tribunal Penal de Moabit en Berlín (Imagen simbólica)",
+    "kl": "Berlín"
+   }
+  },
   "nvidia-megaspeed-anklage-schmuggel-2026-12-09-b0800": {
    "L": {
     "body": [
@@ -189,6 +364,27 @@
    "x": {
     "img.alt": "Nancy Pelosi (Foto de archivo)",
     "kl": "EE. UU."
+   }
+  },
+  "sofia-fernwaerme-radev-150-spezialisten-2026-12-09-b1100": {
+   "L": {
+    "body": [
+     "El primer ministro de Bulgaria, Rumen Radev, calificó el miércoles, al inicio de la reunión del Gobierno, la crisis de la empresa de calefacción urbana de Sofía, Toplofikatsia, de peligro para la vida y la salud de los habitantes. Según dijo, el Estado no puede intervenir directamente en la empresa municipal, pero no debe permanecer indiferente. Afirmó que el mayor problema de esta temporada de calefacción no es el dinero, sino la falta de personal cualificado con maquinaria especializada, como soldadores y montadores.",
+     "Según Radev, hay disponibles 150 especialistas y 71 vehículos y máquinas especiales de empresas estatales, entre ellas la central nuclear de Kozloduy, la central Maritsa Iztok 2, las minas de Maritsa Iztok, NEK, Bulgartransgaz, el operador de red ESO y la empresa de infraestructura ferroviaria NKZhI. La constructora Glavbolgarstroy ofreció 14 equipos. El Ejército ya está desplegado y el Ministerio del Interior garantiza el tráfico y el orden. Radev espera que el alcalde Vasil Terziev y la dirección de la empresa organicen los trabajos de inmediato.",
+     "Hace aproximadamente una semana, Terziev había acusado al Gobierno de subestimar la crisis y de haber enviado solo a tres soldadores. El líder de GERB, Boyko Borísov, volvió a exigir el miércoles en el Parlamento la dimisión de Terziev y propuso conceder Toplofikatsia en concesión mediante licitación abierta."
+    ],
+    "d": "La crisis de la calefacción pone ya en peligro la vida y la salud de los sofiotas, dice el premier Radev. Empresas públicas aportan 150 especialistas y 71 máquinas. Borísov pide otra vez la dimisión de Terziev.",
+    "t": "Crisis de calefacción en Sofía: Radev envía 150 expertos de empresas públicas"
+   },
+   "at": "2026-12-09T09:03Z",
+   "h": "8f8649fda14f",
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Rumen Radev (foto de archivo)"
    }
   },
   "steinmeier-verdienstorden-campino-olivia-jones-2026-12-09-b0800": {
