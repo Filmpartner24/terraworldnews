@@ -8,7 +8,7 @@
   "tr": "Liga Endesa (İspanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "tables": [
   {
    "name": {},
@@ -16,17 +16,10 @@
    "rows": [
     {
      "team": "Real Madrid",
-     "w": 10,
+     "w": 11,
      "l": 0,
-     "pf": 1049,
-     "pa": 847
-    },
-    {
-     "team": "Valencia Basket",
-     "w": 8,
-     "l": 2,
-     "pf": 1035,
-     "pa": 911
+     "pf": 1153,
+     "pa": 930
     },
     {
      "team": "La Laguna Tenerife",
@@ -36,18 +29,25 @@
      "pa": 797
     },
     {
+     "team": "Valencia Basket",
+     "w": 8,
+     "l": 3,
+     "pf": 1119,
+     "pa": 1003
+    },
+    {
      "team": "Kosner Baskonia",
-     "w": 6,
+     "w": 7,
      "l": 4,
-     "pf": 928,
-     "pa": 869
+     "pf": 1014,
+     "pa": 946
     },
     {
      "team": "Barça",
-     "w": 6,
+     "w": 7,
      "l": 4,
-     "pf": 955,
-     "pa": 929
+     "pf": 1060,
+     "pa": 1004
     },
     {
      "team": "Río Breogán",
@@ -92,20 +92,6 @@
      "pa": 902
     },
     {
-     "team": "Monbus Obradoiro",
-     "w": 4,
-     "l": 6,
-     "pf": 908,
-     "pa": 981
-    },
-    {
-     "team": "Leyma Coruña",
-     "w": 4,
-     "l": 6,
-     "pf": 936,
-     "pa": 1014
-    },
-    {
      "team": "Kids&Us Manresa",
      "w": 4,
      "l": 6,
@@ -114,10 +100,24 @@
     },
     {
      "team": "Asisa Joventut",
-     "w": 3,
+     "w": 4,
      "l": 7,
-     "pf": 890,
-     "pa": 900
+     "pf": 982,
+     "pa": 984
+    },
+    {
+     "team": "Monbus Obradoiro",
+     "w": 4,
+     "l": 7,
+     "pf": 985,
+     "pa": 1067
+    },
+    {
+     "team": "Leyma Coruña",
+     "w": 4,
+     "l": 7,
+     "pf": 1019,
+     "pa": 1118
     },
     {
      "team": "Recoletas Salud San Pablo Burgos",
@@ -127,59 +127,23 @@
      "pa": 916
     },
     {
-     "team": "iLERNA Lleida",
-     "w": 1,
-     "l": 9,
-     "pf": 920,
-     "pa": 1042
-    },
-    {
      "team": "MoraBanc Andorra",
      "w": 1,
      "l": 9,
      "pf": 855,
      "pa": 978
+    },
+    {
+     "team": "iLERNA Lleida",
+     "w": 1,
+     "l": 10,
+     "pf": 995,
+     "pa": 1147
     }
    ]
   }
  ],
  "matches": [
-  {
-   "t1": "Real Madrid",
-   "t2": "Asisa Joventut",
-   "date": "2026-11-22",
-   "ft": [
-    91,
-    88
-   ]
-  },
-  {
-   "t1": "iLERNA Lleida",
-   "t2": "La Laguna Tenerife",
-   "date": "2026-12-05",
-   "ft": [
-    78,
-    92
-   ]
-  },
-  {
-   "t1": "Monbus Obradoiro",
-   "t2": "Surne Bilbao",
-   "date": "2026-12-05",
-   "ft": [
-    102,
-    116
-   ]
-  },
-  {
-   "t1": "Casademont Zaragoza",
-   "t2": "Río Breogán",
-   "date": "2026-12-05",
-   "ft": [
-    94,
-    100
-   ]
-  },
   {
    "t1": "Kids&Us Manresa",
    "t2": "Leyma Coruña",
@@ -233,9 +197,121 @@
     87,
     101
    ]
+  },
+  {
+   "t1": "Barça",
+   "t2": "iLERNA Lleida",
+   "date": "2026-12-08",
+   "ft": [
+    105,
+    75
+   ]
+  },
+  {
+   "t1": "Kosner Baskonia",
+   "t2": "Monbus Obradoiro",
+   "date": "2026-12-08",
+   "ft": [
+    86,
+    77
+   ]
+  },
+  {
+   "t1": "Leyma Coruña",
+   "t2": "Real Madrid",
+   "date": "2026-12-08",
+   "ft": [
+    83,
+    104
+   ]
+  },
+  {
+   "t1": "Asisa Joventut",
+   "t2": "Valencia Basket",
+   "date": "2026-12-08",
+   "ft": [
+    92,
+    84
+   ]
+  },
+  {
+   "t1": "MoraBanc Andorra",
+   "t2": "Casademont Zaragoza",
+   "date": "2026-12-09",
+   "time": "20:00"
+  },
+  {
+   "t1": "Río Breogán",
+   "t2": "Surne Bilbao",
+   "date": "2026-12-10",
+   "time": "20:00"
+  },
+  {
+   "t1": "UCAM Murcia",
+   "t2": "Unicaja",
+   "date": "2026-12-10",
+   "time": "21:00"
+  },
+  {
+   "t1": "FIATC Girona",
+   "t2": "Recoletas Salud San Pablo Burgos",
+   "date": "2026-12-11",
+   "time": "20:00"
+  },
+  {
+   "t1": "La Laguna Tenerife",
+   "t2": "Kids&Us Manresa",
+   "date": "2026-12-11",
+   "time": "21:00"
+  },
+  {
+   "t1": "Río Breogán",
+   "t2": "Real Madrid",
+   "date": "2026-12-12",
+   "time": "21:00"
+  },
+  {
+   "t1": "Asisa Joventut",
+   "t2": "Monbus Obradoiro",
+   "date": "2026-12-13",
+   "time": "12:00"
+  },
+  {
+   "t1": "Surne Bilbao",
+   "t2": "Casademont Zaragoza",
+   "date": "2026-12-13",
+   "time": "12:00"
+  },
+  {
+   "t1": "iLERNA Lleida",
+   "t2": "Unicaja",
+   "date": "2026-12-13",
+   "time": "12:30"
+  },
+  {
+   "t1": "Leyma Coruña",
+   "t2": "Kosner Baskonia",
+   "date": "2026-12-13",
+   "time": "12:30"
   }
  ],
  "src": [
+  {
+   "n": "ACB – Clasificación Liga Endesa 2026/27 (nach den Dienstagsspielen des 11. Spieltags, abgerufen 09.12.2026)",
+   "u": "https://acb.com/es/liga/clasificacion"
+  },
+  {
+   "n": "Gigantes – Liga Endesa: Resultados y calendario jornada 11/12 (actualizado 09.12.2026)",
+   "u": "https://www.gigantes.com/liga-endesa/"
+  },
+  {
+   "n": "Gigantes – Liga Endesa: Calendario jornada 12 (12./13.12.2026)",
+   "u": "https://www.gigantes.com/liga-endesa/?acb_j=12"
+  },
+  {
+   "n": "Madrid Actual – Liga Endesa: el Real Madrid lidera invicto y visita al Barça el 27 de diciembre (08.12.2026)",
+   "u": "https://www.madridactual.es/deportes/baloncesto-espana/baloncesto-de-madrid/liga-endesa-el-real-madrid-lidera-invicto-y-visita-al-barca-el-27-de-diciembre-20261208-8132564.html"
+  },
   {
    "n": "ACB – Clasificación Liga Endesa 2026/27 (unverändert nach dem 10. Spieltag, abgerufen 08.12.2026)",
    "u": "https://acb.com/es/liga/clasificacion"
@@ -243,18 +319,6 @@
   {
    "n": "ACB – Clasificación Liga Endesa 2026/27 (nach den Samstagsspielen des 10. Spieltags, abgerufen 06.12.2026)",
    "u": "https://acb.com/es/liga/clasificacion"
-  },
-  {
-   "n": "Blog de Basket – Jornada 9 de Liga Endesa: triunfos locales antes del parón (22.11.2026)",
-   "u": "https://www.blogdebasket.com/2026/11/22/jornada-9-liga-endesa-triunfos-locales-paron"
-  },
-  {
-   "n": "Gigantes – Calendario Liga Endesa 2026-27 (10. Spieltag 5./6.12.2026)",
-   "u": "https://www.gigantes.com/liga-endesa/calendario-liga-endesa-2026-27-partidos-horarios-jornadas-temporada-regular/"
-  },
-  {
-   "n": "ACB – Calendario Liga Endesa 2026-27 (Jornada 10: 5./6.12.2026)",
-   "u": "https://acb.com/es/liga/noticias/calendario-liga-endesa-2026-27-todas-las-fechas-y-horarios-145767"
   }
  ],
  "img": {
