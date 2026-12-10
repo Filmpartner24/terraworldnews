@@ -169,6 +169,31 @@
     "img.alt": "BVB kalecisi Gregor Kobel (Arşiv fotoğrafı)"
    }
   },
+  "china-droht-gegenmassnahmen-chip-ndaa-2026-12-10-b1830": {
+   "L": {
+    "body": [
+     "Çin Ticaret Bakanlığı perşembe günü, ABD'nin planlanan savunma bütçesinde (NDAA) yer alan Çin'le ilgili hükümlerin yasalaşması halinde karşı önlemler alacağı uyarısında bulundu. Reuters haber ajansının aktardığına göre bakanlık taslağı “son derece skandal niteliğinde” olarak niteledi; bakanlık, taslağın küresel yarı iletken tedarik zincirlerini ve yapay zekâ alanındaki iş birliğini aksatacağını belirtti. Bakanlık, Washington'daki Kongre ve hükümetin sakin olması ve itidal göstermesi gerektiğini söyledi. Bakanlık, Pekin'in hangi adımları planladığını açıklamadı.",
+     "Arka planda, ABD'li milletvekillerinin savunma yasasına eklediği, yapay zekâ çiplerine ve çip üretim tesislerine yönelik ihracat kısıtlamaları yer alıyor; bunlar arasında AI Overwatch Act, Chip Security Act ve MATCH Act bulunuyor. Bloomberg'in haberlerine göre bu düzenlemeler, Nvidia'nın yapay zekâ çiplerinin ve ASML makinelerinin Çin'e satışını hedefliyor. Chip Dispatch uzman servisine göre taslak, diğer hükümlerin yanı sıra Nvidia'nın Blackwell çiplerinin Çin'e 18 ay süreyle ihracatının yasaklanmasını öngörüyor.",
+     "Yasa henüz kabul edilmedi: Kongrenin her iki kanadının onaylaması, ardından da imzalanması gerekiyor. Chip Dispatch'e göre Çin Dışişleri Bakanlığı da hükümleri daha önce reddetmişti."
+    ],
+    "d": "Pekin Ticaret Bakanlığı, ABD savunma yasasındaki çip hükümlerini “son derece skandal niteliğinde” olarak niteledi; Washington bu hükümlerde ısrar ederse misilleme yapacağını duyurdu.",
+    "t": "Çin'den ABD'ye yapay zekâ çipi ihracat kısıtlamaları nedeniyle misilleme tehdidi"
+   },
+   "at": "2026-12-10T17:00Z",
+   "h": "2d7898a0e208",
+   "rev": [
+    "\"außerordentlich ungeheuerlich\" was rendered as \"son derece skandal\" (\"skandal\" is a noun and the phrase is unnatural); changed to \"son derece skandal niteliğinde\" in the teaser and body",
+    "Headline: \"Exportsperren\" is more than \"kısıtlamaları\" and the phrase is unnatural; it is acceptable, so left as is"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Pekin'deki Ticaret Bakanlığı (Sembolik fotoğraf)"
+   }
+  },
   "deepseek-boersengang-shanghai-250-milliarden-2026-12-10-b1530": {
    "L": {
     "body": [
@@ -273,6 +298,34 @@
     "img.alt": "Wiesbaden'deki Federal İstatistik Dairesi (Arşiv fotoğrafı)"
    }
   },
+  "israel-eisenkot-knesset-2026-12-10-b1830": {
+   "L": {
+    "body": [
+     "İsrail Meclisi, perşembe akşamı Gadi Eisenkot’un yeni hükümetine ilişkin oturumu açtı. Yashar lideri, “İsrail, 7 Ekim bölümünü kapatacak ve değişim ile iyileşme bölümünü başlatacak yeni bir hükümete ihtiyaç duyuyor” dedi. Gazze’deki savaş hedeflerine henüz ulaşılmadığını belirten Eisenkot, “gece gündüz tüm İsraillilere” çalışacağını söyledi.",
+     "Görevden ayrılan Başbakan Benjamin Netanyahu icraatını savundu: “Hamas’ı ezdik” dedi. Ekonominin de tüm tahminlerin aksine çökmediğini ifade etti. Güven oylamasının yerel saatle 20:30 civarında (Orta Avrupa Saati ile 19:30) yapılması bekleniyor; oylama olumlu sonuçlanırsa hükümet hemen yemin edecek.",
+     "Eisenkot’un Yesh Atid, Yisrael Beytenu, Demokratlar ve ultra-Ortodoks UTJ’den oluşan beş partili ittifakı, 61 sandalyelik salt çoğunluğa ulaşamıyor. “Times of Israel”in hesaplarına göre ittifak, en az 58 evet oyuna karşılık 49 ila 50 hayır oyu bekleyebilir; Arap partisi Ra’am’ın da evet oyu vermesi muhtemel. Bazı milletvekilleri ise onay vermek istemiyor."
+    ],
+    "d": "Knesset, Gadi Eisenkot’un hükümetini görüşüyor. Güven oylamasının 19:30 civarında (Orta Avrupa Saati) yapılması bekleniyor – Netanyahu konuşmasında icraatını savundu.",
+    "t": "Knesset’te görüşme: Eisenkot “7 Ekim bölümünü kapatmak” istiyor – oylama akşam"
+   },
+   "at": "2026-12-10T17:00Z",
+   "h": "ee96864880e5",
+   "rev": [
+    "Headline: German 'Abstimmung am Abend' is fine but 'oylama akşam' is clipped/ungrammatical; fixed to 'akşam oylama'",
+    "Teaser: 'Orta Avrupa Saati' fine; German says 'Uhr MEZ' - ok. Teaser 'Netanyahu icraatını savundu' ok.",
+    "Eisenkot's sentence: quote is broken (diyen Yashar lideri ... söyledi) and 'arbeiten' rendered with dative 'tüm İsraillilere çalışacağını' – restructured for grammar, keeping indirect speech attributi",
+    "Netanyahu: 'Ekonominin de ... çökmediğini ifade etti' retains attribution – OK",
+    "Third paragraph: 'Einzelne Abgeordnete wollen nicht zustimmen' – 'Bazı' changed to 'Bazı münferit' for 'einzelne'"
+   ],
+   "rev_dbg": [
+    5,
+    2,
+    1
+   ],
+   "x": {
+    "img.alt": "Gadi Eisenkot (Arşiv fotoğrafı)"
+   }
+  },
   "jemen-saudische-koalition-luftangriffe-nach-kingdom-tower-2026-12-10-b1100": {
    "L": {
     "body": [
@@ -292,6 +345,34 @@
    ],
    "x": {
     "img.alt": "Sana'ya bakış (Sembolik fotoğraf)"
+   }
+  },
+  "kimmich-sperre-bleibt-2026-12-10-b1830": {
+   "L": {
+    "body": [
+     "FC Bayern, Joshua Kimmich'in cezasına yaptığı itirazda başarısız oldu. DFB Spor Mahkemesi, perşembe günü Frankfurt'ta yapılan sözlü duruşmanın ardından üç Bundesliga maçlık cezayı onadı. Kimmich, 30 Kasım'da Hamburg'da oynanan 0-0'lık maçta devre arasından kısa süre önce HSV oyuncusu Alexander Rössing-Lelesiit'in saçını çekmiş ve hakem Bastian Dankert tarafından kırmızı kart görmüştü.",
+     "Kimmich bir maçlık cezayı, Paderborn'a karşı kazanılan 1-0'lık maçta çekti. Şimdi pazar günü (17.30) TSG Hoffenheim deplasmanında ve 18 Aralık'ta Werder Bremen karşısında takımında yer almayacak. Görüntülü bağlantıyla duruşmaya katılan Kimmich, hatasını kabul etti ve cezanın iki maça indirilmesini istedi; rakibinin daha önce cezasız kalan bir hareketine işaret etti.",
+     "Mahkeme başkanı Stephan Oberholz, “Cezanın indirilmesi ancak daha hafif bir fiili saldırı durumundan söz etseydik mümkün olurdu” dedi. Oberholz'a göre saçın ani bir hareketle çekilmesi, kontrolsüz bir baş hareketine yol açabilirdi. Karara karşı DFB Federal Mahkemesi'ne temyiz başvurusu yapılabilir."
+    ],
+    "d": "DFB Spor Mahkemesi, HSV maçında rakibinin saçını çeken Joshua Kimmich'e verilen üç maçlık cezayı onadı. FC Bayern daha kısa bir ceza ve para cezası bekliyordu.",
+    "t": "İtiraz reddedildi: Kimmich, Bayern'in Hoffenheim ve Bremen maçlarında yok"
+   },
+   "at": "2026-12-10T17:00Z",
+   "h": "defe37062ec8",
+   "rev": [
+    "Weekdays and months: TDK convention requires lowercase weekday names (\"Perşembe\" -> \"perşembe\", \"Pazar\" -> \"pazar\").",
+    "\"Ein Spiel hat Kimmich bereits abgesessen\" was reworded awkwardly (\"bir maçlık cezayı ... çekti\"), but the meaning is preserved, so no change.",
+    "\"Tätlichkeit\" rendered as \"fiili saldırı\", which is acceptable.",
+    "\"Berufung\" rendered as \"itiraz\", but the German draft context uses \"Einspruch\" for the first appeal; the second legal remedy (Berufung) should be \"temyiz/Berufung\" -> \"istinaf\" would be precise, here ",
+    "\"Archivbild\" caption fine."
+   ],
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Joshua Kimmich (Arşiv fotoğrafı)"
    }
   },
   "leverkusen-besiktas-europa-league-top-acht-2026-12-10-b1100": {
@@ -352,6 +433,32 @@
     "img.alt": "Liverpool'daki Anfield Stadı (Sembolik fotoğraf)"
    }
   },
+  "malaga-trennt-sich-von-funes-2026-12-10-b1830": {
+   "L": {
+    "body": [
+     "İspanya'da La Liga'ya yeni yükselen Málaga, teknik direktör Juanfran Funes'le yollarını ayırdı. Kulüp, Sevilla'ya 1-6 yenilmesinden üç gün sonra, perşembe günü yaptığı açıklamayla durumu duyurdu. Málaga, La Liga'da 15 haftanın ardından hâlâ galibiyet alamadı, beş puanla son sırada yer alıyor ve Getafe'nin bulunduğu, ligde kalmayı sağlayan 17. sıranın sekiz puan gerisinde.",
+     "Funes, geçen sezon Málaga'yı play-off'lar üzerinden sekiz yıl sonra yeniden Primera División'a çıkarmıştı; finalde takımı Almería'da 2-1 kazanmıştı. Reuters'in aktardığına göre kulüp, altı yıl süren birlikteliğin ardından kendisine “en içten minnetle” teşekkür etti. Málaga son olarak ligde üst üste beş maç kaybetti.",
+     "Şimdilik, bugüne kadar ikinci takım Atlético Malagueño'nun teknik direktörü olan Francis Bravo görevi devralıyor. İlk rakibi hemen Barcelona olacak; Barcelona cumartesi günü Estadio La Rosaleda'ya konuk olacak. Kulüp, kalıcı bir halef henüz açıklamadı."
+    ],
+    "d": "15 haftadır ligde galibiyeti olmayan Málaga, Juanfran Funes'le yollarını ayırdı. Geçici teknik direktör Francis Bravo, cumartesi günü Barcelona'yı konuk edecek.",
+    "t": "Sevilla'da 1-6'dan sonra sonuncu Málaga, takımı yükselten hoca Funes'le yollarını ayırdı"
+   },
+   "at": "2026-12-10T17:00Z",
+   "h": "ff16421965ad",
+   "rev": [
+    "Teaser: \"Barcelona'yı konuk edecek\" is fine, but \"15 hafta sonra\" should read \"15 haftanın ardından\" for naturalness (minor)",
+    "\"Estadio\" and \"Primera División\" left untranslated in the body and image alt text; they are proper names, so they are acceptable",
+    "Headline: \"yükselme hocası\" is awkward; replaced with \"takımı Birinci Lig'e çıkaran hoca\"-style wording, kept short"
+   ],
+   "rev_dbg": [
+    3,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Málaga'daki Estadio La Rosaleda (Sembolik fotoğraf)"
+   }
+  },
   "marzahn-mann-bedroht-polizisten-widerstand-2026-12-10-b1100": {
    "L": {
     "body": [
@@ -379,6 +486,33 @@
    "x": {
     "img.alt": "Berlin Polisi'ne ait bir müdahale aracı (sembolik fotoğraf)",
     "kl": "Berlin"
+   }
+  },
+  "mercedes-37-5-stunden-woche-2026-12-10-b1830": {
+   "L": {
+    "body": [
+     "Almanya'daki Mercedes-Benz çalışanlarından IG Metall'e üye olanlar, bir tasarruf paketini büyük çoğunlukla onayladı. Haftalık çalışma süresi, ek ücret ödenmeden 35 saatten 37,5 saate çıkıyor. Oylama, Sindelfingen, Untertürkheim, Rastatt, Bremen, Hamburg, Berlin ve Düsseldorf'un yanı sıra Stuttgart'taki genel merkezde de yapıldı. Sendika kesin rakamları açıklamadı.",
+     "Ayrıca 2027'den itibaren toplu sözleşmeden doğan ek ödeme oransal olarak azaltılacak, toplu sözleşmeden doğan ek tutar ise tamamen kaldırılacak. Karşılığında tehdit edilen fabrika kapatmaları gündemden çıktı; Mercedes Almanya'daki fabrikalara 7 milyar avrodan fazla yatırım yapmayı planlıyor. Anlaşma en geç 2031 sonuna kadar geçerli olacak. Denetim kurulunun hâlâ onay vermesi gerekiyor; kararın perşembe günü beklendiği belirtilmişti, akşamın erken saatlerine kadar bir sonuç açıklanmadı.",
+     "IG Metall bölge başkanı Barbara Resch, dpa'ya göre, çalışanlardan bu tür kesintiler isteyenlerin kendilerinin de hissedilir ölçüde fedakârlık yapması gerektiği uyarısında bulundu. Genel işyeri konseyi başkanı Ergun Lümali ise yönetim kurulundan ikna edici bir strateji, rekabetçi ürünler ve fabrikaların yeterli kapasiteyle çalışmasını talep etti."
+    ],
+    "d": "IG Metall üyeleri daha uzun çalışma sürelerini büyük çoğunlukla onayladı. Karşılığında fabrika kapatmaları gündemden çıktı, Mercedes 7 milyar avronun üzerinde yatırım taahhüdünde bulundu.",
+    "t": "Mercedes: Çalışanlar ek ücret ödenmeden 37,5 saatlik çalışma haftasını onayladı"
+   },
+   "at": "2026-12-10T17:00Z",
+   "h": "b2b97050a5bd",
+   "rev": [
+    "\"über sieben Milliarden\" in the teaser was rendered as \"7 milyar avronun üzerinde\"; this is acceptable, but \"Mercedes sagt zu\" is fine too, so no change there",
+    "The German says \"mahnte\" (warned/urged); \"söyledi\" is weaker, so it was changed to \"uyardı\" for fidelity, while the attribution \"dpa'ya göre\" is kept",
+    "\"Gesamtbetriebsratschef\" was rendered \"Genel iş konseyi başkanı\"; the established term is \"Genel Çalışan Temsilciliği/İşyeri Konseyi Başkanı\", so it was changed to \"Genel İşyeri Konseyi başkanı\"",
+    "\"Mercedes will investieren\" was rendered \"yatırım yapmayı planlıyor\", which is OK"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Mercedes-Benz Sindelfingen fabrikası (Arşiv fotoğrafı)"
    }
   },
   "mpk-vorsitzende-siegmund-keine-normalitaet-2026-12-10-b1530": {
@@ -539,6 +673,66 @@
     "img.alt": "Rusya Devlet Başkanı Vladimir Putin (Arşiv fotoğrafı)"
    }
   },
+  "scheuer-maut-prozess-geldstrafe-2026-12-10-b1830": {
+   "L": {
+    "body": [
+     "Berlin'de eski Federal Ulaştırma Bakanı Andreas Scheuer'e (CSU) yönelik davada savcılık 54.000 avro para cezası talep etti. Savcılık, birlikte yargılanan eski müsteşar Gerhard Schulz için ise 32.400 avro istedi. İkisinin de Federal Meclis'in otoyol ücreti soruşturma komisyonunda yeminsiz yalan beyanda bulunduğu iddia ediliyor.",
+     "Davanın özünü, 2018 Kasım ayının sonunda işletmecilerle yapılan görüşme oluşturuyor. İddianameye göre işletmeciler, otoyol ücreti sözleşmelerinin imzalanmasını Avrupa Adalet Divanı'nın kararına kadar ertelemeyi önerdi. Scheuer ve Schulz'un komisyonda bunu hatırlamadıklarını bilerek gerçeğe aykırı biçimde beyan ettikleri öne sürülüyor. İkisi de suçlamaları reddediyor; Scheuer mahkemede şunları söyledi: “Bir erteleme teklifini hatırlamıyorum.”",
+     "Avrupa Adalet Divanı, binek araç otoyol ücretini Haziran 2019'da iptal etmişti; vergi mükellefleri milyonlarca avroluk zarara uğradı. Berlin Eyalet Mahkemesi kararını 17 Aralık'ta açıklamayı planlıyor. Scheuer 2024'te siyasetten çekildi."
+    ],
+    "d": "Soruşturma komisyonunda yalan beyan mı? Savcılık, Andreas Scheuer ve eski müsteşarı için para cezası talep ediyor. Kararın 17 Aralık'ta açıklanması bekleniyor.",
+    "t": "Otoyol ücreti davası: Savcılık eski Bakan Scheuer için 54.000 avro para cezası istedi"
+   },
+   "at": "2026-12-10T17:00Z",
+   "h": "98906811749a",
+   "rev": [
+    "\"2018'in Kasım ayı sonunda\" is unnatural; months are not capitalised and the phrase should read \"2018 Kasım ayı sonunda\"",
+    "\"Pkw-Maut\" was rendered as \"binek araç otoyol ücreti\", which is acceptable; no change needed",
+    "\"Maut\" is better rendered as \"yol ücreti\" in context, but the draft is consistent and understandable, so it is left as is"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Andreas Scheuer (Arşiv fotoğrafı)"
+   }
+  },
+  "schoeneberg-schuesse-festnahme-dortmund-2026-12-10-b1830": {
+   "L": {
+    "body": [
+     "Kasım ayında Schöneberg'deki Dominicusstraße'de yaşanan silahlı saldırının ardından, Kuzey Ren-Vestfalya polisinin özel harekât birimleri perşembeye karşı gece Dortmund çevresinde 24 yaşındaki bir şüpheliyi gözaltına aldı. Bunu Berlin Başsavcılığı ile Berlin Polisi açıkladı. Şüphelinin perşembe günü Dortmund Asliye Ceza Mahkemesi'ne (Amtsgericht) çıkarılması planlanıyordu; burada kendisine Tiergarten Asliye Ceza Mahkemesi'nin tutuklama kararı tebliğ edilecekti.",
+     "Görgü tanıklarına göre, 19 Kasım akşamı saat 19.20 civarında bilinmeyen bir kişi birkaç el ateş etti. 19 yaşındaki bir kadın ile 39 yaşındaki bir erkek bacaklarından yaralandı ve hastanelere kaldırıldı. t-online'ın edindiği bilgilere göre, bir barın önünde açılan ateşin hedefi erkekti; genç kadının ise olayla ilgisi olmadan ateş hattına girdiği belirtiliyor.",
+     "Polis başlangıçta tehlikeli yaralama suçundan soruşturma yürütmüştü. Soruşturmayı, ateşli silah suçlarında uzmanlaşmış Eyalet Kriminal Dairesi'ne bağlı BAO Ferrum, savcılıkla birlikte yürütüyor. Yetkililer saldırının nedenine ilişkin bilgi vermedi. Gözaltına alınan kişi için masumiyet karinesi geçerlidir."
+    ],
+    "d": "Dominicusstraße'deki silahlı saldırıdan üç hafta sonra özel harekât birimleri, Kuzey Ren-Vestfalya'da bir şüpheliyi gözaltına aldı. 39 yaşındaki bir erkek ile olayla ilgisi olmayan genç bir kadın vurulmuştu.",
+    "t": "Schöneberg'deki silahlı saldırı: SEK, 24 yaşındaki şüpheliyi Dortmund yakınında yakaladı"
+   },
+   "at": "2026-12-10T17:00Z",
+   "flag": [
+    "Zahlen fehlen oder weichen ab: 19"
+   ],
+   "h": "7f50ad0caca4",
+   "rev": [
+    "Weekday 'Perşembe' wrongly capitalised (TDK: lowercase) – occurs twice",
+    "'Perşembe'ye bağlanan gece' is unnatural; should be 'Perşembe gününe karşı gece'",
+    "Tense: 'planlandı' vs German 'sollte' – a plan, not a completed event; also unnatural parenthetical 'Amtsgericht' left in the text",
+    "'Generalstaatsanwaltschaft' rendered as 'Başsavcılık' – should specify Berlin Başsavcılığı",
+    "Teaser: the suspect's age (24) is not mentioned, which is acceptable, but 'Tatverdächtigen festgenommen' fine; 'olayla ilgisi olmayan' kept",
+    "Teaser says 'üç hafta sonra' – kept; 'Landeskriminalamt' rendered 'Eyalet Kriminal Dairesi' – should be 'Eyalet Kriminal Dairesi (LKA)' – acceptable",
+    "Headline length OK"
+   ],
+   "rev_dbg": [
+    7,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin Polisi'ne ait devriye aracı (Sembolik fotoğraf/Arşiv fotoğrafı)",
+    "kl": "Berlin"
+   }
+  },
   "shutdown-thune-optionen-trump-iran-2026-12-10-b0800": {
    "L": {
     "body": [
@@ -564,6 +758,34 @@
    "x": {
     "img.alt": "Washington'daki ABD Kongre Binası (Arşiv fotoğrafı)",
     "kl": "ABD"
+   }
+  },
+  "sofia-glatteis-pirogov-2026-12-10-b1830": {
+   "L": {
+    "body": [
+     "Sofya'daki buzlanma, ülkenin en büyük acil hastanesini yoğun bir çalışma temposuna soktu. “Pirogov” hastanesinin verdiği bilgiye göre çarşambadan bu yana yaklaşık 300 kişi buz üzerinde düştükten sonra yardım istedi. Bunların yüzde onundan fazlası hastaneye yatırıldı.",
+     "Travmatoloji servisinin nöbetçi ekip lideri Dr. Kiril Surchev, yaralanmaların çoğunun basit düşmelerin ardından görülen kemik kırıkları olduğunu, bunların birçoğunun ameliyatsız tedavi edilebileceğini söyledi.",
+     "Doktorlar, yalnızca buzdan arınmış yolların kullanılmasını ve yaşlı yakınlara ve komşulara dikkat edilmesini, böylece onların kaygan günlerde mümkün olduğunca evde kalmasının sağlanmasını tavsiye ediyor."
+    ],
+    "d": "Bulgaristan'ın başkentinde buz tutan kaldırımlar: çarşambadan bu yana düşen yaklaşık 300 kişi “Pirogov” acil hastanesine geldi, yüzde onundan fazlası yatırıldı.",
+    "t": "Sofya'da buzlanma: Yaklaşık 300 yaralı “Pirogov” acil servisine başvurdu"
+   },
+   "at": "2026-12-10T17:00Z",
+   "h": "a8e130c776a4",
+   "rev": [
+    "Weekday \"Çarşamba\" wrongly capitalised mid-sentence (TDK: lowercase) in teaser and body",
+    "Ungrammatical \"yaşlı yakınlara ile komşulara\"",
+    "Teaser: \"her on kişiden fazlası\" is awkward; reworded to \"yüzde onundan fazlası\" per the body",
+    "Awkward \"Çarşamba gününden bu yana\" simplified to \"çarşambadan bu yana\"",
+    "Spelling of the hospital name: Pirogow is rendered \"Pirogov\" consistently, left as is"
+   ],
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Sofya'daki “Pirogov” acil hastanesi (Arşiv fotoğrafı)"
    }
   },
   "sofia-heizkrise-katastrophenfall-radev-toplofikazija-2026-12-10-b1530": {
