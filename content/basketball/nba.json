@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "tables": [
   {
    "name": {
@@ -345,6 +345,14 @@
  ],
  "src": [
   {
+   "n": "ESPN – NBA Standings 2026-27 (unverändert, keine Spiele am 09.12.2026; Daten-Schnittstelle, abgerufen 10.12.2026)",
+   "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  },
+  {
+   "n": "ESPN – NBA Scoreboard 09.12.2026 (spielfreier Tag, abgerufen 10.12.2026)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261209"
+  },
+  {
    "n": "ESPN – NBA Scoreboard 08.12.2026 (NBA-Cup-Halbfinals, Endergebnisse, Daten-Schnittstelle, abgerufen 09.12.2026)",
    "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261208"
   },
@@ -367,14 +375,6 @@
   {
    "n": "ESPN – NBA Standings 2026-27 (Stand nach den Spielen vom 07.12.2026, Daten-Schnittstelle, abgerufen 08.12.2026)",
    "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
-  },
-  {
-   "n": "ESPN – NBA Scoreboard 08.12.2026 (NBA-Cup-Halbfinals, Anwurfzeiten UTC, umgerechnet MEZ)",
-   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261208"
-  },
-  {
-   "n": "ESPN – NBA Scoreboard 10.12.2026 (Anwurfzeiten UTC, umgerechnet MEZ)",
-   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210"
   }
  ],
  "img": {

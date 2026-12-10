@@ -8,7 +8,7 @@
   "tr": "Liga Endesa (İspanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "tables": [
   {
    "name": {},
@@ -50,18 +50,18 @@
      "pa": 1004
     },
     {
+     "team": "Casademont Zaragoza",
+     "w": 7,
+     "l": 4,
+     "pf": 1024,
+     "pa": 991
+    },
+    {
      "team": "Río Breogán",
      "w": 6,
      "l": 4,
      "pf": 1049,
      "pa": 1024
-    },
-    {
-     "team": "Casademont Zaragoza",
-     "w": 6,
-     "l": 4,
-     "pf": 910,
-     "pa": 885
     },
     {
      "team": "Surne Bilbao",
@@ -129,9 +129,9 @@
     {
      "team": "MoraBanc Andorra",
      "w": 1,
-     "l": 9,
-     "pf": 855,
-     "pa": 978
+     "l": 10,
+     "pf": 961,
+     "pa": 1092
     },
     {
      "team": "iLERNA Lleida",
@@ -238,7 +238,10 @@
    "t1": "MoraBanc Andorra",
    "t2": "Casademont Zaragoza",
    "date": "2026-12-09",
-   "time": "20:00"
+   "ft": [
+    106,
+    114
+   ]
   },
   {
    "t1": "Río Breogán",
@@ -297,6 +300,14 @@
  ],
  "src": [
   {
+   "n": "ACB – Clasificación Liga Endesa 2026/27 (nach dem Nachholspiel Andorra – Zaragoza vom 09.12.2026, abgerufen 10.12.2026)",
+   "u": "https://acb.com/es/liga/clasificacion"
+  },
+  {
+   "n": "Gigantes – Liga Endesa: El Casademont Zaragoza suma en Andorra (abgerufen 10.12.2026)",
+   "u": "https://www.gigantes.com/liga-endesa/"
+  },
+  {
    "n": "ACB – Clasificación Liga Endesa 2026/27 (nach den Dienstagsspielen des 11. Spieltags, abgerufen 09.12.2026)",
    "u": "https://acb.com/es/liga/clasificacion"
   },
@@ -314,10 +325,6 @@
   },
   {
    "n": "ACB – Clasificación Liga Endesa 2026/27 (unverändert nach dem 10. Spieltag, abgerufen 08.12.2026)",
-   "u": "https://acb.com/es/liga/clasificacion"
-  },
-  {
-   "n": "ACB – Clasificación Liga Endesa 2026/27 (nach den Samstagsspielen des 10. Spieltags, abgerufen 06.12.2026)",
    "u": "https://acb.com/es/liga/clasificacion"
   }
  ],
