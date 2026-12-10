@@ -28,6 +28,82 @@
     "img.alt": "Estadio Emirates de Londres (Foto de archivo)"
    }
   },
+  "berlin-kreuzberg-bewaffneter-raub-nagelstudio-2026-12-10-b1530": {
+   "L": {
+    "body": [
+     "Un autor hasta ahora desconocido atracó el miércoles por la noche un salón de uñas en la calle Wrangelstraße, en Berlín-Kreuzberg. Según la Policía de Berlín, la persona entró en el local hacia las 20.15 horas, amenazó a un empleado con un arma de fuego y exigió dinero en efectivo.",
+     "Cuando el empleado dijo que no tenía dinero, el autor se llevó, según la policía, una cantidad en efectivo de tres cifras de la caja y tres teléfonos móviles del mostrador, y huyó. Nadie resultó herido.",
+     "Una comisaría especializada de la Dirección de Policía 5 (City) se ha hecho cargo de la investigación por robo agravado con violencia. La policía no publicó, por el momento, una descripción del autor."
+    ],
+    "d": "Un desconocido amenazó con un arma de fuego a un empleado de un salón de uñas en Kreuzberg y se llevó dinero en efectivo y tres móviles. Nadie resultó herido.",
+    "t": "Kreuzberg: atraco a mano armada en un salón de uñas de la calle Wrangelstraße"
+   },
+   "at": "2026-12-10T14:01Z",
+   "h": "f45350fc8e22",
+   "rev": [
+    "\"Wrangelstraße\" is a proper street name; keeping it is acceptable, but \"calle Wrangel\" is the natural Spanish form, so \"calle\" was added in the body and headline",
+    "\"Imagen simbólica\" should be lowercase after the parenthesis for natural usage: \"imagen simbólica\"",
+    "\"schwerer Raub\" rendered as \"robo con violencia agravado\" is clumsy; \"robo con violencia\" with \"agravado\" placed correctly is better: \"robo violento agravado\""
+   ],
+   "rev_dbg": [
+    3,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Coche patrulla de la Policía de Berlín (imagen simbólica)",
+    "kl": "Berlín"
+   }
+  },
+  "bristol-city-trennt-sich-von-trainer-skubala-2026-12-10-b1530": {
+   "L": {
+    "body": [
+     "El Bristol City, club inglés de segunda división, se separó el jueves del entrenador Michael Skubala. La noche anterior el equipo había perdido 0-3 ante el Derby County, la sexta derrota en siete partidos de Championship. El Bristol City es 20.º con 19 puntos en 20 partidos.",
+     "«Las actuaciones y los resultados no han estado a la altura del nivel exigido, y era necesario un cambio», afirmó el director deportivo James Ellis. Según Ellis, Skubala trabajó sin descanso durante los seis meses y el club le da las gracias. De forma interina asumirá el entrenador del equipo sub-21, Louis Carey, hasta que se encuentre un sucesor.",
+     "Skubala llegó en verano procedente del Lincoln City, al que antes había llevado a la Championship. Antes trabajó en el Leeds United, donde dirigió temporalmente al primer equipo tras la destitución de Jesse Marsch."
+    ],
+    "d": "El club inglés de segunda división ha destituido a su entrenador tras seis meses. El Bristol City ha sumado solo un punto en sus últimos siete partidos de Championship.",
+    "t": "Tras el 0-3 en Derby: el Bristol City despide al entrenador Michael Skubala"
+   },
+   "at": "2026-12-10T14:01Z",
+   "h": "0ec3b3e09061",
+   "rev": [
+    "Indirect speech 'habe ... gearbeitet' was rendered with a conditional ('habría trabajado') that suggests doubt; it should be a neutral reported statement. The club's thanks are also attributed to Elli"
+   ],
+   "rev_dbg": [
+    1,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Ashton Gate, estadio del Bristol City (Foto de archivo)"
+   }
+  },
+  "bundestag-beschliesst-eeg-novelle-netzpaket-2026-12-10-b1530": {
+   "L": {
+    "body": [
+     "El Bundestag aprobó el jueves la reforma de la Ley de Energías Renovables (EEG). En una votación nominal, 308 diputados votaron a favor, 194 en contra y 78 se abstuvieron, según Reuters. Tras meses de disputa, la coalición de la Unión y el SPD suavizó notablemente los planes originales de la ministra de Economía, Katherina Reiche (CDU): la tarifa fija de inyección para las nuevas instalaciones solares pequeñas se mantiene hasta finales de 2030.",
+     "La futura expansión de la energía eólica y solar debe orientarse más al mercado. Las nuevas normas de ayudas aún necesitan la aprobación de la Comisión Europea. Según la Federación de Energías Renovables (BEE), con esta decisión también ha concluido el trámite parlamentario del paquete de conexión a la red.",
+     "El BEE acogió con satisfacción la decisión. «Con ello termina la incertidumbre para el sector de las renovables», afirmó la presidenta del BEE, Ursula Heinen-Esser. «Así comienza ahora la próxima fase decisiva de la transición energética.» Según dijo, la generación, el almacenamiento y las redes deberán concebirse en adelante de forma conjunta."
+    ],
+    "d": "El Bundestag aprobó la reforma de las ayudas a la electricidad verde con 308 votos a favor, 194 en contra y 78 abstenciones. El Parlamento también aprobó el paquete de conexión a la red.",
+    "t": "Bundestag aprueba reforma de la EEG: se mantiene tarifa a pequeñas plantas solares"
+   },
+   "at": "2026-12-10T14:01Z",
+   "h": "e5de8a5002b0",
+   "rev": [
+    "Teaser: the German says the Bundestag passed the reform (\"verabschiedet\") and that the grid-connection package also \"passierte das Parlament\"; the draft is fine on this point, but the headline is 98 c",
+    "Federation name: \"La BEE\" in the last paragraph should be \"El BEE\" for consistency with \"Federación\" and common usage (minor)."
+   ],
+   "rev_dbg": [
+    2,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Salón de plenos del Bundestag alemán (Foto de archivo)"
+   }
+  },
   "bvb-inter-2-1-beier-2026-12-10-b0800": {
    "L": {
     "body": [
@@ -52,6 +128,59 @@
    ],
    "x": {
     "img.alt": "Signal Iduna Park en Dortmund (Foto de archivo)"
+   }
+  },
+  "bvb-kobel-knie-operation-faellt-bis-jahresende-aus-2026-12-10-b1530": {
+   "L": {
+    "body": [
+     "El Borussia Dortmund tendrá que cerrar el año sin su portero titular. Según el club, Gregor Kobel se sometió el jueves, un día después de la victoria por 2-1 en la Liga de Campeones ante el Inter de Milán, a una intervención artroscópica programada en la rodilla izquierda. El guardameta internacional suizo, de 29 años, estará por tanto de baja hasta final de año.",
+     "Así, Kobel se perderá los dos últimos partidos de Bundesliga del año: el sábado a las 15:30 contra el FC Augsburg y el 19 de diciembre en el campo del RB Leipzig. Según SPORT1, Alexander Meyer, de 35 años, está listo como suplente.",
+     "Tras el parón invernal, el BVB se enfrentará el 8 de enero al FSV Mainz 05. Según el club, Kobel debería volver a estar disponible a principios de enero."
+    ],
+    "d": "El Borussia Dortmund no podrá contar con su portero titular, Gregor Kobel, en los dos últimos partidos de Bundesliga del año, ante el Augsburg y en el campo del Leipzig.",
+    "t": "Intervención en la rodilla: Kobel, portero del BVB, estará de baja hasta final de año"
+   },
+   "at": "2026-12-10T14:01Z",
+   "h": "d03253e7de7a",
+   "rev": [
+    "Headline: awkward comma placement in 'Kobel, baja'",
+    "Team names: 'Augsburgo' in teaser inconsistent with 'FC Augsburgo' in body; 'FC Augsburg' is the established form, as is 'Leipzig'"
+   ],
+   "rev_dbg": [
+    2,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "El portero del BVB Gregor Kobel (Foto de archivo)"
+   }
+  },
+  "deepseek-boersengang-shanghai-250-milliarden-2026-12-10-b1530": {
+   "L": {
+    "body": [
+     "La empresa china de inteligencia artificial DeepSeek aspira a una valoración de unos 250.000 millones de dólares estadounidenses en su prevista salida a bolsa en Shanghái. Así lo informó el jueves la agencia Reuters, citando a dos personas familiarizadas con el asunto. Según ello, la documentación debería presentarse a principios de febrero de 2027, al comienzo del Año Nuevo chino; el debut en el segmento tecnológico STAR Market se espera hacia mediados de 2027.",
+     "El objetivo supondría casi el triple de la valoración más reciente: tras una ronda de financiación de más de 100.000 millones de yuanes en octubre, la empresa de Hangzhou fue valorada en más de 600.000 millones de yuanes (unos 90.000 millones de dólares). En la primera ronda externa, en junio, la valoración se situaba aún en 350.880 millones de yuanes (unos 52.000 millones de dólares).",
+     "Según Reuters, DeepSeek espera crecer gracias a subidas de precios y a un uso más amplio de sus modelos por parte de instituciones. El calendario y la valoración, según Reuters, aún no son definitivos y podrían cambiar en función de la situación del mercado. DeepSeek no hizo declaraciones al ser consultada. Las empresas chinas de IA están bajo presión por las nuevas restricciones estadounidenses a la exportación de chips."
+    ],
+    "d": "Según Reuters, la startup china de IA quiere presentar el folleto bursátil a principios de febrero y casi triplicar su valoración en pocos meses.",
+    "t": "DeepSeek aspira a una valoración de 250.000 millones de dólares en su salida a bolsa"
+   },
+   "at": "2026-12-10T14:01Z",
+   "flag": [
+    "Zahlen fehlen oder weichen ab: 88"
+   ],
+   "h": "354d3bfa10e5",
+   "rev": [
+    "'habría sido valorada' turns a factual past statement into a conditional; in German it is a plain passive pluperfect ('war ... bewertet worden'), and the Konjunktiv is only in 'wäre' in the previous c",
+    "'según se indicó ... serían' is a doubled hedge; the German has 'seien ... könnten' as reported speech attributed to Reuters, so it needs a clearer attribution"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Bolsa de Shanghái (Imagen simbólica)"
    }
   },
   "eeg-reform-bundestag-abstimmung-2026-12-10-b0800": {
@@ -226,6 +355,33 @@
     "kl": "Berlín"
    }
   },
+  "mpk-vorsitzende-siegmund-keine-normalitaet-2026-12-10-b1530": {
+   "L": {
+    "body": [
+     "Tras la primera parte de la Conferencia de Ministros-Presidentes (MPK) con el nuevo jefe de Gobierno de Sajonia-Anhalt, Ulrich Siegmund (AfD), los presidentes se expresaron de forma crítica. El ministro-presidente de Baja Sajonia, Olaf Lies (SPD), dijo, según la dpa: «Para mí esto no es normalidad». Afirmó que debe aceptar la elección, pero que la AfD está clasificada por la Oficina para la Protección de la Constitución como extremista de derechas confirmada, según dijo. Según Lies, la MPK no se habría desestabilizado, sino que, dijo: «Hemos trabajado bien juntos, por encima de los partidos, en el centro democrático».",
+     "El presidente de la MPK, Gordon Schnieder (CDU, Renania-Palatinado), también calificó la semana de deprimente y aludió además a la elección del político de AfD Tobias Rausch como presidente del Parlamento regional en Magdeburgo. «También está en nuestras manos», dijo Schnieder; afirmó que la política debe ganarse la confianza de la gente atendiendo sus preocupaciones cotidianas. Por el momento no se conocieron acuerdos sobre contenidos.",
+     "Según informó ZDFheute, Siegmund no tuvo acceso a las deliberaciones previas de los estados A, dirigidos por el SPD, y de los estados B, dirigidos por la Unión; el tradicional desayuno y el almuerzo conjunto se suprimieron. La ministra-presidenta de Mecklemburgo-Pomerania Occidental, Manuela Schwesig (SPD), dijo antes de la sesión: «Veo al nuevo ministro-presidente con mucho recelo, no tengo confianza»."
+    ],
+    "d": "Tras la parte de los estados de la Conferencia de Ministros-Presidentes, los copresidentes Schnieder y Lies calificaron la semana de deprimente.",
+    "t": "Primera MPK con un jefe de Gobierno de AfD: Lies habla de «ninguna normalidad»"
+   },
+   "at": "2026-12-10T14:01Z",
+   "h": "01484144b5be",
+   "rev": [
+    "Indirect speech: the Verfassungsschutz classification is rendered as plain fact ('clasifica'); it must stay attributed to Lies (conditional/subjunctive).",
+    "Teaser: 'Länderteil' was rendered as 'sesión de los estados', which is unclear; 'Schnieder y Lies' are chairs of the MPK, not 'presidentes' of the states, and the wording should be more precise.",
+    "'Wir haben es auch selbst in der Hand' is rendered a little too loosely; 'También está en nuestras manos' is acceptable, so it is left unchanged.",
+    "'Sajonia-Anhalt' is the established spelling."
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "El ministro-presidente de Baja Sajonia, Olaf Lies (Foto de archivo)"
+   }
+  },
   "munich-re-gewinnziel-2027-2026-12-10-b1100": {
    "L": {
     "body": [
@@ -330,6 +486,31 @@
     "img.alt": "Obús autopropulsado Caesar (imagen simbólica)"
    }
   },
+  "putin-jahrespressekonferenz-kaliningrad-donbass-2026-12-10-b1530": {
+   "L": {
+    "body": [
+     "El presidente ruso, Vladímir Putin, anunció el jueves en su rueda de prensa anual en Moscú que ampliará la presencia militar en el enclave de Kaliningrado. Allí se desplegarían sistemas de armas modernizados, sin más detalles. Según Reuters, Putin dijo que nadie debería pensar en anexionarse Kaliningrado. La región limita con Polonia y Lituania, países miembros de la OTAN y de la UE.",
+     "Moscú basa sus acusaciones en una supuesta conversación telefónica entre el primer ministro británico, Andy Burnham, y el presidente francés, Emmanuel Macron, sobre un bloqueo de Rusia y la toma de Kaliningrado. Londres y París califican la transcripción de falsificación. Putin exigió que ambos lo desmientan personalmente. Según la agencia TASS, Putin afirmó que Rusia no tiene planes de atacar Europa.",
+     "Putin calificó de «inevitable» la toma completa del Donbás; según dijo, solo está abierta la cuestión del momento, y después se decidirá sobre los siguientes pasos. Según Putin, las tropas rusas habrían conquistado este año más de 8000 kilómetros cuadrados en el Donbás. Esto no puede verificarse de forma independiente; según Kyiv Independent, el frente está estancado en muchos lugares. Putin afirmó que Rusia está dispuesta a firmar garantías de seguridad en el marco de un acuerdo."
+    ],
+    "d": "En su rueda de prensa anual, el presidente de Rusia anunció que reforzará militarmente el enclave de Kaliningrado. No indicó ningún calendario para el fin de la guerra.",
+    "t": "Putin: más tropas para Kaliningrado; la conquista de todo el Donbás es «inevitable»"
+   },
+   "at": "2026-12-10T14:01Z",
+   "h": "1512825cafc7",
+   "rev": [
+    "Inconsistent spelling of Putin's first name: 'Vladimir' in the body vs 'Vladímir' in the img.alt; the established Spanish form is 'Vladímir'",
+    "'Putin afirmó que Rusia estaría dispuesta' – the conditional makes it sound hypothetical; German 'sei bereit' is indirect speech, so the conditional is better replaced with 'está dispuesta'"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "El presidente de Rusia, Vladímir Putin (foto de archivo)"
+   }
+  },
   "shutdown-thune-optionen-trump-iran-2026-12-10-b0800": {
    "L": {
     "body": [
@@ -355,6 +536,37 @@
    "x": {
     "img.alt": "El Capitolio de EE. UU. en Washington (foto de archivo)",
     "kl": "EE. UU."
+   }
+  },
+  "sofia-heizkrise-katastrophenfall-radev-toplofikazija-2026-12-10-b1530": {
+   "L": {
+    "body": [
+     "El Ayuntamiento de Sofía sopesa declarar el estado de catástrofe por los continuos fallos de calefacción y agua caliente. Lo dijo el alcalde Vasil Terziev el jueves, según BNT. Así, la ciudad podría recibir fondos de una comisión interministerial para la reconstrucción; según la dirección municipal, sin embargo, las reparaciones no serían más rápidas por ello. Todavía no hay medidas concretas. En once escuelas la calefacción está averiada; algunas se cambiarían a gas.",
+     "El primer ministro Rumen Radev dijo, según bTV, que el Gobierno no tiene competencias sobre la empresa municipal de calefacción urbana Toplofikatsia Sofia. Según Radev, el Estado ha puesto a disposición a 150 especialistas de empresas estatales, 71 máquinas y equipos y unos 25 equipos de empresas, pero hasta ahora nadie los ha solicitado. Radev pidió un centro de coordinación conjunto y advirtió de incendios causados por calefactores eléctricos.",
+     "La deuda de la empresa con el proveedor estatal de gas Bulgargaz ha aumentado, según este, hasta 1.058 millones de euros, informa Novini.bg. Un pago anticipado de 82,54 millones de euros para diciembre vence el 14 de diciembre."
+    ],
+    "d": "El alcalde Terziev estudia declarar el estado de catástrofe por los fallos de calefacción. El primer ministro Radev dijo que la ayuda estatal estaría lista, pero que no se ha solicitado.",
+    "t": "Crisis de calefacción en Sofía: el ayuntamiento sopesa el estado de catástrofe; Radev critica a la empresa"
+   },
+   "at": "2026-12-10T14:01Z",
+   "flag": [
+    "Titel zu lang (106 Zeichen)"
+   ],
+   "h": "729dd5b71c9a",
+   "rev": [
+    "Teaser: Radev's statement that state aid is ready but not requested is rendered as plain fact; the German is indirect speech and needs a conditional or attribution marker.",
+    "Headline: 'declarar desastre' is unnatural; the German says 'Katastrophenfall', i.e. 'estado de catástrofe'.",
+    "Body 1: 'algunas serían cambiadas a gas' is awkward; 'algunas se cambiarían a gas' is more natural.",
+    "Body 3: 'Según Novini.bg … según este' is clumsy; rephrased so that both attributions (Bulgargaz, Novini.bg) are kept.",
+    "Body 2: the spelling 'Toplofikatsia' is acceptable, so it was left unchanged."
+   ],
+   "rev_dbg": [
+    5,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Sofía, catedral Alexander Nevski (Imagen simbólica)"
    }
   },
   "tanker-kairos-sosopol-bergung-2026-12-10-b0800": {
