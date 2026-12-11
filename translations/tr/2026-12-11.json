@@ -1,6 +1,34 @@
 {
  "date": "2026-12-11",
  "items": {
+  "anthropic-risiko-ki-forschung-unsicher-2026-12-11-b1530": {
+   "L": {
+    "body": [
+     "Anthropic, otomatik YZ araştırmasından kaynaklanan felaket riski değerlendirmesini “düşük”ten “belirsiz”e yükseltti. Reuters, şirketin güncellenen risk raporlarına dayanarak bildirdi. Habere göre şirket, riskin artık kesin olarak düşük diye nitelendirilemeyeceğini, ancak “orta” veya “yüksek” olarak sınıflandırmanın kendi değerlendirmesini abartmak olacağını belirtti.",
+     "Bunun tetikleyicisi, şimdiye kadar yalnızca şirket içinde kullanılan “Model 7”. Anthropic'in verdiği bilgiye göre bu, kendi güvenlik politikasındaki (Responsible Scaling Policy) otomatik araştırma ve geliştirme eşiğini aşan ilk tekil model. Şirket, modellerinin ilerleme hızını yaklaşık Ekim 2025'ten bu yana öncekinin yaklaşık 2,2 katı olarak değerlendiriyor. Başlıca risk olarak model ağırlıklarının olası çalınmasını gösteriyor.",
+     "Şirkete göre, yanlış hizalanma (misalignment) riski resmen “düşük” olmayı sürdürüyor, ancak ağustostan bu yana artmış. Anthropic, güvenliği ve hizalamayı iyileştirmek için bir sonraki büyük modelin ön eğitimini Ocak 2027'ye erteliyor ve gerekirse daha da beklemek istiyor. 100'den fazla çalışanın daha güvenlik ekiplerine geçmesi planlanıyor. Tüm derecelendirmeler şirketin kendi öz değerlendirmeleridir."
+    ],
+    "d": "Anthropic'e göre şirket içi “Model 7”, otomatik YZ araştırması için bir eşiği aşan ilk model oldu. Bir sonraki büyük eğitim Ocak 2027'ye ertelendi.",
+    "t": "Anthropic, yapay zekâ destekli YZ araştırmasının riskini “düşük”ten “belirsiz”e yükseltti"
+   },
+   "at": "2026-12-11T13:58Z",
+   "h": "217dd2c1d581",
+   "rev": [
+    "Teaser: 'Bir sonraki büyük eğitim ... ertelendi' ile 'Anthropic'e göre' atfı sadece ilk cümleyi kapsıyor; anlam korunuyor, değişiklik gerekmiyor.",
+    "'Model 7' ifadesi 'bir eşiği aşan ilk model' – Almanca 'als erstes' ile uyumlu, sorun yok.",
+    "'Habere göre ... belirtildi' ifadesi dolaylı anlatımı koruyor; ancak cümle yapısı kısmen bozuk ('abartacağı belirtildi' ve 'Habere göre' tekrarı), akıcılık için düzeltildi.",
+    "'Model 7' ile 'Model 7' tutarlılığı: gövdede 'Model 7' denmiş, Almanca 'Model 7' – sorun yok.",
+    "'ağustostan bu yana' – 'artmış' kipi atfı koruyor, ancak 'Şirkete göre' ile birlikte yeterli."
+   ],
+   "rev_dbg": [
+    5,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Anthropic logosu (Sembolik fotoğraf)"
+   }
+  },
   "cgi-cyberangriff-us-staaten-gehaelter-2026-12-11-b0800": {
    "L": {
     "body": [
@@ -54,6 +82,33 @@
    "x": {
     "img.alt": "Berlin-Friedrichshain'daki Frankfurter Tor (Arşiv fotoğrafı)",
     "kl": "Berlin"
+   }
+  },
+  "eu-geldstrafe-bulgarien-defizit-2026-12-11-b1530": {
+   "L": {
+    "body": [
+     "AB maliye bakanları Cuma günü Brüksel'de, Bulgaristan ve Macaristan'ın aşırı bütçe açıklarına karşı etkili adımlar atmadığını tespit etti. Devlet televizyonu BNT ve haber ajansı BTA'nın bildirdiğine göre böylece Sofya'ya yönelik ek önlemlerin yolu açılmış oldu.",
+     "AB Ekonomi Komiseri Valdis Dombrovskis'in verdiği bilgiye göre Komisyon, gelecek yılın başında ekonomik hasılanın yüzde 0,02'si tutarında bir para cezası önermek istiyor. Ceza, Brüksel etkili önlemler tespit edene kadar her altı ayda bir ödenmesi gereken bir ceza olacakmış. Maliye bakanlarının cezayı bir kez daha onaylaması gerekiyor; BNT'ye göre oylamanın Ocak ayında yapılması bekleniyor.",
+     "Usul, 2026 için GSYH'nin yüzde 4,1'i oranında bir açık öngörülmesinin ardından 10 Temmuz'da başlatılmıştı. Komisyon, kuralların ihlalinde özellikle ağır bir vaka olduğunu belirtti. Aynı zamanda Sofya'daki parlamento 2027 bütçesi konusunda uzlaşmaya çalışmayı sürdürüyor; son oylamanın Cuma günü yapılması duyurulmuştu."
+    ],
+    "d": "AB Konseyi, Bulgaristan ve Macaristan'ın aşırı bütçe açıklarıyla etkili biçimde mücadele etmediğini tespit etti. Brüksel, 2027'nin başında GSYH'nin yüzde 0,02'si tutarında ceza önermek istiyor.",
+    "t": "Aşırı açık usulü: AB maliye bakanları Bulgaristan'a para cezasının yolunu açtı"
+   },
+   "at": "2026-12-11T13:58Z",
+   "h": "f6c8e2ffcd5d",
+   "rev": [
+    "Teaser: \"Brüksel ... ceza önermek istiyor\" is fine; headline is within limits.",
+    "Second paragraph: the sentence \"Dombrovskis'e göre ceza, ... bir ceza olacak\" is clumsy and repetitive, and \"Brüksel etkili önlemler görene kadar\" slightly changes the sense; rewritten with a conditio",
+    "Third paragraph: \"Parlamento ... uzlaşmaya çalışmayı sürdürüyor\" renders \"ringt um den Haushalt\" a bit loosely; \"Schlussabstimmung\" is the final vote, and the German says it was announced for Friday –",
+    "Third paragraph: \"Komisyon ... belirtti\" is fine."
+   ],
+   "rev_dbg": [
+    4,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "AB Konseyi binası, Brüksel (Sembolik fotoğraf)"
    }
   },
   "freiburg-panathinaikos-2-1-conference-league-2026-12-11-b0800": {
@@ -143,6 +198,34 @@
    ],
    "x": {
     "img.alt": "Federal Adalet Bakanı Stefanie Hubig (Arşiv fotoğrafı)"
+   }
+  },
+  "koeln-leipzig-schwaebe-fraglich-2026-12-11-b1530": {
+   "L": {
+    "body": [
+     "1. FC Köln, cumartesi günkü RB Leipzig maçı öncesinde kalecisi için endişe yaşıyor. Marvin Schwäbe'nin sırt sorunları var ve takım antrenmanlarına tam olarak katılmadı. Teknik direktör René Wagner cuma günkü basın toplantısında “Yarın oynayıp oynayamayacağına karar vereceğiz” dedi.",
+     "Wagner'in olası bir eksiklik durumu için bir planı var: “Marvin fit değilse, Ron'umuz var.” Wagner'in kastettiği deneyimli Ron-Robert Zieler. Teknik direktör Schwäbe hakkında ayrıca şunları söyledi: “Marvin dişini sıkıp bu işin üstesinden geliyor.”",
+     "Köln'ün zaten birçok oyuncusu eksik: Timo Hübers, Thijs Dallinga ve Ellyes Skhiri uzun süre forma giyemeyecek. Alessio Castro-Montes, Imad Rondic, Joel Schmied ve Rav van den Berg de kadroda yer alamıyor."
+    ],
+    "d": "Köln'ün ilk kalecisi Marvin Schwäbe sırt sorunları yaşıyor. Teknik direktör René Wagner maç günü karar verecek; aksi halde RB Leipzig karşısında kalede Ron-Robert Zieler olacak.",
+    "t": "Köln, Leipzig maçı öncesi: Wagner kaleci Schwäbe kararını cumartesi günü verecek"
+   },
+   "at": "2026-12-11T13:57Z",
+   "h": "8c16ff7a824b",
+   "rev": [
+    "Teaser: 'sonst' (otherwise) was rendered with a semicolon; the sentence is acceptable but fine. Headline OK.",
+    "'Wir entscheiden jetzt morgen' was shortened: the German says the decision comes tomorrow (Saturday); 'jetzt' omitted is acceptable, but the quote 'Yarın' is fine.",
+    "'Marvin beißt sich da durch' is an idiom (he is gritting his teeth and pushing through); 'direniyor' is unnatural.",
+    "'nicht fit' translated as 'formda değil' (not in form), which changes the meaning; should be 'fit değilse'.",
+    "'fallen länger aus' = out for a long time; 'forma giyemeyecek' is acceptable."
+   ],
+   "rev_dbg": [
+    5,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Köln'deki RheinEnergieStadion (Sembolik fotoğraf)"
    }
   },
   "leverkusen-besiktas-4-0-quansah-2026-12-11-b1100": {
@@ -260,6 +343,31 @@
     "kl": "Berlin"
    }
   },
+  "pflegereform-beschlossen-2026-12-11-b1530": {
+   "L": {
+    "body": [
+     "Bundestag cuma günü koalisyonun Bakım Yeniden Düzenleme Yasası'nı kabul etti. İsimle yapılan oylamada 305 milletvekili lehte, 269 milletvekili aleyhte oy kullandı, bir milletvekili çekimser kaldı. Oylamanın dayanağı, hükümet tasarısının Sağlık Komisyonu tarafından değiştirilen versiyonuydu.",
+     "İlk plana kıyasla birkaç kesinti hafifletildi: 2026'da hak sahibi olanlar, bakım derecesi 1'de aylık 131 avroluk yük hafifletme tutarını Haziran 2028 sonuna kadar koruyor. İkame bakım ayrı bir hak olarak kalıyor, bakım refakatçiliği 2028'de altı ay daha erken başlıyor. 2028 için planlanan ödeneklerin güncellenmesi uygulamadan kalkıyor; 2029'dan itibaren ödeneklerin her yıl enflasyona göre uyarlanması öngörülüyor. Tasarı ayrıca çocuksuzlar için prim ek ödemesinin yüzde 0,9'a yükseltilmesini de öngörüyordu.",
+     "Sağlık Bakanı Carsten Linnemann (CDU) tartışmada şunları söyledi: “Bakım, insanlara güvence vermek, onlara onurlu bir yaşam sürmeyi mümkün kılmak demektir.” Yeşiller Grubu Başkanı Britta Haßelmann ise şöyle karşılık verdi: “Bu, bakıma muhtaç kişilerin ve yakınlarının aleyhine bir tasarruf yasası olmaya devam ediyor.”"
+    ],
+    "d": "Bakım Yeniden Düzenleme Yasası Bundestag'dan geçti. Bakım derecesi 1'de yük hafifletme tutarı şimdilik korunuyor, ikame bakım da öyle; muhalefet yasayı tasarruf yasası olarak niteliyor.",
+    "t": "Bundestag bakım reformunu kabul etti: 305 evet, 269 hayır, bir çekimser"
+   },
+   "at": "2026-12-11T13:57Z",
+   "h": "4db805516752",
+   "rev": [
+    "Tense/meaning error: \"behält ... bei\" (keeps, present) rendered as past \"korudu\"",
+    "Capitalisation of \"Sembolik fotoğraf\" in image alt is inconsistent; in Turkish it should be lowercase within parentheses"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin'deki Reichstag binası (sembolik fotoğraf)"
+   }
+  },
   "pflegereform-bundestag-abstimmung-2026-12-11-b0800": {
    "L": {
     "body": [
@@ -320,6 +428,28 @@
     "kl": "ABD"
    }
   },
+  "rigaer-strasse-polizeieinsatz-2026-12-11-b1530": {
+   "L": {
+    "body": [
+     "Berlin polisi, Friedrichshain'daki Rigaer Straße'de bir operasyon hazırlığı yapıyor. Polisin cuma günü yaptığı açıklamaya göre, sınırlandırılmış bir bölgede 14 Aralık Pazartesi saat 12.00'den 15 Aralık Salı saat 23.59'a kadar kısıtlamalar geçerli olacak. Polise göre gerekçe, bir idari yardım talebi kapsamında planlanan operasyon; polis ayrıntı vermedi.",
+     "Etkilenen yerler arasında Liebigstraße ile Proskauer Straße arasındaki Rigaer Straße, Bänschstraße'ye kadar Liebigstraße ve Zellestraße'nin bir bölümü yer alıyor. Söz konusu dönemde bu bölgede açık havada kamuya açık toplantılar yapılamayacak. Otomobil, bisiklet, elektrikli araç ve konteynerlerin park edilmesi yasak, halihazırda park edilmiş olanların kaldırılması gerekiyor.",
+     "Bölge sakinleri ve yetkili kişiler bölgeye girmeye devam edebilecek, ancak yanlarında kimlik taşımaları ve kısıtlamalara hazırlıklı olmaları isteniyor. Polis ayrıca gürültü, yol ve kaldırımların kısmen kapatılması ile 21 numaralı tramvay hattında aksamalar olacağını duyurdu."
+    ],
+    "d": "Berlin polisi, bir idari yardım talebi doğrultusundaki operasyon için 14 ve 15 Aralık'ta Rigaer Straße'nin bazı kısımlarını kapatacak. Bölgede toplantılar yasak, 21 numaralı tramvay etkilenecek.",
+    "t": "Rigaer Straße: Polis operasyon duyurdu – toplantı yasağı ve park yasağı"
+   },
+   "at": "2026-12-11T13:57Z",
+   "h": "81249a6c3803",
+   "rev_dbg": [
+    0,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin'de Rigaer Straße tabelası (Sembolik fotoğraf)",
+    "kl": "Berlin"
+   }
+  },
   "sk-hynix-malaysia-chipwerk-2026-12-11-b1100": {
    "L": {
     "body": [
@@ -372,6 +502,27 @@
    ],
    "x": {
     "img.alt": "Kapak görseli: Sofya'da ısınma krizi: Belediye meclisi bugün ısıtma denetim kurulunu oyluyor"
+   }
+  },
+  "spritpreisdeckel-beschlossen-2026-12-11-b1530": {
+   "L": {
+    "body": [
+     "Bundestag cuma günü akaryakıt fiyat tavanını onayladı. Ocak ayından itibaren Almanya'daki akaryakıt istasyonlarında benzin ve dizel için devletçe belirlenen azami fiyatlar geçerli olacak. Buna karşılık yıl başında, istasyonların fiyatlarını günde yalnızca bir kez, öğle saatinde artırabildiği mevcut saat 12.00 kuralı kaldırılacak.",
+     "Fiyat üst sınırlarını, Federal Kartel Dairesi bünyesindeki Piyasa Şeffaflığı Birimi her iş günü yeniden hesaplayacak; hesaplama alış fiyatlarına, istasyonların brüt kâr marjlarına ile vergi ve harçlara dayanacak. Otoyol istasyonları daha yüksek işletme maliyetleri nedeniyle daha fazla fiyat isteyebilecek, eyaletler ise kendi bölgesel sınırlarını belirleyebilecek. İhlal durumunda para cezaları öngörülüyor.",
+     "Düzenleme başlangıçta mart ayı sonuna kadar geçerli olacak ve 2027 sonuna kadar uzatılabilecek. Düzenlemenin ayrıca, bu yıl son kez 18 Aralık'ta toplanacak olan Bundesrat tarafından onaylanması gerekiyor."
+    ],
+    "d": "Ocak ayından itibaren Federal Kartel Dairesi hafta içi her gün benzin ve dizel için azami fiyatları belirleyecek. Fiyatların yalnızca öğlen artırılabilmesi kuralı sona eriyor. Bundesrat 18 Aralık'ta karar verecek.",
+    "t": "Bundestag akaryakıt fiyat tavanını onayladı, saat 12.00 kuralı kalkıyor"
+   },
+   "at": "2026-12-11T13:58Z",
+   "h": "432bd1f7bd5e",
+   "rev_dbg": [
+    4,
+    5,
+    0
+   ],
+   "x": {
+    "img.alt": "Almanya'da bir akaryakıt istasyonunun fiyat tabelası (Sembolik fotoğraf)"
    }
   },
   "spritpreisdeckel-bundestag-12-uhr-regel-2026-12-11-b0800": {
@@ -460,6 +611,59 @@
    ],
    "x": {
     "img.alt": "Berlin iflas mahkemesinin merkezi olan Charlottenburg Yerel Mahkemesi (Sembolik fotoğraf)"
+   }
+  },
+  "us-senat-uebergangshaushalt-maerz-2026-12-11-b1530": {
+   "L": {
+    "body": [
+     "ABD Senatosu'nun cuma günü, Temsilciler Meclisi'nin çarşamba günü 344'e 74 oyla kabul ettiği geçici bütçe üzerinde oylama yapması bekleniyor. Reuters'ın verdiği bilgiye göre yerel saatle öğleden önce geç saatlerde bir usul oylaması planlandı; nihai oylama aynı gün içinde yapılabilir. Mevcut finansman gece yarısı sona eriyor; Almanya'da bu saat cumartesi sabahı 6.00'ya denk geliyor.",
+     "Yasa, hükümeti büyük ölçüde mevcut düzeyde 19 Mart'a kadar finanse ediyor; ayrıca donanmanın gemi inşası ile askeri siber ve yapay zekâ programları için de ödenek öngörüyor. Senato'daki Cumhuriyetçilerin gıda yardımı, savunma ve sağlık içeren daha kapsamlı paketi daha önce tıkanmıştı. Başkan Trump, Senato'yu Temsilciler Meclisi'nin tasarısını onaylamaya çağırdı.",
+     "Cumhuriyetçi Senatör John Kennedy, Reuters'a göre “Hükümetin açık kalmasını istiyorum” dedi. Çoğunluk Lideri John Thune, Noel arasından önce savunma ve tarıma ilişkin yasaları da geçirmek istiyor. İran savaşına ayrılacak kaynakların sınırlandırılması konusundaki müzakereler sürüyor; Thune, Reuters'ın aktardığına göre yakın zamanda bir atılım olacağına dair bir işaret vermek istemedi."
+    ],
+    "d": "Senato'nun bugün Temsilciler Meclisi'nin kabul ettiği geçici bütçeyi onaylaması bekleniyor. Finansman Washington yerel saatiyle gece yarısı sona eriyor.",
+    "t": "Süre dolmadan: ABD Senatosu'nun geçici bütçeyi 19 Mart'a kadar onaylaması bekleniyor"
+   },
+   "at": "2026-12-11T13:58Z",
+   "h": "2f93a5a2e8a0",
+   "rev": [
+    "Weekdays 'Cuma', 'Çarşamba', 'Cumartesi' are capitalised mid-sentence; TDK requires lowercase",
+    "Headline 'Süre dolmadan önce' is redundant; 'Süre dolmadan' is more natural"
+   ],
+   "rev_dbg": [
+    2,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Washington'daki ABD Kongre Binası'nın Senato kanadı (sembolik fotoğraf)",
+    "kl": "ABD"
+   }
+  },
+  "wirtz-farke-premier-league-monat-november-2026-12-11-b1530": {
+   "L": {
+    "body": [
+     "Florian Wirtz, Premier League'de Kasım ayının oyuncusu seçildi. Liverpool'un oyuncusu dört lig maçında iki gol ve üç asist kaydetti. Crystal Palace ve Manchester United karşısında birer gol attı ve birer gole asist yaptı; Everton ile oynanan Merseyside derbisinde (1-1) Dominik Szoboszlai'nin golünü hazırladı.",
+     "Wirtz, Manchester United karşısında oyun içinden on gol şansı yarattı; bu, 2015'te David Silva'dan sonra bir Premier League maçında hiçbir oyuncunun ulaşamadığı bir rakam oldu. Wirtz, aralarında Morgan Gibbs-White ve Evanilson'ın da bulunduğu diğer yedi adayı geride bıraktı. Taraftarlar onu hafta başında PFA ayın oyuncusu olarak da seçmişti.",
+     "Ayın teknik direktörü ise bir başka Alman: Daniel Farke. Leeds United Kasım ayında oynadığı üç lig maçının tamamını kazandı; bunların arasında Chelsea deplasmanında alınan 4-1'lik galibiyet de vardı. Cumartesi günü Farke'nin Leeds'i ile Wirtz'in Liverpool'u karşı karşıya gelecek."
+    ],
+    "d": "Liverpool'dan Florian Wirtz, dört maçta beş gole katkı yapmasının ardından ayın oyuncusu seçildi. Teknik direktörlerde üç galibiyetin ardından Leeds'in başındaki Daniel Farke ödülü aldı.",
+    "t": "Premier League: Wirtz Kasım ayının oyuncusu seçildi, en iyi teknik direktör Farke"
+   },
+   "at": "2026-12-11T13:58Z",
+   "h": "fb5218db0eb3",
+   "rev": [
+    "Month name 'kasım' should be capitalised per TDK (Kasım) in headline and body",
+    "Sentence about ten chances is garbled: 'since David Silva in 2015' misrendered",
+    "Teaser: 'ödülü aldı' fine, but 'Teknik direktörlerde' is awkward; keep",
+    "Fans voted him PFA player of the month: 'PFA ayın oyuncusu' acceptable"
+   ],
+   "rev_dbg": [
+    4,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Florian Wirtz (Arşiv fotoğrafı)"
    }
   }
  }
