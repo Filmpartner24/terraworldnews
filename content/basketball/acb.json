@@ -8,7 +8,7 @@
   "tr": "Liga Endesa (İspanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "tables": [
   {
    "name": {},
@@ -57,25 +57,18 @@
      "pa": 991
     },
     {
+     "team": "Surne Bilbao",
+     "w": 7,
+     "l": 4,
+     "pf": 1020,
+     "pa": 1009
+    },
+    {
      "team": "Río Breogán",
      "w": 6,
-     "l": 4,
-     "pf": 1049,
-     "pa": 1024
-    },
-    {
-     "team": "Surne Bilbao",
-     "w": 6,
-     "l": 4,
-     "pf": 920,
-     "pa": 914
-    },
-    {
-     "team": "Unicaja",
-     "w": 5,
      "l": 5,
-     "pf": 884,
-     "pa": 845
+     "pf": 1144,
+     "pa": 1124
     },
     {
      "team": "FIATC Girona",
@@ -85,11 +78,18 @@
      "pa": 938
     },
     {
-     "team": "UCAM Murcia",
-     "w": 4,
+     "team": "Unicaja",
+     "w": 5,
      "l": 6,
-     "pf": 884,
-     "pa": 902
+     "pf": 961,
+     "pa": 930
+    },
+    {
+     "team": "UCAM Murcia",
+     "w": 5,
+     "l": 6,
+     "pf": 969,
+     "pa": 979
     },
     {
      "team": "Kids&Us Manresa",
@@ -144,33 +144,6 @@
   }
  ],
  "matches": [
-  {
-   "t1": "Kids&Us Manresa",
-   "t2": "Leyma Coruña",
-   "date": "2026-12-06",
-   "ft": [
-    104,
-    83
-   ]
-  },
-  {
-   "t1": "FIATC Girona",
-   "t2": "Barça",
-   "date": "2026-12-06",
-   "ft": [
-    91,
-    84
-   ]
-  },
-  {
-   "t1": "Real Madrid",
-   "t2": "MoraBanc Andorra",
-   "date": "2026-12-06",
-   "ft": [
-    116,
-    78
-   ]
-  },
   {
    "t1": "Recoletas Salud San Pablo Burgos",
    "t2": "Asisa Joventut",
@@ -247,13 +220,19 @@
    "t1": "Río Breogán",
    "t2": "Surne Bilbao",
    "date": "2026-12-10",
-   "time": "20:00"
+   "ft": [
+    95,
+    100
+   ]
   },
   {
    "t1": "UCAM Murcia",
    "t2": "Unicaja",
    "date": "2026-12-10",
-   "time": "21:00"
+   "ft": [
+    85,
+    77
+   ]
   },
   {
    "t1": "FIATC Girona",
@@ -300,6 +279,18 @@
  ],
  "src": [
   {
+   "n": "Europa Press/Teleprensa – Surne Bilbao y UCAM Murcia ganan duelos directos a Río Breogán y Unicaja (10.12.2026)",
+   "u": "https://www.teleprensa.com/deportes/cronica-surne-bilbao-ucam-murcia-ganan-duelos-directos-rio-breogan-unicaja/202612102217182578771.html"
+  },
+  {
+   "n": "Gigantes – Qué ha pasado en la Liga Endesa: jornada 11 (10.12.2026)",
+   "u": "https://www.gigantes.com/liga-endesa/que-ha-pasado-jornada11-acb/"
+  },
+  {
+   "n": "EITB Kirolak – El Surne Bilbao supera al Río Breogán (95-100) (10.12.2026)",
+   "u": "https://kirolakeitb.eus/es/baloncesto/equipos/bilbao-basket/2026/12/10/surne-bilbao-supera-rio-breogan-95-100-da-gran-paso-lucha-copa/"
+  },
+  {
    "n": "ACB – Clasificación Liga Endesa 2026/27 (nach dem Nachholspiel Andorra – Zaragoza vom 09.12.2026, abgerufen 10.12.2026)",
    "u": "https://acb.com/es/liga/clasificacion"
   },
@@ -314,18 +305,6 @@
   {
    "n": "Gigantes – Liga Endesa: Resultados y calendario jornada 11/12 (actualizado 09.12.2026)",
    "u": "https://www.gigantes.com/liga-endesa/"
-  },
-  {
-   "n": "Gigantes – Liga Endesa: Calendario jornada 12 (12./13.12.2026)",
-   "u": "https://www.gigantes.com/liga-endesa/?acb_j=12"
-  },
-  {
-   "n": "Madrid Actual – Liga Endesa: el Real Madrid lidera invicto y visita al Barça el 27 de diciembre (08.12.2026)",
-   "u": "https://www.madridactual.es/deportes/baloncesto-espana/baloncesto-de-madrid/liga-endesa-el-real-madrid-lidera-invicto-y-visita-al-barca-el-27-de-diciembre-20261208-8132564.html"
-  },
-  {
-   "n": "ACB – Clasificación Liga Endesa 2026/27 (unverändert nach dem 10. Spieltag, abgerufen 08.12.2026)",
-   "u": "https://acb.com/es/liga/clasificacion"
   }
  ],
  "img": {

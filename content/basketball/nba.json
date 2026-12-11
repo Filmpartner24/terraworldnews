@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "tables": [
   {
    "name": {
@@ -23,7 +23,7 @@
     {
      "team": "Philadelphia 76ers",
      "w": 18,
-     "l": 6
+     "l": 7
     },
     {
      "team": "Boston Celtics",
@@ -32,12 +32,12 @@
     },
     {
      "team": "Miami Heat",
-     "w": 14,
+     "w": 15,
      "l": 8
     },
     {
      "team": "Detroit Pistons",
-     "w": 14,
+     "w": 15,
      "l": 8
     },
     {
@@ -46,54 +46,54 @@
      "l": 9
     },
     {
-     "team": "Orlando Magic",
-     "w": 11,
-     "l": 10
-    },
-    {
      "team": "New York Knicks",
-     "w": 12,
+     "w": 13,
      "l": 11
     },
     {
-     "team": "Cleveland Cavaliers",
+     "team": "Orlando Magic",
+     "w": 11,
+     "l": 11
+    },
+    {
+     "team": "Toronto Raptors",
      "w": 10,
      "l": 13
     },
     {
-     "team": "Toronto Raptors",
-     "w": 9,
-     "l": 13
-    },
-    {
-     "team": "Indiana Pacers",
-     "w": 9,
+     "team": "Cleveland Cavaliers",
+     "w": 10,
      "l": 14
     },
     {
      "team": "Chicago Bulls",
-     "w": 8,
+     "w": 9,
      "l": 14
     },
     {
      "team": "Washington Wizards",
-     "w": 8,
+     "w": 9,
+     "l": 15
+    },
+    {
+     "team": "Indiana Pacers",
+     "w": 9,
      "l": 15
     },
     {
      "team": "Brooklyn Nets",
-     "w": 7,
+     "w": 8,
      "l": 15
     },
     {
      "team": "Charlotte Hornets",
      "w": 5,
-     "l": 16
+     "l": 17
     },
     {
      "team": "Milwaukee Bucks",
      "w": 5,
-     "l": 19
+     "l": 20
     }
    ]
   },
@@ -114,23 +114,18 @@
     },
     {
      "team": "Houston Rockets",
-     "w": 18,
+     "w": 19,
      "l": 5
     },
     {
      "team": "Los Angeles Lakers",
      "w": 18,
-     "l": 5
+     "l": 6
     },
     {
      "team": "Minnesota Timberwolves",
      "w": 18,
-     "l": 6
-    },
-    {
-     "team": "Portland Trail Blazers",
-     "w": 15,
-     "l": 8
+     "l": 7
     },
     {
      "team": "Memphis Grizzlies",
@@ -138,48 +133,53 @@
      "l": 9
     },
     {
-     "team": "Denver Nuggets",
-     "w": 12,
+     "team": "Portland Trail Blazers",
+     "w": 15,
      "l": 9
     },
     {
      "team": "Dallas Mavericks",
-     "w": 12,
+     "w": 13,
      "l": 10
     },
     {
      "team": "Golden State Warriors",
+     "w": 13,
+     "l": 10
+    },
+    {
+     "team": "Denver Nuggets",
      "w": 12,
      "l": 10
     },
     {
      "team": "Oklahoma City Thunder",
-     "w": 11,
+     "w": 12,
      "l": 12
     },
     {
      "team": "Phoenix Suns",
      "w": 10,
-     "l": 12
+     "l": 13
     },
     {
      "team": "New Orleans Pelicans",
      "w": 7,
-     "l": 17
+     "l": 18
     },
     {
      "team": "Utah Jazz",
-     "w": 6,
+     "w": 7,
      "l": 18
     },
     {
      "team": "LA Clippers",
      "w": 5,
-     "l": 17
+     "l": 18
     },
     {
      "team": "Sacramento Kings",
-     "w": 2,
+     "w": 3,
      "l": 20
     }
    ]
@@ -187,163 +187,207 @@
  ],
  "matches": [
   {
-   "t1": "New York Knicks",
-   "t2": "Washington Wizards",
-   "date": "2026-12-07",
+   "t1": "Orlando Magic",
+   "t2": "Chicago Bulls",
+   "date": "2026-12-10",
    "ft": [
-    112,
-    115
+    101,
+    106
    ]
   },
   {
-   "t1": "Minnesota Timberwolves",
-   "t2": "LA Clippers",
-   "date": "2026-12-07",
+   "t1": "Washington Wizards",
+   "t2": "Indiana Pacers",
+   "date": "2026-12-10",
    "ft": [
-    105,
-    104
+    106,
+    105
    ]
   },
   {
-   "t1": "Oklahoma City Thunder",
-   "t2": "Los Angeles Lakers",
-   "date": "2026-12-07",
+   "t1": "Philadelphia 76ers",
+   "t2": "Detroit Pistons",
+   "date": "2026-12-10",
    "ft": [
-    113,
-    117
-   ]
-  },
-  {
-   "t1": "Denver Nuggets",
-   "t2": "Sacramento Kings",
-   "date": "2026-12-07",
-   "ft": [
-    115,
-    102
-   ]
-  },
-  {
-   "t1": "Indiana Pacers",
-   "t2": "Miami Heat",
-   "date": "2026-12-08",
-   "ft": [
-    138,
+    93,
     110
    ]
   },
   {
-   "t1": "Toronto Raptors",
-   "t2": "Charlotte Hornets",
-   "date": "2026-12-08",
+   "t1": "Brooklyn Nets",
+   "t2": "New Orleans Pelicans",
+   "date": "2026-12-10",
    "ft": [
-    117,
-    111
+    121,
+    116
    ]
   },
   {
-   "t1": "Chicago Bulls",
-   "t2": "Brooklyn Nets",
-   "date": "2026-12-08",
+   "t1": "Miami Heat",
+   "t2": "Cleveland Cavaliers",
+   "date": "2026-12-10",
    "ft": [
-    91,
-    118
+    139,
+    89
    ]
   },
   {
-   "t1": "New Orleans Pelicans",
-   "t2": "Golden State Warriors",
-   "date": "2026-12-08",
+   "t1": "Milwaukee Bucks",
+   "t2": "Toronto Raptors",
+   "date": "2026-12-10",
+   "ft": [
+    119,
+    130
+   ]
+  },
+  {
+   "t1": "Dallas Mavericks",
+   "t2": "Portland Trail Blazers",
+   "date": "2026-12-10",
+   "ft": [
+    129,
+    95
+   ]
+  },
+  {
+   "t1": "Phoenix Suns",
+   "t2": "Oklahoma City Thunder",
+   "date": "2026-12-10",
+   "ft": [
+    104,
+    123
+   ]
+  },
+  {
+   "t1": "Golden State Warriors",
+   "t2": "Denver Nuggets",
+   "date": "2026-12-10",
+   "ft": [
+    142,
+    117
+   ]
+  },
+  {
+   "t1": "Los Angeles Lakers",
+   "t2": "Utah Jazz",
+   "date": "2026-12-10",
    "ft": [
     119,
     120
    ]
   },
   {
-   "t1": "Atlanta Hawks",
-   "t2": "Boston Celtics",
-   "date": "2026-12-09",
+   "t1": "Sacramento Kings",
+   "t2": "Minnesota Timberwolves",
+   "date": "2026-12-10",
    "ft": [
-    97,
-    111
+    109,
+    106
    ]
   },
   {
-   "t1": "Memphis Grizzlies",
-   "t2": "San Antonio Spurs",
-   "date": "2026-12-09",
+   "t1": "LA Clippers",
+   "t2": "Houston Rockets",
+   "date": "2026-12-10",
    "ft": [
-    91,
-    109
+    113,
+    127
    ]
-  },
-  {
-   "t1": "Charlotte Hornets",
-   "t2": "New York Knicks",
-   "date": "2026-12-11",
-   "time": "01:00"
-  },
-  {
-   "t1": "Orlando Magic",
-   "t2": "Chicago Bulls",
-   "date": "2026-12-11",
-   "time": "01:00"
-  },
-  {
-   "t1": "Washington Wizards",
-   "t2": "Indiana Pacers",
-   "date": "2026-12-11",
-   "time": "01:00"
-  },
-  {
-   "t1": "Philadelphia 76ers",
-   "t2": "Detroit Pistons",
-   "date": "2026-12-11",
-   "time": "01:00"
-  },
-  {
-   "t1": "Brooklyn Nets",
-   "t2": "New Orleans Pelicans",
-   "date": "2026-12-11",
-   "time": "01:30"
-  },
-  {
-   "t1": "Miami Heat",
-   "t2": "Cleveland Cavaliers",
-   "date": "2026-12-11",
-   "time": "01:30"
-  },
-  {
-   "t1": "Milwaukee Bucks",
-   "t2": "Toronto Raptors",
-   "date": "2026-12-11",
-   "time": "02:00"
-  },
-  {
-   "t1": "Dallas Mavericks",
-   "t2": "Portland Trail Blazers",
-   "date": "2026-12-11",
-   "time": "02:00"
-  },
-  {
-   "t1": "Phoenix Suns",
-   "t2": "Oklahoma City Thunder",
-   "date": "2026-12-11",
-   "time": "03:00"
-  },
-  {
-   "t1": "Golden State Warriors",
-   "t2": "Denver Nuggets",
-   "date": "2026-12-11",
-   "time": "04:00"
   },
   {
    "t1": "Boston Celtics",
    "t2": "San Antonio Spurs",
    "date": "2026-12-12",
    "time": "02:00"
+  },
+  {
+   "t1": "Memphis Grizzlies",
+   "t2": "Milwaukee Bucks",
+   "date": "2026-12-12",
+   "time": "23:00"
+  },
+  {
+   "t1": "Washington Wizards",
+   "t2": "Charlotte Hornets",
+   "date": "2026-12-13",
+   "time": "01:00"
+  },
+  {
+   "t1": "Philadelphia 76ers",
+   "t2": "Orlando Magic",
+   "date": "2026-12-13",
+   "time": "01:30"
+  },
+  {
+   "t1": "Cleveland Cavaliers",
+   "t2": "Golden State Warriors",
+   "date": "2026-12-13",
+   "time": "02:00"
+  },
+  {
+   "t1": "Miami Heat",
+   "t2": "New York Knicks",
+   "date": "2026-12-13",
+   "time": "02:30"
+  },
+  {
+   "t1": "Phoenix Suns",
+   "t2": "Minnesota Timberwolves",
+   "date": "2026-12-13",
+   "time": "03:00"
+  },
+  {
+   "t1": "Utah Jazz",
+   "t2": "Denver Nuggets",
+   "date": "2026-12-13",
+   "time": "03:30"
+  },
+  {
+   "t1": "Portland Trail Blazers",
+   "t2": "Atlanta Hawks",
+   "date": "2026-12-13",
+   "time": "04:00"
+  },
+  {
+   "t1": "Brooklyn Nets",
+   "t2": "Boston Celtics",
+   "date": "2026-12-13",
+   "time": "21:00"
+  },
+  {
+   "t1": "Oklahoma City Thunder",
+   "t2": "Toronto Raptors",
+   "date": "2026-12-13",
+   "time": "21:30"
+  },
+  {
+   "t1": "Indiana Pacers",
+   "t2": "Detroit Pistons",
+   "date": "2026-12-13",
+   "time": "23:00"
   }
  ],
  "src": [
+  {
+   "n": "ESPN – NBA Scoreboard 10.12.2026 (13 Spiele, Endergebnisse, Daten-Schnittstelle, abgerufen 11.12.2026)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210"
+  },
+  {
+   "n": "ESPN – NBA Standings 2026-27 (Stand nach den Spielen vom 10.12.2026, Daten-Schnittstelle, abgerufen 11.12.2026)",
+   "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  },
+  {
+   "n": "ESPN – NBA Scoreboard 11.12.2026 (NBA-Cup-Finale, Anwurfzeit UTC, umgerechnet MEZ)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211"
+  },
+  {
+   "n": "ESPN – NBA Scoreboard 12.12.2026 (Anwurfzeiten UTC, umgerechnet MEZ)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212"
+  },
+  {
+   "n": "ESPN – NBA Scoreboard 13.12.2026 (Anwurfzeiten UTC, umgerechnet MEZ)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213"
+  },
   {
    "n": "ESPN – NBA Standings 2026-27 (unverändert, keine Spiele am 09.12.2026; Daten-Schnittstelle, abgerufen 10.12.2026)",
    "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
@@ -355,26 +399,6 @@
   {
    "n": "ESPN – NBA Scoreboard 08.12.2026 (NBA-Cup-Halbfinals, Endergebnisse, Daten-Schnittstelle, abgerufen 09.12.2026)",
    "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261208"
-  },
-  {
-   "n": "ESPN – NBA Standings 2026-27 (Stand nach den Spielen vom 08.12.2026, Daten-Schnittstelle, abgerufen 09.12.2026)",
-   "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
-  },
-  {
-   "n": "ESPN – NBA Scoreboard 10.12.2026 (Anwurfzeiten UTC, umgerechnet MEZ)",
-   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210"
-  },
-  {
-   "n": "ESPN – NBA Scoreboard 11.12.2026 (NBA-Cup-Finale, Anwurfzeit UTC, umgerechnet MEZ)",
-   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211"
-  },
-  {
-   "n": "ESPN – NBA Scoreboard 07.12.2026 (Endergebnisse, Daten-Schnittstelle, abgerufen 08.12.2026)",
-   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207"
-  },
-  {
-   "n": "ESPN – NBA Standings 2026-27 (Stand nach den Spielen vom 07.12.2026, Daten-Schnittstelle, abgerufen 08.12.2026)",
-   "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
   }
  ],
  "img": {
