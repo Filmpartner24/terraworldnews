@@ -105,6 +105,28 @@
     "kl": "Berlín"
    }
   },
+  "berlin-mordauftrag-festnahme-ferrum-2026-12-11-b2100": {
+   "L": {
+    "body": [
+     "Investigadores de la unidad especial «Ferrum» de la policía criminal de Berlín (LKA) detuvieron el jueves en Reinickendorf a un hombre de 45 años en virtud de una orden de detención. Según la Fiscalía, se le imputan, entre otros delitos, tentativa de inducción al asesinato, tentativa de extorsión agravada con violencia, lesiones graves, detención ilegal e infracciones de la ley de armas. Un juez de instrucción hizo efectiva la orden de detención ese mismo jueves.",
+     "El sospechoso habría encargado, a cambio de dinero, matar a dos personas que, según el Tagesspiegel, se habían resistido a extorsiones de protección. Además, presuntamente exigió repetidamente grandes sumas de dinero a un hombre y, en un encuentro en 2025, lo amenazó con un arma de fuego y lo golpeó; según la policía, no se pagó.",
+     "Unos 220 agentes, entre ellos unidades especiales de Berlín y Brandeburgo, así como la aduana, ejecutaron las órdenes judiciales en 13 domicilios y locales comerciales en Berlín y en Hennigsdorf, en Brandeburgo. Se incautaron un arma de fuego real, munición, dinero en efectivo por una cantidad de cinco cifras y soportes de datos. Se investiga a otros cuatro hombres de entre 43 y 54 años; fueron puestos en libertad. Para todos los investigados rige la presunción de inocencia."
+    ],
+    "d": "El hombre habría encargado, a cambio de dinero, matar a dos personas. Unos 220 agentes registraron 13 inmuebles en Berlín y Hennigsdorf, y un juez hizo efectiva la orden de detención.",
+    "t": "¿Encargos de asesinato y extorsión? La unidad «Ferrum» detiene a un hombre de 45 años"
+   },
+   "at": "2026-12-11T19:06Z",
+   "h": "ea1d5d49f4b1",
+   "rev_dbg": [
+    3,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Coche patrulla de la policía de Berlín (imagen simbólica)",
+    "kl": "Berlín"
+   }
+  },
   "bulgarien-haushalt-2027-zweite-lesung-2026-12-11-b1830": {
    "L": {
     "body": [
@@ -249,6 +271,53 @@
     "img.alt": "Principality Stadium de Cardiff (Foto de archivo)"
    }
   },
+  "gasspeicher-45-prozent-netzagentur-2026-12-11-b2100": {
+   "L": {
+    "body": [
+     "Los almacenes alemanes de gas natural están claramente más vacíos que hace un año. El jueves por la mañana el nivel de llenado era del 45,6 %; un año antes era del 64,3 %, según el último informe de situación de la Agencia Federal de Redes (Bundesnetzagentur). Según el propio organismo, se toma la evolución «muy en serio», pero sigue considerando bajo el riesgo de un suministro ajustado: «La seguridad del suministro está garantizada».",
+     "Según la Agencia Federal de Redes, los niveles de llenado decrecientes no serían «un indicio de situación de escasez». Alemania recibe gas por gasoducto de Noruega, Bélgica y los Países Bajos, y en pequeñas cantidades de Francia, además de gas licuado a través de las terminales de la costa; Noruega aportó el martes casi el 46 % de las importaciones.",
+     "Según el reglamento, la mayoría de los almacenes deben estar llenos todavía al 30 % el 1 de febrero. La Agencia de Redes no considera imprescindible alcanzar esa marca y estima probable un nivel de llenado bajo al final del invierno. Debido a los precios aún elevados, recomienda a los hogares un uso moderado del gas. Las exigencias legales de llenado expiran el 31 de marzo de 2027 y se planea una reserva nacional de gas."
+    ],
+    "d": "Hace un año los almacenes estaban llenos al 64,3 %. La Agencia Federal de Redes se toma la evolución «muy en serio», pero considera improbable una escasez y recomienda a los hogares ahorrar.",
+    "t": "Almacenes de gas solo al 45,6 % – Agencia de Redes: el suministro sigue garantizado"
+   },
+   "at": "2026-12-11T19:06Z",
+   "h": "6489bf458481",
+   "rev": [
+    "Awkward, literal rendering of the quoted phrase «ningún indicio de una situación de escasez» (should be «ningún indicio de escasez» / «no son indicio»); the condicional is kept, attribution present",
+    "Inconsistent naming of the agency (Agencia de Redes vs. Agencia Federal de Redes) and \"Bundesnetzagentur\" left in German in parentheses (acceptable as a proper name, but the short form should be consi",
+    "Quote integration: the grammar of \"serían «ningún indicio…»\" is unnatural"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Almacén de gas natural de Rehden, en Baja Sajonia (Foto de archivo)"
+   }
+  },
+  "getty-stability-berufung-gescheitert-2026-12-11-b2100": {
+   "L": {
+    "body": [
+     "La agencia de imágenes Getty Images también ha fracasado en segunda instancia en el Reino Unido con su demanda por derechos de autor contra la desarrolladora de IA Stability AI. El Court of Appeal de Londres rechazó el recurso por unanimidad el jueves; la sentencia fue redactada por Lord Justice Arnold y los jueces Meade y Moylan se adhirieron. Según el tribunal, los pesos del modelo del generador de imágenes Stable Diffusion no serían una «copia infractora» de las fotos con las que se entrenó el modelo.",
+     "Según el tribunal, conforme al derecho británico un producto de este tipo tendría que contener una copia de la obra, lo que no sería el caso de los pesos; la propia Getty había admitido que no contienen copias de las imágenes. Además, según el tribunal, el término «artículo» en la infracción secundaria se aplicaría solo a objetos tangibles; por ello, poner el modelo a disposición para su descarga a través de Hugging Face no sería una distribución en el Reino Unido.",
+     "Con ello, sin embargo, el entrenamiento de IA no queda permitido en términos generales: el núcleo de la demanda sobre el entrenamiento se había retirado porque el modelo se entrenó fuera del Reino Unido. En este procedimiento no se había alegado que el modelo hubiera almacenado las fotos. Según informes, Getty calificó el resultado de decepcionante y pidió más obligaciones de transparencia."
+    ],
+    "d": "El Tribunal de Apelación de Londres rechazó por unanimidad el recurso de Getty. Los pesos del generador de imágenes Stable Diffusion no contendrían copias de las fotos: una sentencia clave para las empresas de IA.",
+    "t": "Getty pierde ante Stability AI: los pesos del modelo de IA no son una copia de las fotos"
+   },
+   "at": "2026-12-11T19:06Z",
+   "h": "9c4da7969ed2",
+   "rev_dbg": [
+    2,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Royal Courts of Justice en Londres (Foto de archivo)"
+   }
+  },
   "hubig-afd-verbot-arbeitsgruppe-2026-12-11-b1100": {
    "L": {
     "body": [
@@ -273,6 +342,31 @@
    ],
    "x": {
     "img.alt": "La ministra federal de Justicia, Stefanie Hubig (Foto de archivo)"
+   }
+  },
+  "ifo-industrie-108-regionen-2026-12-11-b2100": {
+   "L": {
+    "body": [
+     "En 108 de los aproximadamente 400 distritos y ciudades con rango de distrito de Alemania, la industria pierde importancia desde hace muchos años. Son el 27 por ciento de todas las regiones, según un estudio de la sede de Dresde del ifo publicado el viernes, que abarca los años 2015 a 2024. En cambio, la industria ha ganado peso de forma duradera en 62 regiones, el 16 por ciento.",
+     "Las pérdidas se registraron sobre todo en el centro, el oeste y partes del este de Alemania, por ejemplo en Wuppertal y Wittenberg; en el sur y el norte la industria creció, por ejemplo en Wolfsburg y Emden. Según el estudio, la industria se reduce de forma duradera especialmente en regiones del Ruhr, Renania-Palatinado y el Sarre. El investigador del ifo Robert Lehmann subrayó, sin embargo: «Hasta ahora no vemos en Alemania una desindustrialización generalizada».",
+     "Según los investigadores, lo decisivo es la combinación local de sectores: se han reducido sobre todo las ramas industriales que están bajo presión en la competencia internacional y que no pudieron compensar sus desventajas de costes mediante la innovación. Se midió la proporción de la industria manufacturera en el valor añadido bruto de cada región, a precios constantes."
+    ],
+    "d": "Algo más de uno de cada cuatro distritos de Alemania pierde industria desde hace años, sobre todo en el Ruhr, Renania-Palatinado y el Sarre. Los investigadores no ven, sin embargo, una desindustrialización generalizada.",
+    "t": "Estudio del Ifo: la industria pierde peso de forma duradera en 108 regiones"
+   },
+   "at": "2026-12-11T19:06Z",
+   "h": "de433d961626",
+   "rev": [
+    "Inconsistent 'ifo' vs 'Ifo' spelling in headline (German headline uses 'Ifo'; body 'ifo') - acceptable, no change",
+    "Minor: 'ajustado de precios' is unnatural; should be 'ajustado a precios constantes' (preisbereinigt = a precios constantes)"
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Antigua chimenea industrial en Wuppertal (Imagen simbólica)"
    }
   },
   "kiew-autobombe-general-getoetet-2026-12-11-b1830": {
@@ -321,6 +415,26 @@
     "img.alt": "El RheinEnergieStadion de Colonia (Imagen simbólica)"
    }
   },
+  "leipzig-koeln-lukeba-fehlt-2026-12-11-b2100": {
+   "L": {
+    "body": [
+     "El RB Leipzig tendrá que prescindir del defensa Castello Lukeba el sábado (15:30) en el campo del 1. FC Köln. Así lo dijo el entrenador Martin Demichelis el viernes en la rueda de prensa previa al partido; Lukeba tiene problemas musculares. Maxime Estève tampoco está aún disponible; Demichelis espera su regreso para el partido contra el Borussia Dortmund del 19 de diciembre.",
+     "Demichelis ofreció abiertamente detalles de su planificación de plantilla y reveló que Abdul Koné debe defender a Said El Mala, atacante del Colonia. Según dijo el argentino, revelar tanto es sin duda arriesgado: «Si soy sincero, esto es una desventaja para mí»."
+    ],
+    "d": "El RB Leipzig no podrá contar con Castello Lukeba el sábado en el campo del 1. FC Köln. El entrenador espera el regreso de Maxime Estève ante el Dortmund, y Abdul Koné debe frenar a Said El Mala.",
+    "t": "Leipzig, sin Lukeba en Colonia: Demichelis desvela sus bajas"
+   },
+   "at": "2026-12-11T19:06Z",
+   "h": "8e157904e41d",
+   "rev_dbg": [
+    3,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "RheinEnergieStadion en Colonia (Foto de archivo)"
+   }
+  },
   "leverkusen-besiktas-4-0-quansah-2026-12-11-b1100": {
    "L": {
     "body": [
@@ -346,6 +460,27 @@
    ],
    "x": {
     "img.alt": "La BayArena de Leverkusen (Foto de archivo)"
+   }
+  },
+  "liverpool-van-dijk-fraglich-leeds-2026-12-11-b2100": {
+   "L": {
+    "body": [
+     "El Liverpool teme por su capitán Virgil van Dijk antes del partido de la Premier League contra el Leeds United del sábado (16:00 hora de Europa Central) en Anfield Road. Según confirmó el entrenador Andoni Iraola, el neerlandés tiene la rodilla inflamada, se evalúa día a día y no participó en el entrenamiento del jueves.",
+     "Seguro que no estarán Bradley Barcola y Alexis Mac Allister, por sanción, ni Ryan Gravenberch, con problemas en los talones. El Liverpool, tercero con 25 puntos, se mide al Leeds, quinto clasificado con 23 puntos.",
+     "También hay movimiento fuera del terreno de juego: Pedro Marques, director de desarrollo futbolístico de FSG, propietario del Liverpool, se incorpora al RCD Mallorca como director deportivo. Había llegado en 2024 procedente del Benfica."
+    ],
+    "d": "El capitán tiene la rodilla inflamada y no se entrenó. Contra el Leeds no estarán Barcola y Mac Allister, sancionados, ni Gravenberch. Además, Pedro Marques deja a los propietarios del Liverpool.",
+    "t": "El Liverpool teme por Van Dijk ante el Leeds – Iraola pierde a más titulares"
+   },
+   "at": "2026-12-11T19:06Z",
+   "h": "d0d1cc00aa97",
+   "rev_dbg": [
+    0,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Virgil van Dijk con la camiseta del FC Liverpool (Foto de archivo, 2019)"
    }
   },
   "mangione-staatlicher-mordprozess-richter-2026-12-11-b1100": {
@@ -608,6 +743,31 @@
     "img.alt": "Gasolinera en Alemania (Imagen simbólica)"
    }
   },
+  "stara-sagora-onkologie-krise-2026-12-11-b2100": {
+   "L": {
+    "body": [
+     "En la ciudad de Stara Zagora, en el sur de Bulgaria, el ingreso en el departamento de oncología médica del hospital municipal está suspendido temporalmente desde el 9 de diciembre. Según el Ministerio de Sanidad, el motivo es que un especialista dejó el puesto y otro estará de baja durante un largo periodo. Según la cadena BNT, el centro atiende a unos 20.000 pacientes de 15 provincias, de los cuales unos 9000 están en tratamiento activo.",
+     "Tras la intervención del Ministerio se perfilan las primeras soluciones: un especialista en oncología médica se ha presentado y debería firmar un contrato de trabajo el lunes 14 de diciembre. En una reunión convocada por iniciativa de la inspección regional de sanidad, las otras dos clínicas de la ciudad con oncología se declararon dispuestas a asumir una parte de los pacientes. Quienes tengan cita el 14 y el 15 de diciembre serán informados por teléfono.",
+     "El Ministerio subrayó que la responsabilidad de la dirección y del personal de la clínica recae en el ayuntamiento. Según BNT, la contratación de un médico es un paso, pero no una solución global: siguen sin resolverse la dotación permanente de personal, la financiación y la cuestión de cómo evitar una nueva interrupción de los tratamientos."
+    ],
+    "d": "Desde el 9 de diciembre, la oncología del hospital municipal no admite pacientes. Tras la intervención del Ministerio de Sanidad hay primeras soluciones, pero Sofía sitúa la responsabilidad en el ayuntamiento.",
+    "t": "Frenan la unidad oncológica en Stara Zagora: nuevo oncólogo desde el lunes y ayuda privada"
+   },
+   "at": "2026-12-11T19:06Z",
+   "h": "3e9c088c84cd",
+   "rev": [
+    "Redundant and awkward \"según afirmó\" in the indirect speech sentence (the ministry \"subrayó\" already attributes it)",
+    "\"soll ... unterschreiben\" rendered as \"debería firmar\" is acceptable; \"asumir a una parte\" has an incorrect personal a"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Monumento «Defensores de Stara Zagora» (Imagen simbólica)"
+   }
+  },
   "toplofikacija-sofia-staatsanwaltschaft-pruefung-2026-12-11-b1100": {
    "L": {
     "body": [
@@ -630,6 +790,31 @@
    ],
    "x": {
     "img.alt": "Gráfico de portada: Crisis de calefacción en Sofía: la Fiscalía ordena investigar la gestión de Toplofikatsia"
+   }
+  },
+  "trump-putin-feiertags-waffenruhe-2026-12-11-b2100": {
+   "L": {
+    "body": [
+     "El presidente de EE. UU., Donald Trump, ha acordado, según sus propias palabras, dos altos el fuego temporales en la guerra de Ucrania con el líder del Kremlin, Vladímir Putin. Los combates se suspenderían del 31 de diciembre al 2 de enero y del 6 al 8 de enero, es decir, durante el Año Nuevo y la Navidad ortodoxa, informó el viernes la agencia AP. Ambas partes estarían considerando otro alto el fuego del 24 al 26 de diciembre, dijo Trump.",
+     "Además, según Trump, se habría concluido un canje de prisioneros negociado en las conversaciones de Abu Dabi: 3404 prisioneros podrían regresar a casa, la mitad de Rusia y la mitad de Ucrania. En su plataforma Truth Social, Trump habló de una «conversación muy productiva» con Putin; dijo que el objetivo sería llevar a casa a todos los prisioneros y poner fin a la guerra lo antes posible.",
+     "Según la cadena búlgara BNT, el asesor del Kremlin Yuri Ushakov confirmó las fechas; en un primer momento no había confirmación de Kiev y los detalles sobre su aplicación seguían sin aclararse. El anuncio llega en una fase de ataques graves: según BNT, 25 personas murieron en un doble ataque contra civiles en Zaporiyia."
+    ],
+    "d": "Los combates en Ucrania se detendrían del 31 de diciembre al 2 de enero y del 6 al 8 de enero. Según BNT, el asesor del Kremlin Yuri Ushakov confirmó las fechas; de Kiev no hubo confirmación en un primer momento.",
+    "t": "Trump: Putin acepta dos altos el fuego festivos y un canje de 3404 prisioneros"
+   },
+   "at": "2026-12-11T19:06Z",
+   "h": "276797996290",
+   "rev": [
+    "Teaser: \"Kiev no lo confirmó de inmediato\" could suggest Kyiv later denied or that it did respond; the German says there was initially no confirmation from Kyiv.",
+    "Spanish place-name and style OK otherwise; \"Yuri Ushakov\" acceptable."
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "El presidente de EE. UU., Donald Trump (Foto de archivo)"
    }
   },
   "ufc-335-oliveira-lopes-las-vegas-2026-12-11-b1830": {
