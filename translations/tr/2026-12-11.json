@@ -115,6 +115,151 @@
     "img.alt": "Cardiff'teki Principality Stadium (Arşiv fotoğrafı)"
    }
   },
+  "hubig-afd-verbot-arbeitsgruppe-2026-12-11-b1100": {
+   "L": {
+    "body": [
+     "Federal Adalet Bakanı Stefanie Hubig (SPD), olası bir AfD yasaklama sürecini inceleyecek ortak federal hükümet-eyaletler çalışma grubunu destekliyor. Hubig, ZDF'nin “Maybrit Illner” programında, “Savunmacı bir demokrasi olarak kalmak istiyorsak, şimdi ‘hiçbir şey yapmıyoruz’ demeyi akıllıca bulmuyorum” dedi. Hubig'e göre materyali incelemek doğru olacaktır; ardından parti yasağı yönünde “bir sonraki adımın” atılıp atılmayacağına karar verilebilir.",
+     "Birkaç eyalet girişimi salı günü başlattı; bu, Ulrich Siegmund'un (AfD) Saksonya-Anhalt başbakanı seçildiği gündü. Çalışma grubunun, bir yasak için hukuki koşulların karşılanıp karşılanmayacağını gelecek yılın sonuna kadar incelemesi öngörülüyor. dpa'nın aktardığına göre Bundesrat önümüzdeki hafta bu öneriyi ele alacak. Bir partiyi yalnızca Federal Anayasa Mahkemesi yasaklayabilir; bunun için Bundestag, Bundesrat veya federal hükümetin başvurusu gerekir.",
+     "Şansölye Friedrich Merz (CDU) temkinli konuştu: Federal hükümetin, Köln İdare Mahkemesi'nin partinin bütününün kesin aşırı sağcı olarak sınıflandırılmasına ilişkin kararından önce başka bir karar almak istemediğini söyledi; sözlü duruşma 10 Mart'ta başlıyor. İçişleri Bakanı Alexander Dobrindt (CSU) de benzer görüşte. YouGov anketinde yüzde 43 yasaklama sürecini desteklerken, yüzde 42 karşı çıktı."
+    ],
+    "d": "Hiçbir şey yapmamak akıllıca olmaz, diyor Stefanie Hubig (SPD) “Maybrit Illner”de. Şansölye Merz ise frene basıyor ve Köln'deki dava sürecini beklemek istiyor. Bundesrat konuyu önümüzdeki hafta ele alacak.",
+    "t": "AfD yasağı: Adalet Bakanı Hubig federal hükümet-eyaletler çalışma grubunu destekliyor"
+   },
+   "at": "2026-12-11T09:07Z",
+   "h": "5ef52f5cec1c",
+   "rev": [
+    "Teaser: 'Hiçbir şey yapmamak akıllıca olmaz, diyen Stefanie Hubig ... konuştu' is awkward; the sentence was restructured with 'sagt' attribution",
+    "Teaser: 'Başbakan Merz ise temkinli' – Merz 'bremst', and 'Kanzler' is rendered as 'Başbakan'; 'Köln'deki davayı bekleyecek' is acceptable but 'bekleyecek' should read 'beklemek istiyor' (will abwarte",
+    "Headline 'Adalet Bakanı' fine; 'Bundesrat' left untranslated acceptable",
+    "Body 2: 'Birkaç eyalet girişimi salı günü başlattı' – 'Mehrere Bundesländer' is okay, but 'Siegmund başbakan' should be 'eyalet başbakanı' (Ministerpräsident) – fine; 'gündü' fine",
+    "Body 3: 'Merz ... belirtildi' – passive loses attribution; the source says Merz said the government wants to wait",
+    "Body 3: 'kesin sağ aşırıcı' is unnatural; 'kesin olarak sağcı aşırı (aşırı sağcı) olarak' – use 'kesin aşırı sağcı'",
+    "Body 3: Dobrindt 'sieht das ähnlich' rendered as present fact, ok but 'benzer görüşte' fine"
+   ],
+   "rev_dbg": [
+    7,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Federal Adalet Bakanı Stefanie Hubig (Arşiv fotoğrafı)"
+   }
+  },
+  "leverkusen-besiktas-4-0-quansah-2026-12-11-b1100": {
+   "L": {
+    "body": [
+     "Bayer Leverkusen, Avrupa Ligi lig aşamasının altıncı haftasında Beşiktaş'ı 4-0 (ilk yarı 1-0) yendi. Afonso Moreira, 18. dakikada Patrik Schick'in asistiyle Leverkusen'i öne geçirdi. Devre arasından sonra maçı sonradan oyuna giren oyuncular belirledi: Christian Kofane 55. dakikada farkı artırdı, Jarell Quansah 86. dakikada ve uzatma dakikalarında Aleix García'nın serbest vuruşunda kafayla gol attı.",
+     "Teknik direktör Carles Martínez'in takımı, altı maçta topladığı 15 puanla tabloda ikinci sıraya yükseldi. İlk sekiz takım doğrudan son 16 turuna çıkıyor; Leverkusen bu hedefi böylece neredeyse garantiledi. Teknik direktör Vincenzo Italiano'nun çalıştırdığı Beşiktaş, maça on puanla yedinci sırada girmişti.",
+     "Leverkusen, Bundesliga'da pazar günü Werder Bremen deplasmanına çıkacak."
+    ],
+    "d": "Bayer Leverkusen, Avrupa Ligi'nde Beşiktaş'ı 4-0 yendi. Üç golü sonradan oyuna giren oyuncular attı; Leverkusen ikinci sıraya yükseldi ve ilk sekiz hedefini neredeyse garantiledi.",
+    "t": "Yedekler parladı: Leverkusen, Beşiktaş'ı 4-0 yendi – Quansah iki gol attı"
+   },
+   "at": "2026-12-11T09:06Z",
+   "h": "600595f1cf80",
+   "rev": [
+    "\"Istanbul\" left untranslated/awkward: Turkish form is \"İstanbul\" (dotted capital İ)",
+    "\"Werkself\" left in German; should be rendered as a Turkish nickname (Leverkusen)",
+    "\"Soyunma odasından sonra\" is a literal-sounding rendering of \"Nach der Pause\"; \"Devre arasından sonra\" is natural",
+    "Quansah's goals: the German says the second goal came in stoppage time, and the draft's phrasing is acceptable; the first goal in the 86th minute is fine",
+    "\"Beşiktaş Istanbul'u\" – the club is Beşiktaş Istanbul in German; Turkish uses just Beşiktaş"
+   ],
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Leverkusen'deki BayArena (Arşiv fotoğrafı)"
+   }
+  },
+  "mangione-staatlicher-mordprozess-richter-2026-12-11-b1100": {
+   "L": {
+    "body": [
+     "UnitedHealthcare CEO'su Brian Thompson'ın ölümüyle ilgili olarak suçlanan Luigi Mangione, federal davanın yanı sıra New York eyalet mahkemesinde de cinayetten yargılanacak. Hakim Gregory Carro, perşembe günü Manhattan'da savunmanın ikinci derece cinayet ve silah bulundurma suçlamalarının düşürülmesi yönündeki talebini reddetti. Savunma, kovuşturmanın çifte cezalandırma yasağına ve hukuk devleti ilkelerine aykırı olduğunu savunmuştu. Carro, ABC News'e göre, “Kovuşturmanın engellendiğine ikna olmuş değilim” dedi. Carro, eyalet ve federal suçlamaların farklı hukuki menfaatleri ilgilendirdiğini belirtti.",
+     "Mangione, ağustosta federal mahkemede ısrarlı takip (stalking ve siber stalking) suçlamasını kabul etmişti; cezanın açıklanması 18 Aralık'a planlandı, avukatları 25 yıl hapis istiyor. Federal davada, bir hakimin ilgili suçlamaları düşürmesinden bu yana idam cezası söz konusu değil. Carro, eyalet davasının başlangıç tarihini 9 Şubat olarak belirledi.",
+     "Savunma avukatı Karen Friedman Agnifilo, karara karşı istinafa gideceğini ve duruşma tarihinin ertelenmesini talep edeceğini açıkladı. Manhattan Bölge Savcısı Alvin Bragg kararı memnuniyetle karşıladı; ABC News'in aktardığına göre Thompson'ın ailesi de minnettarlığını dile getirdi. Eyalet davasındaki suçlamalar bakımından masumiyet karinesi geçerlidir."
+    ],
+    "d": "New Yorklu bir hakim çifte yargılama itirazını reddetti: Luigi Mangione eyalet mahkemesinde de yargılanacak. Savunma, karara karşı istinafa gitmek istiyor.",
+    "t": "Mangione davası: Hakim New York'ta cinayet yargılamasına izin verdi, duruşma 9 Şubat'ta"
+   },
+   "at": "2026-12-11T09:07Z",
+   "h": "059b5ac0d3ba",
+   "rev": [
+    "Teaser omitted that the defense is the one appealing is fine, but 'Savunma' ok; headline length ok",
+    "Last sentence of paragraph 1 rendered as plain fact; German is subjunctive indirect speech (Carro's statement) and needs attribution",
+    "'Mord zweiten Grades und Waffenbesitz' charges: 'suçlamalarının düşürülmesi' fine",
+    "'Nachstellung' translated as 'ısrarlı takip' acceptable"
+   ],
+   "rev_dbg": [
+    4,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Manhattan'daki 100 Centre Street Ceza Mahkemesi binası (Sembolik fotoğraf)",
+    "kl": "ABD"
+   }
+  },
+  "milan-sunderland-3-0-camarda-2026-12-11-b1100": {
+   "L": {
+    "body": [
+     "AC Milan, Avrupa Ligi'nde İngiltere Premier Lig takımı Sunderland'i 3-0 yendi. San Siro'da tüm goller ilk yarıda geldi: Gonçalo Ramos 12., Ardon Jashari 34. ve Francesco Camarda 38. dakikada fileleri havalandırdı. Kulübün açıklamasına göre 18 yaşındaki Camarda için bu, Milan formasıyla attığı ilk resmi gol oldu; Camarda, büyük bir Avrupa kupasında gol atan Milan'ın en genç üçüncü oyuncusu.",
+     "Teknik direktör Rúben Amorim'in takımı için bu, Avrupa Ligi'nde üst üste ikinci galibiyet oldu; takım şu anda doğrudan son 16 turu biletini veren sıraların üç puan gerisinde bulunuyor. Sunderland'in teknik direktörü Régis Le Bris şunları kabul etti: “There weren't many options for us tonight and the gap was considerable.” (Bu akşam çok fazla seçeneğimiz yoktu ve fark büyüktü.)",
+     "Sky Sports'a göre Sunderland yalnızca 22. sırada yer alıyor ve elenme bölgesinin iki puan önünde bulunuyor. İngiliz ekibi lig aşamasında Anderlecht deplasmanında ve evinde Levski Sofya ile oynayacak."
+    ],
+    "d": "AC Milan, Avrupa Ligi'ndeki Sunderland maçını daha ilk yarıda karara bağladı. 18 yaşındaki Francesco Camarda, Milan formasıyla attığı ilk resmi golü kaydetti.",
+    "t": "Molaya kadar üç gol: Milan, Sunderland'i 3-0 yendi – Camarda'dan ilk gol"
+   },
+   "at": "2026-12-11T09:07Z",
+   "h": "c102ff7b046e",
+   "rev": [
+    "Teaser: 'Premiere' bilgisi doğru ama özet 'ilk gol kaydetti' kabul edilebilir; değişiklik gerekmedi",
+    "'doğrudan son 16 turu yer alan sıralamanın' bozuk/anlaşılmaz ifade; 'doğrudan son 16 turuna kalan sıraların' olmalı",
+    "'räumte ein' (itiraf etti/kabul etti) yerine nötr 'söyledi' kullanılmış; anlam kaybı",
+    "'Levski Sofia' yazımı: 'Levski Sofya' kabul edilebilir, değiştirilmedi"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Milano'daki Giuseppe Meazza Stadı (San Siro) (Arşiv fotoğrafı)"
+   }
+  },
+  "ns-bunker-vossstrasse-abriss-gutachten-2026-12-11-b1100": {
+   "L": {
+    "body": [
+     "Berlin-Mitte'de eski Yeni Reichskanzlei'nin altındaki Büyük Sığınak'ın planlanan yıkımına ilişkin tartışmada Berliner Unterwelten derneği perşembe günü bir hukuki görüş sundu. Görüşü, Freiburg merkezli Bender Harrer Krevet hukuk bürosundan idare hukuku uzmanı Patrick Heinemann kaleme aldı. Heinemann'ın değerlendirmesine göre sığınak “kanun gereği bir anıt” olup anıt listesine kayıt yalnızca tespit edici etki taşımaktadır. Eski Senato baş mimarı Petra Kahlfeldt'in Ocak 2026'da eyalet anıt dairesine kayıt yapılmasını yasaklayan hizmet talimatı ile bir yıkım izni bu durumda hukuka aykırı olacaktır. Ayrıca dernek, dpa'ya göre Berlin Eyalet Meclisi'ne (Abgeordnetenhaus) bir dilekçe sundu.",
+     "Senato konuya farklı bakıyor. Kahlfeldt talimatını, mal sahibine verilen taahhütlere ve konut ihtiyacına dayandırmıştı. Müsteşar Alexander Slotty (SPD) Eylül ayında, eyaletin sözleşmeden doğan yükümlülüklerinin ve özel inşaat sahibinin hakkının belirleyici olduğunu açıklamıştı; dpa'ya göre Senato idaresinin bildirdiğine göre bu tutumda bir değişiklik olmadı. İmar Senatörü Christian Gaebler (SPD), sığınağın “hac yerine” dönüşebileceği uyarısında bulunmuştu. Planlanan yapılar, bir ofis binası ile 66 daireli bir konut binasıdır; Kasım ayında bir ön inşaat kararı verildi.",
+     "Tavanları 1,70 metre kalınlığındaki sığınak kompleksinin, derneğe göre yaklaşık yarısı hâlâ ayakta. Hitler'in Yeni Reichskanzlei'de 31 Ağustos 1939'da Polonya'ya saldırı emrini imzaladığı belirtiliyor. Eyalet anıt dairesi 2025'te anıt değerini tespit etmişti. Topographie des Terrors Vakfı Direktörü Andrea Riedle ise tarihsel anlatım gücünü sınırlı buluyor. Yeşiller ve Sol Parti korunmasını destekliyor. Dernek, anıt korumasında derneklerin dava açma hakkı bulunmadığı için kendisi dava açamıyor."
+    ],
+    "d": "Berliner Unterwelten derneğinin yaptırdığı bir hukuki görüş, Voßstraße'deki Nazi dönemi sığınağını kanun gereği anıt olarak sınıflandırıyor. Senato, inşaat sahibiyle yaptığı sözleşmelerde ısrarlı.",
+    "t": "Reichskanzlei Sığınağı: Hukuki görüş yıkımı hukuka aykırı buluyor"
+   },
+   "at": "2026-12-11T09:07Z",
+   "h": "4dd54334bc5a",
+   "rev": [
+    "Weekday 'Perşembe' wrongly capitalised (TDK: lowercase)",
+    "'Abgeordnetenhaus' left untranslated; should be Berlin Eyalet Meclisi",
+    "Hedge lost: Hitler 'soll ... unterzeichnet haben' rendered as 'belirtiliyor' (acceptable) – kept",
+    "'Topographie des Terrors Vakfı' is a proper name, kept",
+    "'Sığınağın' tense/attribution of Heinemann's indirect speech: 'tendir' stated as fact; added reporting marker",
+    "'ön inşaat kararı' ok; 'Bauvorbescheid' = ön izin/ön karar, kept",
+    "'Bausenator' translated 'İmar Senatörü' acceptable",
+    "Gutachten 'görüş' ok; 'Verbandsklagerecht' rendered 'dernek dava hakkı' – should be 'dernek davası açma hakkı' for clarity"
+   ],
+   "rev_dbg": [
+    9,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin-Mitte'de Voßstraße (2012 arşiv fotoğrafı)",
+    "kl": "Berlin"
+   }
+  },
   "pflegereform-bundestag-abstimmung-2026-12-11-b0800": {
    "L": {
     "body": [
@@ -175,6 +320,32 @@
     "kl": "ABD"
    }
   },
+  "sk-hynix-malaysia-chipwerk-2026-12-11-b1100": {
+   "L": {
+    "body": [
+     "Güney Koreli çip üreticisi SK hynix, Malezya'da bellek çiplerinin son üretim aşaması için yeni bir tesis kurmak istiyor. Güney Kore medyasının cuma günkü haberlerine göre yönetim kurulu projeyi kısa süre önce onayladı. Tesiste geleneksel bellek çipleri (HBM çipleri değil) paketlenecek, test edilecek ve modüller halinde monte edilecek. Bu haberlere göre yer, yatırım tutarı ve inşaata başlama tarihi henüz belli değil; olası yer olarak Penang bölgesi gösteriliyor.",
+     "Bir SK hynix yetkilisi “Korea Herald” gazetesine, amacın geleneksel bellek çiplerinde son üretim aşamasının verimliliğini artırmak olduğunu söyledi. Şirket bu aşamayı şimdiye kadar ağırlıklı olarak Çin'in Chongqing ve Wuxi kentlerinde yürütüyor. Malezya'nın yatırım kurumu MIDA'nın verdiği bilgiye göre ülke, dünya çapındaki çip montajının, testinin ve paketlemesinin yaklaşık yüzde 13'ünü oluşturuyor; Intel ve Micron da orada üretim yapıyor.",
+     "Yapay zekâ hızlandırıcılarında kullanılan HBM belleğin karmaşık ve maliyetli paketleme işlemi ise Güney Kore'deki Icheon ve Cheongju tesisleri ile ABD'nin Indiana eyaletinde inşa edilmekte olan tesiste kalacak."
+    ],
+    "d": "Güney Koreli bellek çipi devi, Malezya'da çiplerin paketlenmesini ve test edilmesini istiyor. Yapay zekâ veri merkezleri için HBM bellek Güney Kore ve ABD'de kalacak.",
+    "t": "Sadece Çin değil: SK hynix Malezya'da bellek çipi montaj tesisi planlıyor"
+   },
+   "at": "2026-12-11T09:07Z",
+   "h": "f881d2a8b7aa",
+   "rev": [
+    "Teaser: 'çiplerin paketlenmesini ve test edilmesini planlıyor' lost the sense 'will ... lassen' (have chips packaged/tested) and repeats 'planlıyor' from the headline; reworded.",
+    "Last paragraph: ungrammatical 'Icheon ve Cheongju'da ile'; fixed.",
+    "'Zahmetli' is an unnatural rendering of 'aufwendig'; changed to 'karmaşık ve maliyetli'."
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "SK hynix bellek çipi (Sembolik fotoğraf)"
+   }
+  },
   "sofia-toplofikacija-aufsichtsrat-2026-12-11-b0800": {
    "L": {
     "body": [
@@ -228,6 +399,67 @@
    ],
    "x": {
     "img.alt": "Almanya'da bir akaryakıt istasyonu (Sembolik fotoğraf)"
+   }
+  },
+  "toplofikacija-sofia-staatsanwaltschaft-pruefung-2026-12-11-b1100": {
+   "L": {
+    "body": [
+     "Sofya Şehir Savcılığı, belediyeye ait bölgesel ısıtma şirketi “Toplofikatsia Sofia”da olası kötü yönetim nedeniyle inceleme başlatılmasını emretti. İncelemenin gerekçesi, şirketin malvarlığının yönetimine ilişkin bir ihbar. Yolsuzlukla Mücadele Komisyonu'nun, sorumluların kendilerine emanet edilen malvarlığına yeterince bakıp bakmadığını ve onu koruyup korumadığını, bunların etkili biçimde denetlenip denetlenmediğini ve şirketin zarara uğrayıp uğramadığını açıklığa kavuşturması bekleniyor. Ceza Kanunu'nun 219. maddesi kapsamında olası bir suç unsuru inceleniyor.",
+     "Ayrıca Devlet Mali Denetim Ajansı'nın (ADFI) kısa sürede, sözleşmelerin ve harcamaların bütçe ve muhasebe kurallarına aykırı olup olmadığını araştırması bekleniyor. Ardından yetkili savcı, soruşturma başlatılıp başlatılmayacağına karar verecek. Sofya Bölge Savcılığı ise toplu arızaların ardından 3 Aralık'ta kendiliğinden inceleme başlatmıştı. Kentin verdiği bilgiye göre 8 Aralık'ta 17.985 ısı transfer istasyonundan 805'inde hâlâ ısınma yoktu.",
+     "Belediye meclisi cuma günü olağanüstü toplanacak. Gündemdeki tek madde, şirketin denetim kurulunun değiştirilip değiştirilmeyeceği. Belediye yönetimi daha önce bölgesel ısıtma şebekesinin izleme sistemlerine doğrudan erişim ve günde iki kez arıza raporu talep etmişti."
+    ],
+    "d": "Sofya Şehir Savcılığı yolsuzlukla mücadele komisyonunu ve devlet mali denetim kurumunu devreye soktu. Belediye meclisi cuma günü ısıtma şirketinin denetim kurulu hakkında karar verecek.",
+    "t": "Sofya'da ısınma krizi: Savcılık “Toplofikatsia”nın kötü yönetimine karşı inceleme başlattı"
+   },
+   "at": "2026-12-11T09:07Z",
+   "h": "88f0510b92db",
+   "rev": [
+    "Headline: 'Aufsichtsrat' means supervisory board, and the Turkish 'kötü yönetimine karşı inceleme' is unnatural. The headline was also changed to keep it under 90 characters.",
+    "Teaser: 'Antikorruptionskommission' and 'Finanzinspektion' were rendered slightly differently and the council's decision was weakened to 'görüşecek'; 'Aufsichtsrat' should be 'denetim kurulu', not 'yö",
+    "Body: 'Aufsichtsrat' was translated as 'yönetim kurulu' (board of directors), which is wrong; it should be 'denetim kurulu'.",
+    "Body: 'Stadtstaatsanwaltschaft' wording is acceptable. The order 'pflegen und schützen' was reversed (koruyup/bakımını), which was fixed.",
+    "Body: 'ob ein Ermittlungsverfahren eröffnet wird' is fine. 'Bezirksstaatsanwaltschaft' is rendered as Bölge Savcılığı, which is acceptable.",
+    "Body: 'Am Freitag kommt der Stadtrat zusammen' – 'toplantıya geliyor' is unnatural; fixed.",
+    "Body: 'Wärmeübergabestationen' – 'ısı transfer istasyonu' changed to the established term 'ısı transfer merkezi'? Left unchanged because the meaning is the same."
+   ],
+   "rev_dbg": [
+    7,
+    5,
+    1
+   ],
+   "x": {
+    "img.alt": "Kapak görseli: Sofya'da ısınma krizi: Savcılık “Toplofikatsia”da kötü yönetim incelemesi başlattı"
+   }
+  },
+  "unternehmensinsolvenzen-september-plus-13-prozent-2026-12-11-b1100": {
+   "L": {
+    "body": [
+     "Almanya'da şirket iflaslarının sayısı eylülde belirgin biçimde arttı. Federal İstatistik Dairesi'nin cuma günü yaptığı açıklamaya göre, yerel mahkemeler 2.200 şirket iflas başvurusu kaydetti; bu sayı eylül 2025'e kıyasla yüzde 13,4 daha fazla. Ocak-eylül döneminde başvuru sayısı 19.452 oldu; bu, bir önceki yılın aynı dönemine göre yüzde 7,3 artış anlamına geliyor. Süreçler ancak mahkemenin ilk kararından sonra kaydedildiği için asıl başvuru çoğu zaman yaklaşık üç ay öncesine dayanıyor.",
+     "Alacaklıların talepleri ilk dokuz ayda yaklaşık 29,8 milyar avroya ulaştı; bir yıl önce bu tutar yaklaşık 40,1 milyar avroydu. Federal Daire, düşüşü 2025'te ekonomik açıdan önemli daha fazla şirketin iflas başvurusunda bulunmuş olmasıyla açıklıyor. Her 10.000 şirket başına 54,9 iflas düştü; oran en yüksek ulaştırma ve depolamada (108,9), konaklama-yeme içme sektöründe (89,3) ve inşaat sektöründe (80,9) oldu.",
+     "Özel haneler de daha sık ödeme güçlüğüne düşüyor: Eylülde 6.585 tüketici iflası kaydedildi; bu, bir önceki yılın aynı ayına göre yüzde 7,5 daha fazla. Ocak-eylül döneminde sayı 58.929 oldu ve geçen yılın değerinin yüzde 1,9 üzerinde kaldı."
+    ],
+    "d": "Yerel mahkemeler eylülde 2.200 şirket iflas başvurusu kaydetti. En çok etkilenen sektörler ulaştırma ve depolama, konaklama-yeme içme ve inşaat oldu. Ödeme güçlüğü çeken tüketicilerin sayısı da arttı.",
+    "t": "İflaslar artıyor: eylülde şirket iflasları yüzde 13,4 arttı"
+   },
+   "at": "2026-12-11T09:07Z",
+   "h": "6dc3073ac50b",
+   "rev": [
+    "Headline: \"Pleiten nehmen zu\" and wording fine, but \"Eylül'de ... iflasları yüzde 13,4 arttı\" is acceptable; no change",
+    "\"Amtsgerichte\" rendered \"Yerel mahkemeler\" acceptable",
+    "\"Verkehr und Lagerei\" fine",
+    "\"Eylül 2025'e\" - months capitalised wrongly per TDK (months are lowercase except at sentence start; \"Eylül\" in mid-sentence should be \"eylül\")",
+    "Teaser omits that more consumers are insolvent: \"zahlungsunfähig\" rendered as \"iflasları arttı\" — acceptable but imprecise; changed to \"ödeme güçlüğü çekiyor\"",
+    "Wrong meaning: \"wirtschaftlich bedeutende Unternehmen\" rendered as \"ekonomik açıdan daha önemli sayıda şirket\" (garbled); fixed to \"ekonomik açıdan önemli daha fazla şirket\"",
+    "Month names should be lowercase in mid-sentence per TDK (Cuma günü -> cuma günü)",
+    "img.alt: Charlottenburg Amtsgericht described as the seat of the Berlin insolvency court; draft garbled the relation"
+   ],
+   "rev_dbg": [
+    8,
+    11,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin iflas mahkemesinin merkezi olan Charlottenburg Yerel Mahkemesi (Sembolik fotoğraf)"
    }
   }
  }
