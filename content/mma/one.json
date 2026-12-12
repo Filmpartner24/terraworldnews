@@ -11,7 +11,7 @@
   "de": "ONE Championship",
   "en": "ONE Championship"
  },
- "asof": "2026-12-11",
+ "asof": "2026-12-12",
  "champions": [
   {
    "div": {
@@ -98,9 +98,9 @@
    "name": "vakant",
    "country": "",
    "note": {
-    "de": "vakant – Tang Kai verlor den Titel am 10.12.2026 auf der Waage (Gewicht verpasst)",
-    "bg": "Вакантна – Танг Кай загуби титлата на кантара на 10.12.2026 (не направи теглото)",
-    "en": "Vacant – Tang Kai lost the title on the scales on 10 Dec 2026 (missed weight)"
+    "bg": "вакантна – Танг Кай загуби титлата на кантара на 10.12.2026; на 11.12. победи Баатархуу по точки, но титлата остава вакантна",
+    "de": "vakant – Tang Kai verlor den Titel am 10.12.2026 auf der Waage; am 11.12. besiegte er Baatarkhuu nach Punkten, der Titel bleibt vakant",
+    "en": "vacant – Tang Kai lost the title on the scales on 10.12.2026; on 11.12 he beat Baatarkhuu on points, but the title remains vacant"
    }
   },
   {
@@ -149,26 +149,50 @@
    }
   }
  ],
- "upcoming": [
+ "upcoming": [],
+ "results": [
   {
    "date": "2026-12-11",
-   "place": "Bangkok, Thailand",
+   "place": "Lumpinee-Stadion, Bangkok, Thailand",
    "f1": "Tang Kai",
    "f2": "Enkh-Orgil Baatarkhuu",
+   "res": {
+    "bg": "единодушно съдийско решение",
+    "de": "einstimmige Punktentscheidung",
+    "en": "unanimous decision"
+   },
    "div": {
     "bg": "Категория перо",
     "de": "Federgewicht",
     "en": "Featherweight"
    },
    "title": {
-    "bg": "The Inner Circle 42 (Лумпини) – мач за световната титла (преместен от ONE 174)",
-    "de": "The Inner Circle 42 (Lumpinee) – WM-Titelkampf (verlegt von ONE 174)",
-    "en": "The Inner Circle 42 (Lumpinee) – world title fight (moved from ONE 174)"
+    "bg": "The Inner Circle 42 – главен мач (титлата остава вакантна)",
+    "de": "The Inner Circle 42 – Hauptkampf (Titel bleibt vakant)",
+    "en": "The Inner Circle 42 – main event (title remains vacant)"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "place": "Lumpinee-Stadion, Bangkok, Thailand",
+   "f1": "Jonathan Di Bella",
+   "f2": "Wang Junguang",
+   "res": {
+    "bg": "единодушно съдийско решение",
+    "de": "einstimmige Punktentscheidung",
+    "en": "unanimous decision"
    },
-   "note": "ONE 174 in Shanghai (12.12.) abgesagt, neu für 26.03.2027 in Doha angesetzt; Tang Kai verpasste beim Wiegen das Gewicht und verlor den Titel – laut ONE kann nur Baatarkhuu den vakanten Titel gewinnen"
-  }
- ],
- "results": [
+   "div": {
+    "bg": "Сламена категория (кикбокс)",
+    "de": "Strohgewicht (Kickboxen)",
+    "en": "Strawweight (kickboxing)"
+   },
+   "title": {
+    "bg": "The Inner Circle 42 – мач за световната титла (защита)",
+    "de": "The Inner Circle 42 – WM-Titelkampf (Titelverteidigung)",
+    "en": "The Inner Circle 42 – world title fight (defence)"
+   }
+  },
   {
    "date": "2026-12-02",
    "place": "Yokohama Buntai, Yokohama, Japan",
@@ -276,6 +300,14 @@
   }
  ],
  "src": [
+  {
+   "n": "ONE Championship – The Inner Circle 42 Main Event Result (11.12.2026)",
+   "u": "https://www.onefc.com/news/the-inner-circle-42-main-event-result-tang-kai-grinds-out-decision-over-enkh-orgil-baatarkhuu/"
+  },
+  {
+   "n": "ONE Championship – The Inner Circle 42 Co-Main Event Result (11.12.2026)",
+   "u": "https://www.onefc.com/news/the-inner-circle-42-co-main-event-result-jonathan-di-bella-rallies-past-wang-junguang-retains-one-world-title/"
+  },
   {
    "n": "ONE Championship – The Inner Circle 42 Weigh-In Results (10.12.2026)",
    "u": "https://www.onefc.com/news/weigh-in-results-tang-kai-loses-featherweight-gold-on-the-scales-baatarkhuu-di-bella-and-wang-pass-with-flying-colors-at-the-inner-circle-42/"
