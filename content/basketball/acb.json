@@ -8,7 +8,7 @@
   "tr": "Liga Endesa (İspanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-11",
+ "asof": "2026-12-12",
  "tables": [
   {
    "name": {},
@@ -24,7 +24,7 @@
     {
      "team": "La Laguna Tenerife",
      "w": 8,
-     "l": 2,
+     "l": 3,
      "pf": 883,
      "pa": 797
     },
@@ -72,7 +72,7 @@
     },
     {
      "team": "FIATC Girona",
-     "w": 5,
+     "w": 6,
      "l": 5,
      "pf": 877,
      "pa": 938
@@ -93,7 +93,7 @@
     },
     {
      "team": "Kids&Us Manresa",
-     "w": 4,
+     "w": 5,
      "l": 6,
      "pf": 898,
      "pa": 977
@@ -122,7 +122,7 @@
     {
      "team": "Recoletas Salud San Pablo Burgos",
      "w": 3,
-     "l": 7,
+     "l": 8,
      "pf": 888,
      "pa": 916
     },
@@ -238,13 +238,19 @@
    "t1": "FIATC Girona",
    "t2": "Recoletas Salud San Pablo Burgos",
    "date": "2026-12-11",
-   "time": "20:00"
+   "ft": [
+    101,
+    99
+   ]
   },
   {
    "t1": "La Laguna Tenerife",
    "t2": "Kids&Us Manresa",
    "date": "2026-12-11",
-   "time": "21:00"
+   "ft": [
+    91,
+    97
+   ]
   },
   {
    "t1": "Río Breogán",
@@ -279,6 +285,14 @@
  ],
  "src": [
   {
+   "n": "Solobasket – Jassel Pérez decide en la prórroga: FIATC Girona gana al San Pablo Burgos (101-99) (12.12.2026)",
+   "u": "https://www.solobasket.com/liga-endesa/jassel-perez-girona-burgos-101-99-prorroga"
+  },
+  {
+   "n": "Teleprensa/Europa Press – Kids&Us Manresa remonta en La Laguna y sigue lanzado (91-97) (11.12.2026)",
+   "u": "https://www.teleprensa.com/deportes/cronica-kids-us-manresa-remonta-laguna-sigue-lanzado/202612112232172579659.html"
+  },
+  {
    "n": "Europa Press/Teleprensa – Surne Bilbao y UCAM Murcia ganan duelos directos a Río Breogán y Unicaja (10.12.2026)",
    "u": "https://www.teleprensa.com/deportes/cronica-surne-bilbao-ucam-murcia-ganan-duelos-directos-rio-breogan-unicaja/202612102217182578771.html"
   },
@@ -301,10 +315,6 @@
   {
    "n": "ACB – Clasificación Liga Endesa 2026/27 (nach den Dienstagsspielen des 11. Spieltags, abgerufen 09.12.2026)",
    "u": "https://acb.com/es/liga/clasificacion"
-  },
-  {
-   "n": "Gigantes – Liga Endesa: Resultados y calendario jornada 11/12 (actualizado 09.12.2026)",
-   "u": "https://www.gigantes.com/liga-endesa/"
   }
  ],
  "img": {

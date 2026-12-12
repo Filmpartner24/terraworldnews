@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-11",
+ "asof": "2026-12-12",
  "tables": [
   {
    "name": {
@@ -187,33 +187,6 @@
  ],
  "matches": [
   {
-   "t1": "Orlando Magic",
-   "t2": "Chicago Bulls",
-   "date": "2026-12-10",
-   "ft": [
-    101,
-    106
-   ]
-  },
-  {
-   "t1": "Washington Wizards",
-   "t2": "Indiana Pacers",
-   "date": "2026-12-10",
-   "ft": [
-    106,
-    105
-   ]
-  },
-  {
-   "t1": "Philadelphia 76ers",
-   "t2": "Detroit Pistons",
-   "date": "2026-12-10",
-   "ft": [
-    93,
-    110
-   ]
-  },
-  {
    "t1": "Brooklyn Nets",
    "t2": "New Orleans Pelicans",
    "date": "2026-12-10",
@@ -298,7 +271,10 @@
    "t1": "Boston Celtics",
    "t2": "San Antonio Spurs",
    "date": "2026-12-12",
-   "time": "02:00"
+   "ft": [
+    94,
+    84
+   ]
   },
   {
    "t1": "Memphis Grizzlies",
@@ -359,15 +335,21 @@
    "t2": "Toronto Raptors",
    "date": "2026-12-13",
    "time": "21:30"
-  },
-  {
-   "t1": "Indiana Pacers",
-   "t2": "Detroit Pistons",
-   "date": "2026-12-13",
-   "time": "23:00"
   }
  ],
  "src": [
+  {
+   "n": "ESPN – NBA Scoreboard 11.12.2026 (NBA-Cup-Finale Celtics – Spurs 94:84, zählt nicht zur Tabelle; Daten-Schnittstelle, abgerufen 12.12.2026)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261211"
+  },
+  {
+   "n": "ESPN – NBA Standings 2026-27 (unverändert seit den Spielen vom 10.12.2026; Daten-Schnittstelle, abgerufen 12.12.2026)",
+   "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
+  },
+  {
+   "n": "ESPN – NBA Scoreboard 12.–14.12.2026 (Anwurfzeiten UTC, umgerechnet MEZ)",
+   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261212"
+  },
   {
    "n": "ESPN – NBA Scoreboard 10.12.2026 (13 Spiele, Endergebnisse, Daten-Schnittstelle, abgerufen 11.12.2026)",
    "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210"
@@ -387,18 +369,6 @@
   {
    "n": "ESPN – NBA Scoreboard 13.12.2026 (Anwurfzeiten UTC, umgerechnet MEZ)",
    "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213"
-  },
-  {
-   "n": "ESPN – NBA Standings 2026-27 (unverändert, keine Spiele am 09.12.2026; Daten-Schnittstelle, abgerufen 10.12.2026)",
-   "u": "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
-  },
-  {
-   "n": "ESPN – NBA Scoreboard 09.12.2026 (spielfreier Tag, abgerufen 10.12.2026)",
-   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261209"
-  },
-  {
-   "n": "ESPN – NBA Scoreboard 08.12.2026 (NBA-Cup-Halbfinals, Endergebnisse, Daten-Schnittstelle, abgerufen 09.12.2026)",
-   "u": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261208"
   }
  ],
  "img": {
