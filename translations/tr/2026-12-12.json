@@ -22,6 +22,62 @@
     "img.alt": "Hamburg'da aşırı sağa karşı gösteri, Ocak 2024 (Arşiv fotoğrafı)"
    }
   },
+  "airline-datenlecks-lot-apexx-2026-12-12-b2100": {
+   "L": {
+    "body": [
+     "Avrupalı havayollarına yönelik siber saldırı dalgası cumartesi günü Polonya'nın LOT'una da ulaştı. Ana şirket Polska Grupa Lotnicza (PGL) tarafından yapılan açıklamaya göre, LOT için şikâyet ve tazminat taleplerini işleyen harici bir hizmet sağlayıcıya saldırı düzenlendi. Açıklamaya göre saldırganlar, bu hizmet sağlayıcının erişim bilgilerini kullanarak havayolu verilerinin bir bölümüne eriştiler. PGL'ye göre erişim hemen engellendi, ancak saldırganlar bazı verileri daha önce indirmişti. PGL sözcüsü Bartłomiej Zdanowicz, kaç yolcunun etkilendiğinin hâlâ analiz edildiğini söyledi. Olay, Polonya veri koruma kurumuna bildirildi.",
+     "Daha önce birkaç havayolu, Londra merkezli ödeme hizmeti sağlayıcısı APEXX'te veri sızıntısı yaşandığını bildirmişti. Reuters'e göre Ryanair'de yaklaşık 500.000 yolcu etkilendi; isimler, iletişim bilgileri ve rezervasyon numaraları ele geçirildi, ödeme bilgileri ise ele geçirilmedi. Jet2'de yaklaşık 75.000 müşteri söz konusu, bunlardan 23'ünün ödeme bilgileri de ele geçirildi. Virgin Atlantic yaklaşık 100 kişinin etkilendiğini bildirdi. Ryanair, olayın APEXX sistemlerinde yaşandığını ve kendi bilgi işlem sistemlerini etkilemediğini vurguladı; şirketin açıklamasına göre Ryanair ödemeleri şimdilik bu hizmet sağlayıcı üzerinden yapılmıyor.",
+     "Wizz Air ise bundan bağımsız olarak, birkaç müşteri hesabına yetkisiz erişim olduğunu ve e-posta adreslerinin ifşa edildiğini bildirdi; müşterilerin şifrelerini değiştirmesi isteniyor. Otel zinciri Premier Inn de rezervasyon verilerine erişimi inceliyor. Saldırıların arkasında kimin olduğu belirsiz. LOT, etkilenenlere şifrelerini değiştirmelerini ve dolandırıcılık girişimlerine karşı dikkatli olmalarını tavsiye ediyor."
+    ],
+    "d": "Havayollarına yönelik veri sızıntıları zinciri genişliyor: Polonya'nın LOT'u bir hizmet sağlayıcıya saldırı bildirdi. Ryanair, Jet2 ve Virgin Atlantic'te 575.000'den fazla müşteri etkilendi.",
+    "t": "Ryanair ve Jet2'den sonra hackerlar LOT yolcularının verilerini de ele geçirdi"
+   },
+   "at": "2026-12-12T19:31Z",
+   "h": "2194e876f67d",
+   "rev": [
+    "Teaser: the German says an attack on a service provider was reported by LOT, but the draft reads awkwardly (\"bir hizmet sağlayıcıya saldırı bildirdi\"); this is acceptable, so left unchanged.",
+    "Hedge \"Wie viele Passagiere betroffen sind\" is correctly rendered with attribution; no change needed.",
+    "\"Polska Grupa Lotnicza\" is a proper name, so \"Lotnicza\" stays.",
+    "Minor: \"PGL Sözcüsü\" capitalisation: \"sözcüsü\" should be lowercase per TDK."
+   ],
+   "rev_dbg": [
+    4,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "LOT Polish Airlines'a ait bir Boeing 787 (Sembolik fotoğraf)"
+   }
+  },
+  "bahn-baufahrplaene-crumbach-2026-12-12-b2100": {
+   "L": {
+    "body": [
+     "Brandenburg Ulaştırma Bakanı Robert Crumbach, inşaat çalışmaları sırasında geçerli olacak tarifelerin geç hazırlanması nedeniyle Deutsche Bahn’ı sert biçimde eleştirdi. Crumbach, Alman Basın Ajansı’na (dpa) göre “Bu artık bir aksaklık değil, başarısızlık” dedi. Bahn’ın altyapı iştiraki DB InfraGO’nun açıklamasına göre yaklaşık 1.400 hat için inşaat çalışmaları sırasında geçerli olan tarifeler hâlâ eksik.",
+     "Crumbach’a göre ocak ayı sonuna kadar inşaat tarifelerinin ancak üçte ikisine yakını hazır olacak. Crumbach, yolcuların zamanında bilgi sahibi olabilmesi için ulaşım şirketlerinin mümkün olan en kısa sürede bilgilendirilmesini talep ediyor: “Bu en azından yapılması gereken.” Haberi ilk olarak “Nordkurier” vermişti.",
+     "DB InfraGO “önemli gecikmeler” nedeniyle özür diledi. Şirket bunun nedeni olarak tarife sistemlerinin Avrupa standardına geçişi sırasında yaşanan teknik sorunları gösteriyor. Ülke genelindeki tarife değişikliği bu pazar, 13 Aralık’ta yapılacak."
+    ],
+    "d": "Pazar günü yapılacak tarife değişikliğine kısa süre kala yaklaşık 1.400 hat için inşaat dönemi tarifeleri hâlâ eksik. DB InfraGO özür diledi ve BT sistemine geçişteki sorunlara işaret etti.",
+    "t": "“Bu bir başarısızlık”: Brandenburg Bahn’ı eleştirdi, 1.400 inşaat tarifesi eksik"
+   },
+   "at": "2026-12-12T19:31Z",
+   "h": "86cd0b9e824f",
+   "rev": [
+    "Headline: \"Bahn'ı eleştirdi\" lacks the German dash structure; \"Brandenburg\" is fine, but headline is acceptable. No change needed.",
+    "Teaser: \"Pazar günkü\" is incorrect spelling/grammar; should be \"Pazar günü yapılacak\".",
+    "Teaser: \"BT sistemine geçiş\" – German says IT-Umstellung; \"BT geçişi\" is more accurate, and \"dikkat çekti\" is a weaker rendering of \"verweist auf\" but acceptable.",
+    "Body: \"Ulaştırma Bakanı\" is fine; \"Alman Basın Ajansı'na (dpa) göre\" attribution is fine.",
+    "Body: \"Bu artık bir aksaklık değil, başarısızlık\" is fine.",
+    "Body: Sentence with \"1.400 hat\" repeats \"inşaat çalışmaları sırasında geçerli olan tarifeler\" – acceptable."
+   ],
+   "rev_dbg": [
+    6,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin Ana Garı’nda RE1 bölgesel ekspres treni (Sembolik fotoğraf)"
+   }
+  },
   "bahn-hamburg-berlin-puenktlichkeit-2026-12-12-b0800": {
    "L": {
     "body": [
@@ -69,6 +125,30 @@
    "x": {
     "img.alt": "Aeroflot'a ait Tupolev Tu-134A (sembolik fotoğraf, arşiv)",
     "kl": "Berlin"
+   }
+  },
+  "bulgarien-hilfe-serbien-barich-2026-12-12-b2100": {
+   "L": {
+    "body": [
+     "Belgrad'ın güneybatısındaki Barič'te bulunan „Prva Iskra“ patlayıcı fabrikasındaki patlamaların ardından Bulgaristan komşu ülkeye yardım teklif etti. Başbakan Rumen Radev, Sırbistan'ın vekil devlet başkanı olan Meclis Başkanı Aleksandar Čupić'e telefonda yaraları askeri nakliye uçaklarıyla Bulgaristan'a getireceklerine ve orada tedavi edeceklerine söz verdi. Radev X'te „İyi komşuluk ruhuyla Bulgaristan bu ağır anda Sırbistan'ın yanındadır“ yazdı. Cumhurbaşkanı Iliana Yotova da Bulgaristan'ın gerekli yardımı yapmaya hazır olduğunu söyledi.",
+     "Bulgaristan'ın Sırbistan Büyükelçisi Angel Angelov akşam BNT kanalında, Bulgaristan'ın yardım teklif eden ilk ülkeler arasında olduğunu söyledi. Angelov'a göre Belgrad ise durumun tek başına yönetilebileceğini belirtiyor ve AB kriz mekanizması üzerinden yardım talep etmedi. Angelov 11 ölü ve 1772 yaralı olduğunu açıkladı; arama çalışmaları sürdüğü için kurban sayısının büyük olasılıkla artacağını söyledi. Şu ana kadarki bilgilere göre Bulgar vatandaşları kurbanlar arasında değil.",
+     "Bulgaristan Dışişleri Bakanlığı, felaket bölgesine ve Obrenovac belediyesine seyahatten kaçınılmasını, yakın çevrede mümkün olduğunca az dışarıda bulunulmasını, pencerelerin kapalı tutulmasını ve yetkililerin talimatlarına uyulmasını önerdi. Belgrad'daki büyükelçiliğe mesai saatleri dışında da ulaşılabiliyor. Sırbistan pazar günü üç günlük ulusal yas ilan ediyor."
+    ],
+    "d": "Başbakan Radev askeri uçaklar ve Bulgaristan'da tedavi önerdi. Büyükelçi Angelov'a göre Belgrad şimdiye kadar tek başına idare ediyor. Dışişleri Obrenovac'a seyahat etmemeyi öneriyor.",
+    "t": "Belgrad yakınlarında patlama: Bulgaristan yardım teklif etti, Sırbistan şimdilik tek başına başa çıkmak istiyor"
+   },
+   "at": "2026-12-12T19:31Z",
+   "flag": [
+    "Titel zu lang (111 Zeichen)"
+   ],
+   "h": "2d0c25e52c4b",
+   "rev_dbg": [
+    8,
+    7,
+    0
+   ],
+   "x": {
+    "img.alt": "Bulgaristan'ın Belgrad Büyükelçiliği (Arşiv fotoğrafı)"
    }
   },
   "bundesliga-samstag-bvb-koeln-2026-12-12-b1830": {
@@ -236,6 +316,90 @@
    ],
    "x": {
     "img.alt": "TERRA WORLD NEWS başlık görseli"
+   }
+  },
+  "frei-familienentlastung-spd-2026-12-12-b2100": {
+   "L": {
+    "body": [
+     "Birlik Grubu Başkanı Thorsten Frei (CDU), ailelere yönelik vergi rahatlamalarının 1 Ocak'ta yürürlüğe girebilmesi için Bundestag'ın bu yılki son oturum haftasında kabul edilmesini istiyor. Frei, “Neue Osnabrücker Zeitung”a yaptığı açıklamada, “Gelecek hafta Bundestag'da temel muafiyet tutarının, çocuk muafiyet tutarının ve çocuk parasının artırılmasını kabul edebiliriz” dedi. “Top SPD'de.”",
+     "Diğer hususların yanı sıra daha yüksek bir zenginler vergisini de öngören planlanan gelir vergisi reformu henüz kabul edilmedi. AFP'ye göre Birlik, yüksek üst gelir vergisi oranına yalnızca koalisyonun kararlaştırılan işgücü piyasası reformunu da kabul etmesi hâlinde onay verecek. Reform, iş güvencesinin gevşetilmesini ve belirli süreli sözleşmelerin iki yıl yerine dört yıla kadar yapılabilmesini içeriyor.",
+     "Frei, her iki projenin yaz aylarında birbirine bağlanmış olduğunu hatırlattı. Frei'ye göre, bir uzlaşmayı kolaylaştırmak için Birlik, SPD'ye gelir vergisi kanununun ayrıştırılmasını önermiş. Frei, zamanında bir uzlaşma sağlanmazsa vergi reformunun gecikmeli olarak ve geriye dönük yürürlüğe gireceğini belirtti."
+    ],
+    "d": "Birlik Grubu Başkanı Frei, yüksek vergi muafiyeti tutarlarının ve artırılmış çocuk parasının gelecek hafta Bundestag'dan geçmesini istiyor. Vergi reformu, işgücü piyasası reformları tartışmasına takılı.",
+    "t": "Frei, çocuk parası ve vergi muafiyeti artışının Noel'den önce kabul edilmesini istiyor"
+   },
+   "at": "2026-12-12T19:31Z",
+   "h": "9b94469b3a3d",
+   "rev": [
+    "Headline: 'vergi muafiyeti artışı' is vague, and 'Freibeträge' (allowances) plus the Kindergeld increase are not rendered precisely; it also lacks 'Entlastung'",
+    "'Reichensteuer' rendered as 'zenginlik vergisi' (wealth tax), which is a different tax; should be 'zenginler vergisi'",
+    "'Kündigungsschutz' rendered as 'işten çıkarma koruması' (unnatural); standard term is 'kıdem/iş güvencesi'; 'işten çıkarma korumasının' changed to 'iş güvencesinin'",
+    "Second sentence of the quote is attributed twice with 'Frei' in a clumsy way",
+    "Indirect speech: 'Frei'ye göre' + past tense in the third paragraph; Frei's final statement is correctly attributed, but 'hatırlattı' sentence is a plain statement of a claim (the 'seien' clause), so "
+   ],
+   "rev_dbg": [
+    5,
+    6,
+    0
+   ],
+   "x": {
+    "img.alt": "Thorsten Frei (Arşiv fotoğrafı)"
+   }
+  },
+  "g20-miami-trump-xi-erdogan-vietnam-2026-12-12-b2100": {
+   "L": {
+    "body": [
+     "ABD Başkanı Donald Trump, önümüzdeki hafta Miami yakınlarındaki golf tesisinde düzenlenecek G20 zirvesinde Çin Devlet Başkanı Xi Jinping ile küçük çaplı bir akşam yemeği verecek. Haber ajansı AP, bunu sözcü Anna Kelly'ye dayandırarak bildirdi. Salı günkü yemeğin, Xi'nin Kasım ayında Shenzhen'de Trump'ı davet ettiği öğle yemeğine karşı bir iade ziyareti olarak görülüyor. Trump, pazartesi akşamı tüm zirve katılımcılarını bir akşam yemeğine davet ediyor.",
+     "ABD hükümet yetkililerine göre Çin ile daha kapsamlı müzakereler planlanmıyor; kapsamlı bir ticaret anlaşmasının mümkün olmadığı değerlendiriliyor. Ancak iki taraf, 10 Ocak'ta sona erecek ticaret barışını uzatmak istiyor. Ayrıca Trump'ın Türkiye Cumhurbaşkanı Recep Tayyip Erdoğan ile görüşmesi bekleniyor; Hindistan ile ticaret konusunda da bir açıklama yapılması mümkün.",
+     "Ayrıca Trump'ın Vietnam ile bir ticaret anlaşması imzalaması bekleniyor; ABD'li yetkililer ayrıntı vermedi. AP'ye göre Hanoi, birkaç gün önce Trump Organization'ın lisansladığı 920 milyon dolarlık Trump Tower projesini hızlandırmıştı. Gündemde büyüme ve düzenlemelerin azaltılması, enerji üretimi ve yapay zeka yer alıyor."
+    ],
+    "d": "Beyaz Saray, Miami yakınlarındaki golf tesisinde yapılacak G20 zirvesi öncesi ilk ayrıntıları açıkladı: Çin lideriyle yemek, Vietnam ile ticaret anlaşması. Büyük bir atılım beklenmiyor.",
+    "t": "Miami'deki G20: Trump'ın Xi ile yemeği, Erdoğan görüşmesi ve Vietnam anlaşması planda"
+   },
+   "at": "2026-12-12T19:31Z",
+   "h": "1a6c87dcf364",
+   "rev": [
+    "Headline exceeds 90 characters and is clumsy",
+    "Dinner/lunch relation: 'Gegenbesuch' rendered awkwardly ('karşılık bir ziyaret'); 'ausrichten' = host, 'veriyor' fine",
+    "'Essen am Dienstag gilt als' – fine; 'Beide Seiten wollen' fine",
+    "Body 2: 'Ancak iki taraf' fine; 'ticaret barışı' acceptable"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Miami yakınlarındaki Doral golf tesisi (Arşiv fotoğrafı)",
+    "kl": "ABD"
+   }
+  },
+  "gladbach-frankfurt-2-2-2026-12-12-b2100": {
+   "L": {
+    "body": [
+     "Puan durumunda sonuncu olan Borussia Mönchengladbach ile Eintracht Frankfurt, Bundesliga'nın 13. haftasında 2-2 (1-1) berabere kaldı. Florian Neuhaus, 6. dakikada ev sahibi takımı öne geçirdi; şutu Frankfurt'un oyuncusu Maluze'ye çarparak yön değiştirdi. Younes Ebnoutalib, 36. dakikada Farès Chaïbi'nin kullandığı kornerin ardından skoru eşitledi.",
+     "67. dakikada henüz 17 yaşındaki Wael Mohya, Lilian Brassier'i bireysel hareketle geçti ve dar açıdan attığı golle skoru 2-1 yaptı. Sakatlanan kaptan Robin Koch'un yerine oynayan Maluze, 79. dakikada Can Uzun'un kullandığı kornerin ardından kafayla Bundesliga'daki ilk golünü atarak skoru 2-2'ye getirdi. Bundan önce Jonathan Burkardt'ın şutu direkten dönmüştü; 87. dakikada Elias Baum, Neuhaus'un şutunu çizgiden çıkardı.",
+     "Daha önce Gladbach'ı çalıştıran teknik direktör Adi Hütter'in takımı Eintracht, böylece sekiz resmi maçtır yenilmiyor. hessenschau'ya göre Frankfurt şimdilik altıncı sırada. Alexander Blessin yönetimindeki Gladbach ise bir puana rağmen son sırada kalmayı sürdürüyor."
+    ],
+    "d": "Borussia Mönchengladbach, cumartesi akşamı oynanan maçta Eintracht Frankfurt ile 2-2 berabere kaldı. Frankfurt'un oyuncusu Maluze, Mohya'nın bireysel golünün ardından kafayla beraberliği yakaladı.",
+    "t": "Büyük maç: Sonuncu Gladbach, Frankfurt'u 2-2 tuttu – 17 yaşındaki Mohya attı"
+   },
+   "at": "2026-12-12T19:31Z",
+   "h": "c6bf3fd2f3fd",
+   "rev": [
+    "Headline: 'Topspiel' rendered as 'Zirvedeki maç' (top of table) – should be 'Zirve maçı' / 'Büyük maç'; also 'Mohya attı' ok",
+    "Teaser: 'Solo-Treffer' is by Mohya, fine; but 'Mohya'nın bireysel golünün' ok",
+    "Brassier's Turkish suffix: 'Brassier'yi' wrong -> 'Brassier'i'",
+    "'Zuvor hatte Burkardt nur den Pfosten getroffen' – 'şutu direkten dönmüştü' acceptable",
+    "Hütter sentence: 'seit acht Pflichtspielen ungeschlagen' fine"
+   ],
+   "rev_dbg": [
+    5,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Mönchengladbach'taki Borussia-Park (Arşiv fotoğrafı)"
    }
   },
   "grossbrand-tegel-egellsstrasse-2026-12-12-b1100": {
@@ -582,6 +746,32 @@
     "img.alt": "Sembolik fotoğraf"
    }
   },
+  "psg-paris-fc-derby-2-0-2026-12-12-b2100": {
+   "L": {
+    "body": [
+     "Paris Saint-Germain, Ligue 1'in 14. haftasında Parc des Princes'te şehir rakibi Paris FC'yi 2-0 (ilk yarı 2-0) yendi. Vitinha, Maxime Lopez'in topa elle müdahale etmesinin ardından 10. dakikada penaltıyı gole çevirdi. Quentin Ndjantou, Ferran Torres'in pasıyla 42. dakikada farkı ikiye çıkardı.",
+     "L'essentiel'in haberine göre şampiyon, kadrosunun asıl oyuncularının büyük bölümü olmadan rahat bir galibiyet aldı. PSG, 14 maçta topladığı 35 puanla, ikisi de 24 puanda bulunan Olympique Marseille ve Paris FC'nin 11 puan önünde yer alıyor. Marseille pazar günü Lyon deplasmanında oynayacak.",
+     "Teknik direktör Liam Rosenior'un çalıştırdığı Paris FC için bu, sezonun dördüncü yenilgisi oldu. Takım buna rağmen ligin üst sıralarında kalmayı sürdürüyor."
+    ],
+    "d": "Paris Saint-Germain, şehir rakibi Paris FC'yi 2-0 yendi. Vitinha penaltıdan, Quentin Ndjantou da açık oyundan ilk yarıda gol attı; PSG 35 puana yükseldi.",
+    "t": "Ligue 1: PSG, Paris derbisini 2-0 kazandı ve farkı 11 puana çıkardı"
+   },
+   "at": "2026-12-12T19:30Z",
+   "h": "df16a6a70f39",
+   "rev": [
+    "Teaser: 'Quentin Ndjantou da bir gol attı' does not match the German, which says both scorers scored before the break; the wording was awkward and 'liderliğini sürdürüyor' was an addition",
+    "'Olympique Marseille' is a proper name, so it stays as is (no change needed)",
+    "'farkı ikiye çıkardı' is correct; 'Stammkräfte' was rendered as 'ilk 11 oyuncuları', which is imprecise and was changed to 'ilk 11'in büyük bölümü' → 'sürekli forma giyen oyuncuların büyük bölümü'"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Paris'te Parc des Princes (Arşiv fotoğrafı)"
+   }
+  },
   "serbien-explosion-baric-2026-12-12-b1830": {
    "L": {
     "body": [
@@ -681,6 +871,28 @@
    ],
    "x": {
     "img.alt": "Arşiv fotoğrafı"
+   }
+  },
+  "tempelhof-ordnungsamt-elektroautos-brand-2026-12-12-b2100": {
+   "L": {
+    "body": [
+     "Cumartesiye bağlayan gece Tempelhofer Damm üzerindeki Tempelhof-Schöneberg Bezirksamt otoparkında Ordnungsamt'a ait üç elektrikli otomobil tamamen yandı. Berlin Polisi'nin verdiği bilgiye göre bir tanık yanan araçları saat 2:50 sıralarında fark etti. Araçlar o sırada şarj istasyonlarına bağlıydı.",
+     "İtfaiye alevleri söndürdü, ancak üç otomobilin tamamen yanmasını önleyemedi. Orada şarj olan diğer iki elektrikli araçtan biri sıcaktan zarar gördü. dpa'nın edindiği bilgilere göre kimse yaralanmadı; hasarın boyutuna ilişkin başlangıçta bilgi verilmedi.",
+     "Çevrede şüpheliler için hemen yapılan arama sonuçsuz kaldı. Kundaklama şüphesiyle yürütülen soruşturmayı Eyalet Kriminal Dairesi'nin Polizeilicher Staatsschutz birimi devraldı. Bir polis sözcüsünün verdiği bilgiye göre yangının kesin nedeni şimdiye kadar belirlenemedi."
+    ],
+    "d": "Araçlar gece, bölge belediyesine ait otoparktaki şarj istasyonlarında tamamen yandı. Polis kundaklama şüphesiyle soruşturma yürütüyor; yaralanan olmadı.",
+    "t": "Tempelhof: Ordnungsamt'ın üç elektrikli aracı yandı, Staatsschutz soruşturuyor"
+   },
+   "at": "2026-12-12T19:31Z",
+   "h": "168e79fcdd0d",
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin'de Tempelhofer Damm (Sembolik fotoğraf)",
+    "kl": "Berlin"
    }
   },
   "trump-memo-ki-cyberabwehr-bundesbehoerden-2026-12-12-b1530": {
