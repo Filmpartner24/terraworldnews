@@ -10,7 +10,7 @@
   "de": "World Boxing Association",
   "en": "World Boxing Association"
  },
- "asof": "2026-12-11",
+ "asof": "2026-12-12",
  "champions": [
   {
    "div": {
@@ -19,12 +19,12 @@
     "en": "Heavyweight"
    },
    "limit": "über 90,7 kg (200 lb)",
-   "name": "Murat Gassiev",
-   "country": "Russland",
+   "name": "Anthony Joshua",
+   "country": "Großbritannien",
    "note": {
-    "bg": "Световен шампион; Усик се отказа от титлата през 2026",
-    "de": "Weltmeister (World); Usyk legte den Titel 2026 nieder",
-    "en": "World champion; Usyk vacated in 2026"
+    "de": "Super-Champion seit 11.12.2026 (Sieg gegen Tyson Fury); Weltmeister (World): Murat Gassiev (Russland) – laut ESPN hat die WBA den Kampf gegen Gassiev angeordnet",
+    "bg": "Супершампион от 11.12.2026 (победа над Тайсън Фюри); световен шампион (World): Мурат Гасиев (Русия) – според ESPN WBA е разпоредила мач срещу Гасиев",
+    "en": "Super champion since 11.12.2026 (beat Tyson Fury); World champion: Murat Gassiev (Russia) – per ESPN, the WBA has ordered a fight against Gassiev"
    }
   },
   {
@@ -255,23 +255,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-11",
-   "place": "Principality Stadium, Cardiff, Großbritannien",
-   "f1": "Tyson Fury",
-   "f2": "Anthony Joshua",
-   "div": {
-    "bg": "Тежка категория",
-    "de": "Schwergewicht",
-    "en": "Heavyweight"
-   },
-   "title": {
-    "bg": "Вакантна супертитла на WBA",
-    "de": "Vakanter WBA-Super-Titel",
-    "en": "Vacant WBA (Super) title"
-   },
-   "note": "laut Boxing News um den vakanten WBA-(Super-)Titel; Netflix laut Reuters; Ringrichter Howard Foster, Punktrichter Steve Gray, Michael Alexander und John Latham (laut FIGHT.TV, 07.12.2026, und NY Fights, 08.12.2026)"
-  },
-  {
    "date": "2026-12-12",
    "place": "Monte-Carlo, Monaco",
    "f1": "Moussa Gholam",
@@ -425,6 +408,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-11",
+   "place": "Principality Stadium, Cardiff, Großbritannien",
+   "f1": "Anthony Joshua",
+   "f2": "Tyson Fury",
+   "res": {
+    "de": "Mehrheitlich nach Punkten (116:112, 116:112, 114:114)",
+    "bg": "С решение на мнозинството (116:112, 116:112, 114:114)",
+    "en": "Majority decision (116-112, 116-112, 114-114)"
+   },
+   "div": {
+    "bg": "Тежка категория",
+    "de": "Schwergewicht",
+    "en": "Heavyweight"
+   },
+   "title": {
+    "bg": "Вакантна супертитла на WBA",
+    "de": "Vakanter WBA-Super-Titel",
+    "en": "Vacant WBA (Super) title"
+   }
+  },
   {
    "date": "2026-12-05",
    "place": "Glendale (Arizona), USA",
@@ -819,6 +823,14 @@
   {
    "n": "NY Fights, 08.12.2026",
    "u": "https://nyfights.com/boxing/fury-vs-joshua-fight-week-cardiff-netflix/"
+  },
+  {
+   "n": "Sky Sports, 12.12.2026",
+   "u": "https://www.skysports.com/boxing/news/13622824/anthony-joshua-beats-tyson-fury-to-become-three-time-world-champion-but-heavyweight-mega-fight-fails-to-ignite"
+  },
+  {
+   "n": "ESPN, 11.12.2026",
+   "u": "https://www.espn.com/boxing/story/_/id/50757572/joshua-fury-whats-next-rematch"
   }
  ]
 }
