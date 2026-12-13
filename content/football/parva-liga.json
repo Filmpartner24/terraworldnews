@@ -1816,15 +1816,21 @@
        "date": "2026-12-12",
        "team1": "Cherno More Varna",
        "team2": "Lokomotiv Plovdiv",
-       "ft": null,
+       "ft": [
+        2,
+        1
+       ],
        "note": ""
       },
       {
        "date": "2026-12-12",
        "team1": "Dunav Ruse",
        "team2": "Lokomotiv Sofia",
-       "ft": null,
-       "note": ""
+       "ft": [
+        1,
+        1
+       ],
+       "note": "n.V., i.E. 5:4"
       },
       {
        "date": "2026-12-13",
@@ -1835,8 +1841,8 @@
       },
       {
        "date": "2026-12-13",
-       "team1": "Dobrudzha Dobrich",
-       "team2": "Spartak Varna",
+       "team1": "Spartak Varna",
+       "team2": "Dobrudzha Dobrich",
        "ft": null,
        "note": ""
       },
@@ -1895,6 +1901,18 @@
     {
      "n": "Focus – Арда победи трудно Хебър, първи четвъртфиналист (11.12.2026)",
      "u": "https://www.focus-news.net/sport/3070785.html"
+    },
+    {
+     "n": "Sega – Купа на България 1/8-финали (12.12.2026)",
+     "u": "https://www.segabg.com/category-sport/kupa-na-bulgariya-18-finali-rezultati-i-programa-video-reportazhi-2"
+    },
+    {
+     "n": "Topsport – Черно море победи Локомотив Пловдив (12.12.2026)",
+     "u": "https://topsport.bg/cup/cherno-more-pobedi-lokomotiv-plovdiv-v-mach-za-kupata-na-balgariya.html"
+    },
+    {
+     "n": "Sportal.bg (13.12.2026)",
+     "u": "https://sportal.bg/news-2026121211120965505"
     }
    ]
   }
