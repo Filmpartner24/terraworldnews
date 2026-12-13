@@ -11,7 +11,7 @@
   "de": "Professional Fighters League",
   "en": "Professional Fighters League"
  },
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "champions": [
   {
    "div": {
@@ -151,23 +151,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "place": "BK Arena, Kigali, Ruanda",
-   "f1": "Shido Boris Esperança",
-   "f2": "David Samuel",
-   "div": {
-    "bg": "Полусредна категория",
-    "de": "Weltergewicht",
-    "en": "Welterweight"
-   },
-   "title": {
-    "bg": "PFL Africa – финал (главен двубой)",
-    "de": "PFL Africa – Turnierfinale (Hauptkampf)",
-    "en": "PFL Africa – tournament final (main event)"
-   },
-   "note": "Außerdem Finals: Ocheme vs. Al Kurdi (Leichtgewicht), Joseph vs. Uchegbu (Bantamgewicht)"
-  },
-  {
    "date": "2026-12-19",
    "place": "Lyon-Décines, Frankreich",
    "f1": "Taylor Lapilus",
@@ -203,6 +186,69 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-12",
+   "place": "BK Arena, Kigali, Ruanda",
+   "f1": "David Samuel",
+   "f2": "Shido Boris Esperança",
+   "res": {
+    "bg": "технически нокаут (лекарско спиране), 1-ви рунд (4:11)",
+    "de": "TKO (Abbruch durch Ringarzt), 1. Runde (4:11)",
+    "en": "TKO (doctor stoppage), round 1 (4:11)"
+   },
+   "div": {
+    "bg": "Полусредна категория",
+    "de": "Weltergewicht",
+    "en": "Welterweight"
+   },
+   "title": {
+    "bg": "PFL Africa – финал на турнира (главен двубой)",
+    "de": "PFL Africa – Turnierfinale (Hauptkampf)",
+    "en": "PFL Africa – tournament final (main event)"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "place": "BK Arena, Kigali, Ruanda",
+   "f1": "Patrick Ocheme",
+   "f2": "Hussain Al Kurdi",
+   "res": {
+    "bg": "технически нокаут (лекарско спиране), 2-ри рунд (2:30)",
+    "de": "TKO (Abbruch durch Ringarzt), 2. Runde (2:30)",
+    "en": "TKO (doctor stoppage), round 2 (2:30)"
+   },
+   "div": {
+    "bg": "Лека категория",
+    "de": "Leichtgewicht",
+    "en": "Lightweight"
+   },
+   "title": {
+    "bg": "PFL Africa – финал на турнира",
+    "de": "PFL Africa – Turnierfinale",
+    "en": "PFL Africa – tournament final"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "place": "BK Arena, Kigali, Ruanda",
+   "f1": "Raphael Uchegbu",
+   "f2": "Dwight Joseph",
+   "res": {
+    "bg": "единодушно съдийско решение (49-46, 49-46, 50-45)",
+    "de": "einstimmige Punktentscheidung (49-46, 49-46, 50-45)",
+    "en": "unanimous decision (49-46, 49-46, 50-45)"
+   },
+   "div": {
+    "bg": "Категория петел",
+    "de": "Bantamgewicht",
+    "en": "Bantamweight"
+   },
+   "title": {
+    "bg": "PFL Africa – финал на турнира",
+    "de": "PFL Africa – Turnierfinale",
+    "en": "PFL Africa – tournament final"
+   }
+  },
   {
    "date": "2026-12-11",
    "place": "Dhahran Expo, Khobar, Saudi-Arabien",
@@ -307,31 +353,13 @@
     "de": "PFL Africa: Morocco – Hauptkampf",
     "en": "PFL Africa: Morocco – main event"
    }
-  },
-  {
-   "date": "2026-09-10",
-   "place": "Japan",
-   "f1": "Razhabali Shaydullaev",
-   "f2": "AJ McKee",
-   "res": {
-    "bg": "единодушно съдийско решение (30-27, 30-27, 30-27)",
-    "de": "einstimmige Punktentscheidung (30-27, 30-27, 30-27)",
-    "en": "unanimous decision (30-27, 30-27, 30-27)"
-   },
-   "div": {
-    "bg": "Перо категория",
-    "de": "Federgewicht",
-    "en": "Featherweight"
-   },
-   "title": {
-    "bg": "Super RIZIN 5 – мач за титлите на RIZIN и PFL",
-    "de": "Super RIZIN 5 – Titelkampf um RIZIN- und PFL-Gürtel",
-    "en": "Super RIZIN 5 – RIZIN and PFL title fight"
-   },
-   "note": "Ort laut PFL Tokio, laut Uncrowned Osaka"
   }
  ],
  "src": [
+  {
+   "n": "Sherdog via Yahoo – PFL Africa 4 (12.12.2026)",
+   "u": "https://sports.yahoo.com/mma/articles/david-samuel-stops-shido-boris-221208932.html"
+  },
   {
    "n": "Sherdog – Diani upends Zouad in PFL MENA 12 headliner (11.12.2026)",
    "u": "https://www.sherdog.com/news/news/Diani-upends-Zouad-captures-170pound-title-in-PFL-MENA-12-headliner-203965"

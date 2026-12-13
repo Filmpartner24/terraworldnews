@@ -11,7 +11,7 @@
   "de": "Ultimate Fighting Championship",
   "en": "Ultimate Fighting Championship"
  },
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "champions": [
   {
    "div": {
@@ -136,40 +136,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "place": "Las Vegas, USA",
-   "f1": "Charles Oliveira",
-   "f2": "Diego Lopes",
-   "div": {
-    "bg": "Лека категория",
-    "de": "Leichtgewicht",
-    "en": "Lightweight"
-   },
-   "title": {
-    "bg": "UFC 335 – главен двубой, титла BMF",
-    "de": "UFC 335 – Hauptkampf, BMF-Titel",
-    "en": "UFC 335 – Main event, BMF title"
-   },
-   "note": "T-Mobile Arena; Oliveira verteidigt den BMF-Gürtel, Lopes debütiert im Leichtgewicht"
-  },
-  {
-   "date": "2026-12-12",
-   "place": "Las Vegas, USA",
-   "f1": "Alex Pereira",
-   "f2": "Sergei Pavlovich",
-   "div": {
-    "bg": "Тежка категория",
-    "de": "Schwergewicht",
-    "en": "Heavyweight"
-   },
-   "title": {
-    "bg": "UFC 335 – съглавен двубой (5 рунда)",
-    "de": "UFC 335 – Co-Hauptkampf (5 Runden)",
-    "en": "UFC 335 – Co-main event (5 rounds)"
-   },
-   "note": "T-Mobile Arena; kein Titelkampf"
-  },
-  {
    "date": "2027-01-16",
    "place": "American Airlines Center, Dallas, USA",
    "f1": "Yair Rodríguez",
@@ -285,9 +251,84 @@
     "en": "UFC Fight Night (Cleveland) – main event (5 rounds)"
    },
    "note": "Co-Hauptkampf: Cody Garbrandt gegen Carlos Vera (Garbrandts Rücktrittskampf)"
+  },
+  {
+   "date": "2027-02-20",
+   "place": "Kia Center, Orlando, USA",
+   "f1": "Sean Strickland",
+   "f2": "Nassourdine Imavov",
+   "div": {
+    "bg": "Средна категория",
+    "de": "Mittelgewicht",
+    "en": "Middleweight"
+   },
+   "title": {
+    "bg": "UFC 337 – главен двубой, мач за титлата",
+    "de": "UFC 337 – Hauptkampf, Titelkampf",
+    "en": "UFC 337 – Main event, title fight"
+   },
+   "note": "Rückkampf; erste Titelverteidigung in Stricklands zweiter Amtszeit"
+  },
+  {
+   "date": "2027-02-20",
+   "place": "Kia Center, Orlando, USA",
+   "f1": "Jorge Masvidal",
+   "f2": "Mike Perry",
+   "div": {
+    "bg": "не е обявена",
+    "de": "nicht angegeben",
+    "en": "not announced"
+   },
+   "title": {
+    "bg": "UFC 337 – съглавен двубой",
+    "de": "UFC 337 – Co-Hauptkampf",
+    "en": "UFC 337 – Co-main event"
+   }
   }
  ],
  "results": [
+  {
+   "date": "2026-12-12",
+   "place": "T-Mobile Arena, Las Vegas, USA",
+   "f1": "Diego Lopes",
+   "f2": "Charles Oliveira",
+   "res": {
+    "bg": "нокаут, 1-ви рунд (0:58)",
+    "de": "KO, 1. Runde (0:58)",
+    "en": "KO, round 1 (0:58)"
+   },
+   "div": {
+    "bg": "Лека категория",
+    "de": "Leichtgewicht",
+    "en": "Lightweight"
+   },
+   "title": {
+    "bg": "UFC 335 – главен двубой, титла BMF",
+    "de": "UFC 335 – Hauptkampf, BMF-Titel",
+    "en": "UFC 335 – Main event, BMF title"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "place": "T-Mobile Arena, Las Vegas, USA",
+   "f1": "Alex Pereira",
+   "f2": "Sergei Pavlovich",
+   "res": {
+    "bg": "нокаут (удари), 2-ри рунд (2:28)",
+    "de": "KO (Schläge), 2. Runde (2:28)",
+    "en": "KO (punches), round 2 (2:28)"
+   },
+   "div": {
+    "bg": "Тежка категория",
+    "de": "Schwergewicht",
+    "en": "Heavyweight"
+   },
+   "title": {
+    "bg": "UFC 335 – съглавен двубой",
+    "de": "UFC 335 – Co-Hauptkampf",
+    "en": "UFC 335 – Co-main event"
+   }
+  },
   {
    "date": "2026-12-05",
    "place": "Riad, Saudi-Arabien",
@@ -584,6 +625,14 @@
   }
  ],
  "src": [
+  {
+   "n": "UFC.com – UFC 337 (12.12.2026)",
+   "u": "https://www.ufc.com/news/sean-strickland-defends-middleweight-title-against-nassourdine-imavov-orlando-jorge-masvidal-mike-perry"
+  },
+  {
+   "n": "AP via WRAL – UFC 335 (13.12.2026)",
+   "u": "https://www.wral.com/news/ap/13e59-diego-lopes-knocks-out-charles-oliveira-in-58-seconds-to-win-the-bmf-title-at-ufc-335/"
+  },
   {
    "n": "MMA Knockout (SI) via Yahoo Sports – UFC announces three new fights for UFC Sydney card (07.12.2026)",
    "u": "https://sports.yahoo.com/mma/articles/ufc-announces-three-fights-next-151226172.html"
