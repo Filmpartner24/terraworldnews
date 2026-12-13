@@ -10,7 +10,7 @@
   "de": "World Boxing Association",
   "en": "World Boxing Association"
  },
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "champions": [
   {
    "div": {
@@ -52,9 +52,9 @@
    "name": "Dmitry Bivol",
    "country": "Russland",
    "note": {
-    "bg": "Супершампион; временен шампион: Алберт Рамирес (Венецуела). Дейвид Бенавидес вече не е воден като редовен шампион (класиране на WBA от 30.09.2026)",
-    "de": "Super-Champion; Interims-Champion: Albert Ramírez (Venezuela). David Benavidez wird seit der WBA-Rangliste vom 30.09.2026 nicht mehr als regulärer Champion geführt",
-    "en": "Super champion; interim champion: Albert Ramírez (Venezuela). David Benavidez no longer listed as regular champion (WBA rankings of 30 Sep 2026)"
+    "bg": "Супершампион (защити титлата на 12.12.2026 срещу Калъм Смит); редовен шампион: Шарабутдин Атаев (Русия), от 12.12.2026 след победа с ТНО в 12-и рунд над Алберт Рамирес",
+    "de": "Super-Champion (Titelverteidigung am 12.12.2026 gegen Callum Smith); regulärer Weltmeister: Sharabutdin Ataev (Russland), seit 12.12.2026 nach TKO-Sieg in Runde 12 über Albert Ramírez",
+    "en": "Super champion (defended against Callum Smith on 12 Dec 2026); regular champion: Sharabutdin Ataev (Russia) since 12 Dec 2026 after a 12th-round TKO of Albert Ramírez"
    }
   },
   {
@@ -80,7 +80,12 @@
    },
    "limit": "bis 72,6 kg (160 lb)",
    "name": "Erislandy Lara",
-   "country": "USA"
+   "country": "USA",
+   "note": {
+    "bg": "Защити титлата на 13.12.2026 с нокаут в 10-и рунд срещу Тим Цзю",
+    "de": "Titelverteidigung am 13.12.2026: KO in Runde 10 gegen Tim Tszyu",
+    "en": "Defended on 13 Dec 2026 with a 10th-round KO of Tim Tszyu"
+   }
   },
   {
    "div": {
@@ -147,9 +152,9 @@
    "name": "Anthony Cacace",
    "country": "Irland",
    "note": {
-    "bg": "Супершампион; световен шампион: Елнур Самедов (Русия)",
-    "de": "Super-Champion; Weltmeister (World): Elnur Samedov (Russland)",
-    "en": "Super champion; World champion: Elnur Samedov (Russia)"
+    "bg": "Супершампион; световен шампион (World): Лиъм Уилсън (Австралия) от 13.12.2026 след ТНО над Елнур Самедов; временен шампион: Муса Гулам (от 12.12.2026)",
+    "de": "Super-Champion; Weltmeister (World): Liam Wilson (Australien) seit 13.12.2026 nach TKO-Sieg über Elnur Samedov; Interims-Champion: Moussa Gholam (seit 12.12.2026)",
+    "en": "Super champion; World champion: Liam Wilson (Australia) since 13 Dec 2026 after stopping Elnur Samedov; interim champion: Moussa Gholam (since 12 Dec 2026)"
    }
   },
   {
@@ -255,91 +260,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "place": "Monte-Carlo, Monaco",
-   "f1": "Moussa Gholam",
-   "f2": "Josh Padley",
-   "div": {
-    "bg": "Втора перо категория",
-    "de": "Superfedergewicht",
-    "en": "Super Featherweight"
-   },
-   "title": {
-    "bg": "Временна световна титла на WBA",
-    "de": "WBA-Interims-WM",
-    "en": "WBA interim world title"
-   },
-   "note": "Salle des Étoiles, Sporting Monte-Carlo; AGON Sports, DAZN"
-  },
-  {
-   "date": "2026-12-12",
-   "place": "UMMC Arena, Jekaterinburg, Russland",
-   "f1": "Albert Ramírez",
-   "f2": "Sharabutdin Ataev",
-   "div": {
-    "bg": "Полутежка категория",
-    "de": "Halbschwergewicht",
-    "en": "Light Heavyweight"
-   },
-   "title": {
-    "bg": "Редовна световна титла на WBA (вакантна)",
-    "de": "Reguläre WBA-WM (vakant)",
-    "en": "Vacant WBA regular world title"
-   },
-   "note": "Co-Hauptkampf von Bivol vs. Callum Smith"
-  },
-  {
-   "date": "2026-12-12",
-   "place": "Jekaterinburg (UMMC Arena), Russland",
-   "f1": "Dmitry Bivol",
-   "f2": "Callum Smith",
-   "div": {
-    "bg": "Полутежка категория",
-    "de": "Halbschwergewicht",
-    "en": "Light heavyweight"
-   },
-   "title": {
-    "bg": "Супертитла на WBA",
-    "de": "WBA-Super-WM",
-    "en": "WBA super title"
-   },
-   "note": "Bivol verteidigt laut DAZN (via Max Boxing, 06.12.2026) die Titel von IBF, WBA und WBO; Hauptkampf ca. 19.30 Uhr britischer Zeit"
-  },
-  {
-   "date": "2026-12-13",
-   "place": "Cbus Super Stadium, Gold Coast (Robina), Australien",
-   "f1": "Erislandy Lara",
-   "f2": "Tim Tszyu",
-   "div": {
-    "bg": "Средна категория",
-    "de": "Mittelgewicht",
-    "en": "Middleweight"
-   },
-   "title": {
-    "bg": "Световна титла на WBA",
-    "de": "WBA-WM",
-    "en": "WBA world title"
-   },
-   "note": "Ortszeit 13.12.; in den USA am 12.12. bei DAZN; Laras fünfte Titelverteidigung"
-  },
-  {
-   "date": "2026-12-13",
-   "place": "Cbus Super Stadium, Gold Coast (Robina), Australien",
-   "f1": "Elnur Samedov",
-   "f2": "Liam Wilson",
-   "div": {
-    "bg": "Супер перо категория",
-    "de": "Superfedergewicht",
-    "en": "Super Featherweight"
-   },
-   "title": {
-    "bg": "Световна титла на WBA (World)",
-    "de": "WBA-WM (World)",
-    "en": "WBA (World) title"
-   },
-   "note": "Vorprogramm Lara vs. Tszyu"
-  },
-  {
    "date": "2026-12-19",
    "place": "Belfast, Großbritannien",
    "f1": "Anthony Cacace",
@@ -408,6 +328,111 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-13",
+   "place": "Cbus Super Stadium, Gold Coast, Australien",
+   "f1": "Liam Wilson",
+   "f2": "Elnur Samedov",
+   "res": {
+    "bg": "Технически нокаут във 2-и рунд (2:59)",
+    "de": "TKO 2. Runde (2:59)",
+    "en": "TKO round 2 (2:59)"
+   },
+   "div": {
+    "bg": "Втора перо категория",
+    "de": "Superfedergewicht",
+    "en": "Super Featherweight"
+   },
+   "title": {
+    "bg": "Световна титла на WBA (World)",
+    "de": "WBA-WM (World)",
+    "en": "WBA (World) title"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "place": "Cbus Super Stadium, Gold Coast, Australien",
+   "f1": "Erislandy Lara",
+   "f2": "Tim Tszyu",
+   "res": {
+    "bg": "Нокаут в 10-и рунд (2:48), два нокдауна",
+    "de": "KO 10. Runde (2:48), zwei Niederschläge",
+    "en": "KO round 10 (2:48), two knockdowns"
+   },
+   "div": {
+    "bg": "Средна категория",
+    "de": "Mittelgewicht",
+    "en": "Middleweight"
+   },
+   "title": {
+    "bg": "Световна титла на WBA",
+    "de": "WBA-WM",
+    "en": "WBA world title"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "place": "UMMC Arena, Jekaterinburg, Russland",
+   "f1": "Dmitry Bivol",
+   "f2": "Callum Smith",
+   "res": {
+    "bg": "Единодушно съдийско решение (119:109, 119:109, 118:110)",
+    "de": "einstimmig nach Punkten (119:109, 119:109, 118:110)",
+    "en": "Unanimous decision (119-109, 119-109, 118-110)"
+   },
+   "div": {
+    "bg": "Полутежка категория",
+    "de": "Halbschwergewicht",
+    "en": "Light Heavyweight"
+   },
+   "title": {
+    "bg": "Титли на WBA (супер), IBF и WBO",
+    "de": "WBA-Super-, IBF- und WBO-WM",
+    "en": "WBA (Super), IBF and WBO titles"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "place": "UMMC Arena, Jekaterinburg, Russland",
+   "f1": "Sharabutdin Ataev",
+   "f2": "Albert Ramírez",
+   "res": {
+    "bg": "Технически нокаут в 12-и рунд",
+    "de": "TKO 12. Runde",
+    "en": "TKO round 12"
+   },
+   "div": {
+    "bg": "Полутежка категория",
+    "de": "Halbschwergewicht",
+    "en": "Light Heavyweight"
+   },
+   "title": {
+    "bg": "Редовна световна титла на WBA",
+    "de": "Reguläre WBA-WM",
+    "en": "WBA regular world title"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "place": "Salle des Étoiles, Monte-Carlo, Monaco",
+   "f1": "Moussa Gholam",
+   "f2": "Josh Padley",
+   "res": {
+    "bg": "Технически нокаут в 5-и рунд (2:33)",
+    "de": "TKO 5. Runde (2:33)",
+    "en": "TKO round 5 (2:33)"
+   },
+   "div": {
+    "bg": "Втора перо категория",
+    "de": "Superfedergewicht",
+    "en": "Super Featherweight"
+   },
+   "title": {
+    "bg": "Временна световна титла на WBA",
+    "de": "WBA-Interims-WM",
+    "en": "WBA interim world title"
+   }
+  },
   {
    "date": "2026-12-11",
    "place": "Principality Stadium, Cardiff, Großbritannien",
@@ -595,27 +620,6 @@
     "bg": "Вакантна световна титла на WBA",
     "de": "vakante WBA-WM",
     "en": "vacant WBA world title"
-   }
-  },
-  {
-   "date": "2026-09-12",
-   "place": "Las Vegas, USA",
-   "f1": "Jai Opetaia",
-   "f2": "Noel Mikaelian",
-   "res": {
-    "bg": "технически нокаут в 9-и рунд",
-    "de": "TKO 9. Runde",
-    "en": "TKO round 9"
-   },
-   "div": {
-    "bg": "Крайцер категория",
-    "de": "Cruisergewicht",
-    "en": "Cruiserweight"
-   },
-   "title": {
-    "bg": "Световна титла на WBA (редовна)",
-    "de": "WBA-WM (World/regulär)",
-    "en": "WBA world (regular) title"
    }
   }
  ],
@@ -831,6 +835,34 @@
   {
    "n": "ESPN, 11.12.2026",
    "u": "https://www.espn.com/boxing/story/_/id/50757572/joshua-fury-whats-next-rematch"
+  },
+  {
+   "n": "AP, 12.12.2026",
+   "u": "https://www.bozemandailychronicle.com/wire/sports/bivol-beats-smith-by-unanimous-decision-and-retains-his-world-light-heavyweight-belts/article_8f3bcfa7-c5d4-5c7b-8e40-7bffda1b4056.html"
+  },
+  {
+   "n": "Fightnews, 12.12.2026",
+   "u": "https://fightnews.com/bivol-betters-mundo-smith-to-retain-wbo-wba-ibf-light-heavy-titles/202576"
+  },
+  {
+   "n": "The Ring, 12.12.2026",
+   "u": "https://www.ringmagazine.com/news/moussa-gholam-beats-down-stops-josh-padley-6YkkfVs6NFcVvRXghvyQcy"
+  },
+  {
+   "n": "Boxing News 24, 12.12.2026",
+   "u": "https://www.boxingnews24.com/2026/12/monte-carlo-results-george-liddard-stops-michel-soro-in-12th-round-gholam-finishes-padley/"
+  },
+  {
+   "n": "Boxing247, 13.12.2026",
+   "u": "https://www.boxing247.com/boxing-news/erislandy-lara-knocks-tim-tszyu-through-the-ropes-in-round-10-to-retain-wba-belt/311840"
+  },
+  {
+   "n": "Boxing News 24, 13.12.2026",
+   "u": "https://www.boxingnews24.com/2026/12/erislandy-lara-stops-tim-tszyu-in-round-10-jermell-charlo-finishes-brock-jarvis-in-gold-coast/"
+  },
+  {
+   "n": "ABC News, 13.12.2026",
+   "u": "https://www.abc.net.au/news/2026-12-13/live-tim-tszyu-vs-erislandy-lara-boxing-fight/107492344"
   }
  ]
 }

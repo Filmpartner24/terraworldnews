@@ -10,7 +10,7 @@
   "de": "International Boxing Federation",
   "en": "International Boxing Federation"
  },
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "champions": [
   {
    "div": {
@@ -210,23 +210,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-12",
-   "place": "Jekaterinburg (UMMC Arena), Russland",
-   "f1": "Dmitry Bivol",
-   "f2": "Callum Smith",
-   "div": {
-    "bg": "Полутежка категория",
-    "de": "Halbschwergewicht",
-    "en": "Light heavyweight"
-   },
-   "title": {
-    "bg": "Световна титла на IBF",
-    "de": "IBF-WM",
-    "en": "IBF title"
-   },
-   "note": "Bivol verteidigt laut DAZN (via Max Boxing, 06.12.2026) die Titel von IBF, WBA und WBO; Hauptkampf ca. 19.30 Uhr britischer Zeit"
-  },
-  {
    "date": "2026-12-19",
    "place": "Chase Center, San Francisco, USA",
    "f1": "Devin Haney",
@@ -262,6 +245,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-12",
+   "place": "UMMC Arena, Jekaterinburg, Russland",
+   "f1": "Dmitry Bivol",
+   "f2": "Callum Smith",
+   "res": {
+    "bg": "Единодушно съдийско решение (119:109, 119:109, 118:110)",
+    "de": "einstimmig nach Punkten (119:109, 119:109, 118:110)",
+    "en": "Unanimous decision (119-109, 119-109, 118-110)"
+   },
+   "div": {
+    "bg": "Полутежка категория",
+    "de": "Halbschwergewicht",
+    "en": "Light Heavyweight"
+   },
+   "title": {
+    "bg": "Титли на WBA (супер), IBF и WBO",
+    "de": "WBA-Super-, IBF- und WBO-WM",
+    "en": "WBA (Super), IBF and WBO titles"
+   }
+  },
   {
    "date": "2026-12-04",
    "place": "The Venue, Riad, Saudi-Arabien",
@@ -581,6 +585,14 @@
   {
    "n": "Fight Sports, 05.12.2026",
    "u": "https://www.fightsports.tv/devin-haney-tests-with-vada-ahead-of-this-months-liam-paro-fight/"
+  },
+  {
+   "n": "AP, 12.12.2026",
+   "u": "https://www.bozemandailychronicle.com/wire/sports/bivol-beats-smith-by-unanimous-decision-and-retains-his-world-light-heavyweight-belts/article_8f3bcfa7-c5d4-5c7b-8e40-7bffda1b4056.html"
+  },
+  {
+   "n": "Fightnews, 12.12.2026",
+   "u": "https://fightnews.com/bivol-betters-mundo-smith-to-retain-wbo-wba-ibf-light-heavy-titles/202576"
   }
  ]
 }
