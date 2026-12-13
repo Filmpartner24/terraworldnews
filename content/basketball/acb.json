@@ -8,7 +8,7 @@
   "tr": "Liga Endesa (İspanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "tables": [
   {
    "name": {},
@@ -16,10 +16,10 @@
    "rows": [
     {
      "team": "Real Madrid",
-     "w": 11,
+     "w": 12,
      "l": 0,
-     "pf": 1153,
-     "pa": 930
+     "pf": 1279,
+     "pa": 1034
     },
     {
      "team": "La Laguna Tenerife",
@@ -66,9 +66,9 @@
     {
      "team": "Río Breogán",
      "w": 6,
-     "l": 5,
-     "pf": 1144,
-     "pa": 1124
+     "l": 6,
+     "pf": 1248,
+     "pa": 1250
     },
     {
      "team": "FIATC Girona",
@@ -144,33 +144,6 @@
   }
  ],
  "matches": [
-  {
-   "t1": "Recoletas Salud San Pablo Burgos",
-   "t2": "Asisa Joventut",
-   "date": "2026-12-06",
-   "ft": [
-    86,
-    78
-   ]
-  },
-  {
-   "t1": "Kosner Baskonia",
-   "t2": "UCAM Murcia",
-   "date": "2026-12-06",
-   "ft": [
-    99,
-    97
-   ]
-  },
-  {
-   "t1": "Unicaja",
-   "t2": "Valencia Basket",
-   "date": "2026-12-06",
-   "ft": [
-    87,
-    101
-   ]
-  },
   {
    "t1": "Barça",
    "t2": "iLERNA Lleida",
@@ -256,7 +229,10 @@
    "t1": "Río Breogán",
    "t2": "Real Madrid",
    "date": "2026-12-12",
-   "time": "21:00"
+   "ft": [
+    104,
+    126
+   ]
   },
   {
    "t1": "Asisa Joventut",
@@ -281,9 +257,39 @@
    "t2": "Kosner Baskonia",
    "date": "2026-12-13",
    "time": "12:30"
+  },
+  {
+   "t1": "MoraBanc Andorra",
+   "t2": "UCAM Murcia",
+   "date": "2026-12-13",
+   "time": "16:30"
+  },
+  {
+   "t1": "Kids&Us Manresa",
+   "t2": "Valencia Basket",
+   "date": "2026-12-13",
+   "time": "18:00"
+  },
+  {
+   "t1": "La Laguna Tenerife",
+   "t2": "FIATC Girona",
+   "date": "2026-12-13",
+   "time": "18:00"
   }
  ],
  "src": [
+  {
+   "n": "Real Madrid – Crónica Río Breogán – Real Madrid 104:126 (12.12.2026)",
+   "u": "https://www.realmadrid.com/en-US/news/basket/first-team/reports/cronica-rio-breogan-real-madrid-12-12-2026"
+  },
+  {
+   "n": "Teleprensa/Europa Press – Real Madrid 12:0, Río Breogán 6:6 (12.12.2026)",
+   "u": "https://www.teleprensa.com/deportes/campazzo-tavares-guian-paliza-lider-real-madrid-rio-breogan/202612122157142580070.html"
+  },
+  {
+   "n": "Gigantes del Basket – Agenda jornada 12 (Anwurfzeiten 13.12.2026)",
+   "u": "https://www.gigantes.com/liga-endesa/edy-tavares-record-tapones-real-madrid/"
+  },
   {
    "n": "Solobasket – Jassel Pérez decide en la prórroga: FIATC Girona gana al San Pablo Burgos (101-99) (12.12.2026)",
    "u": "https://www.solobasket.com/liga-endesa/jassel-perez-girona-burgos-101-99-prorroga"
@@ -303,18 +309,6 @@
   {
    "n": "EITB Kirolak – El Surne Bilbao supera al Río Breogán (95-100) (10.12.2026)",
    "u": "https://kirolakeitb.eus/es/baloncesto/equipos/bilbao-basket/2026/12/10/surne-bilbao-supera-rio-breogan-95-100-da-gran-paso-lucha-copa/"
-  },
-  {
-   "n": "ACB – Clasificación Liga Endesa 2026/27 (nach dem Nachholspiel Andorra – Zaragoza vom 09.12.2026, abgerufen 10.12.2026)",
-   "u": "https://acb.com/es/liga/clasificacion"
-  },
-  {
-   "n": "Gigantes – Liga Endesa: El Casademont Zaragoza suma en Andorra (abgerufen 10.12.2026)",
-   "u": "https://www.gigantes.com/liga-endesa/"
-  },
-  {
-   "n": "ACB – Clasificación Liga Endesa 2026/27 (nach den Dienstagsspielen des 11. Spieltags, abgerufen 09.12.2026)",
-   "u": "https://acb.com/es/liga/clasificacion"
   }
  ],
  "img": {
