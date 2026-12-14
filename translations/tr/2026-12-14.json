@@ -63,30 +63,31 @@
   "berlin-spd-bueros-angriffe-rigaer-2026-12-14-b1530": {
    "L": {
     "body": [
-     "Kimliği belirsiz kişiler pazartesiye karşı gece Berlin SPD'sinin Pankow, Lichtenberg ve Tempelhof-Schöneberg ilçelerindeki üç ofisine saldırdı. Saldırılarda pencere camları kırıldı, cepheler boyandı. dpa'nın bildirdiğine göre duvar yazıları açıkça, salı günü kısmen işgal altındaki bir binada birkaç dairenin tahliye edilmesinin planlandığı Rigaer Straße'ye atıfta bulundu. Mahkemelerin açıklamasına göre dokuz kişi etkileniyor; öncesinde mal sahibinin açtığı bir dava vardı.",
-     "Aynı gece Friedrichshain'daki binanın hemen yakınında dört otomobil yandı. Polisin açıklamasına göre yangınların yaklaşan tahliyeyle bağlantılı olup olmadığı başlangıçta belirsizdi. Pazartesi öğlenden beri binanın çevresinde bir yasak bölge uygulanıyor; bu bölgede açık havada toplantılar salı günü saat 23.59'a kadar yasak.",
-     "SPD eyalet eş başkanları Bettina König ve Steffen Krach şöyle dedi: “Sol aşırılıkçılar tarafından yapıldığı sanılan bu suç teşkil eden saldırıları en sert biçimde kınıyoruz.” Sol Parti'den siyasetçi Elif Eralp da Sol Parti, Yeşiller ve SPD arasındaki koalisyon görüşmelerinin kenarında saldırıları kınadı: “Dün gece yaşananlar kesinlikle kabul edilemez.” Şimdiye kadar şüphelilerin kimliği açıklanmadı."
+     "Bilinmeyen kişiler Pazartesiye bağlanan gece Berlin SPD'sinin Pankow, Lichtenberg ve Tempelhof-Schöneberg ilçelerindeki üç ofisine saldırdı. Saldırılarda pencere camları kırıldı, cepheler boyandı. SPD kaynaklarının verdiği bilgiye göre yazılar açıkça Rigaer Straße'ye atıfta bulunuyordu; burada Salı günü kısmen işgal edilmiş bir binadaki birkaç dairenin tahliye edilmesi planlanıyor. Mahkemelerin verdiği bilgiye göre dokuz kişi etkileniyor; öncesinde bina sahibi tarafından açılmış bir dava bulunuyordu.",
+     "Yine gece boyunca Friedrichshain'da binanın hemen yakınında dört araç yandı. Polis bilgisine göre yangınların yaklaşan tahliyeyle bağlantılı olup olmadığı başlangıçta belirsizdi. Pazartesi öğleden beri binanın çevresinde bir yasak bölge uygulanıyor; bu bölgede açık havada toplantılar Salı günü saat 23.59'a kadar yasak.",
+     "SPD eyalet eş başkanları Bettina König ve Steffen Krach şöyle dedi: “Muhtemelen sol aşırılıkçı olan bu suç niteliğindeki saldırıları en sert biçimde kınıyoruz.” Sol Parti'den Elif Eralp da Sol Parti, Yeşiller ve SPD arasındaki koalisyon görüşmelerinin kenarında saldırıları kınadı: “Dün gece yaşananlar kesinlikle kabul edilemez.” Şimdiye kadar şüpheliler açıklanmadı."
     ],
-    "d": "Pazartesiye karşı gece Pankow, Lichtenberg ve Tempelhof-Schöneberg'deki üç SPD ofisi hasar gördü. Duvar yazıları Rigaer Straße'ye atıfta bulundu. Ayrıca dört otomobil yandı.",
-    "t": "Rigaer Straße'deki tahliye öncesi Berlin'de üç SPD ofisine saldırı düzenlendi"
+    "d": "Pazartesiye bağlanan gece Pankow, Lichtenberg ve Tempelhof-Schöneberg'deki üç SPD ofisi hasar gördü. Duvar yazıları Rigaer Straße'ye atıfta bulunuyordu. Ayrıca dört araç yandı.",
+    "t": "Rigaer Straße'de tahliye öncesi Berlin'de üç SPD ofisine saldırı"
    },
-   "at": "2026-12-14T14:00Z",
-   "h": "3426cee6faca",
+   "at": "2026-12-14T14:03Z",
+   "h": "d1540d2234e3",
    "rev": [
-    "Title: \"üç SPD ofisine\" is ungrammatical, needs the possessive \"ofisine\" -> \"SPD ofisine\" is fine but \"SPD bürosuna\" is more natural; kept minimal",
-    "\"mutmaßlich linksextremistischen\" rendered \"iddiaya göre\" – awkward; better \"olduğu öne sürülen\"",
-    "\"Linken-Politikerin\" rendered \"Sol Parti'den\" – correct, but \"Friedrichshain'daki\" and suffix fine",
-    "\"Tatverdächtige wurden bislang nicht genannt\" – 'şüpheli açıklanmadı' lacks plural/passive nuance",
-    "\"Pazartesiye karşı gece\" ok; \"Friedrichshain'daki\" ok",
-    "Tempelhof-Schöneberg is a proper name, OK"
+    "Weekdays/months: 'Pazartesiye bağlanan gece' is acceptable, but 'Mutemelen' is a misspelling of 'muhtemelen'",
+    "'sol aşırıcı' is unnatural; should be 'sol aşırılıkçı'",
+    "'Ebenfalls in der Nacht' rendered as 'ilerleyen saatlerinde', which adds a time sequence not in the German",
+    "'tahliyeden önce bina sahibinin açtığı bir dava vardı' is clumsy; the lawsuit preceded the eviction",
+    "'Tatverdächtige wurden nicht genannt' – 'şüpheli açıklanmadı' lost plural/precision",
+    "'Autos' rendered as 'araç' – acceptable; 'brannten vier Autos' kept",
+    "Quote: 'kriminellen' rendered 'suç teşkil eden' – changed to 'suç niteliğindeki'; hedge 'mutmaßlich' retained"
    ],
    "rev_dbg": [
-    6,
-    3,
+    7,
+    4,
     0
    ],
    "x": {
-    "img.alt": "Sembolik fotoğraf: Berlin-Friedrichshain'daki Rigaer Straße'nin sokak tabelası",
+    "img.alt": "Sembolik fotoğraf: Berlin-Friedrichshain'daki Rigaer Straße sokak tabelası",
     "kl": "Berlin"
    }
   },
@@ -231,25 +232,26 @@
   "man-city-berufung-premier-league-2026-12-14-b1530": {
    "L": {
     "body": [
-     "Sky Sports'un bildirdiğine göre Manchester City için Premier League'in mali kurallarını ihlal ettiği gerekçesiyle verilen suçlu kararına karşı istinaf duruşması pazartesi günü Londra'nın merkezinde başlıyor. Bağımsız bir komisyon, kulübü Eylül ayında ligin 114 kuralını ihlal etmekten suçlu bulmuştu. Sky Sports'un aktardığına göre dava, diğer konuların yanı sıra “danışıklı” sponsorluk sözleşmeleri aracılığıyla 830 milyon pound şişirildiği öne sürülen gelirleri kapsıyor. City, istinaf başvurusunu 1 Ekim'de yapmıştı.",
-     "Premier League kurallarına göre zaman çizelgesi sıkı: Duruşma en fazla art arda beş gün sürebiliyor ve 24 Aralık'a kadar tamamlanmış olması gerekiyor. Yeni delillere veya tanık ifadelerine izin verilmiyor, istinaf gerekçeleri de dar sınırlarla belirlenmiş durumda. Davaya, Sir Gary Hickinbottom tarafından seçilen üç kişilik bir heyet bakacak. Kararın, duruşmanın bitiminden sonraki 30 gün içinde verilmesi öngörülüyor; Sky Sports, Noel arasının bunu etkileyebileceğine, ancak kuralların bunun için bir istisna öngörmediğine dikkat çekiyor.",
-     "City, her türlü usulsüzlük iddiasını reddediyor ve komisyonun kararını “güvenilmez” buluyor. Kulüp, Abu Dabi hükümetinden gelen fonların izinli olduğunu ve Abu Dabi'den sunulan delillerin haksız yere dikkate alınmadığını savunuyor. İstinaf başarısız olursa, Graeme McPherson KC, Raj Parker ve David Stern önünde cezanın belirlenmesine ilişkin ayrı bir duruşma yapılacak. Hangi yaptırımların söz konusu olabileceği bu nedenle henüz belirsiz."
+     "Sky Sports'un bildirdiğine göre Manchester City için pazartesi günü Londra şehir merkezinde, Premier League'in mali kurallarını ihlalden verilen mahkûmiyet kararına karşı temyiz duruşması başlıyor. Bağımsız bir komisyon, kulübü eylülde ligin 114 kuralını çiğnemekten suçlu bulmuştu. Sky Sports'un aktardığına göre dava, diğer konuların yanı sıra “sahte” sponsorluk sözleşmeleri aracılığıyla 830 milyon sterlin şişirildiği öne sürülen gelirleri kapsıyor. City, temyiz başvurusunu 1 ekimde yapmıştı.",
+     "Premier League kurallarına göre zaman çerçevesi dar: Duruşma en fazla art arda beş gün sürebilir ve 24 aralığa kadar tamamlanmalıdır. Yeni delillere veya tanık ifadelerine izin verilmiyor, temyiz gerekçeleri sıkı biçimde sınırlandırılmış durumda. Davaya, Sir Gary Hickinbottom tarafından seçilen üç kişilik bir kurul bakacak. Kararın duruşmanın bitiminden sonraki 30 gün içinde verilmesi bekleniyor; Sky Sports, Noel arasının bunu etkileyebileceğine, ancak kuralların bunun için istisna öngörmediğine dikkat çekiyor.",
+     "City her türlü usulsüzlüğü reddediyor ve komisyonun kararını “savunulamaz” buluyor. Kulüp, Abu Dabi hükümetinden gelen fonların izin verilebilir olduğunu ve Abu Dabi'den gelen delillerin haksız yere dikkate alınmadığını savunuyor. Temyiz başarısız olursa, Graeme McPherson KC, Raj Parker ve David Stern önünde ceza miktarına ilişkin ayrı bir duruşma yapılacak. Hangi yaptırımların söz konusu olduğu bu nedenle henüz belli değil."
     ],
-    "d": "Manchester City hakkındaki suçlu kararına yönelik istinaf duruşması Londra'da başlıyor. Beş gün öngörüldü, duruşmanın 24 Aralık'a kadar tamamlanması gerekiyor. Cezalar daha sonra görüşülecek.",
-    "t": "114 kural ihlali: Manchester City bugün Londra'da istinafa gidiyor"
+    "d": "Londra'da Manchester City aleyhindeki mahkûmiyet kararına ilişkin temyiz duruşması başlıyor. Beş gün öngörüldü, 24 aralık'a kadar tamamlanmalı. Cezalar ancak sonra görüşülecek.",
+    "t": "114 kural ihlali: Manchester City bugün Londra'da temyiz duruşmasına çıkıyor"
    },
-   "at": "2026-12-14T14:00Z",
-   "h": "cc576bd9787e",
+   "at": "2026-12-14T14:03Z",
+   "h": "e6207b42f488",
    "rev": [
-    "Teaser: \"Über Strafen wird erst danach verhandelt\" – the draft says \"görüşülecek\", which is acceptable, but \"suçlu kararı\" is clumsy; kept as is.",
-    "\"Schein\"-Sponsorenverträge: \"danışıklı\" is fine.",
-    "\"unsicher\" rendered as \"güvenilmez\" (unreliable); \"unsafe/unsound\" is closer, so changed to \"hatalı/güvenilir olmayan\" is risky; changed to \"dayanaksız\"? Not changed, since the meaning is close.",
-    "\"Welche Sanktionen drohen, ist damit noch offen\": \"bu nedenle\" (therefore) slightly alters the logic; changed to \"bu aşamada\".",
-    "\"Strafmaß\" → \"ceza miktarı\" is imprecise; \"cezanın belirlenmesi\" is better."
+    "Weekday \"Pazartesi\" should be lowercase per TDK (\"pazartesi\").",
+    "Month \"Eylül\" should be lowercase (\"eylül\") per TDK.",
+    "\"Ekim\" in \"1 Ekim'de\" should be lowercase (\"1 Ekim\" -> \"1 Ekim\" is wrongly capitalised; TDK: \"1 Ekim\" is commonly written with capital in dates, but lowercase per TDK is \"1 ekim\").",
+    "\"Aralık\" capitalised in teaser and body; per TDK months are lowercase.",
+    "Headline/teaser: \"mahkûmiyet kararına ilişkin\" fine; the final sentence \"bu nedenle\" adds a causal link absent in German (\"damit\" = thereby/in that case) – acceptable, kept.",
+    "\"nicht tragfähig\" rendered as \"savunulamaz\" – acceptable; \"sahte\" quote marks use \"…\" fine."
    ],
    "rev_dbg": [
+    6,
     5,
-    1,
     0
    ],
    "x": {
@@ -259,27 +261,27 @@
   "medina-sperre-reduziert-leverkusen-2026-12-14-b1530": {
    "L": {
     "body": [
-     "Bayer Leverkusen, Facundo Medina'nın cezasına yaptığı itirazda başarılı oldu. DFB Spor Mahkemesi, üçü Bundesliga'da, üçü DFB Kupası'nda olmak üzere altı resmi maçlık cezayı korudu; ancak her müsabaka için birer maçı şartlı olarak erteledi. Sportschau'ya göre denetim süresi 31 Aralık 2027'ye kadar sürecek. Medina, iki Bundesliga maçı cezasını zaten çekti: Borussia Mönchengladbach'a karşı 3-1'lik ve Bremen'deki 3-0'lık maçlarda. Böylece cumartesi günü (15:30) kış arasından önceki son maçta Eintracht Frankfurt'a karşı yeniden sahaya çıkabilecek.",
-     "Mahkeme, altı maçlık asgari sınırın altına inmedi. DFB'nin gerekçesinde “Spor Mahkemesi, fiili saldırının daha hafif bir vakası olduğunu görmedi” denildi. Buna göre cezanın şartlı ertelenmesi lehine oyuncunun hatasını kabul etmesi, gösterdiği pişmanlık ve Spor Mahkemesi önünde şimdiye kadarki sicilinin temiz olması etkili oldu. Leverkusen kupadan elendiği için kupa cezası ancak gelecek sezon uygulanacak. kicker'e göre kulüp kararı kabul etti; Sportschau ise bir hafta içinde DFB Federal Mahkemesi'ne hâlâ itiraz edilebileceğine dikkat çekiyor.",
-     "Olayın başlangıcı, 2 Aralık'taki DFB Kupası son 16 turu maçının 120. dakikasıydı; Bayer bu maçı uzatmalarda RB Leipzig'e 4-5 kaybetti. Medina, Brajan Gruda'yı yere itmiş, yüzüne uzanmış, kafasını çime bastırmış ve başının arkasına vurmuştu. Hakem Matthias Jöllenbeck her iki oyuncuyu da oyundan attı. Medina, kulüp videosunda pişmanlığını dile getirmişti: Takım arkadaşlarına sahada yardım edemediği için “üzgün olduğunu” söyledi."
+     "Bayer Leverkusen, Facundo Medina'nın cezasına yaptığı itirazda başarılı oldu. DFB Spor Mahkemesi, üçü Bundesliga'da, üçü DFB Kupası'nda olmak üzere altı resmi maçlık cezayı korudu; ancak her müsabaka için birer maçı denetimli olarak askıya aldı. Sportschau'ya göre denetim süresi 31 Aralık 2027'ye kadar sürecek. Medina, iki Bundesliga maçındaki cezasını zaten çekti: Borussia Mönchengladbach'a karşı 3-1'lik ve Bremen'deki 3-0'lık maçlarda. Böylece cumartesi günü (15:30) kış arasından önceki son maçta Eintracht Frankfurt karşısında yeniden sahaya çıkabilecek.",
+     "Mahkeme toplam altı maçlık cezayı korudu. DFB'nin gerekçesinde, “Spor Mahkemesi, fiili saldırının daha hafif bir halini görmedi” denildi. Buna göre cezanın denetimli olarak askıya alınmasında oyuncunun hatasını kabul etmesi, gösterdiği pişmanlık ve spor mahkemesi önünde şimdiye kadar sabıkasız olması etkili oldu. Leverkusen zaten elendiği için kupa cezası ancak gelecek sezon uygulanacak. kicker'e göre kulüp kararı kabul etti; Sportschau ise bir hafta içinde DFB Federal Mahkemesi'ne temyiz başvurusunun hâlâ mümkün olacağına dikkat çekiyor.",
+     "Olayın nedeni, 2 Aralık'taki RB Leipzig karşılaşmasının, yani Bayer'in uzatmalarda 4-5 kaybettiği DFB Kupası son 16 turu maçının 120. dakikasıydı. Medina, Brajan Gruda'yı yere itti, yüzünü tuttu, başını çimlere bastırdı ve ensesine vurdu. Hakem Matthias Jöllenbeck her iki oyuncuyu da oyundan attı. Medina, kulüp videosunda pişmanlık göstermişti; kendisini “takım arkadaşlarına sahada yardım edemediği için” üzdüğünü belirtmişti."
     ],
-    "d": "DFB Spor Mahkemesi, Facundo Medina'ya verilen altı maçlık cezanın iki maçını şartlı olarak erteledi. Savunmacı, cumartesi günkü Eintracht Frankfurt maçında yeniden oynayabilecek.",
-    "t": "İtiraz sonuç verdi: Medina, Frankfurt maçında yeniden Leverkusen formasıyla oynayabilecek"
+    "d": "DFB Spor Mahkemesi, Facundo Medina'ya verilen altı maçlık cezanın iki maçını denetimli olarak askıya aldı. Savunmacı, cumartesi günü Eintracht Frankfurt karşısında yeniden forma giyebilecek.",
+    "t": "İtiraz kabul edildi: Medina, Frankfurt maçında Leverkusen için yeniden oynayabilecek"
    },
-   "at": "2026-12-14T14:00Z",
-   "h": "63b3c3a7efe0",
+   "at": "2026-12-14T14:03Z",
+   "h": "a7b966c3b0e7",
    "rev": [
-    "Teaser: German says two of the six games are suspended on probation; the draft says 'altı maçlık cezanın iki maçını' – meaning matches, but the draft says nothing wrong; however the body says one game",
-    "Body: 'Bewährung' rendered as 'denetim süresi' (supervision period) – 'Bewährungszeit' should be 'denetim süresi' is acceptable; kept.",
-    "'Tätlichkeit' rendered as 'saldırı eyleminin' – should be 'fiili saldırı' (red-card offence of violent conduct); wording fixed.",
-    "'Pokalsperre wirkt erst in der kommenden Saison' – 'kupa cezası ancak gelecek sezon uygulanacak' acceptable.",
-    "'Brajan Gruda'yı ... ensesine vurmuştu': 'Hinterkopf' = 'ensesine' is imprecise; 'başının arkasına' is more accurate.",
-    "'Pokal-Achtelfinale' with 'DFB Kupası son 16 turu' fine.",
-    "Reported speech 'Es mache ihn traurig...' was rendered clumsily ('pişman olduğunu göstermişti'); improved while keeping the attribution.",
-    "'sahaya çıkabilecek' for 'auflaufen' fine."
+    "Headline/teaser: 'zur Bewährung ausgesetzt' only two of six games; teaser says 'iki maçını' missing in draft - actually draft teaser lacks the number two ('altı maçlık cezanın iki maçını' is present, ",
+    "Paragraph 2: 'Die Pokalsperre wirkt erst in der kommenden Saison' fine; 'Einsicht' mistranslated/duplicated: 'pişmanlığı, gösterdiği tövbe' should be 'oyuncunun kendi hatasını kabul etmesi (iç görüsü)",
+    "'Tätlichkeit' rendered as 'saldırı vakası' – better 'kaba hareket / fiili saldırı'",
+    "Last paragraph: awkward, garbled sentence about the trigger (cup round-of-16 vs Leipzig on 2 December, 120th minute)",
+    "Last paragraph: the quote is garbled and duplicated; the original is indirect speech with a direct quote ('Es mache ihn „traurig, dass ich meinen Kollegen nicht auf dem Platz helfen kann“')",
+    "'Berufung' beim DFB-Bundesgericht: 'temyiz' is acceptable; 'möglich wäre' reported speech kept with attribution",
+    "'denetim süresi' for Bewährungszeit: 'denetim süresi' is acceptable; 'Zur Bewährung' fine",
+    "Score format: 'Leipzig'e 4-5 yenildiği' ok; 'Leipzig' duplicated"
    ],
    "rev_dbg": [
-    9,
+    8,
     4,
     0
    ],
@@ -372,24 +374,24 @@
   "myanmar-friedensplan-rebellen-2026-12-14-b1530": {
    "L": {
     "body": [
-     "Reuters haber ajansının edindiği bilgilere göre, Myanmar'ın ordu destekli hükümeti, çatışmalar sürerken isyancı gruplarla görüşmelere olanak tanıması amaçlanan yeni bir barış planı üzerinde çalışıyor. Planı, savunma bakanının başkanlık ettiği, ordu yönetimindeki Ulusal Dayanışma ve Barış Müzakereleri Komitesi (NSPNC) hazırlıyor. Reuters, adının açıklanmasını istemeyen, görüşmelerden haberdar bir kaynağa, ayrıca bir belge ve bir sunuma dayanıyor. “Framework for a More Connected Peace Process” başlıklı 22 sayfalık belge, bu bilgilere göre komitenin emekli bir generalinden geliyor.",
-     "Çerçevenin, çok sayıda silahlı gruba “birden fazla giriş yolu” sunması amaçlanıyor; bunlar hem daha önce ateşkes imzalamış olanları hem de ordunun şu anda çatıştığı grupları kapsıyor. Kaynak yaklaşımı “çift yönlü” olarak tanımlıyor: komite aracılığıyla siyasi diyalog, buna paralel olarak kaybedilen toprakları geri almak için ordunun saldırıları. Edinilen bilgilere göre hükümet ekonomik teşviklere ve “bölgesel kalkınmaya” güveniyor ve bir düzineden fazla etnik silahlı grupla temasları yeniden başlattı. Görüşmelere Devlet Başkanı Min Aung Hlaing'in karar verdiği belirtildi: Kaynak, “The president is playing the almost sole decision maker” dedi (Devlet başkanı fiilen tek karar verici).",
-     "Kachin Bağımsızlık Ordusu (KIA) sözcüsü, grubunun yeni bir bildirim ya da görüşme teklifi almadığını söyledi. Arakan Ordusu, karşı hükümet olan Ulusal Birlik Hükümeti (NUG) ile ordu ve komite ilk aşamada yorum yapmadı. Cuntanın eski lideri Min Aung Hlaing, ordunun yönlendirdiği bir seçimin ardından Nisan'da devlet başkanı oldu; Şubat için bir barış konferansı duyurdu ve çatışmaları beş yıl içinde sona erdirmek istiyor. Birçok isyancı grup, onun Nisan'daki görüşme teklifini reddetmişti. 2021'deki darbenin ardından başlayan iç savaş 100.000'den fazla kişinin hayatına mal oldu ve yaklaşık 3,8 milyon kişiyi yerinden etti."
+     "Reuters haber ajansının edindiği bilgilere göre, Myanmar'ın ordu destekli hükümeti, çatışmalar sürerken isyancı gruplarla görüşmelere olanak tanıması amaçlanan yeni bir barış planı üzerinde çalışıyor. Plan, Savunma Bakanı'nın başkanlık ettiği, ordu yönetimindeki Ulusal Dayanışma ve Barış Müzakereleri Komitesi (NSPNC) tarafından hazırlanıyor. Reuters, konuya yakın bir kaynağa ve bir belge ile bir sunuma dayanıyor. “Framework for a More Connected Peace Process” başlıklı 22 sayfalık sunum, buna göre komitenin emekli bir generaline ait.",
+     "Çerçevenin, çok sayıda silahlı gruba “birden fazla giriş yolu” sunması amaçlanıyor; bunlar arasında hem daha önce ateşkes imzalayanlar hem de ordunun şu anda çatıştığı gruplar var. Kaynak yaklaşımı “çift hatlı” olarak tanımlıyor: komite aracılığıyla siyasi diyalog, buna paralel olarak kaybedilen toprakları geri almak için ordunun saldırıları. Bilgilere göre hükümet ekonomik teşviklere ve “bölgesel kalkınmaya” güveniyor ve bir düzineden fazla etnik silahlı grupla temasları yeniden başlattı. Görüşmeler hakkında Devlet Başkanı Min Aung Hlaing'in karar verdiği belirtildi: Kaynak, “The president is playing the almost sole decision maker” dedi (Devlet Başkanı fiilen tek karar verici).",
+     "Kachin Independence Army (KIA) sözcüsü, grubunun yeni bir bildirim ya da görüşme teklifi almadığını söyledi. Arakan Army, karşı hükümet olan Ulusal Birlik Hükümeti (NUG) ile ordu ve komite ise başlangıçta yorum yapmadı. Cuntanın eski lideri Min Aung Hlaing, Nisan'da ordu tarafından yönlendirilen bir seçimin ardından devlet başkanı oldu; Şubat için bir barış konferansı duyurdu ve çatışmaları beş yıl içinde sona erdirmek istiyor. Birçok isyancı grup, Nisan'daki görüşme teklifini reddetmişti. 2021 darbesinin ardından başlayan iç savaşta 100.000'den fazla kişi hayatını kaybetti, yaklaşık 3,8 milyon kişi yerinden edildi."
     ],
-    "d": "Reuters'a göre 22 sayfalık belge, ordu saldırılarını sürdürürken silahlı gruplara “birden fazla giriş yolu” açacak.  Devlet Başkanı Min Aung Hlaing kararları neredeyse tek başına veriyor.",
-    "t": "Myanmar: Orduya yakın hükümet isyancılarla görüşmeler için yeni barış planı hazırlıyor"
+    "d": "Reuters'a göre 22 sayfalık bir sunum, ordu saldırılarını sürdürürken silahlı gruplara “birden fazla giriş yolu” sunmayı amaçlıyor. Kaynağa göre Devlet Başkanı Min Aung Hlaing kararları neredeyse tek başına veriyor.",
+    "t": "Myanmar: Ordu destekli hükümet isyancılarla görüşmeler için yeni barış planı hazırlıyor"
    },
-   "at": "2026-12-14T14:00Z",
-   "h": "41657ed76b40",
+   "at": "2026-12-14T14:03Z",
+   "h": "f97d9c5894a8",
    "rev": [
-    "Grammar error: 'bir kaynağa ile' is ungrammatical",
-    "Teaser: 'açacak' states as fact what the German gives as 'soll' (reported by Reuters)",
-    "'Devlet Başkanı' is capitalised mid-sentence; TDK writes titles in lower case when they are not used with a name",
-    "'Gegenregierung' was rendered as 'karşı hükümet', which is acceptable and left unchanged"
+    "Teaser: the German says the presentation 'soll ... eröffnen' (is meant to open); the draft states it as a plain fact ('sunuyor').",
+    "Teaser: 'Min Aung Hlaing entscheidet fast allein' is the source's claim and needs attribution.",
+    "Body 2: 'Çerçevenin ... sunması amaçlanıyor' is fine; but 'Der Präsident ist praktisch der alleinige Entscheider' is correctly attributed, so no change.",
+    "Body 3: 'Mehrere Rebellengruppen hatten sein Gesprächsangebot im April zurückgewiesen' is correct, but 'Nisan'daki görüşme teklifini' is fine, so no change."
    ],
    "rev_dbg": [
     4,
-    3,
+    1,
     0
    ],
    "x": {
@@ -584,25 +586,24 @@
   "sofia-mordkomplott-anklage-georgier-2026-12-14-b1530": {
    "L": {
     "body": [
-     "Sofya Bölge Savcılığı, Bulgaristan'ın başkentinde köklü bir iş insanının öldürülmesini hazırlamakla suçlanan iki Gürcü vatandaşı hakkında iddianame hazırladı. Bunu devlet televizyonu BNT ile Sega gazetesi pazartesi günü bildirdi. İki erkeğe, kasten adam öldürmeye hazırlık, sahte belge kullanma ile izinsiz ateşli silah ve mühimmat bulundurma dahil altı suç isnat ediliyor. Şüpheliler tutuklu bulunuyor; masumiyet karinesi geçerli.",
-     "İddianameye göre sanıklar 5 Nisan'da Romanya üzerinden Bulgaristan'a girdi ve baştan itibaren izlendi. Sofya'da birkaç daire kiraladıkları, silah temin ettikleri ve yaklaşık 20 gün boyunca dört araçla iş insanını evinde, ofisinde ve başka yerlerde takip ettikleri öne sürülüyor. İddianameye göre spor otomobiline bir takip cihazı yerleştirildiği belirtildi. Planın, kurbanı evinin önünde vurup bir otoparkta önceden hazırlanmış bir araca geçmek olduğu belirtildi. Polis erkekleri 23 Nisan'da, iddia edilen saldırıdan kısa süre önce gözaltına aldı.",
-     "Soruşturmacıların bildirdiğine göre ele geçirilenler arasında ateşli silahlar, sahte Letonya pasaportları ve başka kişilerin yüzlerini taşıyan maskeler var. Buna göre iki erkek, Macaristan, Polonya ve Ukrayna'nın talebiyle Interpol tarafından kırmızı bültenle aranıyor; bunun, bu ülkelerde cinayet işlediği öne sürülen bir suç örgütüyle bağlantılı olduğu belirtiliyor. Savcılık sözcüsü Aleksandra Stefanova, Sega'nın aktardığına göre şöyle dedi: “Burada kesin olarak profesyonelce örgütlenmiş ve hassas biçimde koordine edilmiş eylemlerden söz edebiliriz.” Cinayeti kimin sipariş ettiği henüz bilinmiyor; soruşturmacılar, 30 yıldır AB içinde ve dışında mal ticaretiyle uğraşan iş insanının ticari faaliyetleriyle olası bir bağlantı görüyor."
+     "Sofya Bölge Savcılığı, Bulgaristan'ın başkentinde köklü bir iş insanının öldürülmesini hazırlamış oldukları öne sürülen iki Gürcü vatandaşı hakkında iddianame düzenleyerek dava açtı. Devlet televizyonu BNT ile Sega gazetesi pazartesi günü bunu bildirdi. İki erkeğe, kasten adam öldürmeye hazırlık, sahte belge kullanma ile ruhsatsız ateşli silah ve mühimmat bulundurma dahil birçok suç isnat ediliyor. İkisi tutuklu bulunuyor; masumiyet karinesi geçerli.",
+     "İddianameye göre sanıklar 5 Nisan'da Romanya üzerinden Bulgaristan'a girdi ve başından itibaren gözetim altında tutuldu. İkilinin Sofya'da birkaç daire kiraladığı, silah temin ettiği ve iş insanını yaklaşık üç hafta boyunca dört araçla evinde, ofisinde ve başka yerlerde takip ettiği öne sürülüyor. Spor otomobili için bir takip vericisinin hazırlanmış olduğu belirtiliyor. Planın, kurbanı evinin önünde vurup bir otoparkta hazır tutulan bir araca geçmek olduğu ifade edildi. Polis erkekleri 23 Nisan'da, iddia edilen saldırıdan kısa süre önce gözaltına aldı.",
+     "Soruşturmacıların verdiği bilgiye göre ateşli silahlar, sahte Letonya pasaportları ve başkalarının yüzlerini taşıyan maskeler ele geçirildi. Her iki erkek de, bu ülkelerde faaliyet gösterdiği öne sürülen bir suç örgütüne iddia edilen katılım nedeniyle Macaristan, Polonya ve Ukrayna'nın talebiyle Interpol tarafından kırmızı bültenle aranıyor. Sega'ya göre savcılık sözcüsü Aleksandra Stefanova, “Burada kesinlikle profesyonelce organize edilmiş ve hassas biçimde koordine edilmiş eylemlerden söz edebiliriz” dedi. Cinayeti kimin sipariş ettiği henüz bilinmiyor; soruşturmacılar, 30 yıldır AB içinde ve dışında mal ticaretiyle uğraşan iş insanının ticari faaliyetleriyle olası bir bağlantı görüyor."
     ],
-    "d": "Savcılık, iki Gürcü'nün Sofyalı bir iş insanına yönelik kiralık cinayeti hazırlamakla suçlandığını bildirdi. Şüpheliler, iddia edilen saldırıdan kısa süre önce gözaltına alındı.",
-    "t": "Sofya'da iş insanına suikast planı: İki Gürcü hakkında iddianame"
+    "d": "Savcılık, iki Gürcü'nün Sofyalı bir iş insanına yönelik kiralık katil cinayeti hazırlığında olduğunu öne sürüyor. İkisi, iddia edilen saldırıdan kısa süre önce gözaltına alındı.",
+    "t": "Sofya'da iş insanına yönelik iddia edilen suikast planı: İki Gürcü hakkında iddianame"
    },
-   "at": "2026-12-14T14:00Z",
-   "h": "0f4c7935dcbe",
+   "at": "2026-12-14T14:03Z",
+   "h": "609355ad9404",
    "rev": [
-    "Teaser: 'suçlandığını bildirdi' made the prosecution's allegation unclear; German says the prosecution accuses them of having prepared the contract killing (acceptable), but 'kiralık cinayeti hazırlam",
-    "Peilsender sentence 'yerleştirilmiş' lacks clear reporting marker (indirect speech); 'İddianameye göre' present, but made explicit with 'belirtildi'",
-    "Interpol sentence is broken: dangling 'bu ülkelerde ... bağlantılı olarak' and 'talebiyle' addition is acceptable but sentence ends awkwardly",
-    "Quote introduction awkward ('Sega'ya göre şöyle dedi'); smoothed",
-    "Name spelling: Stefanowa → Stefanova acceptable; 'sanıklar' vs 'Beschuldigte' fine"
+    "'Anklage erhoben' rendered as 'iddianame hazırladı' (drew up) instead of filing the indictment",
+    "'Staatsanwaltschaft wirft vor' – 'öne sürüyor' is acceptable; no change",
+    "Stefanowa name spelling: Turkish 'Stefanova' is fine",
+    "'kasten adam öldürmeye hazırlık' is acceptable"
    ],
    "rev_dbg": [
-    5,
-    3,
+    4,
+    1,
     0
    ],
    "x": {
