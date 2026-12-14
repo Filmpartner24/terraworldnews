@@ -62,3 +62,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-12-09 – Weihnachtsfeier im Job: Wann du versichert bist – und was in DE und BG steuerfrei bleibt – Entwurf
 - 2026-12-10 – Veranstalter pleite? So sicherst du deine Pauschalreise ab – in Deutschland und Bulgarien – Entwurf
 - 2026-12-11 – Geschenkkarten-Codes und Fake-Spenden: Die Weihnachtsmaschen in DE und BG – Entwurf
+- 2026-12-14 – Geld zu Weihnachten schenken: Wann das Finanzamt in DE und BG mitredet – Entwurf
