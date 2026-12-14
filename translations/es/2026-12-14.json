@@ -1,6 +1,112 @@
 {
  "date": "2026-12-14",
  "items": {
+  "azure-ausfall-indigo-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Una caída mundial de la plataforma en la nube Azure de Microsoft trastocó el lunes las operaciones de la aerolínea india IndiGo. Según datos del sitio web de IndiGo, hasta la mañana se habían cancelado más de 270 vuelos previstos para el lunes, informó Business Standard citando a la agencia PTI. El Ministerio de Aviación indio cifró la proporción en aproximadamente un 12 % de los vuelos programados; la aerolínea opera a diario más de 2200 conexiones. Entre los aeropuertos afectados figuraban Chennai, con 38 despegues y aterrizajes cancelados, y Bengaluru, con 27 salidas canceladas; en Pune, las tarjetas de embarque se emitieron a mano durante un tiempo.",
+     "Según la página de estado de Microsoft, la incidencia comenzó el domingo hacia las 17:30 UTC (18:30 hora de Europa Central) y afectó a servidores de almacenamiento de Azure Storage en numerosas regiones. Según la investigación preliminar de Microsoft, falló un componente de software para la administración de servidores, el llamado Host Agent (RDAgent); la compañía habló de indicios de corrupción de memoria (Memory Corruption) y supuso un cambio reciente de software o de configuración como causa. Según The Register, al menos doce servicios, como máquinas virtuales, Azure SQL Database y Key Vault, estuvieron inaccesibles en algún momento. Microsoft declaró que no hay indicios de un ciberataque.",
+     "IndiGo comunicó el lunes por la mañana que los sistemas volvían a funcionar y que las operaciones se estabilizaban poco a poco. Según la aerolínea, los pasajeros afectados recibirán un reembolso completo o un cambio de reserva gratuito. El Ministerio anunció que vigilaría que los reembolsos se efectúen con rapidez y recordó que ya había pedido a las aerolíneas que dispusieran de sistemas alternativos y planes de emergencia."
+    ],
+    "d": "Un fallo en la nube Azure de Microsoft paralizó servicios en todo el mundo. En la India, el lunes se canceló cerca del 12 % de los vuelos de IndiGo. Según Microsoft, no hay indicios de un ciberataque.",
+    "t": "Caída de Azure: IndiGo, la mayor aerolínea de la India, cancela más de 270 vuelos"
+   },
+   "at": "2026-12-14T09:39Z",
+   "h": "573d642e4163",
+   "rev": [
+    "Teaser: \"Según Microsoft, no hay indicios\" is fine; but 'cerca del 12 %' after 'se cancelaron' needs agreement with 'cerca del 12 %' – acceptable; no change",
+    "\"Memory Corruption\" is a technical English term in parentheses, an established term, kept",
+    "\"supuso que podría deberse\" slightly adds modality; German says 'vermutete eine kürzliche Änderung' – simplified to keep meaning",
+    "\"cancelaron\" with a singular percentage: correct to \"se canceló cerca del 12 %\""
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Airbus A320neo de la aerolínea IndiGo (foto de archivo)"
+   }
+  },
+  "berlin-datenleck-senatskanzlei-rhysida-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "La filtración de datos tras el ciberataque a la red del estado de Berlín afecta también a la Cancillería del Senado. Según esta, se extrajeron entradas del libro de correspondencia digital interno, entre ellas nombres y datos de contacto de los remitentes, así como breves descripciones de sus asuntos. Están afectados los ciudadanos que se dirigieron al alcalde gobernante por correo postal o electrónico entre 2018 y agosto de 2026. Las cartas y los archivos adjuntos en sí no se habrían filtrado, según la Cancillería.",
+     "Además, están afectados documentos del antiguo área de Ciencia e Investigación hasta 2021 y la correspondencia dirigida al área de Compromiso Ciudadano y Fomento de la Democracia hasta 2023. Se desconoce cuántas personas afecta la filtración en la Cancillería del Senado. La Cancillería advierte de que delincuentes podrían hacerse pasar por la administración para sonsacar más datos a los afectados.",
+     "En agosto, el grupo «Rhysida» copió más de cuatro terabytes de datos de la red del estado y exigió 30 bitcoines. Como el Senado no pagó, a principios de septiembre publicó en la darknet unos 1,44 millones de archivos. Ya se sabía antes que las consejerías del Senado de Desarrollo Urbano y de Movilidad y Transporte estaban afectadas."
+    ],
+    "d": "En el ciberataque del grupo «Rhysida» también se filtraron datos del Ayuntamiento Rojo: registros de cartas dirigidas al alcalde gobernante entre 2018 y agosto de 2026.",
+    "t": "Ciberataque a la administración de Berlín: filtración llega a Cancillería del Senado"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "d7571f723f06",
+   "rev": [
+    "\"Rotes Rathaus\" left untranslated in teaser",
+    "\"Rotes Rathaus\" left untranslated in image alt text",
+    "\"Einträge zu Schreiben\" rendered as \"registros de cartas\" – acceptable; \"Cancillería del Senado\" fine",
+    "\"darknet\" spelled lowercase; kept as is"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "El Ayuntamiento Rojo de Berlín, sede de la Cancillería del Senado (foto de archivo)",
+    "kl": "Berlín"
+   }
+  },
+  "bochum-heidenheim-4-2-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "El VfL Bochum celebró su tercera victoria consecutiva en la jornada 15 de la 2. Bundesliga. Ante 20.771 espectadores en el Ruhrstadion, el equipo del entrenador Uwe Rösler ganó el domingo 4-2 (2-1) al 1. FC Heidenheim, que la pasada temporada descendió de la Bundesliga.",
+     "Budu Zivzivadze adelantó a los visitantes en el minuto 13 tras un contraataque. Sean Klaiber (19) y Philipp Hofmann (43) dieron la vuelta al marcador antes del descanso. Alessandro Vogt empató en el minuto 70, pero solo dos minutos después Christian Rasmussen marcó el 3-2 tras una asistencia de Jean Manuel Mbom. El propio Mbom fijó el 4-2 definitivo en el minuto 82 con un remate de volea.",
+     "El Bochum suma ahora 23 puntos y está tres puntos por detrás del puesto de play-off de ascenso. Para el Heidenheim, dirigido por Frank Schmidt, fue la quinta derrota consecutiva a domicilio. El próximo fin de semana el Bochum recibe al 1. FC Magdeburg y el Heidenheim juega en casa contra el Eintracht Braunschweig."
+    ],
+    "d": "Tras encajar pronto, el VfL Bochum venció el domingo 4-2 al Heidenheim, descendido. Mbom culminó su actuación con un gol de volea. El Bochum queda a tres puntos del tercer puesto.",
+    "t": "2. Bundesliga: el Bochum remonta al Heidenheim (4-2) y suma su tercera victoria seguida"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "dd88d09113b9",
+   "rev": [
+    "Teaser: German says \"drei Punkte hinter Platz drei\", draft says \"a tres puntos del tercer puesto\" – ok. Body: \"Relegationsplatz\" rendered as \"puesto de promoción\", which is ambiguous; use \"puesto de p",
+    "\"Eintracht Braunschweig\": the club name is feminine in Spanish usage as \"el Eintracht\" is common; left unchanged."
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "El Ruhrstadion de Bochum (foto de archivo)"
+   }
+  },
+  "eu-sanktionen-olympia-bewerbung-muenchen-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Los ministros de Exteriores de la UE quieren aprobar formalmente este lunes, en su reunión en Bruselas, un nuevo paquete de sanciones contra Rusia, sobre el que los Estados miembros se habían puesto de acuerdo el viernes. Prevé, entre otras cosas, la prohibición de equipos rusos en competiciones deportivas en la UE y la prohibición de símbolos oficiales rusos. Los deportistas individuales de Rusia solo podrán seguir participando como atletas neutrales. Además, el paquete apunta a los bancos, al sector energético y a la llamada flota fantasma; las sanciones económicas sectoriales deben prorrogarse por primera vez 36 meses.",
+     "Según funcionarios de la UE citados por dpa, la exclusión de equipos probablemente contradiga la línea del Comité Olímpico Internacional. La presidenta del COI, Kirsty Coventry, dijo según la BBC: «No podemos aceptar que las decisiones políticas cambien y determinen las reglas». La presidenta de la Comisión Europea, Ursula von der Leyen, declaró en cambio el viernes: «No permitiremos que Rusia ondee orgullosa su bandera en suelo europeo».",
+     "Múnich opta a los Juegos de Verano de 2036, 2040 o 2044; serían los primeros Juegos en Alemania desde 1972. El COI quiere decidir en marzo qué candidatos para 2036 pasan a la siguiente fase; la adjudicación está prevista para mediados de 2029. Rusia había anunciado a finales de noviembre que presionaría al COI para que anulara la candidatura de Múnich si fuera excluida del Mundial de hockey sobre hielo de 2027 en Alemania."
+    ],
+    "d": "La UE quiere excluir hoy a los equipos rusos de las competiciones deportivas en la UE. Según funcionarios de la UE, esto contradice la línea del COI, con posibles consecuencias para Múnich.",
+    "t": "Nuevas sanciones de la UE a Rusia podrían lastrar la candidatura olímpica de Múnich"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "9bfcd7172e77",
+   "rev": [
+    "Se perdió la atribución de la fuente de la frase \"se prorrogarán por primera vez 36 meses\": el original dice \"sollen ... verlängert werden\" (se prevé prorrogar)",
+    "\"si es excluida\" debe ser condicional/subjuntivo coherente con la concordancia temporal: \"si fuera excluida\" (más natural tras \"había anunciado\")",
+    "\"probablemente contradiga\" con \"dürfte\" es aceptable; sin cambios"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Estadio Olímpico de Múnich (Foto de archivo)"
+   }
+  },
   "g20-gipfel-doral-beginnt-2026-12-14-b0800": {
    "L": {
     "body": [
@@ -28,6 +134,48 @@
     "kl": "EE. UU."
    }
   },
+  "ifo-winterprognose-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "El instituto Ifo rebajó el lunes en Múnich su previsión económica. Para 2026, los investigadores esperan un crecimiento de la economía alemana del 1,2 %, 0,2 puntos menos que en otoño. Para 2027 prevén un 1,1 % (antes 1,2) y para 2028 un 0,7 % (antes 0,8).",
+     "Como motivos, el instituto cita sobre todo los altos precios de la energía, que reducen el poder adquisitivo y mantienen débil el consumo privado. En el tercer trimestre la economía creció solo un 0,1 %, frenada, entre otros factores, por un nuevo aumento de los precios de la energía y por los bajos niveles de los ríos. La demanda del exterior sigue siendo un apoyo. «La recuperación se mantiene», dijo Timo Wollmershäuser, jefe de coyuntura del Ifo.",
+     "Según la previsión, la inflación subirá del 2,7 % de este año al 3,3 % en 2027 y bajará al 2,6 % en 2028. El número de ocupados descenderá, según esto, en 210.000 en 2026 y en otros 90.000 en 2027. La tasa de desempleo será del 6,4 % en 2027 y no bajará hasta el 6,0 % en 2028."
+    ],
+    "d": "El instituto Ifo de Múnich prevé para 2026 un crecimiento de solo el 1,2 % en lugar del 1,4 %. Para 2027 espera un 1,1 % y una inflación del 3,3 %.",
+    "t": "Ifo rebaja su previsión de crecimiento al 1,2 % y espera más inflación"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "99e3aff51dec",
+   "rev_dbg": [
+    0,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Edificio del Instituto Ifo en Múnich (Foto de archivo)"
+   }
+  },
+  "iran-kuwait-drohnenangriff-trump-offensive-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Kuwait fue atacado con drones en la madrugada del lunes. Según la agencia estatal iraní IRNA, que cita a la Guardia Revolucionaria, el ataque iba dirigido a un centro de control por radio de drones estadounidenses en la base aérea de Ali Al Salem. El ejército kuwaití habló de un «ataque hostil con drones», pero no dio detalles; el Ministerio de Exteriores lo consideró una violación de la soberanía y una «peligrosa escalada». En un primer momento no se informó de víctimas.",
+     "Según IRNA, el ataque fue una respuesta a un ataque aéreo de EE. UU. a última hora del domingo contra una torre de telecomunicaciones en la isla de Hengam, en el estrecho de Ormuz. Desde el inicio de la guerra de EE. UU. e Israel contra Irán en febrero, Teherán ataca una y otra vez instalaciones estadounidenses en los países del Golfo.",
+     "El presidente de EE. UU., Donald Trump, dijo el domingo en su club de golf de Doral, durante una reunión con el ministro de Defensa saudí, el príncipe Khalid bin Salman, que EE. UU. podría «pasar a la ofensiva y acabar con todo». Según dijo, previsiblemente vetaría una ley de defensa que limita las operaciones contra Irán. La senadora demócrata Tammy Duckworth le retó en X a ejercer el veto."
+    ],
+    "d": "La Guardia Revolucionaria de Irán se atribuye un ataque a la base Ali Al Salem, utilizada por EE. UU. Kuwait habla de «peligrosa escalada». Trump: EE. UU. podría «acabar con todo».",
+    "t": "Irán afirma haber atacado con drones una base en Kuwait; Trump amenaza con una ofensiva"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "a81021ffec19",
+   "rev_dbg": [
+    3,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Base aérea de Ali Al Salem en Kuwait (Foto de archivo)"
+   }
+  },
   "merz-xi-g20-miami-2026-12-14-b0800": {
    "L": {
     "body": [
@@ -47,6 +195,27 @@
    ],
    "x": {
     "img.alt": "El canciller Friedrich Merz (foto de archivo)"
+   }
+  },
+  "palace-man-united-2-1-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "En el duelo entre los dos últimos clasificados de la Premier League, el Crystal Palace derrotó el domingo por la noche al Manchester United por 2-1. Jean-Philippe Mateta marcó en Selhurst Park los dos goles del equipo londinense (min. 35 y 59), ambos tras asistencia de Darío Osorio. En el segundo tanto, Osorio aprovechó un error del defensa del United Ayden Heaven.",
+     "Bryan Mbeumo recortó distancias en el minuto 81 tras un centro de Marcus Rashford, que había entrado como suplente; al United no le dio para más pese a haber lanzado claramente más tiros a puerta. Para Thomas Frank fue la primera victoria liguera como entrenador del Palace.",
+     "Ambos clubes suman 11 puntos tras 15 partidos: el United es 19.º y el Palace sigue último. Según beIN Sports, para Mauricio Pochettino fue la cuarta derrota en sus primeros cinco partidos de Premier League como entrenador del United."
+    ],
+    "d": "El Manchester United perdió el domingo 1-2 en el campo del colista Crystal Palace y sigue en el puesto 19, de descenso. Es la primera victoria liguera de Thomas Frank como entrenador del Palace.",
+    "t": "Doblete de Mateta: el Palace gana 2-1 al Manchester United en el duelo de la zona baja"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "c1a24ce087d9",
+   "rev_dbg": [
+    2,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "El estadio Selhurst Park en Londres (Foto de archivo)"
    }
   },
   "radev-niculescu-giurgiu-russe-2026-12-14-b0800": {
@@ -179,6 +348,27 @@
    ],
    "x": {
     "img.alt": "El líder de la CSU, Markus Söder (foto de archivo)"
+   }
+  },
+  "stara-zagora-onkozentrum-krise-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "En el centro oncológico municipal de Stara Zagora se han suspendido por ahora los ingresos para quimioterapia por falta de especialistas. Allí se atiende a unas 20.000 personas, de las cuales unas 9.000 están en tratamiento activo. El lunes por la mañana colgaba de la puerta un cartel con el texto «Не работи!» («Fuera de servicio»). Pacientes, empleados y ciudadanos se concentraron ante el edificio y exigieron una solución inmediata.",
+     "El Ministerio de Sanidad afirmó, tras una reunión de urgencia con la inspección sanitaria regional el viernes, que un médico se incorporaría al trabajo y firmaría un contrato. Un representante del concejo municipal lo contradijo: dijo que no había «ningún contrato firmado con un oncólogo». Según indicó, dos oncólogos abandonaron el centro sin previo aviso.",
+     "Los empleados dudan de que los pacientes puedan ser derivados a las clínicas «Trakia» y «Beroe»; según dicen, allí solo habría 15 camas en cada una. Responsabilizan de las salidas a los bajos salarios. El concejo municipal ha decidido incorporar el centro al hospital universitario; el gobernador regional lo considera una posible solución, pero señala que faltan datos financieros actuales."
+    ],
+    "d": "El centro oncológico municipal ha suspendido los ingresos para quimioterapia. El Ministerio de Sanidad anuncia un oncólogo, pero el municipio lo niega. Los pacientes protestan frente al edificio.",
+    "t": "Stara Zagora: centro oncológico sin médicos; 9.000 pacientes esperan tratamiento"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "514878e69a70",
+   "rev_dbg": [
+    3,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Centro de Stara Zagora (Foto de archivo)"
    }
   },
   "werder-leverkusen-0-3-2026-12-14-b0800": {

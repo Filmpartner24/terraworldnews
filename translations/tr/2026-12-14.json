@@ -1,6 +1,121 @@
 {
  "date": "2026-12-14",
  "items": {
+  "azure-ausfall-indigo-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Microsoft'un bulut platformu Azure'daki dünya çapındaki kesinti, pazartesi günü Hindistan merkezli havayolu şirketi IndiGo'nun uçuş operasyonlarını aksattı. Business Standard'ın PTI ajansına dayandırdığı habere göre, IndiGo'nun web sitesindeki bilgilere göre sabaha kadar pazartesi için 270'ten fazla uçuş iptal edildi. Hindistan Havacılık Bakanlığı oranı planlanan uçuşların yaklaşık yüzde 12'si olarak açıkladı; havayolu her gün 2.200'den fazla sefer düzenliyor. Etkilenenler arasında 38 iptal edilen iniş ve kalkışla Chennai ile 27 iptal edilen kalkışla Bengaluru da vardı; Pune'de biniş kartları bir süre elle düzenlendi.",
+     "Microsoft'un durum sayfasına göre arıza pazar günü saat 17:30 UTC sularında (Orta Avrupa Saati ile 18:30) başladı ve Azure Storage depolama sunucularını çok sayıda bölgede etkiledi. Microsoft'un ön incelemesine göre sunucu yönetimi için kullanılan yazılım bileşeni olan Host Agent (RDAgent) arızalandı; şirket bellek bozulmasına (memory corruption) işaret eden belirtilerden söz etti ve yakın zamanda yapılan bir yazılım veya yapılandırma değişikliğinden şüphelendi. The Register'a göre sanal makineler, Azure SQL Database ve Key Vault gibi en az on iki hizmete bir süre erişilemedi. Microsoft, siber saldırıya dair bir belirti bulunmadığını açıkladı.",
+     "IndiGo pazartesi sabahı sistemlerin yeniden çalıştığını ve operasyonların kademeli olarak istikrar kazandığını bildirdi. Havayolunun bildirdiğine göre etkilenen yolcular tam iade veya ücretsiz bilet değişikliği alıyor. Bakanlık, hızlı iadelerin takip edileceğini duyurdu ve havayolu şirketlerinden yedek sistemler ve acil durum planları oluşturmalarını daha önce istediğini hatırlattı."
+    ],
+    "d": "Microsoft'un bulut platformu Azure'daki arıza dünya genelinde hizmetleri aksattı. Hindistan'da pazartesi günü IndiGo uçuşlarının yaklaşık yüzde 12'si iptal edildi. Microsoft'a göre siber saldırıya dair bir belirti yok.",
+    "t": "Azure kesintisi: Hindistan'ın en büyük havayolu IndiGo 270'ten fazla uçuşu iptal etti"
+   },
+   "at": "2026-12-14T09:39Z",
+   "flag": [
+    "Zahlen fehlen oder weichen ab: 2200"
+   ],
+   "h": "573d642e4163",
+   "rev": [
+    "Date/time error: the incident began on Sunday around 17:30 UTC, which is 18:30 CET; the draft's \"UTC 17:30 sularında\" is awkward, so it is reworded to the Turkish convention",
+    "The draft says \"Hindistan havayolu şirketi\"; \"Hint\" is the natural adjective for an Indian airline",
+    "\"Bakanlık ... uyardığını\" renders \"aufgefordert habe\" (called on/asked) as \"warned\", which is a meaning shift",
+    "The ministry's statement was reworded so it clearly stays attributed to the ministry"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "IndiGo havayolunun Airbus A320neo uçağı (Arşiv fotoğrafı)"
+   }
+  },
+  "berlin-datenleck-senatskanzlei-rhysida-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Berlin eyalet ağına yönelik siber saldırının ardından yaşanan veri sızıntısından Senato Şansölyesi (Senatskanzlei) da etkilendi. Kurumun açıklamasına göre dahili dijital posta defterinden kayıtlar ele geçirildi; bunların arasında gönderenlerin adları ve iletişim bilgileri ile taleplerinin kısa açıklamaları da var. Etkilenenler, 2018 ile Ağustos 2026 arasında posta veya e-posta yoluyla Berlin Belediye Başkanı'na başvuran vatandaşlar. Senatskanzlei'ye göre yazıların ve eklerin kendisi sızmadı.",
+     "Bunun yanında, eski Bilim ve Araştırma biriminin 2021'e kadarki belgeleri ile Yurttaşlık Katılımı ve Demokrasinin Teşviki birimine 2023'e kadar gönderilen yazışmalar da etkilendi. Sızıntının Senatskanzlei'da kaç kişiyi etkilediği bilinmiyor. Senatskanzlei, suçluların etkilenenlerden daha fazla veri elde etmek için kendilerini kamu kurumu gibi gösterebileceği uyarısında bulundu.",
+     "„Rhysida“ grubu Ağustos ayında eyalet ağından dört terabayttan fazla veri kopyalamış ve 30 Bitcoin talep etmişti. Senato ödeme yapmadığı için grup, Eylül başında yaklaşık 1,44 milyon dosyayı darknet'te yayımladı. Bundan önce Kentsel Gelişim ile Ulaşım ve Trafik senato dairelerinin etkilendiği zaten biliniyordu."
+    ],
+    "d": "„Rhysida“ grubunun siber saldırısında Kızıl Belediye Sarayı'ndan da veri sızdı – Berlin Belediye Başkanı'na 2018 ile Ağustos 2026 arasında gönderilen yazılara ilişkin kayıtlar.",
+    "t": "Berlin yönetimine siber saldırı: Veri sızıntısı Berlin Başbakanlığı'na kadar uzandı"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "d7571f723f06",
+   "rev": [
+    "German proper/institutional names left untranslated or with wrong suffixes (Senatskanzlei, Rotes Rathaus, Regierender Bürgermeister, Bürgerschaftliches Engagement und Demokratieförderung)",
+    "Bitcoin should be Turkish spelling 'bitcoin' (kept as is, acceptable)",
+    "Indirect speech: attribution in 'Yazıların ve eklerin...' is vague; make explicit that Senatskanzlei said it",
+    "Headline/teaser awkward suffixes: Senatskanzlei'a",
+    "Senatsverwaltungen rendered as 'senato idareleri' – should be Senate administrations (Senatsverwaltung)"
+   ],
+   "rev_dbg": [
+    5,
+    9,
+    0
+   ],
+   "x": {
+    "img.alt": "Senatskanzlei'ın merkezi olan Berlin'deki Kızıl Belediye Sarayı (Rotes Rathaus) (Arşiv fotoğrafı)",
+    "kl": "Berlin"
+   }
+  },
+  "bochum-heidenheim-4-2-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "VfL Bochum, 2. Bundesliga'nın 15. haftasında üst üste üçüncü galibiyetini elde etti. Ruhrstadion'da 20.771 seyirci önünde Teknik direktör Uwe Rösler'in takımı, pazar günü geçen sezon Bundesliga'dan düşen 1. FC Heidenheim'ı 4-2 (ilk yarı 2-1) mağlup etti.",
+     "Budu Zivzivadze, 13. dakikada bir kontra atağın ardından konuk takımı öne geçirdi. Sean Klaiber (19.) ve Philipp Hofmann (43.) maçı daha ilk yarı bitmeden çevirdi. Alessandro Vogt 70. dakikada beraberliği sağladı, ancak yalnızca iki dakika sonra Christian Rasmussen, Jean Manuel Mbom'un pasıyla 3-2'yi attı. Mbom ise 82. dakikada voleyle attığı golle skoru 4-2'ye getirdi.",
+     "Bochum'un şimdi 23 puanı var ve play-off sırasındaki takımın üç puan gerisinde yer alıyor. Teknik direktör Frank Schmidt yönetimindeki Heidenheim için bu, üst üste beşinci deplasman yenilgisiydi. Bochum gelecek hafta sonu 1. FC Magdeburg'u konuk edecek, Heidenheim ise evinde Eintracht Braunschweig ile oynayacak."
+    ],
+    "d": "VfL Bochum, erken yediği golün ardından pazar günü küme düşen Heidenheim'ı 4-2 yendi. Mbom performansını voleyle attığı golle taçlandırdı, Bochum üçüncü sıranın üç puan gerisinde.",
+    "t": "2. Lig: Bochum geriden gelip Heidenheim'ı 4-2 yendi, üst üste üçüncü galibiyet"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "dd88d09113b9",
+   "rev": [
+    "Untranslated German word 'Trainer' in first paragraph",
+    "Headline: 'dritter Sieg in Folge' fine, but Turkish ok; teaser 'Platz drei' vs. paragraph 'Relegationsplatz' is in the original inconsistent – kept as is",
+    "Teaser: 'Absteiger Heidenheim' rendered with apostrophe correctly; 'Sonntag' lowercase correct",
+    "Relegationsplatz rendered 'play-off sırası' – acceptable but made more natural",
+    "Teaser wording 'üçüncü sıranın üç puan gerisinde' acceptable"
+   ],
+   "rev_dbg": [
+    5,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Bochum'daki Ruhrstadion (Arşiv fotoğrafı)"
+   }
+  },
+  "eu-sanktionen-olympia-bewerbung-muenchen-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "AB dışişleri bakanları, bu pazartesi Brüksel'de yapacakları toplantıda, üye devletlerin cuma günü üzerinde uzlaştığı yeni Rusya yaptırım paketini resmen karara bağlamayı planlıyor. Paket, diğer hususların yanı sıra Rus takımlarının AB'deki spor müsabakalarına katılmasının ve resmi Rus sembollerinin kullanılmasının yasaklanmasını öngörüyor. Rusyalı bireysel sporcular ise yalnızca tarafsız sporcu olarak yarışmaya devam edebilecek. Paket ayrıca bankaları, enerji sektörünü ve “gölge filo” olarak adlandırılan filoyu hedef alıyor; sektörel ekonomik yaptırımların ilk kez 36 ay uzatılması öngörülüyor.",
+     "AB yetkililerinin dpa'ya verdiği bilgiye göre, takımların men edilmesi muhtemelen Uluslararası Olimpiyat Komitesi'nin çizgisine aykırı olacak. IOC Başkanı Kirsty Coventry, BBC'nin aktardığına göre şöyle dedi: “Siyasi kararların kuralları değiştirmesini ve belirlemesini kabul edemeyiz”. AB Komisyonu Başkanı Ursula von der Leyen ise cuma günü şu açıklamayı yaptı: “Rusya'nın Avrupa topraklarında bayrağını gururla dalgalandırmasına izin vermeyeceğiz”.",
+     "Münih, 2036, 2040 veya 2044 Yaz Olimpiyatları için aday; bu, 1972'den bu yana Almanya'daki ilk oyunlar olacak. IOC, 2036 için hangi adayların bir sonraki aşamaya geçeceğine Mart'ta karar vermek istiyor; ev sahibi seçiminin 2029'un ortasında yapılması planlanıyor. Rusya, Kasım ayı sonunda, Almanya'da yapılacak 2027 Buz Hokeyi Dünya Şampiyonası'ndan men edilmesi halinde IOC nezdinde Münih adaylığının iptali için baskı yapacağını duyurmuştu."
+    ],
+    "d": "AB bugün Rus takımlarını AB'deki spor müsabakalarından men etmeyi planlıyor. AB yetkililerinin değerlendirmesine göre bu adım IOC'nin çizgisine aykırı; Münih için olası sonuçları var.",
+    "t": "AB'nin Rusya'ya yeni yaptırımları Münih'in Olimpiyat adaylığını zora sokabilir"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "9bfcd7172e77",
+   "rev": [
+    "Teaser: \"will heute ... ausschließen\" was rendered as \"planlıyor\"; the \"heute\" decision and the hedge need to be clearer, and the German \"mit möglichen Folgen\" is a loose fit",
+    "Body 1: \"katılmasının ve ... yasaklanmasını\" is ungrammatical; the ban on teams was turned into a ban on teams' participation, with a mismatched structure",
+    "Body 3: \"bunlar ... ilk oyunlar olacak\" is ambiguous; it should refer to the Games as a whole, not to the years",
+    "Body 3: \"Mart'ta\" capitalised; per TDK months are written in lowercase in running text? No, months are capitalised, so this is correct and left alone",
+    "Body 3: \"bastıracağını\" is an unnatural rendering of \"drängen\""
+   ],
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Münih'teki Olimpiyat Stadı (Arşiv fotoğrafı)"
+   }
+  },
   "g20-gipfel-doral-beginnt-2026-12-14-b0800": {
    "L": {
     "body": [
@@ -30,6 +145,59 @@
     "kl": "ABD"
    }
   },
+  "ifo-winterprognose-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Ifo Enstitüsü pazartesi günü Münih'te ekonomik görünüm tahminini aşağı yönlü revize etti. Araştırmacılar, Alman ekonomisinin 2026'da yüzde 1,2 büyümesini bekliyor; bu oran sonbahardaki tahmine göre 0,2 puan daha düşük. 2027 için yüzde 1,1 (önceki tahmin: 1,2), 2028 için yüzde 0,7 (önceki tahmin: 0,8) büyüme öngörülüyor.",
+     "Enstitü gerekçe olarak özellikle satın alma gücünü azaltan ve özel tüketimi zayıf tutan yüksek enerji fiyatlarını gösteriyor. Ekonomi üçüncü çeyrekte yalnızca yüzde 0,1 büyümüştü; bunda diğer etkenlerin yanı sıra enerji fiyatlarındaki yeni artış ve nehirlerdeki düşük su seviyeleri etkili oldu. Yurt dışından gelen talep ise desteklemeye devam ediyor. Ifo Konjonktür Araştırmaları Başkanı Timo Wollmershäuser, “Toparlanma sürüyor” dedi.",
+     "Tahmine göre enflasyonun bu yıl yüzde 2,7'den 2027'de yüzde 3,3'e yükselmesi, 2028'de ise yüzde 2,6'ya gerilemesi bekleniyor. Buna göre çalışan sayısı 2026'da 210.000, 2027'de ise 90.000 daha azalacak. İşsizlik oranı 2027'de yüzde 6,4 olacak ve ancak 2028'de yüzde 6,0'a düşecek."
+    ],
+    "d": "Münih merkezli Ifo Enstitüsü, 2026'da büyümenin yüzde 1,4 yerine yalnızca yüzde 1,2 olmasını bekliyor. 2027 için yüzde 1,1 büyüme ve yüzde 3,3 enflasyon öngörüyor.",
+    "t": "Ifo büyüme tahminini yüzde 1,2'ye düşürdü, daha yüksek enflasyon bekliyor"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "99e3aff51dec",
+   "rev": [
+    "Untranslated German word 'Konjunktur' in the title of Wollmershäuser (Ifo-Konjunkturchef)",
+    "'Konjunkturprognose' rendered as 'ekonomik görünüm tahmini' – acceptable, kept",
+    "Image alt: 'Gebäude des ifo Instituts' fine"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Ifo Enstitüsü'nün Münih'teki binası (Arşiv fotoğrafı)"
+   }
+  },
+  "iran-kuwait-drohnenangriff-trump-offensive-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Kuveyt, pazartesiye karşı gece dronelarla saldırıya uğradı. İran resmi haber ajansı IRNA'nın Devrim Muhafızları'na dayandırdığı habere göre saldırı, Ali Al Salem hava üssündeki ABD dronelarına yönelik bir telsiz kontrol merkezini hedef aldı. Kuveyt ordusu saldırıyı “düşman drone saldırısı” olarak niteledi ancak ayrıntı vermedi; Dışişleri Bakanlığı ise saldırıyı egemenliğin ihlali ve “tehlikeli bir tırmanma” olarak değerlendirdi. Başlangıçta can kaybına ilişkin bir bilgi verilmedi.",
+     "IRNA'ya göre saldırı, ABD'nin pazar günü geç saatlerde Hürmüz Boğazı'ndaki Hengam Adası'nda bulunan bir telekomünikasyon direğine düzenlediği hava saldırısına karşılık olarak gerçekleştirildi. ABD ile İsrail'in Şubat ayında İran'a karşı başlattığı savaştan bu yana Tahran, Körfez ülkelerindeki ABD tesislerine defalarca saldırı düzenliyor.",
+     "ABD Başkanı Donald Trump pazar günü Doral'daki golf kulübünde Suudi Arabistan Savunma Bakanı Prens Khalid bin Salman ile görüşmesi sırasında ABD'nin “saldırıya geçip her şeyi bitirebileceğini” söyledi. Trump, İran'a yönelik operasyonları kısıtlayan bir savunma yasasını büyük olasılıkla vetoyla durduracağını söyledi. Demokrat Senatör Tammy Duckworth, X'te Trump'a vetoyu kullanması için meydan okudu."
+    ],
+    "d": "İran Devrim Muhafızları, ABD'nin kullandığı Ali Al Salem üssüne saldırıyı üstlendi. Kuveyt “tehlikeli bir tırmanma” dedi. Trump: ABD “her şeyi bitirebilir”.",
+    "t": "İran, Kuveyt'teki üsse drone saldırısı bildirdi – Trump ABD saldırısıyla tehdit etti"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "a81021ffec19",
+   "rev": [
+    "Headline: \"ABD saldırısıyla tehdit etti\" is unclear; Trump threatens a US offensive, so \"ABD'nin saldırıya geçeceğini söyleyerek tehdit etti\" is more precise, but it is too long, so \"ABD taarruzuyla\" ",
+    "Teaser: \"Kuveyt ... dedi\" lacks the object; the German says Kuwait speaks of a \"dangerous escalation\" (fine), the Trump quote is slightly altered but acceptable",
+    "Body 2: \"karşılık verildi\" is a passive without attribution and a broken sentence structure; the German says the attack was a reaction (per IRNA)",
+    "Body 3: Trump's veto statement is rendered as an impersonal \"belirtildi\" without an explicit source; it should state that Trump said he would probably stop it with a veto"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Kuveyt'teki Ali Al Salem hava üssü (Arşiv fotoğrafı)"
+   }
+  },
   "merz-xi-g20-miami-2026-12-14-b0800": {
    "L": {
     "body": [
@@ -55,6 +223,27 @@
    ],
    "x": {
     "img.alt": "Şansölye Friedrich Merz (Arşiv fotoğrafı)"
+   }
+  },
+  "palace-man-united-2-1-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Premier Lig'in iki son sıradaki takımının karşılaşmasında Crystal Palace, pazar akşamı Manchester United'ı 2-1 yendi. Jean-Philippe Mateta, Selhurst Park'ta Londra ekibinin her iki golünü de attı (35./59.); iki golde de asist Darío Osorio'dan geldi. İkinci golde Osorio, United savunmacısı Ayden Heaven'ın hatasından yararlandı.",
+     "Bryan Mbeumo, 81. dakikada oyuna sonradan giren Marcus Rashford'un ortasının ardından farkı bire indirdi; United, belirgin biçimde daha fazla kaleyi bulan şut atmasına rağmen daha fazlasını başaramadı. Thomas Frank için bu, Palace teknik direktörü olarak ilk lig galibiyetiydi.",
+     "İki kulüp de 15 maçın ardından 11 puanda: United 19., Palace ise hâlâ son sırada. beIN Sports'un verdiği bilgiye göre Mauricio Pochettino için bu, United teknik direktörü olarak ilk beş Premier Lig maçındaki dördüncü yenilgiydi."
+    ],
+    "d": "Manchester United pazar günü son sıradaki Crystal Palace'a 1-2 yenildi ve düşme hattındaki 19. sırada kaldı. Palace Teknik Direktörü Thomas Frank'in ligdeki ilk galibiyeti oldu.",
+    "t": "Mateta çifte yaptı: Palace, Premier Lig'deki dip maçında ManUnited'ı 2-1 yendi"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "c1a24ce087d9",
+   "rev_dbg": [
+    4,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Londra'daki Selhurst Park Stadyumu (Arşiv fotoğrafı)"
    }
   },
   "radev-niculescu-giurgiu-russe-2026-12-14-b0800": {
@@ -191,6 +380,33 @@
    ],
    "x": {
     "img.alt": "CSU Genel Başkanı Markus Söder (Arşiv fotoğrafı)"
+   }
+  },
+  "stara-zagora-onkozentrum-krise-2026-12-14-b1100": {
+   "L": {
+    "body": [
+     "Stara Zagora'daki belediye onkoloji merkezinde uzman doktor bulunmadığı için kemoterapi kabulü şimdilik durduruldu. Merkezde yaklaşık 20.000 kişi takip ediliyor, bunların yaklaşık 9.000'i aktif tedavi görüyor. Pazartesi sabahı kapıya “Не работи!” (“Hizmet dışı”) yazılı bir tabela asıldı. Hastalar, çalışanlar ve vatandaşlar binanın önünde toplanarak derhal çözüm talep etti.",
+     "Sağlık Bakanlığı, Cuma günü bölgesel sağlık müfettişliğiyle yapılan acil toplantının ardından bir doktorun göreve başlayacağını ve sözleşme imzalayacağını açıkladı. Belediye meclisinin bir temsilcisi buna itiraz etti: “Bir onkologla imzalanmış bir sözleşme yok” dedi. Temsilciye göre iki onkolog kurumdan önceden haber vermeden ayrıldı.",
+     "Çalışanlar, hastaların “Trakiya” ve “Beroe” hastanelerine yönlendirilebileceğinden şüphe duyuyor; çalışanlara göre bu hastanelerin her birinde yalnızca 15 yatak var. Çalışanlar, ayrılmaların sorumlusu olarak düşük maaşları gösteriyor. Belediye meclisi merkezin üniversite hastanesine bağlanmasına karar verdi; bölge valisi bunu olası bir çözüm olarak nitelendirdi, ancak güncel mali verilerin eksik olduğuna dikkat çekti."
+    ],
+    "d": "Belediyeye bağlı kanser merkezi kemoterapi kabulünü durdurdu. Sağlık Bakanlığı bir onkolog geleceğini açıkladı, belediye bunu yalanlıyor. Hastalar binanın önünde protesto ediyor.",
+    "t": "Stara Zagora: Onkoloji merkezinde doktor kalmadı, 9.000 kanser hastası tedavi bekliyor"
+   },
+   "at": "2026-12-14T09:38Z",
+   "h": "514878e69a70",
+   "rev": [
+    "Quote rendering: German says there is 'keinen unterschriebenen Vertrag mit einem Onkologen'; the Turkish quote loses 'unterschrieben' emphasis only slightly, which is acceptable, but 'Bir onkologla' i",
+    "Last sentence of paragraph 2: 'Zwei Onkologen hätten das Haus ... verlassen' is indirect speech; the draft 'belirtildi' lacks a source and reads as a vague passive; attribution to the council represen",
+    "Hospital name 'Trakija' was rendered 'Trakiya'; the Turkish spelling 'Trakya' is established, but this is a hospital name, so the draft is kept as is.",
+    "Headline: 'doktor yok' is colloquial; 'doktorsuz' is more fitting, kept short."
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Stara Zagora şehir merkezi (Arşiv fotoğrafı)"
    }
   },
   "werder-leverkusen-0-3-2026-12-14-b0800": {
