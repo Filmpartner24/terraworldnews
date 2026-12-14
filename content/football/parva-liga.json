@@ -1836,22 +1836,31 @@
        "date": "2026-12-13",
        "team1": "Lokomotiv Gorna Oryahovitsa",
        "team2": "Botev Plovdiv",
-       "ft": null,
+       "ft": [
+        0,
+        2
+       ],
        "note": ""
       },
       {
        "date": "2026-12-13",
        "team1": "Spartak Varna",
        "team2": "Dobrudzha Dobrich",
-       "ft": null,
+       "ft": [
+        5,
+        0
+       ],
        "note": ""
       },
       {
        "date": "2026-12-13",
        "team1": "CSKA 1948",
        "team2": "Botev Vratsa",
-       "ft": null,
-       "note": ""
+       "ft": [
+        4,
+        2
+       ],
+       "note": "n.V."
       },
       {
        "date": "2026-12-14",
@@ -1913,6 +1922,18 @@
     {
      "n": "Sportal.bg (13.12.2026)",
      "u": "https://sportal.bg/news-2026121211120965505"
+    },
+    {
+     "n": "БНТ – Ботев Пловдив отстрани Локомотив ГО (13.12.2026)",
+     "u": "https://bntnews.bg/news/botev-plovdiv-otstrani-lokomotiv-gorna-oryahovica-ot-kupata-na-balgariya-s-golove-sled-pochivkata-1427391news.html"
+    },
+    {
+     "n": "БНТ – ЦСКА 1948 елиминира Ботев (Враца) (13.12.2026)",
+     "u": "https://bntnews.bg/news/cska-1948-ocelya-sled-dva-gola-pasiv-i-eliminira-botev-vraca-1427376news.html"
+    },
+    {
+     "n": "Fakti.bg – Спартак Варна разби Добруджа (13.12.2026)",
+     "u": "https://fakti.bg/sport/1110798-spartak-varna-razbi-dobrudja-za-kupata"
     }
    ]
   }
