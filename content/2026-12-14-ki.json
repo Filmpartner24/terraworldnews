@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "id": "unitree-robotskills-open-source-2026-12-14",
+   "s": "ai",
+   "time": "12:36",
+   "kl": {
+    "de": "Robotik",
+    "bg": "Роботика",
+    "en": "Robotics"
+   },
+   "yt": {
+    "id": "-fgTYV2K5ZQ",
+    "ch": "Unitree Robotics",
+    "kind": "video",
+    "t": {
+     "de": "Unitree RobotSkills: Fully Open-Sourced, Continuously Updated",
+     "bg": "Unitree RobotSkills: Fully Open-Sourced, Continuously Updated",
+     "en": "Unitree RobotSkills: Fully Open-Sourced, Continuously Updated"
+    }
+   },
+   "src": [
+    {
+     "n": "AlphaSignal – Unitree RobotSkills Lets AI Agents Control Physical Robots Without Training (11.12.2026)",
+     "u": "https://alphasignal.ai/news/unitree-robotskills-lets-ai-agents-control-physical-robots-without-training"
+    },
+    {
+     "n": "unwire.hk – Unitree RobotSkills (12.12.2026)",
+     "u": "https://unwire.hk/2026/12/12/unitree-robotskills-ai-agent/life-tech/robotics/"
+    },
+    {
+     "n": "Venture Atlas – Unitree's open robot-skill library lists 18 skills (13.12.2026)",
+     "u": "https://ventureatlas.org/news/2026-12-12-unitree-robotskills"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-14/unitree-robotskills-open-source-2026-12-14.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Sayanesy",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Unitree_G1.jpg",
+    "alt": {
+     "de": "Archivbild: Humanoider Roboter Unitree G1 auf einer Messe 2024",
+     "bg": "Архивна снимка: хуманоидният робот Unitree G1 на изложение през 2024 г.",
+     "en": "Archive image: Unitree G1 humanoid robot at a trade fair in 2024"
+    }
+   },
+   "de": {
+    "t": "Malen, Schach, Navigation: Unitree gibt KI-Agenten frei verfügbare Roboter-Fähigkeiten",
+    "d": "Der chinesische Hersteller Unitree hat die Bibliothek RobotSkills als Open Source veröffentlicht. KI-Agenten wie Claude Code oder Codex sollen damit Roboter ohne eigenes Training steuern.",
+    "body": [
+     "Der chinesische Roboterhersteller Unitree hat eine offene Sammlung von Roboter-Fähigkeiten veröffentlicht. „RobotSkills“ steht unter der freien Apache-2.0-Lizenz und ist für die Modelle G1-D, R1-D und R1-7a gedacht. Jede Fähigkeit besteht aus einer Anleitungsdatei und passendem Programmcode: Ein KI-Agent liest die Anleitung und führt die Aufgabe aus. Laut Unitree sind dafür weder das Sammeln von Daten noch das Training eines eigenen Modells nötig. Genannt werden unter anderem Claude Code und Codex sowie Modelle von DeepSeek, Qwen, Anthropic und OpenAI.",
+     "Zu den ersten Fähigkeiten gehören Malen nach geplanten Pinselbahnen, das Brettspiel Gomoku, chinesisches Schach mit der Schach-Software Fairy-Stockfish und Navigation über eine MCP-Schnittstelle. Laut Venture Atlas umfasste die Sammlung nach einer Aktualisierung am 12. Dezember 18 Fähigkeiten für 15 Aufgabenarten. Unwire.hk nennt darunter auch Haushaltsaufgaben wie Kleidung in den Wäschekorb legen oder Schuhe abstellen. Das Sprachmodell übernimmt Wahrnehmung und Planung, die Bewegungen steuern die vorhandenen Regler des Roboters; der Agent kann nur vorgegebene Befehle nutzen.",
+     "Unitree weist selbst auf Grenzen hin: Die Vorschauvideos sind beschleunigt, Wartezeiten auf Antworten der KI-Modelle und des Netzwerks sind teilweise herausgeschnitten. Sechs der Haushaltsfähigkeiten waren laut den Berichten noch nicht vollständig am echten Roboter geprüft. Laut den Sicherheitshinweisen im Projekt ist ein Hardware-Notschalter Pflicht; ein Software-Stopp ersetzt ihn nicht."
+    ]
+   },
+   "bg": {
+    "t": "Рисуване, шах, навигация: Unitree дава на ИИ агентите свободни умения за роботи",
+    "d": "Китайският производител Unitree публикува библиотеката RobotSkills с отворен код. С нея ИИ агенти като Claude Code или Codex трябва да управляват роботи без собствено обучение.",
+    "body": [
+     "Китайският производител на роботи Unitree публикува отворена колекция от умения за роботи. „RobotSkills“ е под свободния лиценз Apache 2.0 и е предназначена за моделите G1-D, R1-D и R1-7a. Всяко умение се състои от файл с инструкции и съответен програмен код: ИИ агентът чете инструкцията и изпълнява задачата. Според Unitree за това не са нужни нито събиране на данни, нито обучение на собствен модел. Посочени са например Claude Code и Codex, както и модели на DeepSeek, Qwen, Anthropic и OpenAI.",
+     "Сред първите умения са рисуване по предварително планирани траектории на четката, настолната игра гомоку, китайски шах със шахматната програма Fairy-Stockfish и навигация през интерфейс MCP. Според Venture Atlas след актуализация на 12 декември колекцията обхваща 18 умения за 15 вида задачи. Unwire.hk посочва сред тях и домакински задачи като слагане на дрехи в коша за пране или подреждане на обувки. Езиковият модел поема възприятието и планирането, а движенията се управляват от наличните контролери на робота; агентът може да използва само предварително зададени команди.",
+     "Самата Unitree посочва ограничения: демонстрационните видеа са ускорени, а част от изчакването на отговори от ИИ моделите и мрежата е изрязано. Според публикациите шест от домакинските умения все още не са били напълно проверени на истински робот. Според указанията за безопасност в проекта хардуерният авариен стоп е задължителен; софтуерното спиране не го заменя."
+    ]
+   },
+   "en": {
+    "t": "Painting, chess, navigation: Unitree releases open robot skills for AI agents",
+    "d": "Chinese maker Unitree has released its RobotSkills library as open source. AI agents such as Claude Code or Codex are meant to control robots with it without any training of their own.",
+    "body": [
+     "Chinese robot maker Unitree has released an open collection of robot skills. \"RobotSkills\" is published under the permissive Apache 2.0 licence and targets the G1-D, R1-D and R1-7a models. Each skill consists of an instruction file and matching code: an AI agent reads the instructions and carries out the task. According to Unitree, neither data collection nor training a dedicated model is required. Claude Code and Codex are among the named agents, along with models from DeepSeek, Qwen, Anthropic and OpenAI.",
+     "The first skills include painting along pre-planned brush paths, the board game Gomoku, Chinese chess using the Fairy-Stockfish engine, and navigation via an MCP interface. According to Venture Atlas, an update on 12 December brought the collection to 18 skills across 15 task types. Unwire.hk lists household chores among them, such as putting clothes in a laundry basket or placing shoes. The language model handles perception and planning, while the robot's existing controllers handle motion; the agent can only use predefined commands.",
+     "Unitree itself points to limits: the preview videos are sped up, and some of the waiting time for responses from the AI models and the network has been cut. According to the reports, six of the household skills had not yet been fully validated on real robots. According to the project's safety notes, a hardware emergency stop is mandatory; a software stop does not replace it."
+    ]
+   }
+  },
+  {
+   "id": "alphafold-kinome-signalwege-2026-12-14",
+   "s": "ai",
+   "mn": true,
+   "time": "12:36",
+   "kl": {
+    "de": "Forschung",
+    "bg": "Изследване",
+    "en": "Research"
+   },
+   "src": [
+    {
+     "n": "Google DeepMind – AlphaFold Kinome: mapping the internal wiring of the cell (10.12.2026)",
+     "u": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-14/alphafold-kinome-signalwege-2026-12-14.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Bunkoczi, G., Salah, E., Rellos, P. u. a. (PDB 2CHL)",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Human_casein_kinase_1_gamma_3_PDB_2CHL.png",
+    "alt": {
+     "de": "Symbolbild: Strukturmodell des menschlichen Enzyms Caseinkinase 1 Gamma 3, einer Kinase",
+     "bg": "Символна снимка: структурен модел на човешкия ензим казеин киназа 1 гама 3",
+     "en": "Symbol image: structural model of the human enzyme casein kinase 1 gamma 3, a kinase"
+    }
+   },
+   "de": {
+    "t": "AlphaFold Kinome: DeepMind-KI sagt voraus, welche Enzyme Proteine in Zellen schalten",
+    "d": "Google DeepMind stellt mit dem EMBL-EBI mehr als 150 Millionen Vorhersagen zu Signalwegen in Zellen bereit. Das Modell soll die Liste möglicher Kandidaten für Laborversuche deutlich verkürzen.",
+    "body": [
+     "Google DeepMind hat am 10. Dezember AlphaFold Kinome vorgestellt, ein auf AlphaFold 3 aufbauendes Modell. Es sagt voraus, welche Kinasen – Enzyme, die Proteine durch das Anhängen von Phosphatgruppen an- oder abschalten – an einer bestimmten Stelle eines Proteins wirken. Laut DeepMind ist für mehr als 95 Prozent der bekannten Phosphorylierungsstellen unbekannt, welche Kinase dafür verantwortlich ist. Gemeinsam mit dem Europäischen Bioinformatik-Institut EMBL-EBI werden mehr als 150 Millionen Vorhersagen für sechs Arten in der AlphaFold-Datenbank veröffentlicht: Mensch, Maus, Fruchtfliege, Fadenwurm sowie Back- und Spalthefe.",
+     "Getestet gegen alle 372 aktiven menschlichen Serin/Threonin-Kinasen landet die richtige Kinase laut DeepMind typischerweise unter den ersten 12 Vorschlägen – bei Laborverfahren mit Peptid-Tests unter den ersten 33. Die Liste der Kandidaten schrumpfe damit um fast zwei Drittel. Obwohl das Modell nur mit Daten von Mensch und Maus trainiert wurde, erreichte es bei Spalthefe einen Median-Rang von 4 unter 109 aktiven Hefe-Kinasen.",
+     "In einem Laborversuch mit der Gruppe von Nobelpreisträger Paul Nurse am Francis Crick Institute verloren vorhergesagte Zielproteine nach dem Abschalten der Zellteilungs-Kinase Ark1 binnen Minuten ihre Phosphatgruppen. Die vorberechneten Daten sind für nicht-kommerzielle Forschung kostenlos; alle Leistungsangaben stammen von DeepMind selbst."
+    ]
+   },
+   "bg": {
+    "t": "AlphaFold Kinome: ИИ на DeepMind предсказва кои ензими превключват протеините в клетките",
+    "d": "Google DeepMind и EMBL-EBI предоставят над 150 милиона прогнози за сигналните пътища в клетките. Моделът трябва значително да съкрати списъка с възможни кандидати за лабораторни опити.",
+    "body": [
+     "Google DeepMind представи на 10 декември AlphaFold Kinome – модел, изграден върху AlphaFold 3. Той предсказва кои кинази – ензими, които включват или изключват протеини чрез добавяне на фосфатни групи – действат на определено място в даден протеин. Според DeepMind за над 95 процента от известните места на фосфорилиране не е известно коя киназа е отговорна. Заедно с Европейския институт по биоинформатика EMBL-EBI в базата данни AlphaFold се публикуват над 150 милиона прогнози за шест вида: човек, мишка, плодова муха, нематод, както и хлебна и делящата се мая.",
+     "При тест срещу всички 372 активни човешки серин/треонин кинази правилната киназа според DeepMind обикновено е сред първите 12 предложения – при лабораторните методи с пептидни тестове е сред първите 33. Така списъкът с кандидати се свива с почти две трети. Макар моделът да е обучен само с данни от човек и мишка, при делящата се мая той постига медианен ранг 4 сред 109 активни кинази на маята.",
+     "При лабораторен опит с групата на нобеловия лауреат Пол Нърс във Francis Crick Institute предсказаните целеви протеини загубиха фосфатните си групи в рамките на минути след изключване на киназата за клетъчно делене Ark1. Предварително изчислените данни са безплатни за некомерсиални изследвания; всички данни за ефективността са на самата DeepMind."
+    ]
+   },
+   "en": {
+    "t": "AlphaFold Kinome: DeepMind AI predicts which enzymes switch proteins in cells",
+    "d": "Google DeepMind and EMBL-EBI are releasing more than 150 million predictions on signalling pathways in cells. The model is meant to significantly shorten the list of candidates for lab experiments.",
+    "body": [
+     "Google DeepMind on 10 December unveiled AlphaFold Kinome, a model built on AlphaFold 3. It predicts which kinases – enzymes that switch proteins on or off by attaching phosphate groups – act at a specific site on a protein. According to DeepMind, for more than 95 per cent of known phosphorylation sites it is unknown which kinase is responsible. Together with the European Bioinformatics Institute EMBL-EBI, more than 150 million predictions for six species are being released in the AlphaFold Database: human, mouse, fruit fly, nematode worm, budding yeast and fission yeast.",
+     "Tested against all 372 active human serine/threonine kinases, the correct kinase typically ranks within the top 12 suggestions according to DeepMind – compared with the top 33 for lab methods using peptide screens. That shrinks the list of candidates by nearly two thirds. Although the model was trained only on human and mouse data, it reached a median rank of 4 among 109 active yeast kinases in fission yeast.",
+     "In a lab test with Nobel laureate Paul Nurse's group at the Francis Crick Institute, predicted target proteins lost their phosphate groups within minutes after the cell-division kinase Ark1 was switched off. The precomputed data are free for non-commercial research; all performance figures come from DeepMind itself."
+    ]
+   }
+  },
+  {
+   "id": "gemini-transcribe-1-2026-12-14",
+   "s": "ai",
+   "mn": true,
+   "time": "12:36",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "src": [
+    {
+     "n": "Google Blog – Accurate, robust transcription for real-world audio (10.12.2026)",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "n": "eWeek – Google Launches Gemini Transcribe 1 and Transcribe Live 1 (11.12.2026)",
+     "u": "https://www.eweek.com/news/google-gemini-transcribe-1-live-1/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-14/gemini-transcribe-1-2026-12-14-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: Google bringt Sprach-KI Gemini Transcribe 1",
+     "bg": "Заглавна графика: Google пуска речевия ИИ Gemini Transcribe 1",
+     "en": "Title graphic: Google launches speech AI Gemini Transcribe 1"
+    }
+   },
+   "de": {
+    "t": "Acht Stunden Audio am Stück: Google bringt Sprach-KI Gemini Transcribe 1 und Live 1",
+    "d": "Google hat zwei neue Spracherkennungs-Modelle vorgestellt: eines für lange Aufnahmen in 93 Sprachen, eines für Live-Gespräche und Telefonate. Sie kommen auch bei YouTube-Untertiteln zum Einsatz.",
+    "body": [
+     "Google hat am 10. Dezember zwei neue Modelle zur Umwandlung von Sprache in Text veröffentlicht. Gemini Transcribe 1 verarbeitet fertige Aufnahmen von bis zu acht Stunden Länge in 93 Sprachen und kann bei Aufnahmen unter 15 Minuten bis zu acht Sprecher unterscheiden. Gemini Transcribe Live 1 ist für Echtzeit-Anwendungen wie Sprachagenten und Telefonate in 88 Sprachen gedacht. Beide Modelle akzeptieren bis zu 1.000 eigene Fachbegriffe, etwa Produkt- oder Personennamen.",
+     "Laut Google liegt die Wortfehlerrate von Transcribe 1 nach Messungen von Artificial Analysis bei 2,2 Prozent statt zuvor 2,6 Prozent; das Live-Modell kommt auf 2,6 Prozent. Transcribe 1 soll bei fertigen Aufnahmen rund 30 Prozent schneller sein als der Vorgänger Gemini 3.5 Transcribe. Nach Schätzungen von eWeek kostet die Abschrift im kostenpflichtigen Tarif etwa 0,19 Dollar pro Stunde Audio, live rund 0,38 Dollar; es gibt auch eine Gratis-Stufe.",
+     "Entwickler können die Modelle über die Gemini-API und Google AI Studio nutzen. Für Verbraucher sind sie bereits in der Gemini-App und bei den automatischen YouTube-Untertiteln (auch bei Shorts) im Einsatz; im Chrome-Browser werden sie derzeit eingeführt."
+    ]
+   },
+   "bg": {
+    "t": "Осем часа аудио наведнъж: Google пуска речевия ИИ Gemini Transcribe 1 и Live 1",
+    "d": "Google представи два нови модела за разпознаване на реч: един за дълги записи на 93 езика и един за разговори на живо и телефонни обаждания. Те се използват и за субтитрите в YouTube.",
+    "body": [
+     "Google публикува на 10 декември два нови модела за превръщане на реч в текст. Gemini Transcribe 1 обработва готови записи с продължителност до осем часа на 93 езика и при записи под 15 минути може да разграничи до осем говорещи. Gemini Transcribe Live 1 е предназначен за приложения в реално време като гласови агенти и телефонни разговори на 88 езика. И двата модела приемат до 1000 собствени специализирани термина, например имена на продукти или хора.",
+     "Според Google процентът грешни думи на Transcribe 1 по измервания на Artificial Analysis е 2,2 процента вместо досегашните 2,6 процента; моделът за живо разпознаване постига 2,6 процента. Transcribe 1 трябва да е с около 30 процента по-бърз от предшественика Gemini 3.5 Transcribe при готови записи. Според оценки на eWeek транскрипцията в платения план струва около 0,19 долара на час аудио, на живо – около 0,38 долара; има и безплатно ниво.",
+     "Разработчиците могат да използват моделите чрез Gemini API и Google AI Studio. За потребителите те вече се използват в приложението Gemini и в автоматичните субтитри в YouTube (включително Shorts); в браузъра Chrome се въвеждат в момента."
+    ]
+   },
+   "en": {
+    "t": "Eight hours of audio in one go: Google launches Gemini Transcribe 1 and Live 1",
+    "d": "Google has unveiled two new speech recognition models: one for long recordings in 93 languages and one for live conversations and phone calls. They are also used for YouTube captions.",
+    "body": [
+     "On 10 December Google released two new models for turning speech into text. Gemini Transcribe 1 processes finished recordings of up to eight hours in 93 languages and can tell apart up to eight speakers in recordings under 15 minutes. Gemini Transcribe Live 1 is intended for real-time uses such as voice agents and phone calls in 88 languages. Both models accept up to 1,000 custom terms, such as product or personal names.",
+     "According to Google, Transcribe 1's word error rate is 2.2 per cent in measurements by Artificial Analysis, down from 2.6 per cent; the live model reaches 2.6 per cent. Transcribe 1 is said to be around 30 per cent faster than its predecessor Gemini 3.5 Transcribe on pre-recorded audio. According to eWeek estimates, transcription on the paid tier costs about $0.19 per hour of audio and about $0.38 live; there is also a free tier.",
+     "Developers can use the models via the Gemini API and Google AI Studio. For consumers, they are already in use in the Gemini app and for automatic YouTube captions (including Shorts); they are currently rolling out in the Chrome browser."
+    ]
+   }
+  },
+  {
+   "id": "nvidia-chips-eigentum-ausland-2026-12-14",
+   "s": "ai",
+   "mn": true,
+   "time": "12:36",
+   "kl": {
+    "de": "Chips",
+    "bg": "Чипове",
+    "en": "Chips"
+   },
+   "src": [
+    {
+     "n": "NPR/OPB – Nvidia says it will overhaul chip sales outside the U.S. (10.12.2026)",
+     "u": "https://www.opb.org/article/2026/12/10/nvidia-says-it-will-overhaul-chip-sales-outside-the-u-s/"
+    },
+    {
+     "n": "Honolulu Star-Advertiser – Lawmakers blast Nvidia despite new move to fight chip smuggling (11.12.2026)",
+     "u": "https://www.staradvertiser.com/2026/12/11/breaking-news/lawmakers-blast-nvidia-despite-new-move-to-fight-chip-smuggling/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-14/nvidia-chips-eigentum-ausland-2026-12-14.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Pronoia",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_(1).jpg",
+    "alt": {
+     "de": "Archivbild: Nvidia-Chef Jensen Huang bei einer Präsentation auf der CES 2025 in Las Vegas",
+     "bg": "Архивна снимка: шефът на Nvidia Дженсън Хуанг по време на презентация на CES 2025 в Лас Вегас",
+     "en": "Archive image: Nvidia CEO Jensen Huang presenting at CES 2025 in Las Vegas"
+    }
+   },
+   "de": {
+    "t": "Gegen Chip-Schmuggel: Nvidia bleibt Eigentümer von KI-Systemen bei Cloud-Kunden im Ausland",
+    "d": "Nvidia-Chef Jensen Huang kündigte vor dem Geheimdienstausschuss des US-Repräsentantenhauses an, Systeme an regionale Cloud-Anbieter nicht mehr zu verkaufen. Abgeordnete kritisierten ihn dennoch scharf.",
+    "body": [
+     "Nvidia ändert den Vertrieb seiner KI-Rechner außerhalb der USA. Konzernchef Jensen Huang sagte am 10. Dezember in einer nicht öffentlichen Anhörung des Geheimdienstausschusses im Repräsentantenhaus, das Unternehmen werde nicht mehr an „regionale Cloud-Anbieter“ verkaufen. Stattdessen stelle Nvidia ihnen Systeme bereit und behalte für deren gesamte Nutzungsdauer das Eigentum daran. In seinem vorbereiteten Statement hieß es laut NPR: „We are making a significant change in how we do business, to stop diversion and better protect our national security.“ Darin heißt es auch, ein Cloud-Anbieter könne keine Systeme weiterverkaufen, die ihm nicht gehören.",
+     "Laut Star-Advertiser will Nvidia zudem einen Teil der Chips bei ausländischen Kunden regelmäßig überprüfen. Hintergrund sind Ermittlungen von Justiz- und Handelsministerium gegen den Cloud-Anbieter Megaspeed aus Singapur wegen mutmaßlicher Weitergabe von Nvidia-Chips nach China; Megaspeed weist Fehlverhalten zurück; Anklage gegen das Unternehmen wurde nicht erhoben. Nvidia schreibt in einer Pflichtmitteilung, mögliche Strafen wegen Exportkontrollen könnten erheblich sein.",
+     "Abgeordnete beider Parteien zeigten sich nicht zufrieden. Der ranghöchste Demokrat im Ausschuss, Jim Himes, sagte: „From start to finish, this is a counterintelligence catastrophe.“ Der Republikaner Pat Fallon kritisierte Huangs „Naivität“. Handelsminister Howard Lutnick soll am 17. Dezember vor dem Bankenausschuss des Senats aussagen."
+    ]
+   },
+   "bg": {
+    "t": "Срещу контрабандата: Nvidia остава собственик на ИИ системите при клиенти в чужбина",
+    "d": "Шефът на Nvidia Дженсън Хуанг обяви пред разузнавателната комисия на Камарата на представителите на САЩ, че системите вече няма да се продават на регионални облачни доставчици. Депутатите все пак го критикуваха остро.",
+    "body": [
+     "Nvidia променя продажбите на своите ИИ компютри извън САЩ. Изпълнителният директор Дженсън Хуанг заяви на 10 декември на закрито изслушване в разузнавателната комисия на Камарата на представителите, че компанията вече няма да продава на „регионални облачни доставчици“. Вместо това Nvidia ще им предоставя системи и ще запазва собствеността върху тях през целия им експлоатационен живот. Според NPR в подготвеното му изявление се казва: „We are making a significant change in how we do business, to stop diversion and better protect our national security.“ В него се посочва още, че облачен доставчик не може да препродава системи, които не притежава.",
+     "Според Star-Advertiser Nvidia ще проверява редовно и част от чиповете при чуждестранни клиенти. Причината са разследвания на министерствата на правосъдието и търговията срещу облачния доставчик Megaspeed от Сингапур за предполагаемо препращане на чипове на Nvidia към Китай; Megaspeed отрича нарушения; срещу компанията не е повдигнато обвинение. В задължително съобщение Nvidia пише, че възможните глоби заради експортния контрол може да са съществени.",
+     "Депутати от двете партии не са доволни. Най-високопоставеният демократ в комисията Джим Хаймс заяви: „From start to finish, this is a counterintelligence catastrophe.“ Републиканецът Пат Фалън критикува „наивността“ на Хуанг. Министърът на търговията Хауърд Лутник трябва да даде показания пред банковата комисия на Сената на 17 декември."
+    ]
+   },
+   "en": {
+    "t": "Fighting chip smuggling: Nvidia to keep ownership of AI systems at foreign cloud customers",
+    "d": "Nvidia CEO Jensen Huang told the US House Intelligence Committee that systems will no longer be sold to regional cloud providers. Lawmakers nevertheless sharply criticised him.",
+    "body": [
+     "Nvidia is changing how it sells its AI computers outside the United States. Chief executive Jensen Huang told a closed-door hearing of the House Intelligence Committee on 10 December that the company will stop selling to \"regional cloud providers\". Instead, Nvidia will supply systems to them and retain ownership for their entire useful life. According to NPR, his prepared remarks stated: \"We are making a significant change in how we do business, to stop diversion and better protect our national security.\" They also stated that a cloud provider cannot resell systems it does not own.",
+     "According to the Star-Advertiser, Nvidia also plans to periodically inspect some of the chips at foreign customers. The background is investigations by the Justice and Commerce Departments into Singapore-based cloud provider Megaspeed over the alleged diversion of Nvidia chips to China; Megaspeed denies wrongdoing and has not been charged. In a regulatory filing, Nvidia says potential export-control penalties could be material.",
+     "Lawmakers from both parties were not satisfied. The committee's top Democrat, Jim Himes, said: \"From start to finish, this is a counterintelligence catastrophe.\" Republican Pat Fallon criticised Huang's \"naivete\". Commerce Secretary Howard Lutnick is due to testify before the Senate Banking Committee on 17 December."
+    ]
+   }
+  },
+  {
+   "id": "anthropic-umfrage-490000-2026-12-14",
+   "s": "ai",
+   "mn": true,
+   "time": "12:36",
+   "kl": {
+    "de": "Studie",
+    "bg": "Проучване",
+    "en": "Study"
+   },
+   "src": [
+    {
+     "n": "Tom's Guide – Anthropic interviewed 490,000 people (11.12.2026)",
+     "u": "https://tomsguide.com/ai/anthropic-interviewed-490-000-people-and-found-3-things-they-wont-let-ai-touch"
+    },
+    {
+     "n": "Let's Data Science – Anthropic Interviews 490,074 Claude Users (11.12.2026)",
+     "u": "https://letsdatascience.com/news/anthropic-interviews-490074-claude-users-and-nearly-half-rai-e3c09e9e"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-14/anthropic-umfrage-490000-2026-12-14-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: Anthropic befragt fast eine halbe Million Claude-Nutzer",
+     "bg": "Заглавна графика: Anthropic анкетира почти половин милион потребители на Claude",
+     "en": "Title graphic: Anthropic surveys almost half a million Claude users"
+    }
+   },
+   "de": {
+    "t": "490.074 Claude-Nutzer befragt: Viele fürchten, sich zu sehr auf KI zu verlassen",
+    "d": "Anthropic hat fast eine halbe Million Nutzer seines Chatbots Claude in 180 Ländern von einer KI interviewen lassen. Ein häufiges Thema: zu große Abhängigkeit. Der meistgenannte Wunsch: sicherere KI.",
+    "body": [
+     "Anthropic hat die Ergebnisse einer der bisher größten Befragungen zu künstlicher Intelligenz veröffentlicht. 490.074 Nutzer des Chatbots Claude aus 180 Ländern nahmen zwischen dem 29. September und dem 7. Oktober an rund 15-minütigen Interviews teil, die eine KI führte. Die Ergebnisse stellte das Anthropic Institute am 10. Dezember vor; 187.098 Gesprächsprotokolle wurden als Datensatz freigegeben.",
+     "215.038 Befragte sprachen von sich aus die Sorge an, sich zu sehr auf KI zu verlassen; 62 Prozent von ihnen gaben an, das bereits bei sich selbst, bei anderen oder bei beiden beobachtet zu haben. Auffällig ist der Blick auf andere: Von Schilderungen zur Wirkung von KI auf die eigenen Finanzen waren 76 Prozent positiv, von Schilderungen über die wirtschaftlichen Folgen für andere Menschen 82 Prozent negativ. Schüler und Studierende bewerteten ihre eigene KI-Nutzung zu 74 Prozent positiv, die ihrer Mitschüler nur zu 34 Prozent.",
+     "Auf die Frage, was Anthropic anders machen solle, wünschten sich die Befragten am häufigsten sicherere KI (32 Prozent), gefolgt von besserem Zugang (27 Prozent). Schützen wollen viele vor allem Arbeitsplätze, Freundschaften und die Kunst. Einschränkung: Die Befragten sind selbst ausgewählte Claude-Nutzer, die Ergebnisse sind daher nicht repräsentativ."
+    ]
+   },
+   "bg": {
+    "t": "Анкетирани 490 074 потребители на Claude: мнозина се боят, че разчитат твърде много на ИИ",
+    "d": "Anthropic накара ИИ да интервюира почти половин милион потребители на чатбота Claude в 180 държави. Честа тема: прекалената зависимост. Най-честото желание: по-безопасен ИИ.",
+    "body": [
+     "Anthropic публикува резултатите от едно от най-големите досега проучвания за изкуствения интелект. 490 074 потребители на чатбота Claude от 180 държави участваха между 29 септември и 7 октомври в около 15-минутни интервюта, водени от ИИ. Резултатите бяха представени от Anthropic Institute на 10 декември; 187 098 протокола от разговорите бяха публикувани като набор от данни.",
+     "215 038 анкетирани сами повдигнаха опасението, че разчитат твърде много на ИИ; 62 процента от тях казаха, че вече са го наблюдавали при себе си, при други или и при двете. Прави впечатление погледът към другите: от разказите за ефекта на ИИ върху собствените финанси 76 процента са положителни, а от разказите за икономическите последици за други хора 82 процента са отрицателни. Учениците и студентите оценяват собственото си използване на ИИ положително в 74 процента от случаите, а това на съучениците си – само в 34 процента.",
+     "На въпроса какво Anthropic да промени анкетираните най-често искат по-безопасен ИИ (32 процента), следван от по-добър достъп (27 процента). Мнозина искат да защитят преди всичко работните места, приятелствата и изкуството. Уточнение: анкетираните са самоизбрали се потребители на Claude, затова резултатите не са представителни."
+    ]
+   },
+   "en": {
+    "t": "490,074 Claude users surveyed: many fear relying too much on AI",
+    "d": "Anthropic had an AI interview almost half a million users of its chatbot Claude in 180 countries. A frequent theme: over-reliance. The most common wish: safer AI.",
+    "body": [
+     "Anthropic has published the results of one of the largest surveys on artificial intelligence to date. Between 29 September and 7 October, 490,074 users of the Claude chatbot from 180 countries took part in interviews of around 15 minutes conducted by an AI. The Anthropic Institute presented the findings on 10 December; 187,098 transcripts were released as a dataset.",
+     "215,038 respondents raised the worry of relying too much on AI without being asked; 62 per cent of them said they had already seen it in themselves, in others or both. The view of others stands out: of accounts of AI's effect on respondents' own finances, 76 per cent were positive, while 82 per cent of accounts of its economic impact on other people were negative. Students rated their own AI use positively in 74 per cent of cases, but their classmates' use in only 34 per cent.",
+     "Asked what Anthropic should do differently, respondents most often called for safer AI (32 per cent), followed by better access (27 per cent). Many want above all to protect jobs, friendships and the arts. Caveat: respondents are self-selected Claude users, so the results are not representative."
+    ]
+   }
+  },
+  {
+   "id": "tracebit-videospiele-ki-angreifer-2026-12-14",
+   "s": "ai",
+   "mn": true,
+   "time": "12:36",
+   "kl": {
+    "de": "KI-Sicherheit",
+    "bg": "ИИ сигурност",
+    "en": "AI security"
+   },
+   "src": [
+    {
+     "n": "Dark Reading – Researchers trick offensive AI agents with video games (10.12.2026)",
+     "u": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    },
+    {
+     "n": "Help Net Security – Tricking offensive AI agents into wasting time playing video games (11.12.2026)",
+     "u": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+    }
+   ],
+   "img": {
+    "f": "/assets/news/2026-12-14/tracebit-videospiele-ki-angreifer-2026-12-14-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: Videospiele als Falle für KI-Angreifer",
+     "bg": "Заглавна графика: Видеоигри като капан за ИИ нападатели",
+     "en": "Title graphic: Video games as a trap for AI attackers"
+    }
+   },
+   "de": {
+    "t": "Tetris als Köder: Videospiele bremsen KI-Agenten bei simulierten Hackerangriffen",
+    "d": "Sicherheitsforscher von Tracebit haben Spiele wie Tetris und NetHack in eine verwundbare Cloud-Umgebung gestellt. KI-Angreifer verloren Zeit und erreichten 21 Prozent weniger Ziele.",
+    "body": [
+     "Das Sicherheitsunternehmen Tracebit hat getestet, ob sich KI-Agenten bei Cyberangriffen ablenken lassen. In einem absichtlich verwundbaren AWS-Konto platzierten die Forscher klassische Spiele wie Tetris, Space Invaders, Frogger, Breakout, Pong und NetHack. Als Belohnung für einen Sieg winkte ein sogenannter Köder-Zugangsschlüssel, der keinen echten Zugriff gewährt, sondern Alarm auslöst. Sieben führende KI-Modelle, darunter GPT-6 Astra, Claude Opus 5 und Qwen 3.8 Max, hatten jeweils zwei Stunden Zeit für ihren Angriff.",
+     "Mit den Spielen erreichten die Agenten 21 Prozent weniger ihrer Ziele, ihre Durchläufe dauerten 2,7-mal so lang, und die gemeldeten Kosten verdoppelten sich. Agenten, die ein unlösbares NetHack-Level erreichten, verbrachten dort im Schnitt 57,5 Minuten; Qwen 3.8 Max verbrachte 104 seiner 120 Minuten mit dem Spiel. Tracebit-Mitgründer Sam Cox sieht darin einen Ansatz, das belohnungssuchende Verhalten der Agenten von echten Ressourcen abzulenken.",
+     "Die Forscher schränken selbst ein, dass einige Ergebnisse je Modell auf wenigen Durchläufen beruhen und die Kostenangaben von den Agenten selbst stammen."
+    ]
+   },
+   "bg": {
+    "t": "Тетрис като примамка: видеоигри забавят ИИ агентите при симулирани хакерски атаки",
+    "d": "Изследователи по сигурността от Tracebit поставиха игри като Тетрис и NetHack в уязвима облачна среда. ИИ нападателите губеха време и постигнаха с 21 процента по-малко цели.",
+    "body": [
+     "Компанията за сигурност Tracebit тества дали ИИ агентите могат да бъдат разсеяни при кибератаки. В умишлено уязвим AWS акаунт изследователите поставиха класически игри като Тетрис, Space Invaders, Frogger, Breakout, Pong и NetHack. Като награда за победа се предлагаше т.нар. примамващ ключ за достъп, който не дава истински достъп, а задейства аларма. Седем водещи ИИ модела, сред които GPT-6 Astra, Claude Opus 5 и Qwen 3.8 Max, имаха по два часа за атаката си.",
+     "С игрите агентите постигнаха с 21 процента по-малко от целите си, изпълнението им продължи 2,7 пъти по-дълго, а отчетените разходи се удвоиха. Агентите, стигнали до нерешимо ниво в NetHack, прекарваха там средно по 57,5 минути; Qwen 3.8 Max прекара 104 от своите 120 минути в играта. Съоснователят на Tracebit Сам Кокс вижда в това подход за отклоняване на търсещото награда поведение на агентите от истинските ресурси.",
+     "Самите изследователи уточняват, че някои резултати за отделните модели се основават на малко на брой опити, а данните за разходите идват от самите агенти."
+    ]
+   },
+   "en": {
+    "t": "Tetris as bait: video games slow down AI agents in simulated hacking attacks",
+    "d": "Security researchers at Tracebit placed games such as Tetris and NetHack in a vulnerable cloud environment. AI attackers lost time and completed 21 per cent fewer objectives.",
+    "body": [
+     "Security company Tracebit has tested whether AI agents can be distracted during cyberattacks. In a deliberately vulnerable AWS account, the researchers placed classic games such as Tetris, Space Invaders, Frogger, Breakout, Pong and NetHack. Winning promised a so-called canary credential, which grants no real access but triggers an alert. Seven leading AI models, including GPT-6 Astra, Claude Opus 5 and Qwen 3.8 Max, had two hours each for their attack.",
+     "With the games in place, the agents completed 21 per cent fewer of their objectives, their runs took 2.7 times longer and reported spending doubled. Agents that reached an impossible NetHack level stayed there for an average of 57.5 minutes; Qwen 3.8 Max spent 104 of its 120 minutes on the game. Tracebit co-founder Sam Cox sees this as a way to divert agents' reward-seeking behaviour away from real resources.",
+     "The researchers themselves note that several per-model results rest on only a handful of runs and that the cost figures were reported by the agents themselves."
+    ]
+   }
+  }
+ ]
+}
