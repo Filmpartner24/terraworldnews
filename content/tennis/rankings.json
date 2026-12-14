@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "events": [
   {
    "tour": "ATP",
@@ -15,7 +15,7 @@
   }
  ],
  "atp": {
-  "date": "2026-12-03",
+  "date": "2026-12-10",
   "ranks": [
    {
     "r": 1,
@@ -936,17 +936,17 @@
    },
    {
     "r": 132,
-    "prev": 132,
-    "name": "Max Alcala Gurri",
-    "cc": "ESP",
-    "pts": 442
-   },
-   {
-    "r": 133,
     "prev": 133,
     "name": "Nikolas Sanchez Izquierdo",
     "cc": "ESP",
     "pts": 438
+   },
+   {
+    "r": 133,
+    "prev": 132,
+    "name": "Max Alcala Gurri",
+    "cc": "ESP",
+    "pts": 433
    },
    {
     "r": 134,
@@ -1070,7 +1070,7 @@
   ]
  },
  "wta": {
-  "date": "2026-12-03",
+  "date": "2026-12-10",
   "ranks": [
    {
     "r": 1,
@@ -1375,59 +1375,59 @@
    },
    {
     "r": 44,
-    "prev": 44,
-    "name": "Cristina Bucsa",
-    "cc": "ESP",
-    "pts": 1176
-   },
-   {
-    "r": 45,
-    "prev": 46,
+    "prev": 45,
     "name": "Hailey Baptiste",
     "cc": "USA",
     "pts": 1153
    },
    {
-    "r": 46,
-    "prev": 47,
+    "r": 45,
+    "prev": 46,
     "name": "Katerina Siniakova",
     "cc": "CZE",
     "pts": 1143
    },
    {
-    "r": 47,
-    "prev": 48,
+    "r": 46,
+    "prev": 47,
     "name": "Kimberly Birrell",
     "cc": "AUS",
     "pts": 1137
    },
    {
+    "r": 47,
+    "prev": 44,
+    "name": "Cristina Bucsa",
+    "cc": "ESP",
+    "pts": 1137
+   },
+   {
     "r": 48,
-    "prev": 49,
+    "prev": 48,
     "name": "Barbora Krejcikova",
     "cc": "CZE",
     "pts": 1133
    },
    {
     "r": 49,
-    "prev": 50,
+    "prev": 49,
     "name": "Katie Boulter",
     "cc": "GBR",
     "pts": 1125
    },
    {
     "r": 50,
-    "prev": 53,
-    "name": "Sonay Kartal",
-    "cc": "GBR",
-    "pts": 1124
-   },
-   {
-    "r": 51,
     "prev": 51,
     "name": "Magdalena Frech",
     "cc": "POL",
     "pts": 1110
+   },
+   {
+    "r": 51,
+    "prev": 50,
+    "name": "Sonay Kartal",
+    "cc": "GBR",
+    "pts": 1109
    },
    {
     "r": 52,
@@ -1438,14 +1438,14 @@
    },
    {
     "r": 53,
-    "prev": 54,
+    "prev": 53,
     "name": "Lilli Tagger",
     "cc": "AUT",
     "pts": 1091
    },
    {
     "r": 54,
-    "prev": 55,
+    "prev": 54,
     "name": "Yuliia Starodubtseva",
     "cc": "UKR",
     "pts": 1090
@@ -1453,125 +1453,125 @@
    {
     "r": 55,
     "prev": 56,
-    "name": "Anhelina Kalinina",
-    "cc": "UKR",
-    "pts": 1087
-   },
-   {
-    "r": 56,
-    "prev": 57,
     "name": "Paula Badosa",
     "cc": "ESP",
     "pts": 1076
    },
    {
-    "r": 57,
-    "prev": 58,
+    "r": 56,
+    "prev": 57,
     "name": "Clara Tauson",
     "cc": "DEN",
     "pts": 1074
    },
    {
-    "r": 58,
-    "prev": 59,
+    "r": 57,
+    "prev": 58,
     "name": "Alycia Parks",
     "cc": "USA",
     "pts": 1064
    },
    {
-    "r": 59,
-    "prev": 45,
+    "r": 58,
+    "prev": 59,
     "name": "Kamilla Rakhimova",
     "cc": "UZB",
     "pts": 1059
    },
    {
-    "r": 60,
+    "r": 59,
     "prev": 60,
     "name": "Janice Tjen",
     "cc": "INA",
     "pts": 1033
    },
    {
-    "r": 61,
+    "r": 60,
     "prev": 61,
     "name": "Zeynep Sonmez",
     "cc": "TUR",
     "pts": 1011
    },
    {
-    "r": 62,
+    "r": 61,
     "prev": 62,
     "name": "Yulia Putintseva",
     "cc": "KAZ",
     "pts": 1000
    },
    {
-    "r": 63,
+    "r": 62,
     "prev": 63,
     "name": "Lanlana Tararudee",
     "cc": "THA",
     "pts": 1000
    },
    {
-    "r": 64,
+    "r": 63,
     "prev": 64,
     "name": "Catherine McNally",
     "cc": "USA",
     "pts": 999
    },
    {
-    "r": 65,
+    "r": 64,
     "prev": 65,
     "name": "Tatjana Maria",
     "cc": "GER",
     "pts": 996
    },
    {
+    "r": 65,
+    "prev": 55,
+    "name": "Anhelina Kalinina",
+    "cc": "UKR",
+    "pts": 992
+   },
+   {
     "r": 66,
-    "prev": 67,
+    "prev": 66,
     "name": "Claire Liu",
     "cc": "USA",
     "pts": 972
    },
    {
     "r": 67,
-    "prev": 68,
+    "prev": 67,
     "name": "Elena-Gabriela Ruse",
     "cc": "ROM",
     "pts": 968
    },
    {
     "r": 68,
-    "prev": 69,
+    "prev": 68,
     "name": "Camila Osorio",
     "cc": "COL",
     "pts": 953
    },
    {
     "r": 69,
-    "prev": 70,
+    "prev": 69,
     "name": "Kaitlin Quevedo",
     "cc": "ESP",
     "pts": 937
    },
    {
     "r": 70,
-    "prev": 71,
+    "prev": 70,
     "name": "Maria Timofeeva",
     "cc": "UZB",
     "pts": 932
    },
    {
     "r": 71,
-    "prev": 72,
+    "prev": 71,
     "name": "Elisabetta Cocciaretto",
     "cc": "ITA",
     "pts": 931
    },
    {
     "r": 72,
-    "prev": 66,
+    "prev": 72,
     "name": "Tamara Korpatsch",
     "cc": "GER",
     "pts": 930
@@ -1606,70 +1606,70 @@
    },
    {
     "r": 77,
-    "prev": 78,
+    "prev": 77,
     "name": "Alina Korneeva",
     "cc": "RUS",
     "pts": 895
    },
    {
     "r": 78,
-    "prev": 79,
+    "prev": 78,
     "name": "Oleksandra Oliynykova",
     "cc": "UKR",
     "pts": 886
    },
    {
     "r": 79,
-    "prev": 80,
+    "prev": 79,
     "name": "Mananchaya Sawangkaew",
     "cc": "THA",
     "pts": 886
    },
    {
     "r": 80,
-    "prev": 81,
+    "prev": 80,
     "name": "Katie Volynets",
     "cc": "USA",
     "pts": 874
    },
    {
     "r": 81,
-    "prev": 82,
+    "prev": 81,
     "name": "Jaqueline Cristian",
     "cc": "ROM",
     "pts": 869
    },
    {
     "r": 82,
-    "prev": 83,
+    "prev": 82,
     "name": "Wang Xiyu",
     "cc": "CHN",
     "pts": 868
    },
    {
     "r": 83,
-    "prev": 77,
-    "name": "Antonia Ruzic",
-    "cc": "CRO",
-    "pts": 867
-   },
-   {
-    "r": 84,
     "prev": 84,
     "name": "Alina Charaeva",
     "cc": "ARM",
     "pts": 859
    },
    {
+    "r": 84,
+    "prev": 83,
+    "name": "Antonia Ruzic",
+    "cc": "CRO",
+    "pts": 855
+   },
+   {
     "r": 85,
-    "prev": 86,
+    "prev": 85,
     "name": "Tereza Valentova",
     "cc": "CZE",
     "pts": 853
    },
    {
     "r": 86,
-    "prev": 85,
+    "prev": 86,
     "name": "Harriet Dart",
     "cc": "GBR",
     "pts": 853
@@ -1732,147 +1732,147 @@
    },
    {
     "r": 95,
-    "prev": 104,
+    "prev": 95,
     "name": "Zhang Shuai",
     "cc": "CHN",
     "pts": 791
    },
    {
     "r": 96,
-    "prev": 95,
-    "name": "Fiona Ferro",
-    "cc": "FRA",
-    "pts": 782
-   },
-   {
-    "r": 97,
     "prev": 97,
     "name": "Francesca Jones",
     "cc": "GBR",
     "pts": 778
    },
    {
-    "r": 98,
+    "r": 97,
     "prev": 98,
     "name": "Anna Blinkova",
     "cc": "FRA",
     "pts": 776
    },
    {
-    "r": 99,
+    "r": 98,
     "prev": 99,
     "name": "Anastasia Zakharova",
     "cc": "RUS",
     "pts": 772
    },
    {
-    "r": 100,
+    "r": 99,
     "prev": 100,
     "name": "Dayana Yastremska",
     "cc": "UKR",
     "pts": 770
    },
    {
-    "r": 101,
+    "r": 100,
     "prev": 101,
     "name": "Jessica Bouzas Maneiro",
     "cc": "ESP",
     "pts": 769
    },
    {
+    "r": 101,
+    "prev": 96,
+    "name": "Fiona Ferro",
+    "cc": "FRA",
+    "pts": 768
+   },
+   {
     "r": 102,
-    "prev": 103,
+    "prev": 102,
     "name": "Leyre Romero Gormaz",
     "cc": "ESP",
     "pts": 761
    },
    {
     "r": 103,
-    "prev": 105,
+    "prev": 103,
     "name": "Panna Udvardy",
     "cc": "HUN",
     "pts": 753
    },
    {
     "r": 104,
-    "prev": 106,
+    "prev": 104,
     "name": "Solana Sierra",
     "cc": "ARG",
     "pts": 730
    },
    {
     "r": 105,
-    "prev": 107,
+    "prev": 105,
     "name": "Kristina Liutova",
     "cc": "RUS",
     "pts": 725
    },
    {
     "r": 106,
-    "prev": 102,
+    "prev": 106,
     "name": "Leolia Jeanjean",
     "cc": "FRA",
     "pts": 714
    },
    {
     "r": 107,
-    "prev": 108,
+    "prev": 107,
     "name": "Emma Raducanu",
     "cc": "GBR",
     "pts": 709
    },
    {
     "r": 108,
-    "prev": 109,
+    "prev": 108,
     "name": "McCartney Kessler",
     "cc": "USA",
     "pts": 699
    },
    {
     "r": 109,
-    "prev": 96,
+    "prev": 109,
     "name": "Petra Marcinko",
     "cc": "CRO",
     "pts": 698
    },
    {
     "r": 110,
-    "prev": 111,
+    "prev": 110,
     "name": "Lucrezia Stefanini",
     "cc": "ITA",
     "pts": 696
    },
    {
     "r": 111,
-    "prev": 113,
+    "prev": 111,
     "name": "Hanne Vandewinkel",
     "cc": "BEL",
     "pts": 690
    },
    {
     "r": 112,
-    "prev": 114,
+    "prev": 112,
     "name": "Julia Grabher",
     "cc": "AUT",
     "pts": 685
    },
    {
     "r": 113,
-    "prev": 115,
+    "prev": 113,
     "name": "Renata Zarazua",
     "cc": "MEX",
     "pts": 685
    },
    {
     "r": 114,
-    "prev": 110,
+    "prev": 114,
     "name": "Laura Samson",
     "cc": "CZE",
     "pts": 684
    },
    {
     "r": 115,
-    "prev": 117,
+    "prev": 115,
     "name": "Lisa Pigato",
     "cc": "ITA",
     "pts": 679
@@ -1886,14 +1886,14 @@
    },
    {
     "r": 117,
-    "prev": 118,
+    "prev": 117,
     "name": "Katarzyna Kawa",
     "cc": "POL",
     "pts": 672
    },
    {
     "r": 118,
-    "prev": 112,
+    "prev": 118,
     "name": "Noma Noha Akugue",
     "cc": "GER",
     "pts": 670
@@ -1907,14 +1907,14 @@
    },
    {
     "r": 120,
-    "prev": 121,
+    "prev": 120,
     "name": "Tatiana Prozorova",
     "cc": "RUS",
     "pts": 648
    },
    {
     "r": 121,
-    "prev": 120,
+    "prev": 121,
     "name": "Veronika Podrez",
     "cc": "UKR",
     "pts": 648
@@ -1935,7 +1935,7 @@
    },
    {
     "r": 124,
-    "prev": 152,
+    "prev": 124,
     "name": "Clara Burel",
     "cc": "FRA",
     "pts": 637
@@ -1952,175 +1952,175 @@
     "prev": 126,
     "name": "Alexandra Shubladze",
     "cc": "RUS",
-    "pts": 629
+    "pts": 625
    },
    {
     "r": 127,
-    "prev": 124,
+    "prev": 127,
     "name": "Elvina Kalieva",
     "cc": "USA",
     "pts": 624
    },
    {
     "r": 128,
-    "prev": 127,
+    "prev": 128,
     "name": "Mary Stoiana",
     "cc": "USA",
     "pts": 616
    },
    {
     "r": 129,
-    "prev": 128,
+    "prev": 129,
     "name": "Elizara Yaneva",
     "cc": "BUL",
     "pts": 615
    },
    {
     "r": 130,
-    "prev": 132,
+    "prev": 130,
     "name": "Julia Riera",
     "cc": "ARG",
     "pts": 607
    },
    {
     "r": 131,
-    "prev": 129,
+    "prev": 131,
     "name": "Lucia Bronzetti",
     "cc": "ITA",
     "pts": 603
    },
    {
     "r": 132,
-    "prev": 134,
-    "name": "Elsa Jacquemot",
-    "cc": "FRA",
-    "pts": 602
-   },
-   {
-    "r": 133,
-    "prev": 130,
+    "prev": 133,
     "name": "Marina Bassols Ribera",
     "cc": "ESP",
     "pts": 599
    },
    {
-    "r": 134,
-    "prev": 133,
+    "r": 133,
+    "prev": 134,
     "name": "Rebeka Masarova",
     "cc": "SUI",
     "pts": 592
    },
    {
-    "r": 135,
+    "r": 134,
     "prev": 135,
     "name": "Guiomar Maristany Zuleta De Reales",
     "cc": "ESP",
     "pts": 591
    },
    {
-    "r": 136,
+    "r": 135,
     "prev": 136,
     "name": "Robin Montgomery",
     "cc": "USA",
     "pts": 584
    },
    {
-    "r": 137,
-    "prev": 131,
+    "r": 136,
+    "prev": 137,
     "name": "Dominika Salkova",
     "cc": "CZE",
     "pts": 572
    },
    {
-    "r": 138,
-    "prev": 137,
+    "r": 137,
+    "prev": 138,
     "name": "Joanna Garland",
     "cc": "TPO",
     "pts": 569
    },
    {
-    "r": 139,
-    "prev": 138,
+    "r": 138,
+    "prev": 139,
     "name": "Andrea Lazaro Garcia",
     "cc": "ESP",
     "pts": 566
    },
    {
-    "r": 140,
-    "prev": 139,
+    "r": 139,
+    "prev": 140,
     "name": "Katie Swan",
     "cc": "GBR",
     "pts": 565
    },
    {
-    "r": 141,
-    "prev": 150,
+    "r": 140,
+    "prev": 141,
     "name": "Teodora Kostovic",
     "cc": "SER",
     "pts": 562
    },
    {
-    "r": 142,
-    "prev": 140,
+    "r": 141,
+    "prev": 142,
     "name": "Simona Waltert",
     "cc": "SUI",
     "pts": 561
    },
    {
-    "r": 143,
-    "prev": 142,
+    "r": 142,
+    "prev": 143,
     "name": "Jeline Vandromme",
     "cc": "BEL",
     "pts": 555
    },
    {
-    "r": 144,
-    "prev": 143,
+    "r": 143,
+    "prev": 144,
     "name": "Alice Tubello",
     "cc": "FRA",
     "pts": 543
    },
    {
-    "r": 145,
-    "prev": 144,
+    "r": 144,
+    "prev": 145,
     "name": "Carol Young Suh Lee",
     "cc": "USA",
     "pts": 539
    },
    {
-    "r": 146,
-    "prev": 164,
+    "r": 145,
+    "prev": 146,
     "name": "Darja Semenistaja",
     "cc": "LAT",
     "pts": 533
    },
    {
-    "r": 147,
-    "prev": 145,
+    "r": 146,
+    "prev": 147,
     "name": "Shi Han",
     "cc": "CHN",
     "pts": 531
    },
    {
-    "r": 148,
-    "prev": 146,
+    "r": 147,
+    "prev": 148,
     "name": "Emerson Jones",
     "cc": "AUS",
     "pts": 531
    },
    {
-    "r": 149,
-    "prev": 141,
+    "r": 148,
+    "prev": 149,
     "name": "Veronika Erjavec",
     "cc": "SLO",
     "pts": 531
    },
    {
-    "r": 150,
-    "prev": 148,
+    "r": 149,
+    "prev": 150,
     "name": "Tamara Zidansek",
     "cc": "SLO",
     "pts": 527
+   },
+   {
+    "r": 150,
+    "prev": 132,
+    "name": "Elsa Jacquemot",
+    "cc": "FRA",
+    "pts": 525
    }
   ]
  },
