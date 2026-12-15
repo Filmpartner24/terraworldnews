@@ -63,3 +63,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-12-10 – Veranstalter pleite? So sicherst du deine Pauschalreise ab – in Deutschland und Bulgarien – Entwurf
 - 2026-12-11 – Geschenkkarten-Codes und Fake-Spenden: Die Weihnachtsmaschen in DE und BG – Entwurf
 - 2026-12-14 – Geld zu Weihnachten schenken: Wann das Finanzamt in DE und BG mitredet – Entwurf
+- 2026-12-15 – Silvesterfeuerwerk am Haus: Was in DE und BG erlaubt ist – und wer Schäden zahlt – Entwurf
