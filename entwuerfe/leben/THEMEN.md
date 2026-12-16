@@ -64,3 +64,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-12-11 – Geschenkkarten-Codes und Fake-Spenden: Die Weihnachtsmaschen in DE und BG – Entwurf
 - 2026-12-14 – Geld zu Weihnachten schenken: Wann das Finanzamt in DE und BG mitredet – Entwurf
 - 2026-12-15 – Silvesterfeuerwerk am Haus: Was in DE und BG erlaubt ist – und wer Schäden zahlt – Entwurf
+- 2026-12-16 – Chef ruft im Weihnachtsurlaub an: Musst du rangehen? Was in DE und BG gilt – Entwurf
