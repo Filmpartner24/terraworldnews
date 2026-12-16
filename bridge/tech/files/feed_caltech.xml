@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?user=caltech"/>
+ <id>yt:channel:lGTZDyz3CSl92TgDqIr0nw</id>
+ <yt:channelId>lGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+ <title>caltech</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw"/>
+ <author>
+  <name>caltech</name>
+  <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+ </author>
+ <published>2006-03-21T12:52:23+00:00</published>
+ <entry>
+  <id>yt:video:gKANGph4oyU</id>
+  <yt:videoId>gKANGph4oyU</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>UVEX Mission w/ Fiona Harrison</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/gKANGph4oyU"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-14T23:00:30+00:00</published>
+  <updated>2026-12-15T06:57:49+00:00</updated>
+  <media:group>
+   <media:title>UVEX Mission w/ Fiona Harrison</media:title>
+   <media:content url="https://www.youtube.com/v/gKANGph4oyU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gKANGph4oyU/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="18" average="5.00" min="1" max="5"/>
+    <media:statistics views="363"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:jA3McVaEM60</id>
+  <yt:videoId>jA3McVaEM60</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>DynaTokens: Keeping Motion on Track in World Models</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=jA3McVaEM60"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-10T22:45:15+00:00</published>
+  <updated>2026-12-12T01:21:54+00:00</updated>
+  <media:group>
+   <media:title>DynaTokens: Keeping Motion on Track in World Models</media:title>
+   <media:content url="https://www.youtube.com/v/jA3McVaEM60?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/jA3McVaEM60/hqdefault.jpg" width="480" height="360"/>
+   <media:description>World models are AI-generated videos that can be based on a single image prompt yet allow a user to explore a made-up world from a camera-like perspective. These worlds are exciting not only for some video game producers and filmmakers but also for scientists and engineers who could one day use them to quickly produce physically accurate simulations.
+
+But many current world models leave scenes completely static when the “camera” shifts. Even a rocket launching might stop moving, birds might stop flitting in mid-air, and rolling balls might freeze in place.
+
+Caltech’s Georgia Gkioxari, assistant professor of computing and mathematical sciences and electrical engineering, and her graduate student Ziqi Ma have developed a method to keep objects moving appropriately in these models, even as the “camera” pans.
+
+Gkioxari and Ziqi separate scene dynamics from camera motion through a lightweight add-on module called DynaTokens. They realized they needed a function that could indicate whether a particular part of a frame is related to something moving independently or not.
+
+The team found that cross-attention, which lets each part of an image draw on the information most relevant to it, could mathematically act as that function. Tokens are units of information a model can use to store data about the scene, and DynaTokens works by adding a small set of extra tokens to each scene. As the model generates a frame, it compares each patch of the image with these tokens, and the more related the tokens are to a patch, the more of their motion information it pulls in.
+
+More Info: https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws</media:description>
+   <media:community>
+    <media:starRating count="8" average="5.00" min="1" max="5"/>
+    <media:statistics views="1391"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:8CCZdHROeF8</id>
+  <yt:videoId>8CCZdHROeF8</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Tour the Milky Way Galactic Center via NASA's Roman Space Telescope</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=8CCZdHROeF8"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-08T18:46:46+00:00</published>
+  <updated>2026-12-11T21:46:33+00:00</updated>
+  <media:group>
+   <media:title>Tour the Milky Way Galactic Center via NASA's Roman Space Telescope</media:title>
+   <media:content url="https://www.youtube.com/v/8CCZdHROeF8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/8CCZdHROeF8/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Robert Hurt, a visualization scientist at Caltech’s IPAC astronomy center, takes us on a tour of some of his favorite regions seen in new images of the Milky Way Galaxy's center, captured by NASA’s Roman Space Telescope. Hurt helped process the images along with visualization specialists at the Space Telescope Science Institute (STScI) located in Baltimore.
+
+More info: https://www.caltech.edu/about/news/roman-space-telescopes-first-images-showcase-delightful-bestiary-of-galaxies-and-more</media:description>
+   <media:community>
+    <media:starRating count="2257" average="5.00" min="1" max="5"/>
+    <media:statistics views="286108"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:xZ-pk1tS_e4</id>
+  <yt:videoId>xZ-pk1tS_e4</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Tour the Abell 3128 Galaxy Cluster via NASA's Roman Space Telescope</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=xZ-pk1tS_e4"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-08T00:04:22+00:00</published>
+  <updated>2026-12-11T05:14:39+00:00</updated>
+  <media:group>
+   <media:title>Tour the Abell 3128 Galaxy Cluster via NASA's Roman Space Telescope</media:title>
+   <media:content url="https://www.youtube.com/v/xZ-pk1tS_e4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/xZ-pk1tS_e4/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Robert Hurt, a visualization scientist at Caltech’s IPAC astronomy center, takes us on a tour of hundreds of galaxies of all shapes and sizes, captured by NASA’s Roman Space Telescope. Hurt helped process the new Roman images along with visualization specialists at the Space Telescope Science Institute (STScI) located in Baltimore. 
+
+More info: https://www.caltech.edu/about/news/roman-space-telescopes-first-images-showcase-delightful-bestiary-of-galaxies-and-more</media:description>
+   <media:community>
+    <media:starRating count="213" average="5.00" min="1" max="5"/>
+    <media:statistics views="15387"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:MREQewMQtX0</id>
+  <yt:videoId>MREQewMQtX0</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Shapiro Lab Pioneers Ultrasound Technique to Target Tumors and Help Surgeons Remove Them</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=MREQewMQtX0"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-04T15:59:04+00:00</published>
+  <updated>2026-12-07T22:51:26+00:00</updated>
+  <media:group>
+   <media:title>Shapiro Lab Pioneers Ultrasound Technique to Target Tumors and Help Surgeons Remove Them</media:title>
+   <media:content url="https://www.youtube.com/v/MREQewMQtX0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/MREQewMQtX0/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Researchers in the Shapiro Lab at Caltech have developed a way to use ultrasound to visualize tumors that could help surgeons cut them out. 
+
+Graduate student George Daghlian gives a tour of the lab as he explains the work and how it can help target glioblastomas in vivo and in real time.
+
+More info: https://www.caltech.edu/about/news/illuminating-brain-tumors-using-acoustic-tools</media:description>
+   <media:community>
+    <media:starRating count="37" average="5.00" min="1" max="5"/>
+    <media:statistics views="2442"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:0FbAq_UzP7M</id>
+  <yt:videoId>0FbAq_UzP7M</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Voyager 1 w/ Alan Cummings</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/0FbAq_UzP7M"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-02T17:07:13+00:00</published>
+  <updated>2026-12-03T08:09:00+00:00</updated>
+  <media:group>
+   <media:title>Voyager 1 w/ Alan Cummings</media:title>
+   <media:content url="https://www.youtube.com/v/0FbAq_UzP7M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/0FbAq_UzP7M/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="13" average="5.00" min="1" max="5"/>
+    <media:statistics views="415"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:RH0EHBO5Ng0</id>
+  <yt:videoId>RH0EHBO5Ng0</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Celebrating 60 Years of HSS - Whither the University?</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=RH0EHBO5Ng0"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-02T16:53:13+00:00</published>
+  <updated>2026-12-02T16:53:13+00:00</updated>
+  <media:group>
+   <media:title>Celebrating 60 Years of HSS - Whither the University?</media:title>
+   <media:content url="https://www.youtube.com/v/RH0EHBO5Ng0?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/RH0EHBO5Ng0/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="520"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qkDfXBrKkoE</id>
+  <yt:videoId>qkDfXBrKkoE</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Celebrating 60 Years of HSS - Reading the Room: Data, Information, and Strategy</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=qkDfXBrKkoE"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-02T16:53:11+00:00</published>
+  <updated>2026-12-02T16:53:11+00:00</updated>
+  <media:group>
+   <media:title>Celebrating 60 Years of HSS - Reading the Room: Data, Information, and Strategy</media:title>
+   <media:content url="https://www.youtube.com/v/qkDfXBrKkoE?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qkDfXBrKkoE/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="351"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:HweODIzarN8</id>
+  <yt:videoId>HweODIzarN8</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Celebrating 60 Years of HSS - Perspectives on Freedom and Democracy</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=HweODIzarN8"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-02T16:53:09+00:00</published>
+  <updated>2026-12-02T16:53:10+00:00</updated>
+  <media:group>
+   <media:title>Celebrating 60 Years of HSS - Perspectives on Freedom and Democracy</media:title>
+   <media:content url="https://www.youtube.com/v/HweODIzarN8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/HweODIzarN8/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="317"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_5navyAYg6w</id>
+  <yt:videoId>_5navyAYg6w</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Celebrating 60 Years of HSS - Making the World a Better Place: Policy and Institutions</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=_5navyAYg6w"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-02T16:53:07+00:00</published>
+  <updated>2026-12-02T16:53:07+00:00</updated>
+  <media:group>
+   <media:title>Celebrating 60 Years of HSS - Making the World a Better Place: Policy and Institutions</media:title>
+   <media:content url="https://www.youtube.com/v/_5navyAYg6w?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_5navyAYg6w/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="4" average="5.00" min="1" max="5"/>
+    <media:statistics views="335"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:dfEI0KlbAro</id>
+  <yt:videoId>dfEI0KlbAro</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Celebrating 60 Years of HSS - Keynote Conversation</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=dfEI0KlbAro"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-02T16:53:05+00:00</published>
+  <updated>2026-12-02T16:53:05+00:00</updated>
+  <media:group>
+   <media:title>Celebrating 60 Years of HSS - Keynote Conversation</media:title>
+   <media:content url="https://www.youtube.com/v/dfEI0KlbAro?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/dfEI0KlbAro/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="3" average="5.00" min="1" max="5"/>
+    <media:statistics views="241"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:R54n39r8n2Y</id>
+  <yt:videoId>R54n39r8n2Y</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Celebrating 60 Years of HSS - Welcome</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=R54n39r8n2Y"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-02T16:53:02+00:00</published>
+  <updated>2026-12-05T21:06:20+00:00</updated>
+  <media:group>
+   <media:title>Celebrating 60 Years of HSS - Welcome</media:title>
+   <media:content url="https://www.youtube.com/v/R54n39r8n2Y?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/R54n39r8n2Y/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="240"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5RKZ4R-35nA</id>
+  <yt:videoId>5RKZ4R-35nA</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Movies that Matter: &quot;Cosmic Coda: Astrophysics for Dairy Cows&quot; Post-Screening Q&amp;A Panel</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5RKZ4R-35nA"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-12-02T16:33:36+00:00</published>
+  <updated>2026-12-05T21:06:35+00:00</updated>
+  <media:group>
+   <media:title>Movies that Matter: &quot;Cosmic Coda: Astrophysics for Dairy Cows&quot; Post-Screening Q&amp;A Panel</media:title>
+   <media:content url="https://www.youtube.com/v/5RKZ4R-35nA?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5RKZ4R-35nA/hqdefault.jpg" width="480" height="360"/>
+   <media:description>PROFESSORS KIP THORNE AND RANA ADHIKARI AND FILMMAKER MJ DOHERTY
+TALK ABOUT “COSMIC CODA: ASTROPHYSICS FOR COWS”
+ 
+&quot;Cosmic Coda: Astrophysics for Dairy Cows,&quot; a film by MJ Doherty about the teamwork required to develop LIGO, was screened at Caltech on November 9, 2026, and featured a stimulating conversation featuring Professors Kip Thorne and Rana Adhikari along with filmmaker MJ Doherty.
+
+The conversation, including responses to audience questions about the science and the filmmaking, covered the teamwork, the roles that were played by the partners to secure NSF funding, and the opportunities that many, many future generations of scientists still have to explore the universe. LIGO is a monumental project that was developed on both the Caltech and MIT campuses.
+
+Learn more about:
+
+- LIGO: https://ligo.caltech.edu
+- &quot;Cosmic Coda: Astrophysics for Dairy Cows&quot; film: https://www.maryjanedoherty.com/cosmic-coda-this</media:description>
+   <media:community>
+    <media:starRating count="7" average="5.00" min="1" max="5"/>
+    <media:statistics views="529"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:gh0st4gfk1s</id>
+  <yt:videoId>gh0st4gfk1s</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Bacteriophages w/ Bil Clemons</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/gh0st4gfk1s"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-11-24T22:55:49+00:00</published>
+  <updated>2026-11-27T22:26:46+00:00</updated>
+  <media:group>
+   <media:title>Bacteriophages w/ Bil Clemons</media:title>
+   <media:content url="https://www.youtube.com/v/gh0st4gfk1s?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/gh0st4gfk1s/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="54" average="5.00" min="1" max="5"/>
+    <media:statistics views="1852"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:2JvnuqoqZhc</id>
+  <yt:videoId>2JvnuqoqZhc</yt:videoId>
+  <yt:channelId>UClGTZDyz3CSl92TgDqIr0nw</yt:channelId>
+  <title>Inaugural Address by President Ray Jayawardhana – October 29, 2026</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=2JvnuqoqZhc"/>
+  <author>
+   <name>caltech</name>
+   <uri>https://www.youtube.com/channel/UClGTZDyz3CSl92TgDqIr0nw</uri>
+  </author>
+  <published>2026-11-17T22:16:39+00:00</published>
+  <updated>2026-11-20T22:00:28+00:00</updated>
+  <media:group>
+   <media:title>Inaugural Address by President Ray Jayawardhana – October 29, 2026</media:title>
+   <media:content url="https://www.youtube.com/v/2JvnuqoqZhc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/2JvnuqoqZhc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>On October 29, 2026, Ray Jayawardhana was formally inaugurated as Caltech's 10th president. In his inaugural address, President Jayawardhana drew on Caltech's history of scientific daring to outline three aspirations for the Institute's future, grounded in ambitious curiosity, a flourishing community, and sharing the benefits and wonder of discovery with the wider world.
+
+More info: https://www.caltech.edu/about/news/the-inauguration-of-ray-jayawardhana-as-caltechs-10th-president</media:description>
+   <media:community>
+    <media:starRating count="6" average="5.00" min="1" max="5"/>
+    <media:statistics views="1013"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>
