@@ -1,0 +1,420 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "google-lyria-4-musikmodell-2026-12-16",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "yt": {
+    "id": "7xRooahzm-8",
+    "ch": "Google DeepMind",
+    "kind": "video",
+    "t": {
+     "de": "Making a track with Mathame and Lyria 4",
+     "bg": "Making a track with Mathame and Lyria 4",
+     "en": "Making a track with Mathame and Lyria 4"
+    }
+   },
+   "src": [
+    {
+     "n": "Google – Introducing Lyria 4 in Google Flow Music (15.12.2026)",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    },
+    {
+     "n": "Music Business Worldwide – Google launches Lyria 4 (15.12.2026)",
+     "u": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+    },
+    {
+     "n": "Android Headlines – Google’s Lyria 4 lets you hum a melody (15.12.2026)",
+     "u": "https://www.androidheadlines.com/2026/12/google-lyria-4-ai-music-model-flow-music.html"
+    }
+   ],
+   "de": {
+    "t": "Summen genügt: Googles Musik-KI Lyria 4 macht aus einer Melodie ganze Instrumente",
+    "d": "Das neue Modell plant erst den Song und erzeugt dann bis zu fünf Minuten Musik. Einzelne Stellen lassen sich nachträglich ändern. Jeder Titel trägt ein unhörbares Wasserzeichen.",
+    "body": [
+     "Google hat am 15. Dezember das Musikmodell Lyria 4 vorgestellt. Es entwirft zuerst einen Plan mit Abschnitten, Tempo, Instrumenten, Stil und Text und erzeugt erst danach den Ton. Die Stücke dauern laut dem Fachportal Music Business Worldwide 45 Sekunden bis fünf Minuten. Wer eine Melodie summt, kann sie in ein Instrument verwandeln lassen. Auch einzelne Tonspuren und kurze Passagen lassen sich bearbeiten, ohne das ganze Stück neu zu erzeugen.",
+     "Lyria 4 steckt in Google Flow Music, in der Entwicklerumgebung AI Studio und in der Gemini-Schnittstelle. In der Gemini-App gibt es zunächst eine Vorschau für Abonnenten von Google AI Ultra. Ob Nutzer eigenen Gesang hochladen können, hängt laut Berichten von Produkt und Region ab; eine Länderliste nennt der Konzern nicht. Schwächen räumt Google selbst ein, etwa bei dicht gemischten Stücken, komplizierten Taktwechseln und der Aussprache in manchen Sprachen.",
+     "Heikel bleibt die Frage nach den Trainingsdaten. Google erklärt, man habe Material genutzt, für das YouTube und Google nach Nutzungsbedingungen, Partnerverträgen und geltendem Recht die Rechte hätten. Wegen des älteren Modells Lyria 3 läuft nach Angaben von Music Business Worldwide seit März eine angestrebte Sammelklage vor einem US-Bundesgericht in Illinois; Google beantragte im Juni, sie abzuweisen. Künstlernamen in der Eingabe versteht Lyria 4 laut Google nur als grobe Anregung. Alle Titel erhalten das Wasserzeichen SynthID."
+    ]
+   },
+   "bg": {
+    "t": "Достатъчно е да си тананикаш: Lyria 4 на Google прави от мелодия цели инструменти",
+    "d": "Новият модел първо планира песента, а после създава до пет минути музика. Отделни места могат да се променят и по-късно. Всяко парче носи недоловим воден знак.",
+    "body": [
+     "На 15 декември Google представи музикалния модел Lyria 4. Той първо съставя план с части, темпо, инструменти, стил и текст и едва след това създава звука. Според специализирания сайт Music Business Worldwide парчетата са с дължина от 45 секунди до пет минути. Който изтананика мелодия, може да я превърне в инструмент. Отделни звукови пътеки и кратки пасажи също могат да се редактират, без цялото парче да се създава наново.",
+     "Lyria 4 е достъпен в Google Flow Music, в средата за разработчици AI Studio и през програмния интерфейс на Gemini. В приложението Gemini засега има предварителна версия за абонатите на Google AI Ultra. Дали потребителите могат да качват записи на собственото си пеене, според публикации зависи от продукта и региона; списък на държавите компанията не посочва. Google сама признава слабости, например при плътно смесени парчета, сложни смени на такта и произношението на някои езици.",
+     "Чувствителен остава въпросът за данните за обучение. Google заявява, че е използвала материали, за които YouTube и Google имат права според условията за ползване, партньорските договори и приложимото право. Заради по-стария модел Lyria 3 по данни на Music Business Worldwide от март има предложен колективен иск пред федерален съд в Илинойс; през юни Google поиска той да бъде отхвърлен. Според Google Lyria 4 приема имената на изпълнители в заявката само като общо вдъхновение. Всички парчета получават водния знак SynthID."
+    ]
+   },
+   "en": {
+    "t": "Just hum it: Google’s music AI Lyria 4 turns a melody into full instruments",
+    "d": "The new model plans the song first, then generates up to five minutes of music. Individual passages can be changed afterwards. Every track carries an inaudible watermark.",
+    "body": [
+     "Google unveiled its music model Lyria 4 on 15 December. It first drafts a plan covering sections, tempo, instruments, style and lyrics, and only then generates the audio. Tracks run from 45 seconds to five minutes, according to the trade site Music Business Worldwide. Users can hum a melody and have it turned into an instrument. Individual stems and short passages can also be edited without regenerating the whole piece.",
+     "Lyria 4 is available in Google Flow Music, the developer environment AI Studio and the Gemini API. The Gemini app is starting with a preview for Google AI Ultra subscribers. Whether users can upload their own vocals reportedly depends on the product and region; the company does not give a list of countries. Google itself concedes weaknesses, for example with dense mixes, complex time-signature changes and pronunciation in some languages.",
+     "Training data remains a sensitive issue. Google says it used material that YouTube and Google have a right to use under their terms of service, partner agreements and applicable law. A proposed class action over the earlier Lyria 3 model has been pending in a US federal court in Illinois since March, Music Business Worldwide reports; Google moved to dismiss it in June. According to Google, Lyria 4 treats artist names in a prompt only as broad inspiration. All tracks receive the SynthID watermark."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-16/google-lyria-4-musikmodell-2026-12-16.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Dejan Krsmanovic",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Modern_Mixing_Console_(32961446438).jpg",
+    "alt": {
+     "de": "Symbolbild: Regler eines Mischpults im Tonstudio",
+     "bg": "Илюстративна снимка: плъзгачи на смесителен пулт в звукозаписно студио",
+     "en": "Symbolic image: faders on a studio mixing console"
+    }
+   }
+  },
+  {
+   "id": "spot-veho-paketzustellung-2026-12-16",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "Roboter",
+    "bg": "Роботи",
+    "en": "Robots"
+   },
+   "yt": {
+    "id": "EI1zFxLVkrs",
+    "ch": "Boston Dynamics",
+    "kind": "video",
+    "t": {
+     "de": "Going the Extra Mile with Spot | Boston Dynamics",
+     "bg": "Going the Extra Mile with Spot | Boston Dynamics",
+     "en": "Going the Extra Mile with Spot | Boston Dynamics"
+    }
+   },
+   "src": [
+    {
+     "n": "Boston Dynamics – Boston Dynamics and Veho partner (15.12.2026)",
+     "u": "https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/"
+    },
+    {
+     "n": "The Robot Report – Human delivery drivers are showing Spot the way (15.12.2026)",
+     "u": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/"
+    },
+    {
+     "n": "The Boston Globe – Spot delivery test in Boston (15.12.2026)",
+     "u": "https://www.bostonglobe.com/2026/12/15/business/boston-dynamics-spot-delivery/"
+    }
+   ],
+   "de": {
+    "t": "Roboterhund bringt Pakete: Boston Dynamics testet Spot an Haustüren rund um Boston",
+    "d": "Der Zusteller fährt, der Roboter trägt das Paket über Stufen bis zur Tür: Boston Dynamics und der Paketdienst Veho testen das in Wohngebieten. 2027 soll der Einsatz wachsen.",
+    "body": [
+     "Der vierbeinige Roboter Spot liefert testweise Pakete aus. Boston Dynamics und der US-Paketdienst Veho gaben am 15. Dezember bekannt, dass ein Pilotversuch in Wohngebieten im Raum Boston läuft. Der Fahrer legt laut Boston Globe ein oder zwei Pakete auf eine Plattform auf dem Rücken des Roboters. Spot verlässt den Wagen, läuft zur Haustür und kippt die Sendung dort ab. Währenddessen kann der Fahrer Pakete sortieren oder eine Adresse in der Nähe beliefern.",
+     "Ganz allein findet der Roboter den Weg nicht: Zuerst zeichnet ein Mensch die Strecke auf, damit Spot Rasen und Blumenbeete meidet. Dann läuft er sie selbstständig ab, steigt Stufen und weicht nach Firmenangaben Menschen, Haustieren und Mülltonnen aus. Der Prototyp trägt bis zu 15 Kilogramm, berichtet das Fachportal The Robot Report. Kunden sollen den Ablageort bestimmen oder eine Zustellung nur durch Menschen verlangen können.",
+     "Anfang 2027 sollen die ersten Fahrer geschult werden, später im Jahr ist ein breiterer Einsatz geplant. Wie viele Roboter unterwegs sind und wie zuverlässig sie arbeiten, dazu machen die Firmen keine Angaben. Offen ist laut Boston Globe auch, wie die Wege zu allen Haustüren erfasst werden sollen. Auch Amazon testet in Austin (Texas) einen Lieferroboter. Das Video von Boston Dynamics stammt aus dem Juli und zeigt den Prototyp."
+    ]
+   },
+   "bg": {
+    "t": "Робокуче носи пратки: Boston Dynamics тества Spot пред домове в района на Бостън",
+    "d": "Куриерът кара, а роботът носи пратката по стъпалата до вратата: Boston Dynamics и фирмата Veho изпробват това в жилищни квартали. През 2027 г. се очаква разширяване.",
+    "body": [
+     "Четириногият робот Spot пробно доставя пратки. На 15 декември Boston Dynamics и американската куриерска фирма Veho съобщиха, че в жилищни квартали в района на Бостън тече пилотен проект. Според Boston Globe шофьорът поставя една или две пратки върху платформа на гърба на робота. Spot излиза от буса, отива до входната врата и разтоварва пратката там. През това време шофьорът може да сортира пакети или да обслужи съседен адрес.",
+     "Роботът не намира пътя съвсем сам: първо човек записва маршрута, за да избягва Spot тревни площи и цветни лехи. След това той го изминава самостоятелно, изкачва стъпала и по данни на компанията заобикаля хора, домашни любимци и кофи за смет. Прототипът носи до 15 килограма, съобщава специализираният сайт The Robot Report. Клиентите трябва да могат да избират къде да се остави пратката или да поискат доставка само от човек.",
+     "В началото на 2027 г. се очаква да започне обучението на първите шофьори, а по-късно през годината е планирано по-широко внедряване. Колко робота работят и колко надеждни са, фирмите не казват. Според Boston Globe не е ясно и как ще бъдат заснети пътищата до всички врати. Amazon също изпробва робот за доставки в Остин, Тексас. Видеото на Boston Dynamics е от юли и показва прототипа."
+    ]
+   },
+   "en": {
+    "t": "Robot dog delivers parcels: Boston Dynamics tests Spot at doorsteps around Boston",
+    "d": "The driver drives, the robot carries the parcel up the steps to the door: Boston Dynamics and delivery firm Veho are testing this in residential areas. Use is set to grow in 2027.",
+    "body": [
+     "The four-legged robot Spot is delivering parcels on a trial basis. Boston Dynamics and the US delivery company Veho announced on 15 December that a pilot is under way in Boston-area neighbourhoods. According to the Boston Globe, the driver places one or two packages on a platform on the robot’s back. Spot leaves the van, walks to the front door and tips the delivery onto the doorstep. Meanwhile the driver can sort packages or serve a nearby address.",
+     "The robot does not find its way entirely alone: a person first records the route so that Spot avoids lawns and flower beds. It then walks the route autonomously, climbs steps and, according to the company, avoids people, pets and trash bins. The prototype carries up to 15 kilograms, the trade site The Robot Report says. Customers are to be able to choose where packages are left or ask for delivery by a human only.",
+     "The first drivers are due to be trained in early 2027, with broader deployment planned later in the year. The companies do not say how many robots are in use or how reliably they work. It is also unclear, the Boston Globe notes, how the paths to all those front doors will be mapped. Amazon is testing a delivery robot in Austin, Texas, too. The Boston Dynamics video dates from July and shows the prototype."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-16/spot-veho-paketzustellung-2026-12-16.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Saggittarius A",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boston_Dynamics_Spot_in_Milan.jpg",
+    "alt": {
+     "de": "Archivbild: Laufroboter Spot von Boston Dynamics bei einer Messe in Mailand, 2022",
+     "bg": "Архивна снимка: роботът Spot на Boston Dynamics на изложение в Милано, 2022 г.",
+     "en": "Archive photo: Boston Dynamics’ Spot robot at a show in Milan, 2022"
+    }
+   }
+  },
+  {
+   "id": "nvidia-nemotron-35-decision-2026-12-16",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "Neues Modell",
+    "bg": "Нов модел",
+    "en": "New model"
+   },
+   "yt": {
+    "id": "fAKIghb2pXg",
+    "ch": "NVIDIA Developer",
+    "kind": "video",
+    "t": {
+     "de": "Introducing NVIDIA Nemotron 3.5 Decision",
+     "bg": "Introducing NVIDIA Nemotron 3.5 Decision",
+     "en": "Introducing NVIDIA Nemotron 3.5 Decision"
+    }
+   },
+   "src": [
+    {
+     "n": "NVIDIA – Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents (15.12.2026)",
+     "u": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    },
+    {
+     "n": "Agentpedia – Gemini Decision 2 guide (16.12.2026)",
+     "u": "https://agentpedia.codes/blog/gemini-decision-2-guide"
+    }
+   ],
+   "de": {
+    "t": "Entscheiden statt plaudern: Nvidia gibt kleines KI-Modell Nemotron 3.5 Decision frei",
+    "d": "Das offene Modell schreibt keine Texte, sondern wählt zwischen Optionen – laut Nvidia in rund 18 Millisekunden. Es soll KI-Agenten schneller machen und riskante Schritte prüfen.",
+    "body": [
+     "Nvidia hat am 15. Dezember Nemotron 3.5 Decision veröffentlicht. Das Modell formuliert keine Antworten, sondern trifft Auswahlentscheidungen: Es bekommt mehrere Möglichkeiten vorgelegt und gibt für jede eine Wahrscheinlichkeit aus. Gedacht ist es für KI-Agenten, die ständig kleine Entscheidungen treffen müssen, etwa welche Anfrage an welches Modell geht, ob eine Aktion erlaubt ist oder welches Ticket Vorrang hat.",
+     "Mit acht Milliarden Parametern ist das Modell vergleichsweise klein. Auf einer einzelnen Grafikkarte vom Typ RTX PRO 6000 braucht es nach Angaben von Nvidia im Mittel (Median) rund 18 Millisekunden pro Entscheidung. SAP habe damit 98,7 Prozent von 4.062 Testentscheidungen zu Rechnungen richtig getroffen. Beim Beratungshaus Thoughtworks erkannte das Modell laut Nvidia 59 von 66 versteckten Manipulationsversuchen – sieben blieben also unentdeckt.",
+     "Alle Werte hat Nvidia veröffentlicht. Das Modell ist offen verfügbar, kann über die Plattform Hugging Face heruntergeladen und an eigene Daten angepasst werden. Nvidia ist damit nicht allein: Am selben Tag stellte Google mit Gemini Decision 2 ein eigenes Entscheidungsmodell vor."
+    ]
+   },
+   "bg": {
+    "t": "Решава, вместо да бъбри: Nvidia пуска малкия модел Nemotron 3.5 Decision",
+    "d": "Отвореният модел не пише текстове, а избира между възможности – според Nvidia за около 18 милисекунди. Той трябва да ускори ИИ агентите и да проверява рискови стъпки.",
+    "body": [
+     "На 15 декември Nvidia публикува Nemotron 3.5 Decision. Моделът не съставя отговори, а прави избор: получава няколко възможности и дава вероятност за всяка от тях. Предназначен е за ИИ агенти, които постоянно трябва да вземат малки решения – например коя заявка към кой модел да отиде, дали дадено действие е позволено или кой сигнал е с предимство.",
+     "С осем милиарда параметъра моделът е сравнително малък. На една видеокарта RTX PRO 6000 по данни на Nvidia са му нужни средно (медиана) около 18 милисекунди за решение. Според Nvidia SAP е взела с него правилно 98,7 процента от 4062 тестови решения за фактури. В консултантската фирма Thoughtworks моделът според Nvidia е разпознал 59 от 66 скрити опита за манипулация – тоест седем са останали незабелязани.",
+     "Всички стойности са публикувани от Nvidia. Моделът е отворен, може да се изтегли през платформата Hugging Face и да се настрои със собствени данни. Nvidia не е сама: в същия ден Google представи собствен модел за решения – Gemini Decision 2."
+    ]
+   },
+   "en": {
+    "t": "Deciding, not chatting: Nvidia releases small AI model Nemotron 3.5 Decision",
+    "d": "The open model does not write text but picks between options – in around 18 milliseconds, says Nvidia. It is meant to speed up AI agents and check risky steps.",
+    "body": [
+     "Nvidia released Nemotron 3.5 Decision on 15 December. The model does not compose answers but makes choices: it is given several options and returns a probability for each. It is intended for AI agents that constantly have to make small decisions, such as which request goes to which model, whether an action is allowed or which ticket takes priority.",
+     "With eight billion parameters, the model is comparatively small. On a single RTX PRO 6000 graphics card it needs a median of around 18 milliseconds per decision, according to Nvidia. SAP is said to have got 98.7 percent of 4,062 test decisions on invoices right with it. At the consultancy Thoughtworks, the model detected 59 of 66 hidden manipulation attempts, Nvidia says – meaning seven went unnoticed.",
+     "All figures were published by Nvidia. The model is openly available, can be downloaded via the Hugging Face platform and adapted to a user’s own data. Nvidia is not alone: on the same day Google presented its own decision model, Gemini Decision 2."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-16/nvidia-nemotron-35-decision-2026-12-16.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "极客湾Geekerwan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_024.png",
+    "alt": {
+     "de": "Symbolbild: Nvidia-Rechenbeschleuniger H100",
+     "bg": "Илюстративна снимка: ускорител H100 на Nvidia",
+     "en": "Symbolic image: Nvidia H100 accelerator"
+    }
+   }
+  },
+  {
+   "id": "openai-fordert-ki-behoerde-2026-12-16",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "Regulierung",
+    "bg": "Регулиране",
+    "en": "Regulation"
+   },
+   "mn": true,
+   "src": [
+    {
+     "n": "OpenAI – Advancing at the Pace of Human Control (15.12.2026)",
+     "u": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control"
+    },
+    {
+     "n": "AP/Spectrum News – OpenAI’s leaders are pushing for a new federal agency (15.12.2026)",
+     "u": "https://spectrumlocalnews.com/us/snplus/business/2026/12/15/openai-push-federal-agency-regulate-ai"
+    },
+    {
+     "n": "Axios – OpenAI pitches new federal, global AI agencies (15.12.2026)",
+     "u": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    },
+    {
+     "n": "FedScoop – OpenAI proposes federal AI regulatory agency (15.12.2026)",
+     "u": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/"
+    }
+   ],
+   "de": {
+    "t": "OpenAI wirbt in Washington für KI-Behörde mit Grenzen für die stärksten Modelle",
+    "d": "Sam Altman und Greg Brockman schlagen eine US-Aufsicht und ein internationales Gegenstück vor. Präsident Trump lehnt eine globale Regulierung der Künstlichen Intelligenz ab.",
+    "body": [
+     "OpenAI verlangt eine eigene US-Bundesbehörde für Künstliche Intelligenz. Sie soll den leistungsstärksten Systemen Grenzen setzen, Sicherheitsprüfungen vorschreiben und die Entwicklung selbst oder durch unabhängige Fachleute kontrollieren. Wer die Vorgaben nicht erfüllt, müsste Risiken erst beheben, bevor es weitergeht. Dazu soll ein internationales Gremium kommen. „KI sollte nur so schnell voranschreiten, wie Menschen sie kontrollieren können“, heißt es in dem am 15. Dezember veröffentlichten Text.",
+     "Konzernchef Sam Altman sprach am Montag am Rande des G20-Gipfels in Florida mit Staats- und Regierungschefs. Am Dienstag warb er mit OpenAI-Präsident Greg Brockman in Washington für den Plan. Namen, Budget und Rechtsgrundlage der Behörde nennt OpenAI in dem Text nicht. Das Unternehmen erklärt, es sei bereit, langsameren technischen Fortschritt hinzunehmen, und wolle nicht auf den Bund warten.",
+     "Ob daraus ein Gesetz wird, ist offen. Die Nachrichtenagentur AP nennt die Aussichten auf umfassende Schritte in Washington bestenfalls ungewiss. US-Präsident Donald Trump sagte beim G20-Gipfel, seine Regierung lehne jeden Versuch ab, ein „globalistisches Regime“ zur Beschränkung oder Überregulierung von KI zu errichten. Auf eine Anfrage der AP zum Vorschlag reagierte das Weiße Haus zunächst nicht."
+    ]
+   },
+   "bg": {
+    "t": "OpenAI настоява във Вашингтон за агенция за ИИ с граници за най-мощните модели",
+    "d": "Сам Алтман и Грег Брокман предлагат американски надзор и международен орган към него. Президентът Тръмп отхвърля глобално регулиране на изкуствения интелект.",
+    "body": [
+     "OpenAI иска отделна федерална агенция на САЩ за изкуствения интелект. Тя трябва да поставя граници на най-мощните системи, да изисква проверки за безопасност и да контролира разработката сама или чрез независими експерти. Който не покрива изискванията, ще трябва първо да отстрани рисковете, преди да продължи. Към това трябва да се добави и международен орган. „ИИ трябва да напредва само толкова бързо, колкото хората могат да го контролират“, се казва в текста, публикуван на 15 декември.",
+     "В понеделник ръководителят на компанията Сам Алтман разговаря със световни лидери в кулоарите на срещата на Г-20 във Флорида. Във вторник той и президентът на OpenAI Грег Брокман представиха плана във Вашингтон. В текста OpenAI не посочва име, бюджет и правно основание на агенцията. Компанията заявява, че е готова да приеме по-бавен технически напредък и че няма да чака федералните власти.",
+     "Дали от това ще излезе закон, не е ясно. Агенция АП определя перспективите за мащабни стъпки във Вашингтон като в най-добрия случай несигурни. На срещата на Г-20 президентът Доналд Тръмп каза, че правителството му отхвърля всеки опит да се изгради „глобалистки режим“ за ограничаване или свръхрегулиране на ИИ. На запитване на АП за предложението Белият дом първоначално не отговори."
+    ]
+   },
+   "en": {
+    "t": "OpenAI lobbies Washington for an AI agency that would limit the most powerful models",
+    "d": "Sam Altman and Greg Brockman propose a US regulator and an international counterpart. President Trump rejects global regulation of artificial intelligence.",
+    "body": [
+     "OpenAI is calling for a dedicated US federal agency for artificial intelligence. It would set limits on the most powerful systems, require safety checkpoints and inspect development directly or through independent experts. Developers that fall short would have to resolve risks before moving ahead. An international body would work alongside it. “AI should advance only as fast as people can control it,” says the text published on 15 December.",
+     "Chief executive Sam Altman spoke with world leaders on the sidelines of the G20 summit in Florida on Monday. On Tuesday he and OpenAI president Greg Brockman promoted the plan in Washington. In the text, OpenAI does not give a name, budget or legal basis for the agency. The company says it is prepared to accept slower technological progress and will not wait for federal action.",
+     "Whether this will lead to a law is open. The Associated Press describes the prospects of sweeping action in Washington as uncertain at best. At the G20 summit, US President Donald Trump said his administration “totally rejects any attempt to construct a globalist regime to restrict or over-regulate” AI. The White House did not immediately respond to an AP request for comment on the proposal."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-16/openai-fordert-ki-behoerde-2026-12-16.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Steve Jurvetson",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+    "alt": {
+     "de": "Archivbild: OpenAI-Chef Sam Altman bei einem Auftritt auf einer TED-Konferenz",
+     "bg": "Архивна снимка: ръководителят на OpenAI Сам Алтман на конференция TED",
+     "en": "Archive photo: OpenAI chief Sam Altman speaking at a TED conference"
+    }
+   }
+  },
+  {
+   "id": "new-york-times-google-ki-lizenz-2026-12-16",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "Medien & KI",
+    "bg": "Медии и ИИ",
+    "en": "Media & AI"
+   },
+   "mn": true,
+   "src": [
+    {
+     "n": "Law Commentary – New York Times strikes AI licensing deal with Google (15.12.2026)",
+     "u": "https://www.lawcommentary.com/articles/new-york-times-google-ai-licensing-deal-openai-copyright-lawsuit"
+    },
+    {
+     "n": "TipRanks – New York Times signs Google AI licensing deal (15.12.2026)",
+     "u": "https://www.tipranks.com/news/new-york-times-signs-google-ai-licensing-deal-days-after-suing-spacexsi-over-grok"
+    },
+    {
+     "n": "The News – New York Times signs expanded AI licensing deal with Google (16.12.2026)",
+     "u": "https://www.thenews.com.pk/latest/1427841-new-york-times-signs-expanded-ai-licensing-deal-with-google"
+    }
+   ],
+   "de": {
+    "t": "New York Times gibt Google Artikel für KI frei – und klagt weiter gegen OpenAI",
+    "d": "Der mehrjährige Vertrag erlaubt Google laut Berichten Zusammenfassungen und das Training eigener Modelle. Was der Konzern zahlt, bleibt geheim. Gegen andere KI-Firmen laufen Klagen.",
+    "body": [
+     "Die New York Times und Google haben einen mehrjährigen Lizenzvertrag für KI geschlossen. Das gab der Verlag am 15. Dezember bekannt. Google darf demnach Inhalte der Zeitung in seinen KI-Produkten nutzen. Nach einem Bericht von TheWrap, das sich auf eine eingeweihte Person beruft, gehören dazu aktuelle Zusammenfassungen und kurze Auszüge sowie das Training der Basismodelle mit Texten. Finanzielle Einzelheiten nannten beide Seiten nicht.",
+     "Es ist der zweite große KI-Vertrag der Zeitung. Im Mai 2025 hatte sie sich mit Amazon geeinigt; laut Wall Street Journal bringt das rund 20 Millionen Dollar im Jahr. Für Google ist es nicht die erste Zusammenarbeit mit Medien: An einem Pilotprojekt für KI-Nachrichten nahmen im Oktober mehr als 400 Publikationen teil.",
+     "Zugleich geht die Zeitung gegen andere KI-Anbieter vor Gericht. Seit Dezember 2023 klagt sie gegen OpenAI und Microsoft, am 7. Dezember 2026 kam eine Klage gegen die SpaceX-Tochter SpaceXSI wegen des Chatbots Grok hinzu. Der Vorwurf: Artikel seien ohne Erlaubnis kopiert worden. OpenAI weist die Vorwürfe zurück und hält das Training mit öffentlich zugänglichem Material für zulässig. Entschieden sind die Verfahren nicht."
+    ]
+   },
+   "bg": {
+    "t": "„Ню Йорк Таймс“ дава на Google статии за ИИ – и продължава делото срещу OpenAI",
+    "d": "Според публикации многогодишният договор позволява на Google резюмета и обучение на собствени модели. Колко плаща компанията, остава тайна. Срещу други ИИ фирми се водят дела.",
+    "body": [
+     "„Ню Йорк Таймс“ и Google сключиха многогодишен лицензионен договор за изкуствен интелект. Това съобщи издателството на 15 декември. Според съобщението Google може да използва съдържание на вестника в своите ИИ продукти. Според публикация на TheWrap, която се позовава на запознат източник, това включва актуални резюмета и кратки откъси, както и обучение на базовите модели с текстове. Финансови подробности двете страни не посочиха.",
+     "Това е вторият голям ИИ договор на вестника. През май 2025 г. той се споразумя с Amazon; според „Уолстрийт Джърнъл“ това носи около 20 милиона долара годишно. За Google това не е първото сътрудничество с медии: през октомври в пилотен проект за новини с ИИ участваха над 400 издания.",
+     "В същото време вестникът води дела срещу други доставчици на ИИ. От декември 2023 г. той съди OpenAI и Microsoft, а на 7 декември 2026 г. се добави и иск срещу дъщерната на SpaceX компания SpaceXSI заради чатбота Grok. Обвинението е, че статии са били копирани без разрешение. OpenAI отхвърля обвиненията и смята обучението с публично достъпни материали за допустимо. Делата не са решени."
+    ]
+   },
+   "en": {
+    "t": "New York Times licenses articles to Google for AI – and keeps suing OpenAI",
+    "d": "The multiyear deal reportedly lets Google show summaries and train its own models. What the company pays remains undisclosed. Lawsuits against other AI firms continue.",
+    "body": [
+     "The New York Times and Google have signed a multiyear AI licensing agreement, the publisher announced on 15 December. It allows Google to use the newspaper’s content in its AI products. According to a report by TheWrap citing a person familiar with the talks, this covers real-time summaries and brief excerpts as well as training foundation models on text. Neither side disclosed financial details.",
+     "It is the newspaper’s second major AI deal. In May 2025 it reached an agreement with Amazon, worth around 20 million dollars a year according to the Wall Street Journal. For Google it is not the first cooperation with media: more than 400 publications were taking part in a pilot project for AI news in October.",
+     "At the same time, the newspaper is taking other AI providers to court. It has been suing OpenAI and Microsoft since December 2023, and on 7 December 2026 it added a lawsuit against the SpaceX subsidiary SpaceXSI over the chatbot Grok. The allegation is that articles were copied without permission. OpenAI rejects the claims and considers training on publicly available material to be permissible. The cases have not been decided."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-16/new-york-times-google-ki-lizenz-2026-12-16.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_New_York_Times_Building_-_Manhattan_-_New_York_City_-_USA_(24894121662).jpg",
+    "alt": {
+     "de": "Archivbild: Gebäude der New York Times in Manhattan",
+     "bg": "Архивна снимка: сградата на „Ню Йорк Таймс“ в Манхатън",
+     "en": "Archive photo: the New York Times building in Manhattan"
+    }
+   }
+  },
+  {
+   "id": "eurostat-ki-unternehmen-2026-2026-12-16",
+   "s": "ai",
+   "time": "12:35",
+   "kl": {
+    "de": "KI in Europa",
+    "bg": "ИИ в Европа",
+    "en": "AI in Europe"
+   },
+   "mn": true,
+   "src": [
+    {
+     "n": "Eurostat – 1 in 3 EU businesses used AI in 2026 (15.12.2026)",
+     "u": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
+    },
+    {
+     "n": "The Sofia Globe – Eurostat: 1 in 3 EU businesses used AI in 2026 (15.12.2026)",
+     "u": "https://sofiaglobe.com/2026/12/15/eurostat-1-in-3-eu-businesses-used-ai-in-2026/"
+    },
+    {
+     "n": "Destatis – Mehr als jedes dritte Unternehmen nutzt 2026 künstliche Intelligenz (24.11.2026)",
+     "u": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+    }
+   ],
+   "de": {
+    "t": "Jedes dritte Unternehmen in der EU nutzt KI – Bulgarien und Rumänien sind Schlusslichter",
+    "d": "Der Anteil stieg laut Eurostat binnen eines Jahres von 20,0 auf 32,5 Prozent. Spitzenreiter sind Dänemark und die Niederlande, in Bulgarien sind es 17,2 Prozent.",
+    "body": [
+     "Künstliche Intelligenz verbreitet sich schnell in europäischen Betrieben. 2026 nutzten 32,5 Prozent der Unternehmen in der EU mit mindestens zehn Beschäftigten solche Technik, teilte das Statistikamt Eurostat am 15. Dezember mit. 2025 waren es 20,0 Prozent, 2024 erst 13,5 Prozent.",
+     "Die Unterschiede sind groß. In Dänemark und den Niederlanden setzen jeweils 58,8 Prozent der Firmen KI ein, in Finnland 55,1 und in Belgien 50,3 Prozent. Am Ende der Liste stehen Rumänien mit 12,0 und Bulgarien mit 17,2 Prozent, knapp davor liegen Polen und Ungarn mit je 17,5 Prozent. Zugelegt haben alle EU-Länder, am stärksten die Niederlande mit 25,5 Prozentpunkten vor Österreich mit 18,2 Punkten.",
+     "Am häufigsten lassen Firmen geschriebene Sprache auswerten (20,8 Prozent). Es folgt das Erzeugen von Bildern, Videos oder Ton mit 18,6 Prozent – diese Nutzung wuchs auch am schnellsten. Der Vergleich mit dem Vorjahr hat eine Einschränkung: Weil die Einteilung der Wirtschaftszweige umgestellt wurde, beruhen die Werte für 2025 auf Schätzungen. Für Deutschland meldete das Statistische Bundesamt bereits im November einen Anteil von 37 Prozent, nach 26 Prozent im Vorjahr."
+    ]
+   },
+   "bg": {
+    "t": "Всяка трета фирма в ЕС ползва ИИ – България и Румъния са на дъното на класацията",
+    "d": "По данни на Евростат делът се е повишил за година от 20,0 на 32,5 процента. Начело са Дания и Нидерландия, а в България делът е 17,2 процента.",
+    "body": [
+     "Изкуственият интелект бързо навлиза в европейските предприятия. През 2026 г. такава технология са използвали 32,5 процента от предприятията в ЕС с поне десет заети, съобщи статистическата служба Евростат на 15 декември. През 2025 г. те са били 20,0 процента, а през 2024 г. – едва 13,5 процента.",
+     "Разликите са големи. В Дания и Нидерландия ИИ използват по 58,8 процента от фирмите, във Финландия 55,1, а в Белгия 50,3 процента. На дъното са Румъния с 12,0 и България със 17,2 процента, а малко пред тях са Полша и Унгария с по 17,5 процента. Ръст има във всички страни от ЕС, най-силен в Нидерландия – с 25,5 процентни пункта, пред Австрия с 18,2 пункта.",
+     "Най-често фирмите използват ИИ за анализ на писмен език (20,8 процента). Следва създаването на изображения, видео или звук с 18,6 процента – това приложение расте и най-бързо. Сравнението с предходната година има уговорка: тъй като класификацията на икономическите дейности е променена, стойностите за 2025 г. са оценки. За Германия Федералната статистическа служба още през ноември съобщи дял от 37 процента спрямо 26 процента година по-рано."
+    ]
+   },
+   "en": {
+    "t": "One in three EU companies uses AI – Bulgaria and Romania bring up the rear",
+    "d": "The share rose from 20.0 to 32.5 percent within a year, according to Eurostat. Denmark and the Netherlands lead, while the figure for Bulgaria is 17.2 percent.",
+    "body": [
+     "Artificial intelligence is spreading quickly in European businesses. In 2026, 32.5 percent of EU companies with at least ten employees used such technology, the statistics office Eurostat said on 15 December. The share was 20.0 percent in 2025 and just 13.5 percent in 2024.",
+     "The differences are large. In Denmark and the Netherlands 58.8 percent of firms each use AI, in Finland 55.1 and in Belgium 50.3 percent. At the bottom of the list are Romania with 12.0 and Bulgaria with 17.2 percent, with Poland and Hungary just ahead at 17.5 percent each. All EU countries recorded increases, led by the Netherlands with 25.5 percentage points ahead of Austria with 18.2 points.",
+     "Companies most often use AI to analyse written language (20.8 percent). Generating pictures, videos or audio follows at 18.6 percent – this use also grew fastest. The comparison with the previous year comes with a caveat: because the classification of economic activities was changed, the values for 2025 are estimates. For Germany, the Federal Statistical Office had already reported a share of 37 percent in November, up from 26 percent a year earlier."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-16/eurostat-ki-unternehmen-2026-2026-12-16-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "Titelgrafik: Jedes dritte Unternehmen in der EU nutzt KI",
+     "bg": "Заглавна графика: всяка трета фирма в ЕС използва ИИ",
+     "en": "Title graphic: one in three EU companies uses AI"
+    }
+   }
+  }
+ ]
+}
