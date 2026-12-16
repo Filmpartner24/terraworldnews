@@ -1876,8 +1876,11 @@
        "date": "2026-12-15",
        "team1": "Levski Sofia",
        "team2": "Ludogorets Razgrad",
-       "ft": null,
-       "note": ""
+       "ft": [
+        2,
+        1
+       ],
+       "note": "n.V."
       }
      ]
     },
@@ -1907,6 +1910,13 @@
        "date": "2027-03-03",
        "team1": "Spartak Varna",
        "team2": "Dunav Ruse",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-03-03",
+       "team1": "Botev Plovdiv",
+       "team2": "Levski Sofia",
        "ft": null,
        "note": ""
       }
@@ -1970,7 +1980,9 @@
      "u": "https://fakti.bg/sport/1110798-spartak-varna-razbi-dobrudja-za-kupata"
     },
     "https://www.segabg.com/category-sport/kupa-na-bulgariya-18-finali-rezultati-i-programa-video-reportazhi-2",
-    "https://7dnisport.bg/archives/309675"
+    "https://7dnisport.bg/archives/309675",
+    "https://www.segabg.com/hot/category-sport/levski-otstrani-ludogorec-sled-drama-i-mnogo-nervi",
+    "https://topsport.bg/cup/levski-pobedi-ludogorets-v-mach-ot-turnira-kupata-na-balgariya.html"
    ]
   }
  ],
