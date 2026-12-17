@@ -1,6 +1,32 @@
 {
  "date": "2026-12-17",
  "items": {
+  "berlin-dahlem-einbruch-zwei-maenner-haft-2026-12-17-b1530": {
+   "L": {
+    "body": [
+     "Tras un robo en una vivienda de Berlín-Dahlem, dos hombres se encuentran en prisión. Así lo comunicó la policía el jueves. Agentes de paisano de la Dirección de Policía 4 (Sur) habían observado el martes a los sospechosos, de 27 y 41 años. Los dos habrían estado vigilando viviendas en el distrito de Steglitz-Zehlendorf.",
+     "Hacia las 13:30, los agentes constataron en un edificio de varias viviendas una puerta de terraza dañada; el piso situado detrás parecía revuelto. Los agentes detuvieron a los hombres. En su poder y en su vehículo de huida encontraron joyas, dinero en efectivo y herramientas para robar. El miércoles, un juez de guardia dictó órdenes de detención. Hasta que haya una sentencia firme, rige para ambos la presunción de inocencia."
+    ],
+    "d": "Los sospechosos, de 27 y 41 años, habían llamado la atención de los agentes cuando presuntamente vigilaban casas. La policía incautó joyas, dinero en efectivo y herramientas.",
+    "t": "Berlín-Dahlem: policías de paisano detienen a presuntos ladrones; dos hombres, presos"
+   },
+   "at": "2026-12-17T14:09Z",
+   "h": "cb5b16a3466f",
+   "rev": [
+    "Teaser: 'cuando vigilaban casas' loses the German hedge/meaning (beim Ausspähen von Häusern) and states as fact what the suspects were doing; also 'Tatverdächtige' phrased neutrally",
+    "'Fluchtauto' translated as 'vehículo de huida' is acceptable; 'prisión' for 'Haft' should be 'prisión preventiva' in the headline context (minor wording)",
+    "Body: 'Los dos presuntamente habían estado vigilando' is awkward; better 'Los dos habrían estado vigilando'"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Vehículos policiales en Berlín (Imagen simbólica)",
+    "kl": "Berlín"
+   }
+  },
   "berlin-koalitionsvertrag-4-januar-besoldung-2026-12-17-b1100": {
    "L": {
     "body": [
@@ -31,6 +57,36 @@
     "kl": "Berlín"
    }
   },
+  "bgh-laion-ki-training-eugh-vorlage-upd-2026-12-17-b1530": {
+   "L": {
+    "body": [
+     "¿Se pueden utilizar fotos de internet sin permiso para elaborar datos para la inteligencia artificial? El Tribunal Supremo Federal de Alemania aún no ha decidido definitivamente sobre ello este jueves. Suspendió el procedimiento y planteó al Tribunal de Justicia de la Unión Europea varias cuestiones sobre derechos de autor (Az. I ZR 281/25).",
+     "El demandante es el fotógrafo Robert Kneschke, que litiga contra la asociación hamburguesa LAION. Esta ofrece gratuitamente un conjunto de datos con 5.850 millones de pares de imagen y texto, que contiene enlaces a las imágenes, no las imágenes en sí. Para contrastar imagen y descripción, la asociación descargó en 2021 imágenes, entre ellas una miniatura de Kneschke procedente de la página de una agencia fotográfica. La agencia había prohibido expresamente los accesos automatizados. El Tribunal Regional y el Tribunal Regional Superior de Hamburgo desestimaron la demanda: según ellos, el uso estaría amparado por las excepciones para la minería de textos y datos.",
+     "Los jueces de Luxemburgo deberán aclarar ahora, entre otras cosas, si un contraste de este tipo se considera siquiera minería de datos y si también una agencia con derechos de uso simples puede oponerse de manera válida. También queda por resolver cuándo una oposición en la red es «legible por máquina». Es probable que las respuestas sean importantes, más allá del caso concreto, para fotógrafos y desarrolladores de IA en la UE."
+    ],
+    "d": "Un fotógrafo demanda a la asociación LAION, que recopila datos de imágenes para IA. El proceso queda suspendido hasta que los jueces de Luxemburgo respondan a varias cuestiones fundamentales.",
+    "t": "Fotos para entrenar IA: el Tribunal Supremo alemán remite el litigio al TJUE"
+   },
+   "at": "2026-12-17T14:10Z",
+   "flag": [
+    "Zahlen fehlen oder weichen ab: 85"
+   ],
+   "h": "cb16980dfcc0",
+   "rev": [
+    "Bundesgerichtshof was left in German in brackets; the draft already translates it, so the German term is unnecessary",
+    "Headline calls it \"Tribunal Supremo alemán\" while the body says \"Tribunal Supremo Federal\"; this should be consistent",
+    "\"el litigio\" is fine, but the teaser says the proceeding is suspended; no change needed",
+    "Indirect speech is already rendered with conditional and attribution, so it is correct"
+   ],
+   "rev_dbg": [
+    4,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Tribunal Supremo Federal en Karlsruhe (foto de archivo)"
+   }
+  },
   "dfb-pokal-viertelfinale-termine-free-tv-2026-12-17-b0800": {
    "L": {
     "body": [
@@ -50,6 +106,74 @@
    ],
    "x": {
     "img.alt": "Aficionados del RB Leipzig en un partido de la Copa de Alemania, 2022 (Foto de archivo)"
+   }
+  },
+  "eu-22-sanktionspaket-beschlossen-upd-2026-12-17-b1530": {
+   "L": {
+    "body": [
+     "La Unión Europea aprobó formalmente el jueves su 22.º paquete de sanciones contra Rusia. Las sanciones económicas se prorrogan 36 meses, hasta finales de diciembre de 2029, en lugar de seis meses cada vez, como hasta ahora. Desde ahora, los Estados miembros denegarán visados de corta duración a las personas que participan o han participado en combates contra Ucrania en las fuerzas armadas rusas o en grupos vinculados.",
+     "El paquete incluye 163 nuevas entradas en las listas de sanciones. A otros seis bancos rusos se les congelan los activos. A ello se suman 74 buques de la llamada flota en la sombra, con lo que ya son 735 los incluidos en las listas. Ya no podrán prestarse servicios a los petroleros asegurados en Rusia. También figura en la lista el desarrollador del sistema de satélites Rassvet, la alternativa rusa a Starlink. Los deportistas rusos individuales solo podrán competir en la UE con estatus neutral.",
+     "«La UE aumenta la presión sobre Rusia para que ponga fin a su guerra ilegal», declaró la alta representante, Kaja Kallas. Según dijo, el presidente ruso, Putin, debe dejar de matar y negociar en serio. Los ministros de Exteriores habían alcanzado un acuerdo político sobre el paquete el lunes."
+    ],
+    "d": "Las sanciones económicas contra Rusia estarán vigentes ahora hasta finales de 2029. Seis bancos más y 74 buques de la flota en la sombra pasan a las listas.",
+    "t": "La UE aprueba el 22.º paquete de sanciones: sin visado para combatientes rusos"
+   },
+   "at": "2026-12-17T14:09Z",
+   "h": "58e92430c007",
+   "rev_dbg": [
+    0,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Edificio Europa en Bruselas, sede del Consejo de la UE (Foto de archivo)"
+   }
+  },
+  "ezb-leitzins-275-dritte-erhoehung-2026-12-17-b1530": {
+   "L": {
+    "body": [
+     "El Banco Central Europeo (BCE), con sede en Fráncfort, subió el jueves los tipos de interés en 0,25 puntos porcentuales. El tipo de depósito, que sirve de referencia a bancos y ahorradores, pasa del 2,5 % al 2,75 %. El dinero del banco central costará en adelante a los bancos un 2,90 %. Es la tercera subida de este año, tras las de junio y septiembre. Los economistas habían contado con este paso.",
+     "El motivo es la elevada inflación. En noviembre se situó en el 3,7 % en la eurozona, frente al 4,0 % de octubre. El objetivo del BCE a medio plazo es del 2 %. «El shock energético que comenzó en marzo ha demostrado ser más persistente en los últimos meses», justificó el banco central su decisión. El detonante del encarecimiento de la energía es la guerra de Irán. Para 2026 y 2027 el BCE espera una inflación del 3,1 % en ambos años. En septiembre había previsto todavía un 2,5 % para 2027.",
+     "Entre los expertos hay división sobre lo que ocurrirá a continuación. Michael Heise, economista jefe de HQ Trust, espera un nuevo paso a principios de 2027: «Con ello, el ciclo de subidas debería haber concluido». Konstantin Veit, de la gestora de activos Pimco, ve en cambio más motivos para una pausa. El presidente del Bundesbank, Joachim Nagel, espera el punto máximo de la inflación en el primer trimestre de 2027. La presidenta del BCE, Christine Lagarde, cederá su cargo a principios de febrero al español Pablo Hernández de Cos."
+    ],
+    "d": "El banco central, con sede en Fráncfort, reacciona a una inflación del 3,7 % en la eurozona. Para 2027 prevé ahora un 3,1 % de subida de precios, en lugar del 2,5 %.",
+    "t": "El BCE sube el tipo de interés al 2,75 %: tercera subida de este año"
+   },
+   "at": "2026-12-17T14:09Z",
+   "h": "af3073fd8aef",
+   "rev_dbg": [
+    5,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Banco Central Europeo en Fráncfort (Foto de archivo)"
+   }
+  },
+  "frankfurt-huetter-atubolu-leverkusen-2026-12-17-b1530": {
+   "L": {
+    "body": [
+     "El Eintracht Frankfurt podrá contar probablemente con el portero Noah Atubolu en el último partido antes del parón invernal. El jugador de 24 años estuvo enfermo recientemente, pero según el entrenador Adi Hütter debería estar listo para jugar el sábado (15:30) contra el Bayer Leverkusen. Según hessenschau.de, el jueves por la mañana aún no estaba claro si jugaría.",
+     "Las estadísticas están en contra del equipo de Hesse: desde la temporada 2015/16 ha perdido todos los partidos de liga en Leverkusen. «Si nos fijamos en las estadísticas, ni siquiera tendríamos que viajar», dijo Hütter. Si su equipo ofrece un rendimiento compacto, «también tenemos que creérnoslo».",
+     "Ambos equipos están en forma. El Leverkusen es segundo en la clasificación y ha ganado cinco partidos de liga seguidos. El Frankfurt lleva ocho partidos oficiales sin perder. Hütter ve como favorito al Bayer, que ha marcado al menos dos goles en 12 de sus 13 partidos de liga."
+    ],
+    "d": "El Eintracht ha perdido allí todos los partidos de liga desde la temporada 2015/16. El entrenador Adi Hütter advierte antes del sábado: «No podemos cometer errores ingenuos y estúpidos».",
+    "t": "El Frankfurt quiere acabar con la maldición de Leverkusen: Hütter cuenta con Atubolu"
+   },
+   "at": "2026-12-17T14:09Z",
+   "h": "1ebd45f4a62f",
+   "rev": [
+    "\"Hütter ve al Bayer como favorito, que ha marcado\" is ambiguous: the relative clause could refer to Hütter or the favourite; rephrased so it clearly refers to Bayer",
+    "\"müssen wir auch daran glauben\" rendered with an unnatural \"creer en ello\"; made more natural",
+    "\"mit Torwart Atubolu rechnen\" and the teaser's \"Eintracht\" are fine; no change"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Noah Atubolu en septiembre de 2025, todavía con la camiseta del SC Freiburg (foto de archivo)"
    }
   },
   "google-gemini-titanium-cybersicherheit-2026-12-17-b1100": {
@@ -122,6 +246,32 @@
     "img.alt": "Estadio de Anfield en Liverpool, 2023 (Foto de archivo)"
    }
   },
+  "mietrecht-bundestag-beschlossen-upd-2026-12-17-b1530": {
+   "L": {
+    "body": [
+     "El Bundestag aprobó el jueves el paquete de reformas del derecho de alquiler. La Unión (CDU/CSU) y el SPD votaron a favor, AfD y Los Verdes en contra, y el grupo de La Izquierda se abstuvo. En los alquileres indexados, vinculados a la inflación, en los mercados de vivienda tensionados solo contará en adelante la mitad del aumento de precios que supere el 3 por ciento anual. Si los precios suben un 5 por ciento, el alquiler podrá subir como máximo un 4 por ciento.",
+     "Los contratos de alquiler de corta duración, a los que no se aplica el freno de la renta, quedarán limitados a seis meses. En caso de necesidad, serán posibles cuatro meses más. Quien alquile amueblado deberá indicar el recargo mensual por el mobiliario; de lo contrario, la vivienda se considerará sin amueblar al calcular el alquiler permitido. Para los contratos firmados antes de la entrada en vigor se mantienen las reglas antiguas en materia de duración limitada y recargo por mobiliario.",
+     "Los inquilinos con atrasos podrán evitar una vez una rescisión ordinaria si pagan en el plazo de dos meses desde la notificación de la demanda de desahucio. Quedan excluidos los propietarios particulares con un máximo de tres viviendas, pero únicamente fuera de los mercados tensionados. «Es la mayor reforma del derecho de alquiler de los últimos diez años», dijo el diputado del SPD Hakan Demir. Thomas Fetsch (AfD) replicó que la reforma complicaría el derecho de alquiler y podría reducir la oferta de viviendas."
+    ],
+    "d": "La Unión y el SPD votan a favor del paquete, AfD y Verdes en contra, y La Izquierda se abstiene. Los propietarios deberán indicar claramente el recargo por mobiliario.",
+    "t": "Bundestag aprueba reforma del alquiler: límites a alquileres indexados y temporales"
+   },
+   "at": "2026-12-17T14:10Z",
+   "h": "50222b236a98",
+   "rev": [
+    "Título supera 90 caracteres",
+    "Opinión de Fetsch como hecho: falta condicional",
+    "'aunque solo fuera' ambiguo respecto a la excepción"
+   ],
+   "rev_dbg": [
+    3,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Edificio de viviendas en Berlín-Schöneberg (Imagen simbólica)"
+   }
+  },
   "nepal-fordert-untersuchung-undof-tote-upd-2026-12-17-b1100": {
    "L": {
     "body": [
@@ -145,6 +295,32 @@
    ],
    "x": {
     "img.alt": "Soldados nepalíes de la ONU en Mogadiscio (Foto de archivo, años 1990)"
+   }
+  },
+  "notariusa-boschanow-anstiftung-beschuldigter-2026-12-17-b1530": {
+   "L": {
+    "body": [
+     "En el caso de Martin Bozhanov, asesinado y conocido en Bulgaria como «el Notario», hay un imputado. La Fiscalía de la ciudad de Sofía imputa a un ciudadano búlgaro dos delitos de instigación al asesinato. Se dio a conocer el jueves. Bozhanov fue tiroteado en Sofía a principios de 2024.",
+     "Según la Fiscalía, el hombre habría instigado a otra persona en Burgas, después de agosto de 2023, a matar a Bozhanov. A finales de enero de 2026 habría instigado además, en Sofía, a matar a un periodista búlgaro. La Fiscalía no da el nombre del periodista. En las informaciones no se menciona que se haya llevado a cabo un ataque contra él.",
+     "La Fiscalía subraya que se trata únicamente de instigación. Al hombre no se le imputa ni el hecho en sí ni una participación en él. Se sigue buscando al autor del disparo. Para el imputado rige la presunción de inocencia."
+    ],
+    "d": "El búlgaro habría instigado también la muerte de un periodista. Sigue la búsqueda del autor del disparo que mató a Martin Bozhanov.",
+    "t": "Asesinato del «Notario» en Sofía: la Fiscalía imputa a un hombre por instigación"
+   },
+   "at": "2026-12-17T14:09Z",
+   "h": "345316355e39",
+   "rev": [
+    "Frase poco clara: «después de agosto de 2023 en Burgas» queda ambiguo y se lee como si la fecha y el lugar modificaran la instigación de otra manera; se reordena",
+    "«Acusado» para «Beschuldigter» implica una acusación formal; mejor «imputado/sospechoso» (la Fiscalía «imputa»)",
+    "«instigado la muerte» es poco natural; mejor «instigado a matar»"
+   ],
+   "rev_dbg": [
+    3,
+    5,
+    0
+   ],
+   "x": {
+    "img.alt": "Palacio de Justicia de Sofía (foto de archivo)"
    }
   },
   "palace-sunderland-1-0-ligapokal-halbfinale-frank-2026-12-17-b1100": {
@@ -192,6 +368,32 @@
    ],
    "x": {
     "img.alt": "Hospital universitario «Sveti Georgi» de Plovdiv (Foto de archivo)"
+   }
+  },
+  "real-madrid-avila-kader-ohne-mbappe-bellingham-2026-12-17-b1530": {
+   "L": {
+    "body": [
+     "El Real Madrid afronta el partido de Copa ante el Real Ávila, de cuarta categoría, sin varias de sus estrellas. Según un informe de la agencia EFE, Kylian Mbappé, Jude Bellingham, Federico Valverde, Thibaut Courtois, Ibrahima Konaté y Marc Cucurella no figuran en la convocatoria para los dieciseisavos de final de la Copa del Rey del jueves por la noche (21:00). Tampoco están Dean Huijsen, Rodrygo y Raúl Asencio.",
+     "Vinícius Júnior, en cambio, sí forma parte de la convocatoria, aunque el miércoles no había entrenado. Aurélien Tchouaméni vuelve tras cumplir sanción. También están el defensa alemán Antonio Rüdiger, Trent Alexander-Arnold, Arda Güler y Endrick. El entrenador José Mourinho se lleva además a cinco jóvenes de la cantera.",
+     "El Ávila es penúltimo de su grupo en la cuarta categoría, pero ya ha eliminado en la Copa al equipo de Primera División Getafe. El Madrid ganó en su último partido de liga por 5-0 al Osasuna y se sitúa ocho puntos por detrás del FC Barcelona. En los octavos de final de la Liga de Campeones, los madrileños ya están clasificados tras seis victorias en seis partidos."
+    ],
+    "d": "Según EFE, tampoco viajan Courtois, Valverde, Konaté y Cucurella. Vinícius está en la convocatoria pese a no entrenar, junto a cinco jugadores de la cantera.",
+    "t": "El Real Madrid viaja a Ávila sin Mbappé ni Bellingham para la Copa; Rüdiger, convocado"
+   },
+   "at": "2026-12-17T14:09Z",
+   "h": "831eb15cdf71",
+   "rev": [
+    "\"Real gewann zuletzt in der Liga 5:0\" means the last league match was won 5-0; the draft's \"ganó por última vez\" could be read as the last time they won, which changes the meaning",
+    "\"Achtelfinale der Champions League stehen bereits\": the draft's \"clasificados\" for the round of 16 is OK, but \"tras seis victorias\" is fine; no change needed",
+    "\"Vierte Liga\" plus \"Real Ávila\": draft \"Real Ávila, de cuarta categoría\" is ok, but the later \"El Ávila\" is fine"
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Kylian Mbappé (Foto de archivo)"
    }
   },
   "rigaer-strasse-braende-bagger-container-2026-12-17-b0800": {
