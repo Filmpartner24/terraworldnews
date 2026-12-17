@@ -1,6 +1,34 @@
 {
  "date": "2026-12-17",
  "items": {
+  "berlin-koalitionsvertrag-4-januar-besoldung-2026-12-17-b1100": {
+   "L": {
+    "body": [
+     "Sol Parti, Yeşiller ve SPD, Berlin koalisyon sözleşmesini planlandığı gibi 4 Ocak'ta tanıtmak istiyor. Sol Parti Meclis Grubu Başkanı Tobias Schulze, taz gazetesine göre çarşamba günü “4 Ocak kesin” dedi. SPD Genel Başkanı Krach, sonunda bir sözleşme çıkacağı konusunda “çok iyimser” olduğunu söyledi. Noel civarında kısa bir ara öngörülüyor, yılbaşı öncesindeki günlerde müzakereler sürecek.",
+     "En büyük açık konu para. Schulze, memur maaşlarına yapılacak ek ödeme için daha önce varsayılan 1,3 milyar avro yerine en az 2,3 milyar avro hesaplıyor. Berlin'in Mart 2027 sonuna kadar yasal bir yeni düzenleme sunması gerekiyor. taz'a göre Merkez ve Eyalet Kütüphanesi gibi büyük projelerin finansmanı henüz sağlanmış değil. dpa'ya göre partiler, kamuya ait arsaların satılmaması ve okul temizliğinin önce pilot projelerle yeniden belediyelerin eline verilmesi konusunda aynı fikirde.",
+     "Son söz partilerde. SPD üyelerinin, tanıtımın ardından 19 Ocak'a kadar oy kullanması öngörülüyor, Sol Parti de üyelerine oy kullandıracak. Yeşiller dijital bir görüş yoklaması ve ardından bir parti kongresi planlıyor. SPD'de direnç var: Berlin'in eski Hükümet Başkanı (Regierende Bürgermeisterin) Franziska Giffey ittifaka karşı kampanya yürütüyor, Neukölln İlçe Belediye Başkanı Martin Hikel ise Sol Parti ile koalisyon kurulmamasını tavsiye etti."
+    ],
+    "d": "Sol Parti Meclis Grubu Başkanı Schulze'ye göre memurlara yapılacak ek ödemeler en az 2,3 milyar avroya mal olacak. Noel'de kısa bir ara verilecek, ardından söz üyelerde olacak.",
+    "t": "Berlin: Sol Parti, Yeşiller ve SPD koalisyon sözleşmesi için 4 Ocak tarihinde ısrarlı"
+   },
+   "at": "2026-12-17T09:22Z",
+   "h": "3a4737434b70",
+   "rev": [
+    "\"Neukölln\" left untranslated; Turkish form is Neukölln, but a district name should be adapted with the suffix \"Neukölln'ün\" or \"Neukölln İlçe Belediye Başkanı\"",
+    "\"Eski Berlin Belediye Başkanı\" for \"frühere Regierende Bürgermeisterin\" – Berlin's Regierender Bürgermeister is the head of the state government, so the title should be more precise",
+    "Teaser/headline: \"ısrarlı\" is slightly unnatural for \"halten fest\"; wording kept, but the \"Ocak\" date is fine",
+    "Giffey is female – the title wording does not mark gender, which is fine"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin Eyalet Meclisi (Arşiv fotoğrafı)",
+    "kl": "Berlin"
+   }
+  },
   "dfb-pokal-viertelfinale-termine-free-tv-2026-12-17-b0800": {
    "L": {
     "body": [
@@ -26,6 +54,32 @@
    ],
    "x": {
     "img.alt": "RB Leipzig taraftarları bir DFB-Pokal maçında, 2022 (Arşiv fotoğrafı)"
+   }
+  },
+  "google-gemini-titanium-cybersicherheit-2026-12-17-b1100": {
+   "L": {
+    "body": [
+     "Google DeepMind çarşamba günü siber güvenliğe özel bir yapay zekâ modeli olan Gemini Titanium'u tanıttı. Modelin zafiyetleri tespit etmesi, programları onarması, zararlı yazılımları analiz etmesi ve sistemleri işletmeciler adına test etmesi amaçlanıyor. Model serbestçe kullanılamıyor: Erişim yalnızca onaylı kritik altyapı işletmecilerine, müttefik hükümetlere ve yetkilendirilmiş güvenlik araştırmacılarına ve test ekiplerine veriliyor.",
+     "Şirketin verdiği bilgiye göre model, Chrome tarayıcısında daha önce bilinmeyen 140 zafiyet buldu; bu, aynı sınıftaki rakip modellere kıyasla beş kat fazla doğrulanmış açık anlamına geliyor. Beş güvenlik araştırmacısı ve araştırma grubu, 48 saatlik erişimin ardından kritik sistemlerde toplam 100'den fazla bilinmeyen açık bildirdi. Google'a göre bu açıklar gizli olarak üreticilere bildirilecek. Bunlar şirketin kendi verdiği bilgilerdir.",
+     "İlk test ortakları arasında CrowdStrike, Fortinet, Palo Alto Networks, SentinelOne ve Zscaler yer alıyor. Arayüz üzerinden modelin maliyeti, bir milyon giriş token'ı için 6 dolar ve bir milyon çıkış token'ı için 30 dolar. Google kullanıcı çevresini kademeli olarak genişletmek istiyor. 9to5Google'a göre geniş kamuoyuna yönelik bir sürüm şu an planlanmıyor."
+    ],
+    "d": "YZ'nin güvenlik açıklarını bulup kapatması amaçlanıyor. Google'a göre Chrome'da daha önce bilinmeyen 140 zafiyet tespit etti. Model geniş kitleler için tasarlanmadı.",
+    "t": "Gemini Titanium: Google yeni siber güvenlik YZ modelini yalnızca onaylı ortaklara veriyor"
+   },
+   "at": "2026-12-17T09:22Z",
+   "h": "fb9d011d5837",
+   "rev": [
+    "Grammar error: 'müttefik hükümetlere ile' is ungrammatical",
+    "Headline: 'onaylı' is an inexact rendering of 'geprüft' (vetted partners); 'doğrulanmış/denetlenmiş' fits better but the meaning is acceptable, so left unchanged",
+    "'işletmecilerin adına' is unnatural; 'işletmecilerin adına' should be 'işletmeciler adına'"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Google tabelası, Mountain View, Kaliforniya (Arşiv fotoğrafı)"
    }
   },
   "haushaltsausschuss-15-ruestungsprojekte-2026-12-17-b0800": {
@@ -83,6 +137,87 @@
     "img.alt": "Liverpool'daki Anfield Road Stadyumu, 2023 (Arşiv fotoğrafı)"
    }
   },
+  "nepal-fordert-untersuchung-undof-tote-upd-2026-12-17-b1100": {
+   "L": {
+    "body": [
+     "Suriye'nin güneyinde dört BM barış gücü askerinin ölümünün ardından Nepal, olayın aydınlatılmasını talep ediyor. Hayatını kaybeden dört kişinin tamamı Nepal vatandaşı. Ülkenin ordusunun açıklamasına göre 12 Nepalli Mavi Miğfer daha yaralandı. Katmandu'daki Dışişleri Bakanlığı bu tür saldırıları “tamamen kabul edilemez” olarak nitelendirdi ve barış gücü askerlerine yönelik saldırıların cezasız kalmaması gerektiğini belirtti. Dışişleri Bakanı Shisir Khanal, kendi ifadesine göre İsrailli mevkidaşı Yair Lapid ile görüştü.",
+     "İsrail ordusu, bir top mermisinin çarşamba günü Hermon Dağı yakınlarındaki BM tesisine yanlışlıkla isabet ettiğini açıkladı. Başbakan Gadi Eisenkot “derin üzüntü” duyduğunu söyledi ve orduya olayı soruşturma talimatı verdi. BM Genel Sekreteri António Guterres taziyelerini iletti. ABD Özel Temsilcisi Tom Barrack, olayın hâlâ aydınlatılmaya çalışıldığını, bu tamamlanmadan herhangi bir sonuca varmak istemediklerini söyledi.",
+     "BM Güvenlik Konseyi'nin perşembe günü UNDOF gözlem gücünün görev süresinin altı ay uzatılması için oy kullanması bekleniyor. Al Jazeera'ya göre Suriye'de 1.000'den fazla barış gücü askeri konuşlandırılmış durumda. İsrail, Beşar Esad'ın Aralık 2024'te devrilmesinden bu yana ülkenin güneyinde fiilen bir güvenlik bölgesi tutuyor."
+    ],
+    "d": "Hayatını kaybeden dört kişinin tamamı Nepalli, 12 Nepalli asker daha yaralandı. İsrail Başbakanı Eisenkot “derin üzüntü” duyduğunu belirtti ve soruşturma başlatılmasını emretti.",
+    "t": "Suriye'de dört Mavi Miğfer öldü: Nepal, İsrail ateşinin soruşturulmasını istiyor"
+   },
+   "at": "2026-12-17T09:22Z",
+   "h": "fc4ff6f7522e",
+   "rev": [
+    "\"Hermon-Massivs\" rendered as \"Hermon Dağı bölgesi\" – awkward, 'bölgesinin yakınındaki' is redundant; fix to natural wording",
+    "\"Außenminister ... sprach nach eigenen Angaben\" is fine",
+    "Barrack's statement: \"öncesinde herhangi bir sonuca varmak istemediklerini\" is slightly unclear; make the reported speech clearer",
+    "Eisenkot \"ordnet eine Untersuchung an\" in the teaser: \"emretti\" is acceptable"
+   ],
+   "rev_dbg": [
+    4,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Nepalli BM askerleri Mogadişu'da (Arşiv fotoğrafı, 1990'lar)"
+   }
+  },
+  "palace-sunderland-1-0-ligapokal-halbfinale-frank-2026-12-17-b1100": {
+   "L": {
+    "body": [
+     "Crystal Palace, 15 yıl sonra ilk kez İngiltere Lig Kupası'nda yarı finalde. Londra ekibi, çarşamba akşamı Selhurst Park'ta Sunderland'i 1-0 yendi. Tek golü 42. dakikada yaklaşık 27 metreden attığı şutla Quinten Timber kaydetti. Jules Ahoka'nın ikinci yarıda attığı gol ofsayt nedeniyle sayılmadı. Maçı 25.165 seyirci izledi.",
+     "Teknik direktör Thomas Frank, dokuz pozisyonda değişiklik yapılan takımının gösterdiği çabadan memnun kaldı ancak formatı eleştirdi. Frank, iki maçlı yarı finallere atıfla “İki yarı final oynamamızı hâlâ kesinlikle umutsuz bir durum olarak görüyorum” dedi. Frank, oyuncuların refahı onlar için önemliyse Premier Lig ile lig federasyonu EFL'nin bunu çözmesi gerektiğini söyledi.",
+     "Manchester City ve Liverpool de yarı finale yükseldi. Son yarı final biletini perşembe günü Fleetwood Town ile Everton belirleyecek, ardından kura çekilecek. İlk maçların 11 Ocak'tan başlayan haftada, rövanşların ise 1 Şubat'tan başlayan haftada oynanması planlanıyor. Final 21 Mart'ta Wembley'de oynanacak."
+    ],
+    "d": "Quinten Timber yaklaşık 27 metreden attı. Teknik direktör Thomas Frank, iki maçlı yarı finalleri “kesinlikle umutsuz” olarak nitelendirdi. Kura bu akşam çekilecek.",
+    "t": "Sunderland'e 1-0: Crystal Palace Lig Kupası yarı finalinde – Frank formatı eleştirdi"
+   },
+   "at": "2026-12-17T09:22Z",
+   "h": "014b916f16e2",
+   "rev": [
+    "Quote rendered unnaturally: 'hoffnungslos' as 'umutsuz' and the quote structure is awkward; made more natural",
+    "Teaser: 'trifft' rendered as past tense, acceptable; headline quote style fine",
+    "Indirect speech already attributed ('söyledi'); condition 'önemliyse' kept – acceptable"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Crystal Palace'ın stadı Selhurst Park (Arşiv fotoğrafı)"
+   }
+  },
+  "plowdiw-onkologie-untersuchungshaft-parlament-upd-2026-12-17-b1100": {
+   "L": {
+    "body": [
+     "Plovdiv'deki kanser ilacı soruşturmasında beş şüpheliden dördünün hakim karşısına çıkarılması öngörülüyor. BNT'nin haberine göre savcılık tutuklama talep edecek. Frognews'e göre mahkeme perşembe günü karar verecek. Dört kişi en fazla 72 saat gözaltında tutulmuştu, beşinci kişi ise yükümlülüklerle serbest. Hepsi için masumiyet karinesi geçerlidir.",
+     "Soruşturmacılar, sağlık sigortası kurumunun parasını elde ettiği iddia edilen örgütlü bir grubun söz konusu olduğunu düşünüyor. Soruşturmacılara göre pahalı kanser ilaçları faturalandırılmış, ancak belgelere çok daha ucuz ilaçlar kaydedilmiş. Olay 1.500'den fazla ilaç ürününü ve iddia edilen 1,83 milyon euroluk zararı kapsıyor. BNT'ye göre aramalarda, belgelere göre hastalara daha önce uygulanmış olan dolu ambalajlar bulundu.",
+     "Olay mecliste perşembe günü “Demokratik Bulgaristan” (DB) ile “Vazrazhdane” arasında sert bir tartışmaya yol açtı. DB, sağlık sigortası kanununda derhal değişiklik yapılmasını talep ediyor. “Vazrazhdane” ise hastanelerin artık ticari şirket olarak yönetilmemesini istiyor. Meclis Başkanı Michaela Dozova milletvekillerini ılımlı olmaya çağırdı ve yaptırımlara karar vermeden önce tutanağı inceleyeceğini açıkladı."
+    ],
+    "d": "Mahkemenin Frognews'e göre bugün karar vermesi bekleniyor. Sofya'daki mecliste muhalefet partileri DB ve Vazrazhdane siyasi sonuçlar konusunda sert biçimde tartışıyor.",
+    "t": "Plovdiv'deki kanser ilacı soruşturması: Savcılar dört şüpheli için tutuklama istiyor"
+   },
+   "at": "2026-12-17T09:22Z",
+   "h": "636577b01110",
+   "rev": [
+    "Teaser: 'bugün' vs German 'heute' fine; but 'tartıştı' (past) vs present 'streiten' – changed to present",
+    "Body 1: 'hakim karşısına çıkarılması öngörülüyor' ok; 'Hepsi için masumiyet karinesi geçerlidir' ok",
+    "Body 2: indirect speech sentence lacks clear attribution to investigators",
+    "Body 3: 'Michaela' left in Latin spelling is fine as a name but 'Mihaela' is the Turkish-conventional rendering; kept as is",
+    "Body 3: 'Meclisteki olay' wording unnatural; 'Parlamentoda dava' meaning: the case"
+   ],
+   "rev_dbg": [
+    5,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Plovdiv'deki “Sveti Georgi” Üniversite Hastanesi (Arşiv fotoğrafı)"
+   }
+  },
   "rigaer-strasse-braende-bagger-container-2026-12-17-b0800": {
    "L": {
     "body": [
@@ -136,6 +271,54 @@
    ],
    "x": {
     "img.alt": "Bilgisayar çipli silikon levha (sembolik fotoğraf)"
+   }
+  },
+  "scheuer-maut-urteil-bewaehrung-upd-2026-12-17-b1100": {
+   "L": {
+    "body": [
+     "Berlin Eyalet Mahkemesi, eski Federal Ulaştırma Bakanı Andreas Scheuer'i (CSU) perşembe günü yeminsiz yalan beyandan altı ay ertelenmiş hapis cezasına çarptırdı. Birlikte yargılanan eski müsteşar Gerhard Schulz da aynı cezayı aldı. Mahkemenin kanaatine göre Scheuer, Ekim 2020'de Federal Meclis'in Maut Araştırma Komisyonu önünde bilerek yanlış beyanda bulundu.",
+     "Karar, savcılığın talebinin ötesine geçti: Savcılık para cezası istemişti; Scheuer için 54.000 euro, Schulz için 32.400 euro. Savunma beraat talep etti. Scheuer suçlamaları baştan beri reddetmişti ve son sözünde şöyle demişti: “Yalan söylemedim.” Karara ilişkin ilk etapta bir tepki gelmedi. Kararın kesinleşip kesinleşmeyeceği belli değil.",
+     "Davanın özünde Kasım 2018'de yapılan bir görüşme vardı. Planlanan işletmeci şirketlerin yöneticileri, Avrupa Adalet Divanı'nın kararına kadar sözleşmenin imzalanmasını beklemeyi önerdiklerini belirtti. Scheuer ve Schulz ise komisyonda böyle bir teklifi hatırlamadıklarını söyledi. Adalet Divanı 2019'da otomobil Maut'unu durdurdu, federal hükümet 243 milyon euro tazminat ödedi."
+    ],
+    "d": "Berlin Eyalet Mahkemesi, CSU'li siyasetçiyi yeminsiz yalan beyandan suçlu buldu. Eski müsteşar Schulz da aynı cezayı aldı. İkisi de suçlamaları reddetmişti.",
+    "t": "Maut davası: Eski Bakan Scheuer'e 6 ay ertelenmiş hapis cezası"
+   },
+   "at": "2026-12-17T09:22Z",
+   "h": "e9238dfa769b",
+   "rev_dbg": [
+    4,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin'deki Moabit Ceza Mahkemesi (Arşiv fotoğrafı)"
+   }
+  },
+  "soeder-papst-leo-privataudienz-2026-12-17-b1100": {
+   "L": {
+    "body": [
+     "Bavyera Eyalet Başbakanı Markus Söder (CSU), bu perşembe günü Vatikan'da Papa XIV. Leo tarafından kabul edilecek. dpa'nın randevu önizlemesine göre Apostolik Saray'da özel bir kabul öngörülüyor. CSU Genel Başkanı için bu, Mayıs 2025'ten beri Katolik Kilisesi'nin başında bulunan ABD'li papayla ilk görüşme.",
+     "Kendisi Protestan olan Söder, ziyareti sırasında vefat eden papalar Franciscus ile XVI. Benedictus'un mezarlarını da görmek istiyor. Gerçek adı Joseph Ratzinger olan XVI. Benedictus, Bavyera kökenliydi. Katolik Kilisesi'ne dünya genelinde yaklaşık 1,4 milyar insan mensup. Randevu önizlemesi, görüşmenin konularını belirtmiyor."
+    ],
+    "d": "Bavyera Eyalet Başbakanı için ABD'li papayla ilk görüşme. Franciscus ile XVI. Benedictus'un mezarlarını da ziyaret etmeyi planlıyor.",
+    "t": "Söder bugün Papa XIV. Leo'da: Apostolik Saray'da özel kabul"
+   },
+   "at": "2026-12-17T09:22Z",
+   "h": "d6f1e0131059",
+   "rev": [
+    "\"Vatikan'da\" is a proper name and is correct, so it stays as is",
+    "Pope names: Turkish convention is Papa Franciscus / XVI. Benedictus, which is acceptable",
+    "Repeated \"ziyaret\" in the second paragraph (\"ziyareti sırasında … ziyaret etmek istiyor\"); changed the verb for style",
+    "The teaser says \"Bavyera Eyalet Başbakanı için\" and omits Söder's name, but this matches the German and is fine",
+    "\"Genel Başkanı\" for CSU-Vorsitzender is correct"
+   ],
+   "rev_dbg": [
+    5,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Bavyera Eyalet Başbakanı Markus Söder (Arşiv fotoğrafı)"
    }
   },
   "sofia-stadtrat-toplofikazija-bulgargaz-schulden-2026-12-17-b0800": {
@@ -195,6 +378,32 @@
    ],
    "x": {
     "img.alt": "Hubertus Heil Federal Meclis'te, 2020 (Arşiv fotoğrafı)"
+   }
+  },
+  "trimmel-union-kein-karriereende-400-spiel-2026-12-17-b1100": {
+   "L": {
+    "body": [
+     "Christopher Trimmel, yedek oyuncu rolüne rağmen kariyerini sürdürmek istiyor. 1. FC Union Berlin kaptanı, çarşamba günü kicker'in aktardığına göre şunları söyledi: “Ayak uydurabildiğim ve isteğim olduğu sürece devam edeceğim. Ve hâlâ isteğim var.” 39 yaşındaki oyuncu kışın takım değiştirme ihtimalini dışlıyor. Sözleşmesi sezon sonuna kadar sürüyor.",
+     "Trimmel bu Bundesliga sezonunda çoğunlukla oyuna sonradan girerek toplam 146 dakika süreyle yedi maça çıktı. Bu sezonu şimdiye dek yaşadığı en zor sezon olarak tanımlıyor. Pazar günü TSG Hoffenheim karşısında Union adına 400. kez resmî bir maça çıkabilir.",
+     "Sportif açıdan durum ciddi: 13 maç sonunda Union, yedi puan ve eksi 21 averajla 17. sırada yer alıyor. Bu, kulüp tarihinin en kötü Bundesliga başlangıcı. Yeni teknik direktör Jess Thorup yönetiminde de ilk iki maç kaybedildi."
+    ],
+    "d": "39 yaşındaki oyuncu, Bundesliga'da 17. sırada yer alan Union Berlin'de artık nadiren forma giyiyor. Pazar günü Hoffenheim karşısında kulüp adına 400. resmî maçına çıkabilir.",
+    "t": "Union kaptanı Trimmel bırakmayı düşünmüyor: “Hâlâ isteğim var”"
+   },
+   "at": "2026-12-17T09:22Z",
+   "h": "4e50a9f74d02",
+   "rev": [
+    "'laut kicker' was rendered as 'kicker'e konuşarak' (speaking to kicker), which changes the source attribution; it should be 'according to kicker'",
+    "'Einsätze mit zusammen 146 Minuten' reads awkwardly and the sentence is clumsy",
+    "'ausschließt' (rules out a move in winter) was rendered as 'reddediyor' (refuses), which is imprecise"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Christopher Trimmel (sağda) 2022 DFB Kupası'nda Leipzig karşısında (Arşiv fotoğrafı)"
    }
   },
   "trump-veto-epstein-akten-gesetz-upd-2026-12-17-b0800": {
