@@ -3996,7 +3996,10 @@
        "date": "2026-12-17",
        "team1": "Fleetwood Town",
        "team2": "Everton FC",
-       "ft": null
+       "ft": [
+        0,
+        4
+       ]
       },
       {
        "date": "2026-12-15",
@@ -4026,6 +4029,50 @@
        ]
       }
      ]
+    },
+    {
+     "name": {
+      "bg": "Полуфинали (първи мачове, седмицата от 11 януари)",
+      "de": "Halbfinale (Hinspiele, Woche ab 11. Januar)",
+      "en": "Semi-finals (first legs, week of 11 January)"
+     },
+     "date": "2027-01-11/2027-01-15",
+     "matches": [
+      {
+       "date": "2027-01-11",
+       "team1": "Everton FC",
+       "team2": "Manchester City FC",
+       "ft": null
+      },
+      {
+       "date": "2027-01-11",
+       "team1": "Liverpool FC",
+       "team2": "Crystal Palace FC",
+       "ft": null
+      }
+     ]
+    },
+    {
+     "name": {
+      "bg": "Полуфинали (реванши, седмицата от 1 февруари)",
+      "de": "Halbfinale (Rückspiele, Woche ab 1. Februar)",
+      "en": "Semi-finals (second legs, week of 1 February)"
+     },
+     "date": "2027-02-01/2027-02-05",
+     "matches": [
+      {
+       "date": "2027-02-01",
+       "team1": "Manchester City FC",
+       "team2": "Everton FC",
+       "ft": null
+      },
+      {
+       "date": "2027-02-01",
+       "team1": "Crystal Palace FC",
+       "team2": "Liverpool FC",
+       "ft": null
+      }
+     ]
     }
    ],
    "src": [
@@ -4043,7 +4090,9 @@
     "https://www.fleetwoodtownfc.com/everton-quarter-final-date-confirmed/",
     "https://www.live-footballontv.com/carabao-cup-on-tv.html",
     "https://www.mancity.com/news/mens/match-report-manchester-city-bradford-city-202627-carabao-cup-63932953",
-    "https://www.thejournal.ie/carabao-cup-quarter-final-results-2-7261678-Dec2026/"
+    "https://www.thejournal.ie/carabao-cup-quarter-final-results-2-7261678-Dec2026/",
+    "https://www.espn.com/soccer/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+    "https://www.si.com/soccer/2026-27-carabao-cup-semifinal-draw-liverpool-man-city-everton-crystal-palace-fates"
    ]
   },
   {

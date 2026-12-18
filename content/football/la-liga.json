@@ -2311,7 +2311,10 @@
    "time": "",
    "t1": "Real Sociedad de Fútbol",
    "t2": "Real Madrid CF",
-   "ft": null
+   "ft": [
+    0,
+    4
+   ]
   },
   {
    "r": 23,
@@ -2327,7 +2330,10 @@
    "time": "",
    "t1": "FC Barcelona",
    "t2": "Club Atlético de Madrid",
-   "ft": null
+   "ft": [
+    2,
+    1
+   ]
   },
   {
    "r": 24,
@@ -3865,7 +3871,10 @@
        "date": "2026-12-17",
        "team1": "Real Ávila CF",
        "team2": "Real Madrid CF",
-       "ft": null,
+       "ft": [
+        1,
+        3
+       ],
        "note": ""
       },
       {
@@ -3972,7 +3981,10 @@
        "date": "2026-12-17",
        "team1": "Granada CF",
        "team2": "Athletic Club",
-       "ft": null,
+       "ft": [
+        0,
+        6
+       ],
        "note": ""
       },
       {
@@ -3989,15 +4001,21 @@
        "date": "2026-12-17",
        "team1": "Cádiz CF",
        "team2": "Sporting de Gijón",
-       "ft": null,
-       "note": ""
+       "ft": [
+        2,
+        4
+       ],
+       "note": "n.V."
       },
       {
        "date": "2026-12-17",
        "team1": "FC Andorra",
        "team2": "CD Tenerife",
-       "ft": null,
-       "note": ""
+       "ft": [
+        1,
+        1
+       ],
+       "note": "i.E. 1:3"
       },
       {
        "date": "2026-12-16",
@@ -4049,7 +4067,10 @@
     "https://rfef.es/es/noticias/ce-europa-y-antequera-cf-incendian-los-dieciseisavos-de-final-de-la-copa-del-rey",
     "https://www.diariodepontevedra.es/deporte-general/1-2-deportivo-remonta-mirandes-filo-descuento/202612170007461481870.html",
     "https://www.teleprensa.com/deportes/cronica-valencia-real-sociedad-deportivo-sufren-pasar-osasuna-queda-fuera/202612162247192583325.html",
-    "https://www.socialnews.xyz/2026/12/16/atletico-alaves-cruise-into-4th-round-of-copa-del-rey/"
+    "https://www.socialnews.xyz/2026/12/16/atletico-alaves-cruise-into-4th-round-of-copa-del-rey/",
+    "https://es-us.noticias.yahoo.com/real-madrid-avanza-copa-rey-001106367.html",
+    "https://www.infobae.com/america/agencias/2026/12/17/cronica-el-athletic-club-fulmina-al-granada-en-el-billete-a-octavos-de-la-copa/",
+    "https://www.infobae.com/espana/agencias/2026/12/17/1-1-1-3-de-vuyst-clasifica-al-tenerife-con-tres-paradas-en-la-tanda-de-penaltis/"
    ]
   },
   {
@@ -4279,6 +4300,10 @@
   {
    "n": "En Cancha – Betis–Racing 1:1 (12.12.2026)",
    "u": "https://www.encancha.cl/internacional/2026/12/12/el-betis-de-manuel-pellegrini-no-pudo-con-racing-en-laliga-328963.html"
+  },
+  {
+   "n": "La Prensa – vorgezogene Spiele des 23. Spieltags (02.12.2026): Real Sociedad – Real Madrid 0:4, Barcelona – Atlético 2:1",
+   "u": "https://www.laprensani.com/2026/12/02/deportes/3819583-real-madrid-barcelona-resultados-laliga"
   }
  ]
 }
