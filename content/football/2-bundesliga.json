@@ -1521,21 +1521,33 @@
    "date": "2026-12-19",
    "time": "13:00",
    "t1": "VfL Wolfsburg",
-   "t2": "DSC Arminia Bielefeld"
+   "t2": "DSC Arminia Bielefeld",
+   "ft": [
+    1,
+    1
+   ]
   },
   {
    "r": 16,
    "date": "2026-12-19",
    "time": "13:00",
    "t1": "FC St. Pauli",
-   "t2": "Hertha BSC"
+   "t2": "Hertha BSC",
+   "ft": [
+    1,
+    4
+   ]
   },
   {
    "r": 16,
    "date": "2026-12-19",
    "time": "13:00",
    "t1": "Karlsruher SC",
-   "t2": "Dynamo Dresden"
+   "t2": "Dynamo Dresden",
+   "ft": [
+    3,
+    4
+   ]
   },
   {
    "r": 16,
@@ -1693,17 +1705,52 @@
   },
   {
    "r": 19,
-   "date": "2027-01-31",
-   "time": "13:30",
-   "t1": "VfL Wolfsburg",
-   "t2": "Hannover 96"
+   "date": "2027-01-29",
+   "time": "18:30",
+   "t1": "SV Darmstadt 98",
+   "t2": "Dynamo Dresden"
+  },
+  {
+   "r": 19,
+   "date": "2027-01-29",
+   "time": "18:30",
+   "t1": "1. FC Magdeburg",
+   "t2": "VfL Osnabrück"
+  },
+  {
+   "r": 19,
+   "date": "2027-01-30",
+   "time": "13:00",
+   "t1": "1. FC Nürnberg",
+   "t2": "SpVgg Greuther Fürth"
+  },
+  {
+   "r": 19,
+   "date": "2027-01-30",
+   "time": "13:00",
+   "t1": "VfL Bochum",
+   "t2": "Eintracht Braunschweig"
+  },
+  {
+   "r": 19,
+   "date": "2027-01-30",
+   "time": "13:00",
+   "t1": "Energie Cottbus",
+   "t2": "DSC Arminia Bielefeld"
+  },
+  {
+   "r": 19,
+   "date": "2027-01-30",
+   "time": "20:30",
+   "t1": "FC St. Pauli",
+   "t2": "Holstein Kiel"
   },
   {
    "r": 19,
    "date": "2027-01-31",
    "time": "13:30",
-   "t1": "FC St. Pauli",
-   "t2": "Holstein Kiel"
+   "t1": "VfL Wolfsburg",
+   "t2": "Hannover 96"
   },
   {
    "r": 19,
@@ -1716,71 +1763,50 @@
    "r": 19,
    "date": "2027-01-31",
    "time": "13:30",
-   "t1": "SV Darmstadt 98",
-   "t2": "Dynamo Dresden"
-  },
-  {
-   "r": 19,
-   "date": "2027-01-31",
-   "time": "13:30",
-   "t1": "1. FC Nürnberg",
-   "t2": "SpVgg Greuther Fürth"
-  },
-  {
-   "r": 19,
-   "date": "2027-01-31",
-   "time": "13:30",
-   "t1": "VfL Bochum",
-   "t2": "Eintracht Braunschweig"
-  },
-  {
-   "r": 19,
-   "date": "2027-01-31",
-   "time": "13:30",
    "t1": "Karlsruher SC",
    "t2": "1. FC Kaiserslautern"
   },
   {
-   "r": 19,
-   "date": "2027-01-31",
-   "time": "13:30",
-   "t1": "1. FC Magdeburg",
-   "t2": "VfL Osnabrück"
-  },
-  {
-   "r": 19,
-   "date": "2027-01-31",
-   "time": "13:30",
-   "t1": "Energie Cottbus",
-   "t2": "DSC Arminia Bielefeld"
-  },
-  {
    "r": 20,
-   "date": "2027-02-07",
-   "time": "13:30",
-   "t1": "VfL Wolfsburg",
-   "t2": "Karlsruher SC"
-  },
-  {
-   "r": 20,
-   "date": "2027-02-07",
-   "time": "13:30",
+   "date": "2027-02-05",
+   "time": "18:30",
    "t1": "Hannover 96",
    "t2": "SV Darmstadt 98"
   },
   {
    "r": 20,
-   "date": "2027-02-07",
-   "time": "13:30",
+   "date": "2027-02-05",
+   "time": "18:30",
+   "t1": "Holstein Kiel",
+   "t2": "1. FC Magdeburg"
+  },
+  {
+   "r": 20,
+   "date": "2027-02-06",
+   "time": "13:00",
+   "t1": "VfL Wolfsburg",
+   "t2": "Karlsruher SC"
+  },
+  {
+   "r": 20,
+   "date": "2027-02-06",
+   "time": "13:00",
    "t1": "1. FC Kaiserslautern",
    "t2": "FC St. Pauli"
   },
   {
    "r": 20,
-   "date": "2027-02-07",
-   "time": "13:30",
+   "date": "2027-02-06",
+   "time": "13:00",
    "t1": "Hertha BSC",
    "t2": "Eintracht Braunschweig"
+  },
+  {
+   "r": 20,
+   "date": "2027-02-06",
+   "time": "20:30",
+   "t1": "DSC Arminia Bielefeld",
+   "t2": "1. FC Nürnberg"
   },
   {
    "r": 20,
@@ -1788,20 +1814,6 @@
    "time": "13:30",
    "t1": "Dynamo Dresden",
    "t2": "1. FC Heidenheim 1846"
-  },
-  {
-   "r": 20,
-   "date": "2027-02-07",
-   "time": "13:30",
-   "t1": "Holstein Kiel",
-   "t2": "1. FC Magdeburg"
-  },
-  {
-   "r": 20,
-   "date": "2027-02-07",
-   "time": "13:30",
-   "t1": "DSC Arminia Bielefeld",
-   "t2": "1. FC Nürnberg"
   },
   {
    "r": 20,
@@ -1819,17 +1831,45 @@
   },
   {
    "r": 21,
-   "date": "2027-02-14",
-   "time": "13:30",
-   "t1": "FC St. Pauli",
-   "t2": "DSC Arminia Bielefeld"
+   "date": "2027-02-12",
+   "time": "18:30",
+   "t1": "1. FC Heidenheim 1846",
+   "t2": "SpVgg Greuther Fürth"
   },
   {
    "r": 21,
-   "date": "2027-02-14",
-   "time": "13:30",
-   "t1": "1. FC Heidenheim 1846",
-   "t2": "SpVgg Greuther Fürth"
+   "date": "2027-02-12",
+   "time": "18:30",
+   "t1": "Karlsruher SC",
+   "t2": "Hannover 96"
+  },
+  {
+   "r": 21,
+   "date": "2027-02-13",
+   "time": "13:00",
+   "t1": "1. FC Nürnberg",
+   "t2": "Holstein Kiel"
+  },
+  {
+   "r": 21,
+   "date": "2027-02-13",
+   "time": "13:00",
+   "t1": "1. FC Magdeburg",
+   "t2": "Hertha BSC"
+  },
+  {
+   "r": 21,
+   "date": "2027-02-13",
+   "time": "13:00",
+   "t1": "Energie Cottbus",
+   "t2": "VfL Wolfsburg"
+  },
+  {
+   "r": 21,
+   "date": "2027-02-13",
+   "time": "20:30",
+   "t1": "FC St. Pauli",
+   "t2": "DSC Arminia Bielefeld"
   },
   {
    "r": 21,
@@ -1842,29 +1882,8 @@
    "r": 21,
    "date": "2027-02-14",
    "time": "13:30",
-   "t1": "1. FC Nürnberg",
-   "t2": "Holstein Kiel"
-  },
-  {
-   "r": 21,
-   "date": "2027-02-14",
-   "time": "13:30",
    "t1": "VfL Bochum",
    "t2": "Dynamo Dresden"
-  },
-  {
-   "r": 21,
-   "date": "2027-02-14",
-   "time": "13:30",
-   "t1": "Karlsruher SC",
-   "t2": "Hannover 96"
-  },
-  {
-   "r": 21,
-   "date": "2027-02-14",
-   "time": "13:30",
-   "t1": "1. FC Magdeburg",
-   "t2": "Hertha BSC"
   },
   {
    "r": 21,
@@ -1874,23 +1893,44 @@
    "t2": "VfL Osnabrück"
   },
   {
-   "r": 21,
-   "date": "2027-02-14",
-   "time": "13:30",
-   "t1": "Energie Cottbus",
-   "t2": "VfL Wolfsburg"
-  },
-  {
    "r": 22,
-   "date": "2027-02-21",
-   "time": "13:30",
+   "date": "2027-02-19",
+   "time": "18:30",
    "t1": "VfL Wolfsburg",
    "t2": "FC St. Pauli"
   },
   {
    "r": 22,
-   "date": "2027-02-21",
-   "time": "13:30",
+   "date": "2027-02-19",
+   "time": "18:30",
+   "t1": "Hertha BSC",
+   "t2": "VfL Osnabrück"
+  },
+  {
+   "r": 22,
+   "date": "2027-02-20",
+   "time": "13:00",
+   "t1": "Dynamo Dresden",
+   "t2": "Eintracht Braunschweig"
+  },
+  {
+   "r": 22,
+   "date": "2027-02-20",
+   "time": "13:00",
+   "t1": "SpVgg Greuther Fürth",
+   "t2": "VfL Bochum"
+  },
+  {
+   "r": 22,
+   "date": "2027-02-20",
+   "time": "13:00",
+   "t1": "Energie Cottbus",
+   "t2": "Karlsruher SC"
+  },
+  {
+   "r": 22,
+   "date": "2027-02-20",
+   "time": "20:30",
    "t1": "Hannover 96",
    "t2": "1. FC Nürnberg"
   },
@@ -1905,20 +1945,6 @@
    "r": 22,
    "date": "2027-02-21",
    "time": "13:30",
-   "t1": "Hertha BSC",
-   "t2": "VfL Osnabrück"
-  },
-  {
-   "r": 22,
-   "date": "2027-02-21",
-   "time": "13:30",
-   "t1": "Dynamo Dresden",
-   "t2": "Eintracht Braunschweig"
-  },
-  {
-   "r": 22,
-   "date": "2027-02-21",
-   "time": "13:30",
    "t1": "Holstein Kiel",
    "t2": "1. FC Heidenheim 1846"
   },
@@ -1928,20 +1954,6 @@
    "time": "13:30",
    "t1": "DSC Arminia Bielefeld",
    "t2": "SV Darmstadt 98"
-  },
-  {
-   "r": 22,
-   "date": "2027-02-21",
-   "time": "13:30",
-   "t1": "SpVgg Greuther Fürth",
-   "t2": "VfL Bochum"
-  },
-  {
-   "r": 22,
-   "date": "2027-02-21",
-   "time": "13:30",
-   "t1": "Energie Cottbus",
-   "t2": "Karlsruher SC"
   },
   {
    "r": 23,
