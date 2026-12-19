@@ -83,6 +83,32 @@
     "img.alt": "Dayot Upamecano con la camiseta de Francia, julio de 2026 (Foto de archivo)"
    }
   },
+  "berlin-friedrichshain-messerangriff-supermarkt-2026-12-19-b1830": {
+   "L": {
+    "body": [
+     "Un hombre resultó gravemente herido con un arma blanca en un supermercado de Berlín-Friedrichshain. Tuvo que ser operado de urgencia, dijo el sábado una portavoz de la policía a la dpa.",
+     "Poco después del suceso, la policía detuvo a tres sospechosos. Los agentes también incautaron un cuchillo que presuntamente es el arma utilizada.",
+     "Aún se desconoce cómo se produjo el hecho y quiénes participaron. La portavoz no dio por el momento más detalles al respecto. La policía investiga. Para los detenidos rige la presunción de inocencia."
+    ],
+    "d": "La víctima sufrió heridas por arma blanca y tuvo que ser operado de urgencia. La policía incautó un cuchillo; las circunstancias siguen sin aclararse.",
+    "t": "Berlín-Friedrichshain: hombre gravemente herido en un supermercado; tres detenidos"
+   },
+   "at": "2026-12-19T17:03Z",
+   "h": "91c69a9b67b0",
+   "rev": [
+    "Teaser: \"operada de urgencia\" uses the feminine form although the victim is a man (\"el hombre\" in body)",
+    "Headline: \"herido grave\" should be \"gravemente herido\"; headline is also unnatural"
+   ],
+   "rev_dbg": [
+    2,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Coche patrulla de la policía de Berlín (Imagen simbólica)",
+    "kl": "Berlín"
+   }
+  },
   "berlin-gefaehrder-reinickendorf-gewahrsam-2026-12-19-b1530": {
    "L": {
     "body": [
@@ -192,6 +218,32 @@
     "img.alt": "Sede del Consejo de Ministros en Sofía (Foto de archivo)"
    }
   },
+  "brentford-newcastle-1-4-barnes-kelleher-rot-2026-12-19-b1830": {
+   "L": {
+    "body": [
+     "El Newcastle United ganó el sábado 4-1 (1-1) al Brentford en la Premier League. Los visitantes iban perdiendo pronto: Dango Ouattara marcó ya en el minuto 4 tras un centro de Igor Thiago.",
+     "El cambio lo provocó una tarjeta roja. El portero del Brentford, Caoimhín Kelleher, derribó a Joelinton fuera de su área en el minuto 31 y fue expulsado. Harvey Barnes empató tres minutos después de falta directa. Tras el descanso, el Newcastle decidió el partido en unos diez minutos: Joelinton marcó de cabeza el 2-1 en el minuto 47, Barnes amplió en el 51 y Matias Fernandez-Pardo logró el 4-1.",
+     "Con ello, el Newcastle ha ganado cuatro de los últimos cinco partidos y, según Channels Television, subió en un primer momento al sexto puesto, con los mismos puntos que el Brentford, quinto. Para el Brentford fue la primera derrota tras cinco partidos sin perder."
+    ],
+    "d": "Barnes marca dos goles y el portero del Brentford, Kelleher, ve la roja tras media hora. Para el Newcastle es la cuarta victoria en cinco partidos.",
+    "t": "Premier League: el Newcastle remonta en Brentford y gana 4-1"
+   },
+   "at": "2026-12-19T17:03Z",
+   "h": "18c7ea18e7cd",
+   "rev": [
+    "Error de significado: «Los visitantes se adelantaron perdiendo pronto» es incoherente; el alemán dice que los visitantes iban perdiendo pronto (lagen früh zurück).",
+    "Pequeño error de estilo: «Imagen simbólica» con mayúscula; en español va en minúscula tras el paréntesis.",
+    "Falta precisión en el gol: Barnes marcó de falta (directa), aceptable; sin cambio."
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "St James' Park, estadio del Newcastle United (imagen simbólica)"
+   }
+  },
   "bulgarien-feuerwehr-protest-innenministerium-stellen-2026-12-19-b0800": {
    "L": {
     "body": [
@@ -215,6 +267,32 @@
    ],
    "x": {
     "img.alt": "Vehículo de bomberos en Botevgrad, Bulgaria (imagen simbólica)"
+   }
+  },
+  "bulgarien-feuerwehr-protest-ministerrat-forderungen-upd-2026-12-19-b1830": {
+   "L": {
+    "body": [
+     "Bomberos y personal de rescate de toda Bulgaria protestaron el sábado en Sofía contra la supresión prevista de unos 1.900 puestos vacantes en el Ministerio del Interior. De ellos, 273 corresponden a bomberos y protección civil. Según los manifestantes, no se celebró una reunión con el ministro del Interior, Ivan Demerdzhiev. Entonces marcharon al Consejo de Ministros y entregaron allí una declaración.",
+     "El sindicato Ogneborets exige detener el procedimiento y estudiar primero las necesidades de personal. «Es una decisión política que se quiere llevar a cabo», dijo su presidente, Ventsislav Stankov, «no apoyamos este tipo de decisiones políticas». En una pancarta se leía: «¡Un cuerpo de bomberos sin personal es solo un coche rojo!»",
+     "El Ministerio se remite a una reunión de más de dos horas con todos los sindicatos el 16 de diciembre. Según el Ministerio, allí se dieron «garantías claras» de que no se recortaría el personal. La dirección rechazó detener el procedimiento. Otro sindicato quiere protestar si el diálogo no se inicia antes de finales de enero."
+    ],
+    "d": "Tras la protesta, el sindicato entregó sus reivindicaciones. El Ministerio del Interior asegura que nadie en activo sería despedido.",
+    "t": "Sofía: bomberos marchan al Consejo de Ministros; el Ministerio mantiene la plantilla"
+   },
+   "at": "2026-12-19T17:03Z",
+   "h": "0504939974d5",
+   "rev": [
+    "Teaser: the Ministry's assurance is rendered as a plain future fact (\"nadie en activo será despedido\"); the German is indirect speech (\"werde entlassen\"), so it needs a conditional marker.",
+    "Paragraph 1: \"no se celebró una reunión\" stated flatly with the attribution misplaced; clearer to keep \"según los manifestantes\" attached (acceptable), but \"Entonces\" is fine. No change.",
+    "Headline: \"mantiene la plantilla\" is fine."
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Vehículo de bomberos búlgaro (imagen simbólica)"
    }
   },
   "bundesregierung-russland-reserven-nato-anfrage-2026-12-19-b1530": {
@@ -378,6 +456,57 @@
     "img.alt": "Carro de combate Leopard 2 de la Bundeswehr sobre un tren (Foto de archivo)"
    }
   },
+  "kornelius-medien-berichterstattung-koalition-2026-12-19-b1830": {
+   "L": {
+    "body": [
+     "El portavoz del Gobierno, Stefan Kornelius, ha criticado la cobertura informativa del trabajo de la coalición. El Gabinete habría aprobado este año 446 proyectos, entre ellos 146 anteproyectos de ley, escribe en el boletín «Bundesregierung aktuell». Pero «lamentablemente se refleja muy poco de ello en la cobertura informativa».",
+     "Los medios informan «con demasiada frecuencia solo de los debates y conflictos durante el proceso de elaboración», afirmó Kornelius. Como resultados cita, entre otros, el «turbo de la construcción», la reforma de los cuidados, la estrategia para el crecimiento de startups (Scaleup) y la estrategia de centros de datos. Según él, los precios de la energía se habrían reducido de forma notable, pero seguirían siendo altos.",
+     "El portavoz recomienda a los ciudadanos informarse directamente en el Gobierno: «Infórmense en las plataformas del Gobierno Federal si desean saber más». Las cifras y la valoración proceden del propio Gobierno Federal. La información de la agencia de noticias dts no incluye ninguna reacción de medios o de asociaciones de periodistas."
+    ],
+    "d": "El Gabinete habría aprobado 446 proyectos este año, escribe en el boletín del Gobierno. Según él, los medios muestran con demasiada frecuencia solo debates y conflictos.",
+    "t": "Portavoz Kornelius: los medios informan muy poco de los resultados de la coalición"
+   },
+   "at": "2026-12-19T17:03Z",
+   "h": "a289c6817e04",
+   "rev": [
+    "Teaser: indirect speech 'habe beschlossen' rendered as a plain fact without attribution/conditional",
+    "Untranslated German terms 'Bauturbo' and 'Scaleup' left in the text",
+    "Body 1: 'habría aprobado' conditional is odd alongside 'escribe'; plain reported speech is more natural, but acceptable, so left unchanged",
+    "Headline: 'Portavoz del Gobierno, Kornelius:' reads awkwardly and 'poco' loses 'zu wenig' (too little)"
+   ],
+   "rev_dbg": [
+    4,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Stefan Kornelius (Foto de archivo)"
+   }
+  },
+  "leverkusen-frankfurt-4-1-moreira-tabellenfuehrer-2026-12-19-b1830": {
+   "L": {
+    "body": [
+     "El Bayer Leverkusen derrotó el sábado al Eintracht Frankfurt por 4-1 (1-0) y, con 31 puntos, es al menos de forma provisional líder de la Bundesliga. Afonso Moreira adelantó a los locales en el minuto 11 ante 30.210 espectadores, tras un pase de Moussa Diaby.",
+     "Elias Baum, del Frankfurt, vio la tarjeta roja en el minuto 63 por una falta para impedir una ocasión clara de gol sobre Patrik Schick. Los demás goles llegaron solo en la recta final: Schick transformó un penalti en el minuto 83 y poco después Moreira marcó por segunda vez. Malik Pimpong recortó distancias en el minuto 90 y Nathan Tella fijó el resultado final en el tiempo añadido.",
+     "El Borussia Dortmund había llegado a la jornada con 30 puntos y juega desde las 18:30 en el campo del RB Leipzig. En los demás partidos de la tarde, el Elversberg y el HSV empataron 1-1, y el Mainz y el Colonia 2-2. El Augsburg venció al Paderborn por 3-2 tras ir por detrás en el marcador."
+    ],
+    "d": "Moreira marca dos goles y el Eintracht juega mucho tiempo con diez tras la roja a Baum. El Dortmund puede adelantarle esta noche en Leipzig.",
+    "t": "4-1 al Frankfurt: el Leverkusen es líder provisional de la Bundesliga"
+   },
+   "at": "2026-12-19T17:03Z",
+   "h": "58a64d8cc29e",
+   "rev": [
+    "Teaser: \"vorbeiziehen\" se tradujo como recuperar el liderato, lo que implica que el Dortmund ya lo tuvo; el original dice que puede adelantar al Leverkusen"
+   ],
+   "rev_dbg": [
+    1,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "BayArena de Leverkusen (Foto de archivo)"
+   }
+  },
   "liverpool-tottenham-gravenberch-van-dijk-2026-12-19-b1530": {
    "L": {
     "body": [
@@ -475,6 +604,27 @@
     "img.alt": "El consejero delegado de Nvidia, Jensen Huang (Foto de archivo)"
    }
   },
+  "openai-codex-forschung-entscheidungen-menschliche-aufsicht-2026-12-19-b1830": {
+   "L": {
+    "body": [
+     "OpenAI ha analizado hasta qué punto sus propios investigadores tienen controlados a sus agentes de IA. Según el estudio publicado el viernes, el agente Codex tomó en noviembre 16 veces más decisiones sobre el diseño de trabajos de investigación que en abril. El tráfico de datos se multiplicó por ocho en ese periodo; los procesos masivos automatizados no están incluidos. Se evaluaron 150.000 ventanas de contexto internas.",
+     "94 investigadores respondieron a 540 preguntas sobre sus propios proyectos. En el 43 por ciento se mostraron inseguros. De las preguntas en las que se mojaron, acertaron el 45 por ciento y, en las decisiones más importantes, el 51 por ciento. Codex mencionó en su respuesta final algo menos de la mitad de las decisiones. En un caso, un agente eliminó todos los datos multimodales de un conjunto de datos de entrenamiento sin advertirlo.",
+     "OpenAI matiza los resultados: muchos experimentos tendrían escasa relevancia y los resultados importantes se comprobarían además. La empresa habla de mediciones tempranas. Todos los datos proceden de la propia compañía. Según las fuentes analizadas, no hubo una verificación independiente."
+    ],
+    "d": "Codex tomó en noviembre 16 veces más decisiones sobre investigación que en abril. En su respuesta final, la IA mencionó solo algo menos de la mitad de ellas.",
+    "t": "Estudio de OpenAI: los investigadores a menudo no saben qué decidió su agente de IA"
+   },
+   "at": "2026-12-19T17:03Z",
+   "h": "83ddf34ba7a7",
+   "rev_dbg": [
+    4,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Mano con una pegatina del logotipo de OpenAI (Imagen simbólica)"
+   }
+  },
   "post-porto-standardbrief-115-euro-vorlaeufig-genehmigt-2026-12-19-b0800": {
    "L": {
     "body": [
@@ -494,6 +644,30 @@
    ],
    "x": {
     "img.alt": "Buzón de Deutsche Post (Imagen simbólica)"
+   }
+  },
+  "rainer-notvorrat-zehn-tage-2026-12-19-b1830": {
+   "L": {
+    "body": [
+     "El ministro federal de Agricultura, Alois Rainer (CSU), aconseja a la población de Alemania que haga acopio de alimentos para unos diez días para casos de crisis. También habría que tener agua en casa, dijo. Lo manifestó al diario «Rheinische Post».",
+     "Rainer no mencionó solo las guerras y las crisis geopolíticas como posibles motivos. También se refirió al atentado contra la red eléctrica de Berlín a principios de año y a los ciberataques contra las cadenas de frío. «Los desafíos son cada vez mayores», afirmó el ministro. Según dijo, una reserva también ayudaría cuando alguien se haya olvidado alguna vez de hacer la compra.",
+     "Él mismo, afirmó, se ha preparado: «Con pasta, arroz, miel, verduras y conservas de carne estamos bien equipados». Rainer no considera en peligro el abastecimiento de alimentos en Alemania. A este respecto, se refirió a la agricultura y al sector alimentario del país."
+    ],
+    "d": "El ministro de Agricultura cita, además de las guerras, los apagones y los ciberataques. No ve en peligro el abastecimiento en el país.",
+    "t": "El ministro Rainer aconseja tener en casa alimentos para unos diez días"
+   },
+   "at": "2026-12-19T17:03Z",
+   "h": "c92f36c53809",
+   "rev": [
+    "«cuando alguien se ha olvidado» no refleja bien el matiz de «wenn man einmal vergessen habe einzukaufen» (alguna vez); se corrige el matiz y el tiempo verbal"
+   ],
+   "rev_dbg": [
+    1,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Alois Rainer, 2013 (Foto de archivo)"
    }
   },
   "trump-suedkorea-truppenabzug-lee-2026-12-19-b1530": {
@@ -593,6 +767,34 @@
    ],
    "x": {
     "img.alt": "Departamento de Comercio de EE. UU. en Washington (Foto de archivo)"
+   }
+  },
+  "westjordanland-israel-armee-terrorwarnung-sperrungen-2026-12-19-b1830": {
+   "L": {
+    "body": [
+     "El ejército israelí desplegó en la noche previa al sábado a numerosos soldados en la Cisjordania ocupada y cerró muchas carreteras. Según Al Jazeera, por la mañana estaban cerrados los accesos a Ramala, Nablus, Qalqilia, Salfit y Tubas. Al menos 19 palestinos fueron detenidos en redadas nocturnas, según la cadena.",
+     "Según Times of Israel, el motivo fue una advertencia del servicio de inteligencia interior Shin Bet y de la inteligencia militar sobre un atentado «complejo», posiblemente inminente, que al parecer estaba vinculado a Hamás. La tarde del sábado, el ejército consideraba que había frustrado el plan. No presentó pruebas ni detalles sobre la naturaleza de la amenaza.",
+     "Tras una evaluación de la situación entre el ministro de Defensa, Avigdor Lieberman, el jefe del Estado Mayor, Eyal Zamir, y el jefe del Shin Bet, David Zini, la alerta se limitó a una zona determinada. No se precisó cuál es. Medios palestinos informaron de helicópteros sobre Nablus y de bloqueos para vehículos. El ejército anunció que continuará las operaciones y las detenciones en toda Cisjordania."
+    ],
+    "d": "Tras una alerta terrorista, los militares cerraron los accesos a Ramala, Nablus y otras localidades. Ahora la alerta solo rige para una zona limitada.",
+    "t": "Cisjordania: Israel aísla ciudades; el ejército cree que frustró un plan de atentado"
+   },
+   "at": "2026-12-19T17:03Z",
+   "h": "4224ae1ea8e3",
+   "rev": [
+    "Teaser: 'Ahora la alerta solo rige' lost the nuance of 'Inzwischen'; acceptable. Headline lost the hedge 'wohl' – 'cree que frustró' is fine.",
+    "Headline hedge ok",
+    "Body 1: 'en la noche del sábado' is imprecise; German 'in der Nacht zum Samstag' means the night leading into Saturday",
+    "Body 2: 'wohl vereitelt' fine; 'der offenbar mit der Hamas in Verbindung stand' ok",
+    "Body 3: Avigdor Lieberman is not Israel's defense minister in the real world (Israel Katz), but the German original states it, so keep it as is"
+   ],
+   "rev_dbg": [
+    5,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Barrera y torre de vigilancia cerca de Qalandia, en Cisjordania, 2014 (Foto de archivo)"
    }
   }
  }
