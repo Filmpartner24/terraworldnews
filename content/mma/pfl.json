@@ -11,7 +11,7 @@
   "de": "Professional Fighters League",
   "en": "Professional Fighters League"
  },
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "champions": [
   {
    "div": {
@@ -110,12 +110,12 @@
     "en": "Bantamweight"
    },
    "limit": "bis 61,2 kg (135 lb)",
-   "name": "vakant",
-   "country": "–",
+   "name": "Taylor Lapilus",
+   "country": "Frankreich",
    "note": {
-    "bg": "Първата титла ще се реши между Тейлър Лапилюс и Мич Маки на 19 декември 2026 г. в Лион",
-    "de": "Erster Titel wird zwischen Taylor Lapilus und Mitch McKee am 19. Dezember 2026 in Lyon vergeben",
-    "en": "Inaugural title to be decided between Taylor Lapilus and Mitch McKee on December 19, 2026 in Lyon"
+    "bg": "Първи и последен шампион на PFL в категорията (19 декември 2026 г., Лион); според излъчването става шампион и на MVP MMA през 2027 г.",
+    "de": "Erster PFL-Champion der Gewichtsklasse (19. Dezember 2026, Lyon); laut Übertragung 2027 automatisch Champion von MVP MMA",
+    "en": "First PFL champion in the division (December 19, 2026, Lyon); according to the broadcast, automatically MVP MMA champion in 2027"
    }
   },
   {
@@ -151,23 +151,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-19",
-   "place": "Lyon-Décines, Frankreich",
-   "f1": "Taylor Lapilus",
-   "f2": "Mitch McKee",
-   "div": {
-    "bg": "Петел категория",
-    "de": "Bantamgewicht",
-    "en": "Bantamweight"
-   },
-   "title": {
-    "bg": "PFL Lyon – мач за първата титла",
-    "de": "PFL Lyon – Kampf um den ersten Titel",
-    "en": "PFL Lyon – Inaugural title fight"
-   },
-   "note": "LDLC Arena; laut PFL letzte Veranstaltung unter dem PFL-Namen vor der Umbenennung in MVP am 1. Januar 2027"
-  },
-  {
    "date": "2026-12-31",
    "place": "Vantelin Dome Nagoya, Japan",
    "f1": "Razhabali Shaydullaev",
@@ -186,6 +169,48 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-19",
+   "place": "LDLC Arena, Lyon-Décines, Frankreich",
+   "f1": "Taylor Lapilus",
+   "f2": "Mitch McKee",
+   "res": {
+    "bg": "нокаут/технически нокаут (удари), 1-ви рунд (0:16)",
+    "de": "KO/TKO (Schläge), 1. Runde (0:16)",
+    "en": "KO/TKO (punches), round 1 (0:16)"
+   },
+   "div": {
+    "bg": "Петел категория",
+    "de": "Bantamgewicht",
+    "en": "Bantamweight"
+   },
+   "title": {
+    "bg": "PFL Лион – главен двубой, мач за първата титла",
+    "de": "PFL Lyon – Hauptkampf, Kampf um den ersten Titel",
+    "en": "PFL Lyon – main event, inaugural title fight"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "place": "LDLC Arena, Lyon-Décines, Frankreich",
+   "f1": "Bryan Battle",
+   "f2": "Boris Atangana",
+   "res": {
+    "bg": "събмишън (rear-naked choke), 1-ви рунд (4:19)",
+    "de": "Submission (Rear-Naked Choke), 1. Runde (4:19)",
+    "en": "submission (rear-naked choke), round 1 (4:19)"
+   },
+   "div": {
+    "bg": "Средна категория",
+    "de": "Mittelgewicht",
+    "en": "Middleweight"
+   },
+   "title": {
+    "bg": "PFL Лион – втори главен двубой",
+    "de": "PFL Lyon – Co-Hauptkampf",
+    "en": "PFL Lyon – co-main event"
+   }
+  },
   {
    "date": "2026-12-12",
    "place": "BK Arena, Kigali, Ruanda",
@@ -356,6 +381,14 @@
   }
  ],
  "src": [
+  {
+   "n": "MMA Junkie via Yahoo Sports – PFL Lyon (19.12.2026)",
+   "u": "https://sports.yahoo.com/mma/articles/pfl-lyon-video-taylor-lapilus-215445485.html"
+  },
+  {
+   "n": "Sherdog – PFL Lyon (19.12.2026)",
+   "u": "https://www.sherdog.com/news/news/Taylor-Lapilus-destroys-Mitchell-McKee-in-16-seconds-to-capture-PFL-bantamweight-title-204068"
+  },
   {
    "n": "MMA Sucka – McKee vor PFL Lyon (14.12.2026)",
    "u": "https://mmasucka.com/news/mitch-mckee-looks-to-capture-title-in-final-pfl-headliner/"
