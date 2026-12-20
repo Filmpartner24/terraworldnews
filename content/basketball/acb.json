@@ -8,7 +8,7 @@
   "tr": "Liga Endesa (İspanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "tables": [
   {
    "name": {},
@@ -72,24 +72,24 @@
     },
     {
      "team": "UCAM Murcia",
-     "w": 6,
+     "w": 7,
      "l": 6,
-     "pf": 1080,
-     "pa": 1069
+     "pf": 1184,
+     "pa": 1149
+    },
+    {
+     "team": "Unicaja",
+     "w": 6,
+     "l": 7,
+     "pf": 1160,
+     "pa": 1118
     },
     {
      "team": "Río Breogán",
      "w": 6,
-     "l": 6,
-     "pf": 1248,
-     "pa": 1250
-    },
-    {
-     "team": "Unicaja",
-     "w": 5,
      "l": 7,
-     "pf": 1045,
-     "pa": 1020
+     "pf": 1339,
+     "pa": 1345
     },
     {
      "team": "Monbus Obradoiro",
@@ -106,13 +106,6 @@
      "pa": 1174
     },
     {
-     "team": "Asisa Joventut",
-     "w": 4,
-     "l": 8,
-     "pf": 1056,
-     "pa": 1061
-    },
-    {
      "team": "Leyma Coruña",
      "w": 4,
      "l": 8,
@@ -120,18 +113,25 @@
      "pa": 1217
     },
     {
+     "team": "Asisa Joventut",
+     "w": 4,
+     "l": 9,
+     "pf": 1154,
+     "pa": 1176
+    },
+    {
      "team": "Recoletas Salud San Pablo Burgos",
      "w": 3,
-     "l": 9,
-     "pf": 1069,
-     "pa": 1129
+     "l": 10,
+     "pf": 1149,
+     "pa": 1233
     },
     {
      "team": "iLERNA Lleida",
-     "w": 2,
+     "w": 3,
      "l": 10,
-     "pf": 1085,
-     "pa": 1231
+     "pf": 1180,
+     "pa": 1322
     },
     {
      "team": "MoraBanc Andorra",
@@ -144,15 +144,6 @@
   }
  ],
  "matches": [
-  {
-   "t1": "La Laguna Tenerife",
-   "t2": "Kids&Us Manresa",
-   "date": "2026-12-11",
-   "ft": [
-    91,
-    97
-   ]
-  },
   {
    "t1": "Río Breogán",
    "t2": "Real Madrid",
@@ -238,19 +229,28 @@
    "t1": "UCAM Murcia",
    "t2": "Recoletas Salud San Pablo Burgos",
    "date": "2026-12-19",
-   "time": "18:00"
+   "ft": [
+    104,
+    80
+   ]
   },
   {
    "t1": "Unicaja",
    "t2": "Asisa Joventut",
    "date": "2026-12-19",
-   "time": "19:30"
+   "ft": [
+    115,
+    98
+   ]
   },
   {
    "t1": "iLERNA Lleida",
    "t2": "Río Breogán",
    "date": "2026-12-19",
-   "time": "21:00"
+   "ft": [
+    95,
+    91
+   ]
   },
   {
    "t1": "Kids&Us Manresa",
@@ -271,56 +271,94 @@
    "time": "12:30"
   },
   {
-   "t1": "Surne Bilbao",
-   "t2": "Barça",
-   "date": "2026-12-20",
-   "time": "17:00"
-  },
-  {
    "t1": "Kosner Baskonia",
    "t2": "MoraBanc Andorra",
    "date": "2026-12-20",
    "time": "12:30"
   },
   {
+   "t1": "Surne Bilbao",
+   "t2": "Barça",
+   "date": "2026-12-20",
+   "time": "17:00"
+  },
+  {
    "t1": "Casademont Zaragoza",
    "t2": "Real Madrid",
    "date": "2026-12-20",
    "time": "19:00"
+  },
+  {
+   "t1": "Asisa Joventut",
+   "t2": "Kids&Us Manresa",
+   "date": "2026-12-27",
+   "time": "12:00"
+  },
+  {
+   "t1": "Kosner Baskonia",
+   "t2": "Río Breogán",
+   "date": "2026-12-27",
+   "time": "12:00"
+  },
+  {
+   "t1": "La Laguna Tenerife",
+   "t2": "Surne Bilbao",
+   "date": "2026-12-27",
+   "time": "13:00"
+  },
+  {
+   "t1": "Leyma Coruña",
+   "t2": "Unicaja",
+   "date": "2026-12-27",
+   "time": "16:30"
+  },
+  {
+   "t1": "Recoletas Salud San Pablo Burgos",
+   "t2": "Casademont Zaragoza",
+   "date": "2026-12-27",
+   "time": "16:30"
+  },
+  {
+   "t1": "MoraBanc Andorra",
+   "t2": "iLERNA Lleida",
+   "date": "2026-12-27",
+   "time": "17:00"
+  },
+  {
+   "t1": "FIATC Girona",
+   "t2": "Valencia Basket",
+   "date": "2026-12-27",
+   "time": "19:00"
+  },
+  {
+   "t1": "Monbus Obradoiro",
+   "t2": "UCAM Murcia",
+   "date": "2026-12-27",
+   "time": "19:00"
+  },
+  {
+   "t1": "Barça",
+   "t2": "Real Madrid",
+   "date": "2026-12-27",
+   "time": "21:00"
   }
  ],
  "src": [
   {
-   "n": "Solobasket – Jornada 13: horarios, noch kein Spiel ausgetragen (abgerufen 19.12.2026)",
-   "u": "https://www.solobasket.com/liga-endesa/jornada-13-liga-endesa-horarios-donde-ver-tv"
-  },
-  {
-   "n": "ACB – Clasificación Liga Endesa 2026-27 (nach Jornada 12, unverändert; abgerufen 17.12.2026)",
+   "n": "ACB – Clasificación Liga Endesa 2026-27 (nach den Spielen vom 19.12.; abgerufen 20.12.2026)",
    "u": "https://acb.com/es/liga/clasificacion"
   },
   {
-   "n": "ACB – Calendario Liga Endesa 2026-27: todas las fechas y horarios (Jornada 13)",
+   "n": "Encestando – Victorias del UCAM Murcia, el Unicaja y el Lleida (19.12.2026)",
+   "u": "https://encestando.es/victorias-del-ucam-murcia-el-unicaja-y-el/"
+  },
+  {
+   "n": "ACB – Calendario Liga Endesa 2026-27: todas las fechas y horarios (Jornadas 13 und 14)",
    "u": "https://acb.com/es/liga/noticias/calendario-liga-endesa-2026-27-todas-las-fechas-y-horarios-145767"
   },
   {
-   "n": "ACB – Clasificación Liga Endesa 2026-27 (nach Jornada 12, abgerufen 15.12.2026)",
-   "u": "https://www.acb.com/clasificacion"
-  },
-  {
-   "n": "ACB – Calendario Liga Endesa 2026-27 (Jornada 12 Ergebnisse 12./13.12.2026, Jornada 13 am 19./20.12.2026, Anwurfzeiten noch offen; abgerufen 15.12.2026)",
-   "u": "https://www.acb.com/calendario"
-  },
-  {
-   "n": "Real Madrid – Crónica Río Breogán – Real Madrid 104:126 (12.12.2026)",
-   "u": "https://www.realmadrid.com/en-US/news/basket/first-team/reports/cronica-rio-breogan-real-madrid-12-12-2026"
-  },
-  {
-   "n": "Teleprensa/Europa Press – Real Madrid 12:0, Río Breogán 6:6 (12.12.2026)",
-   "u": "https://www.teleprensa.com/deportes/campazzo-tavares-guian-paliza-lider-real-madrid-rio-breogan/202612122157142580070.html"
-  },
-  {
-   "n": "Gigantes del Basket – Agenda jornada 12 (Anwurfzeiten 13.12.2026)",
-   "u": "https://www.gigantes.com/liga-endesa/edy-tavares-record-tapones-real-madrid/"
+   "n": "Gigantes – Jornada 13, Anwurfzeiten 20.12.2026",
+   "u": "https://www.gigantes.com/liga-endesa/que-ha-pasado-jornada13-liga-endesa-2026/"
   }
  ],
  "img": {
