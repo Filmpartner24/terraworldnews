@@ -11,9 +11,13 @@ on:
     - cron: '30 18 * * 0'             # So 19:30 MEZ: 17:30-Spiele
     - cron: '15 22 * * 6,0'           # Sa + So 23:15 MEZ: späte Spiele in England/Spanien/Italien/Frankreich
     - cron: '5 6 * * *'               # täglich 07:05 MEZ: Nachträge (openfootball trägt Ergebnisse oft erst nachts ein)
+  push:   # zusätzlich bei jeder Breaking-Ausgabe (5× täglich), weil GitHub geplante Läufe oft Stunden zu spät startet oder auslässt (Nedy 20.12.2026)
+    branches: [main]
+    paths: ['content/*-breaking.json']
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write   # zum Starten der Veröffentlichung nach neuen Ergebnissen
 concurrency:
   group: scores
   cancel-in-progress: false
@@ -30,11 +34,18 @@ jobs:
       - name: Check data (schneller als ein kompletter Build)
         run: python3 -c "import json,glob; [json.load(open(f, encoding='utf-8')) for f in glob.glob('content/football/*.json')]"
       - name: Commit
+        id: commit
         run: |
           git config user.name "terra-bot"
           git config user.email "media@filmpartner24.com"
           git add content/football
           git diff --cached --quiet && { echo "keine neuen Ergebnisse"; exit 0; }
           git commit -m "Tabellen nach Abpfiff aktualisiert"
-          for i in 1 2 3 4 5; do git push && exit 0; sleep $((i*5)); git pull --rebase -q || exit 1; done
+          for i in 1 2 3 4 5; do git push && { echo "pushed=true" >> "$GITHUB_OUTPUT"; exit 0; }; sleep $((i*5)); git pull --rebase -q || exit 1; done
           exit 1
+      - name: Neue Ergebnisse veröffentlichen
+        # Ein Push mit GITHUB_TOKEN startet keine anderen Abläufe: ohne diesen Schritt blieben neue Ergebnisse bis zum nächsten Artikel-Push unsichtbar (Nedy 20.12.2026)
+        if: ${{ steps.commit.outputs.pushed == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run unpack-build.yml --ref main -R "$GITHUB_REPOSITORY"

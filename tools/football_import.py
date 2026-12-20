@@ -35,12 +35,15 @@ def main():
         else: src = json.load(urllib.request.urlopen(URL.format(season=a.season, code=code), timeout=60))
         fp = os.path.join(HERE, 'content', 'football', f'{key}.json')
         old = json.load(open(fp)) if os.path.exists(fp) else {}
-        oldm = {(m['date'], m['t1'], m['t2']): m for m in old.get('matches', [])}
+        # Paarung statt Datum als Schlüssel (Nedy 20.12.2026): Ergebnisse und geprüfte Termine überstehen Terminänderungen der Quelle
+        oldm = {(m['t1'], m['t2']): m for m in old.get('matches', [])} if old.get('season') in (None, a.season.replace('-', '/')) else {}
         ms = []
         for i, m in enumerate(src['matches']):
             r = int(re.sub(r'\D', '', m.get('round', '0')) or 0)
             x = {'r': r, 'date': m['date'], 'time': m.get('time', ''), 't1': m['team1'], 't2': m['team2'], 'ft': ft_of(m)}
-            o = oldm.get((x['date'], x['t1'], x['t2']))
+            o = oldm.get((x['t1'], x['t2']))
+            if o and o.get('fixed') and o.get('date'):   # redaktionell bzw. über OpenLigaDB geprüfter Termin hat Vorrang
+                x['date'], x['time'], x['fixed'] = o['date'], o.get('time', ''), True
             if x['ft'] is None and o and o.get('ft') is not None: x['ft'] = o['ft']
             if o and o.get('status') and x['ft'] is None: x['status'] = o['status']
             for f in fixes.get(code, []):

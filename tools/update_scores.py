@@ -50,17 +50,28 @@ def nz(x):
 
 def bl1(oy):
     fp = os.path.join(HERE, 'content', 'football', 'bundesliga.json')
-    lg = json.load(open(fp, encoding='utf-8')); n = 0
+    lg = json.load(open(fp, encoding='utf-8')); n = dates = 0
     src = get(f'https://api.openligadb.de/getmatchdata/bl1/{oy}')
+    # Termine (Nedy 20.12.2026): openfootball führt alle Spiele unter dem Samstag – echte Anstoßzeiten aus OpenLigaDB übernehmen.
+    # Haben alle Spiele eines Spieltags dieselbe Zeit, ist er noch nicht terminiert → nichts ändern.
+    days = {}
+    for m in src: days.setdefault(m['group']['groupOrderID'], set()).add(m.get('matchDateTime'))
     for m in src:
-        fin = [z for z in m.get('matchResults') or [] if z.get('resultTypeID') == 2 or z.get('resultName') == 'Endergebnis']
+        r, dt = m['group']['groupOrderID'], m.get('matchDateTime') or ''
+        if len(days[r]) < 2 or not re.match(r'\d{4}-\d\d-\d\dT\d\d:\d\d', dt): continue
+        a, b = nz(m['team1']['teamName']), nz(m['team2']['teamName'])
+        for x in lg['matches']:
+            if x['r'] == r and nz(x['t1']) & a and nz(x['t2']) & b and (x['date'], x.get('time')) != (dt[:10], dt[11:16]):
+                x['date'], x['time'], x['fixed'] = dt[:10], dt[11:16], True; dates += 1
+    for m in src:
+        fin =[z for z in m.get('matchResults') or [] if z.get('resultTypeID') == 2 or z.get('resultName') == 'Endergebnis']
         if not (m.get('matchIsFinished') and fin): continue
         r = m['group']['groupOrderID']; a, b = nz(m['team1']['teamName']), nz(m['team2']['teamName'])
         for x in lg['matches']:
             if x['r'] == r and x.get('ft') is None and nz(x['t1']) & a and nz(x['t2']) & b:
                 x['ft'] = [fin[0]['pointsTeam1'], fin[0]['pointsTeam2']]; x.pop('status', None); n += 1
-    if n: json.dump(lg, open(fp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print('Bundesliga (OpenLigaDB):', n, 'neue Ergebnisse')
+    if n or dates: json.dump(lg, open(fp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('Bundesliga (OpenLigaDB):', n, 'neue Ergebnisse,', dates, 'Termine berichtigt')
 
 def openfootball(oy):
     subprocess.run([sys.executable, os.path.join(HERE, 'tools', 'football_import.py'), '--season', f'{oy}-{str(oy + 1)[2:]}'], check=True)

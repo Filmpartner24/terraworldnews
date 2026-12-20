@@ -1672,19 +1672,27 @@
   },
   {
    "r": 16,
-   "date": "2026-12-19",
-   "time": "15:00",
+   "date": "2026-12-20",
+   "time": "14:00",
    "t1": "Brighton & Hove Albion FC",
    "t2": "Ipswich Town FC",
-   "ft": null
+   "ft": [
+    4,
+    0
+   ],
+   "fixed": true
   },
   {
    "r": 16,
-   "date": "2026-12-19",
-   "time": "15:00",
+   "date": "2026-12-20",
+   "time": "14:00",
    "t1": "Nottingham Forest FC",
    "t2": "Everton FC",
-   "ft": null
+   "ft": [
+    2,
+    1
+   ],
+   "fixed": true
   },
   {
    "r": 16,
@@ -1710,11 +1718,15 @@
   },
   {
    "r": 16,
-   "date": "2026-12-19",
-   "time": "15:00",
+   "date": "2026-12-20",
+   "time": "14:00",
    "t1": "Sunderland AFC",
    "t2": "Crystal Palace FC",
-   "ft": null
+   "ft": [
+    2,
+    2
+   ],
+   "fixed": true
   },
   {
    "r": 16,
@@ -1729,11 +1741,12 @@
   },
   {
    "r": 16,
-   "date": "2026-12-19",
-   "time": "15:00",
+   "date": "2026-12-20",
+   "time": "16:30",
    "t1": "Arsenal FC",
    "t2": "Manchester United FC",
-   "ft": null
+   "ft": null,
+   "fixed": true
   },
   {
    "r": 16,
@@ -1748,11 +1761,12 @@
   },
   {
    "r": 16,
-   "date": "2026-12-19",
-   "time": "15:00",
+   "date": "2026-12-21",
+   "time": "",
    "t1": "Chelsea FC",
    "t2": "Aston Villa FC",
-   "ft": null
+   "ft": null,
+   "fixed": true
   },
   {
    "r": 17,
@@ -4268,6 +4282,10 @@
   {
    "n": "Xinhua – Premier League, Ergebnisse 19.12.2026",
    "u": "https://english.news.cn/20261220/1cf49c7555184af187d8768a79eab55a/c.html"
+  },
+  {
+   "n": "Goal: Premier League fixtures & results (20.12.2026)",
+   "u": "https://www.goal.com/en/competition/premier-league/fixtures-results/2kwbbcootiqqgmrzs6o5inle5"
   }
  ]
 }
