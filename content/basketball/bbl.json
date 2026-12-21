@@ -8,7 +8,7 @@
   "tr": "easyCredit BBL (Almanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "tables": [
   {
    "name": {},
@@ -16,24 +16,24 @@
    "rows": [
     {
      "team": "FC Bayern München Basketball",
-     "w": 10,
+     "w": 11,
      "l": 1,
-     "pf": 1027,
-     "pa": 773
+     "pf": 1124,
+     "pa": 838
+    },
+    {
+     "team": "ROSTOCK SEAWOLVES",
+     "w": 9,
+     "l": 3,
+     "pf": 1072,
+     "pa": 961
     },
     {
      "team": "VET-CONCEPT Gladiators Trier",
      "w": 8,
-     "l": 2,
-     "pf": 969,
-     "pa": 858
-    },
-    {
-     "team": "ROSTOCK SEAWOLVES",
-     "w": 8,
      "l": 3,
-     "pf": 978,
-     "pa": 888
+     "pf": 1042,
+     "pa": 952
     },
     {
      "team": "MHP RIESEN Ludwigsburg",
@@ -43,25 +43,25 @@
      "pa": 1007
     },
     {
+     "team": "Telekom Baskets Bonn",
+     "w": 8,
+     "l": 4,
+     "pf": 1040,
+     "pa": 967
+    },
+    {
+     "team": "ALBA BERLIN",
+     "w": 8,
+     "l": 5,
+     "pf": 1148,
+     "pa": 1116
+    },
+    {
      "team": "SKYLINERS",
      "w": 7,
-     "l": 3,
-     "pf": 885,
-     "pa": 844
-    },
-    {
-     "team": "Telekom Baskets Bonn",
-     "w": 7,
      "l": 4,
-     "pf": 950,
-     "pa": 881
-    },
-    {
-     "team": "BMA365 Bamberg Baskets",
-     "w": 7,
-     "l": 5,
-     "pf": 1051,
-     "pa": 1014
+     "pf": 971,
+     "pa": 934
     },
     {
      "team": "SYNTAINICS MBC",
@@ -71,18 +71,25 @@
      "pa": 1002
     },
     {
-     "team": "ALBA BERLIN",
+     "team": "BMA365 Bamberg Baskets",
      "w": 7,
      "l": 5,
-     "pf": 1046,
-     "pa": 1028
+     "pf": 1051,
+     "pa": 1014
     },
     {
      "team": "RASTA Vechta",
      "w": 5,
-     "l": 6,
-     "pf": 972,
-     "pa": 1005
+     "l": 7,
+     "pf": 1060,
+     "pa": 1107
+    },
+    {
+     "team": "ratiopharm ulm",
+     "w": 5,
+     "l": 7,
+     "pf": 993,
+     "pa": 1027
     },
     {
      "team": "NINERS Chemnitz",
@@ -90,13 +97,6 @@
      "l": 7,
      "pf": 1080,
      "pa": 1040
-    },
-    {
-     "team": "ratiopharm ulm",
-     "w": 4,
-     "l": 7,
-     "pf": 913,
-     "pa": 963
     },
     {
      "team": "EWE Baskets Oldenburg",
@@ -129,84 +129,21 @@
     {
      "team": "Basketball Löwen Braunschweig",
      "w": 3,
-     "l": 9,
-     "pf": 1017,
-     "pa": 1168
+     "l": 10,
+     "pf": 1081,
+     "pa": 1248
     },
     {
      "team": "Science City Jena",
      "w": 2,
-     "l": 9,
-     "pf": 842,
-     "pa": 968
+     "l": 10,
+     "pf": 907,
+     "pa": 1065
     }
    ]
   }
  ],
  "matches": [
-  {
-   "t1": "RASTA Vechta",
-   "t2": "Veolia Towers Hamburg",
-   "date": "2026-12-05",
-   "ft": [
-    110,
-    102
-   ]
-  },
-  {
-   "t1": "SYNTAINICS MBC",
-   "t2": "ALBA BERLIN",
-   "date": "2026-12-06",
-   "ft": [
-    71,
-    79
-   ]
-  },
-  {
-   "t1": "EWE Baskets Oldenburg",
-   "t2": "VET-CONCEPT Gladiators Trier",
-   "date": "2026-12-06",
-   "ft": [
-    77,
-    101
-   ]
-  },
-  {
-   "t1": "Phoenix Hagen",
-   "t2": "Science City Jena",
-   "date": "2026-12-06",
-   "ft": [
-    76,
-    74
-   ]
-  },
-  {
-   "t1": "Basketball Löwen Braunschweig",
-   "t2": "SKYLINERS",
-   "date": "2026-12-06",
-   "ft": [
-    87,
-    100
-   ]
-  },
-  {
-   "t1": "FC Bayern München Basketball",
-   "t2": "Telekom Baskets Bonn",
-   "date": "2026-12-06",
-   "ft": [
-    78,
-    72
-   ]
-  },
-  {
-   "t1": "ratiopharm ulm",
-   "t2": "BMA365 Bamberg Baskets",
-   "date": "2026-12-07",
-   "ft": [
-    84,
-    105
-   ]
-  },
   {
    "t1": "Basketball Löwen Braunschweig",
    "t2": "ALBA BERLIN",
@@ -256,31 +193,46 @@
    "t1": "VET-CONCEPT Gladiators Trier",
    "t2": "ROSTOCK SEAWOLVES",
    "date": "2026-12-20",
-   "time": "15:00"
+   "ft": [
+    73,
+    94
+   ]
   },
   {
    "t1": "Telekom Baskets Bonn",
    "t2": "SKYLINERS",
    "date": "2026-12-20",
-   "time": "15:00"
+   "ft": [
+    90,
+    86
+   ]
   },
   {
    "t1": "Science City Jena",
    "t2": "FC Bayern München Basketball",
    "date": "2026-12-20",
-   "time": "15:00"
+   "ft": [
+    65,
+    97
+   ]
   },
   {
    "t1": "ALBA BERLIN",
    "t2": "RASTA Vechta",
    "date": "2026-12-20",
-   "time": "16:30"
+   "ft": [
+    102,
+    88
+   ]
   },
   {
    "t1": "Basketball Löwen Braunschweig",
    "t2": "ratiopharm ulm",
    "date": "2026-12-20",
-   "time": "18:00"
+   "ft": [
+    64,
+    80
+   ]
   },
   {
    "t1": "Phoenix Hagen",
@@ -341,36 +293,38 @@
    "t2": "MHP RIESEN Ludwigsburg",
    "date": "2026-12-28",
    "time": "20:00"
+  },
+  {
+   "t1": "VET-CONCEPT Gladiators Trier",
+   "t2": "SYNTAINICS MBC",
+   "date": "2026-12-29",
+   "time": "18:30"
+  },
+  {
+   "t1": "Fitness First Würzburg Baskets",
+   "t2": "Science City Jena",
+   "date": "2026-12-29",
+   "time": "20:00"
+  },
+  {
+   "t1": "Basketball Löwen Braunschweig",
+   "t2": "Veolia Towers Hamburg",
+   "date": "2026-12-30",
+   "time": "18:30"
   }
  ],
  "src": [
   {
-   "n": "Sportschau – BBL-Tabelle, 12. Spieltag (nach den Spielen vom 19.12.; abgerufen 20.12.2026)",
+   "n": "easyCredit BBL – Tabelle, Ergebnisse und Ansetzungen (Stand 20.12.2026, 19:57 Uhr)",
+   "u": "https://www.easycredit-bbl.de/"
+  },
+  {
+   "n": "kicker – BBL, 12. Spieltag (20.12.2026)",
+   "u": "https://www.kicker.de/bbl/spieltag/2026-27/12"
+  },
+  {
+   "n": "Sportschau – BBL-Tabelle (Korbpunkte vor den Sonntagsspielen, ergänzt um die Ergebnisse vom 20.12.)",
    "u": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/tabelle"
-  },
-  {
-   "n": "Volksstimme/dpa – Basketball-Bundesliga: Weißenfels meldet sich zurück (19.12.2026)",
-   "u": "https://www.volksstimme.de/panorama/basketball-bundesliga-weissenfels-meldet-sich-zuruck-4377097"
-  },
-  {
-   "n": "news.de – Würzburg – SYNTAINICS MBC 95:98 (19.12.2026)",
-   "u": "https://www.news.de/sport/860285464/fitness-first-wuerzburg-baskets-syntainics-mbc-bbl-ergebnisse-2026-punkte-und-tabelle-spielbericht-zur-basketball-bundesliga-am-19-12-2026-in-wuerzburg/1/"
-  },
-  {
-   "n": "Phoenix Hagen – Phoenix geht im gegnerischen Dreier-Hagel unter (19.12.2026)",
-   "u": "https://www.phoenix-hagen.de/phoenix-geht-im-gegnerischen-dreier-hagel-unter/"
-  },
-  {
-   "n": "news.de – Chemnitz – Oldenburg 92:73 (19.12.2026)",
-   "u": "https://www.news.de/sport/860285386/niners-chemnitz-ewe-baskets-oldenburg-bbl-ergebnisse-2026-punkte-und-tabelle-spielbericht-zur-basketball-bundesliga-am-19-12-2026-in-chemnitz/1/"
-  },
-  {
-   "n": "easyCredit BBL – Aktuelle Spiele, Ansetzungen 20.–27.12.2026",
-   "u": "https://www.easycredit-bbl.de/saison/aktuelle-spiele"
-  },
-  {
-   "n": "FC Bayern Basketball – nächste Spiele (18.12.2026)",
-   "u": "https://fcbayern.com/basketball/de/news/spielberichte/2026-27/12/fc-bayern-basketball---panathinaikos-athen"
   }
  ],
  "img": {
