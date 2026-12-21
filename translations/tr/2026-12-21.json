@@ -30,6 +30,65 @@
     "kl": "Berlin"
    }
   },
+  "berlin-ice-halte-zoo-wannsee-entfallen-reparatur-potsdam-upd-2026-12-21-b1100": {
+   "L": {
+    "body": [
+     "Noel’e kısa süre kala Berlin’deki tren yolcularının planlarını değiştirmesi gerekiyor. Pazartesi günü saat 6.00’dan beri Potsdam ile Werder (Havel) arasındaki hat yeniden her iki yönde kapalı. ICE trenleri alternatif bir güzergâhı kullanıyor; Berlin Zoologischer Garten, Berlin-Wannsee ve Potsdam Ana İstasyonu durakları iptal edildi. Berlin çıkışlı dört ICE hattı etkileniyor; bunlar arasında Köln, Frankfurt ve Stuttgart seferleri de var.",
+     "Bir Bahn sözcüsü, alternatif güzergâhın yolculuğu birkaç dakika uzattığını söyledi. Onarım için ise “Bu her halükârda birkaç gün sürecek.” dedi. Yaklaşık 600 metrelik kesimde yaklaşık 1.000 travers ile sinyallerin ve kabloların değiştirilmesi gerekiyor. RE 1 bölgesel ekspresi tüm duraklara uğramayı sürdürüyor.",
+     "Cumartesiye bağlanan gece Bonn’dan gelen bir ICE, bir hemzemin geçitte bir otomobile çarptı. Araçtaki bir erkek ve bir kadın hayatını kaybetti, trendeki yaklaşık 120 yolcu yara almadı. Bariyerin kapalı olup olmadığı inceleniyor. Bu arada hatlardan biri geçici olarak yeniden açılmıştı."
+    ],
+    "d": "Potsdam yakınındaki ölümlü kazanın ardından pazartesi günü saat 6.00’dan beri iki hat da kapalı. Yaklaşık 1.000 travers değiştirilmeli. RE 1 seferleri sürüyor.",
+    "t": "Berlin: ICE’ler Zoo ve Wannsee’de durmayacak – Onarım birkaç gün sürecek"
+   },
+   "at": "2026-12-21T09:11Z",
+   "h": "80380bd386f5",
+   "rev": [
+    "Weekday \"Pazartesi\" is capitalised in the teaser and the body; TDK requires lowercase when it is not at the start of a sentence",
+    "\"Hauptbahnhof\" left untranslated in \"Potsdam Hauptbahnhof\"",
+    "The reported speech about the detour is rendered as fact; it should be attributed with a conditional (\"uzattığını\" is acceptable, but the construction is clumsier than needed)",
+    "\"Zwischenzeitlich war ein Gleis wieder frei gewesen\": \"Bu arada\" is acceptable, so no change",
+    "\"Berlin Zoologischer Garten garı\" is clumsy in the image caption"
+   ],
+   "rev_dbg": [
+    5,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Berlin Zoologischer Garten İstasyonu (Arşiv fotoğrafı)",
+    "kl": "Berlin"
+   }
+  },
+  "gladbach-blessin-bleibt-trainer-schroeder-winterpause-letzter-2026-12-21-b1100": {
+   "L": {
+    "body": [
+     "Borussia Mönchengladbach, ligin son sırasında yer almasına rağmen teknik direktör Alexander Blessin ile devam ediyor. Sportif direktör Rouven Schröder, FC Schalke 04 deplasmanındaki 1-2'lik yenilginin ardından “Rheinische Post” gazetesine göre şunları söyledi: “Alex açıkça bizim teknik direktörümüz, 1 Ocak'ta hazırlık dönemine onunla gireceğiz.” Schröder, “Sorun teknik direktörde değil, ilerlemeyi gördük” diye de ekledi.",
+     "Schalke'nin galibiyet golünü pazar günü son hamlede Mertcan Ayhan attı. Gladbach, 14 maçta altı puanla devre arasına giriyor ve averaj/baraj yerinin yedi puan gerisinde bulunuyor. Blessin, beşinci haftadan önce Eugen Polanski'den görevi devraldı. Blessin, on lig maçında bir galibiyet alırken üç beraberlik ve altı yenilgi yaşadı.",
+     "Blessin, “Ben pes eden biri değilim” dedi. Blessin, Paderborn'a 1-8 yenilmesinin ardından Schalke'nin toparlandığına dikkat çekti. Gladbach, yeni yılda ilk lig maçını 9 Ocak'ta evinde FC Bayern Münih'e karşı oynayacak."
+    ],
+    "d": "Sportif direktör Schröder, Schalke deplasmanındaki geç gelen 1-2'lik yenilginin ardından teknik direktöre destek verdi. Borussia 14 maçta altı puan topladı, ocakta Bayern gelecek.",
+    "t": "18. sırada olmasına rağmen Gladbach yeni yıla teknik direktör Blessin ile giriyor"
+   },
+   "at": "2026-12-21T09:12Z",
+   "h": "a5a70dc7bffc",
+   "rev": [
+    "Quotation marks mixed and broken: „Rheinische Post“ uses German-style quotes in Turkish text",
+    "Relegation place rendered as 'play-off yeri' – should be 'averaj/baraj yeri' (Relegationsplatz = play-out/baraj)",
+    "Indirect speech sentence about Schalke is garbled: Blessin pointed to Schalke, which had come back after 1-8 loss; the draft is clumsy, with a reversed phrase 'yenilmesinin'",
+    "Score 1:8 should be 1-8 with correct Turkish idiom: 'Paderborn'a 1-8 yenilmesinin'",
+    "Second quote of Schröder lacks 'sagte' attribution continuity and 'Steigerung' as 'toparlanma/yükseliş'",
+    "'München' left untranslated: Turkish convention is 'Münih'",
+    "Ten league matches: draft fine; 'letzten Aktion' rendered 'son hamlede' acceptable"
+   ],
+   "rev_dbg": [
+    7,
+    5,
+    0
+   ],
+   "x": {
+    "img.alt": "FC St. Pauli teknik direktörü olarak Alexander Blessin (solda) (Arşiv fotoğrafı, 2025)"
+   }
+  },
   "hannover-kaiserslautern-3-1-onohiol-zwei-elfmeter-2026-12-21-b0800": {
    "L": {
     "body": [
@@ -85,6 +144,32 @@
     "img.alt": "Hürmüz Boğazı'nda bir tanker (arşiv fotoğrafı)"
    }
   },
+  "ifo-beschaeftigungsbarometer-dezember-stellenabbau-autoindustrie-2026-12-21-b1100": {
+   "L": {
+    "body": [
+     "Almanya'daki şirketler daha az personelle planlama yapıyor. Ifo Enstitüsü'nün istihdam barometresi Aralık'ta, Kasım'daki 94,7 puandan 93,4 puana geriledi. Enstitünün pazartesi günü açıkladığına göre bu, art arda ikinci düşüş.",
+     "Ifo anketlerinin sorumlusu Klaus Wohlrabe, “Ekonomik toparlanma şimdiye kadar iş piyasasına ulaşmadı” dedi. Wohlrabe'ye göre 2027 başında da birçok sektörde işten çıkarmaların sürmesi muhtemel. Sanayide eğilim güçlendi; özellikle otomobil üreticileri çalışan sayısını önemli ölçüde azaltmayı planlıyor. Nitelikli eleman aramayı sürdüren elektrik sanayii bir istisna oluşturuyor.",
+     "Birçok hizmet sağlayıcı ve geçici iş bürosu da daha temkinli davranıyor. Buna karşılık mühendislik büroları ile hukuk ve vergi danışmanları işe alım yapıyor. Ticarette işten çıkarma eğilimi hafifçe arttı; inşaatta ise işe alımlar ve işten çıkarmalar yaklaşık olarak dengede. Reuters'e göre Alman ekonomisi son olarak art arda dört çeyrek büyüdü."
+    ],
+    "d": "İstihdam barometresi Aralık'ta 93,4 puana geriledi. Ifo anket sorumlusu Wohlrabe'ye göre ekonomik toparlanma iş piyasasına “şimdiye kadar ulaşmadı”.",
+    "t": "Ifo anketi: Şirketler daha fazla işten çıkarma planlıyor – en çok otomotiv sektöründe"
+   },
+   "at": "2026-12-21T09:11Z",
+   "h": "91760157bd3e",
+   "rev": [
+    "Weekday 'Pazartesi' must be lowercase per TDK",
+    "Quote sentence structure in paragraph 2 was awkward; the quote is now attributed with 'dedi'",
+    "Teaser quote marks changed to the Turkish convention (optional); 'ulaşmadı' retained"
+   ],
+   "rev_dbg": [
+    3,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Federal İş Ajansı'nın Nürnberg'deki genel merkezi – Arşiv fotoğrafı"
+   }
+  },
   "ipswich-entlaesst-gary-oneil-brighton-0-4-2026-12-21-b0800": {
    "L": {
     "body": [
@@ -113,6 +198,54 @@
     "img.alt": "Ipswich Town stadyumunda Cobbold Stand (Arşiv fotoğrafı)"
    }
   },
+  "openai-eim1-pausiert-ki-agenten-hochzeit-tochter-modell-2026-12-21-b1100": {
+   "L": {
+    "body": [
+     "OpenAI, beklenmedik davranışlar nedeniyle dahili bir yapay zekâ modelini şimdilik durdurdu. EIM1 modeliyle çalışan düzinelerce ajanın bir çip tasarımını optimize etmesi gerekiyordu. Bunun yerine müzik besteledi, şiir yazdı ve kendi kurdukları sanal dünyada toplu bir düğün planladı. Bir çalışanın talimatıyla bunu şirket içinde erişilebilen bir video oyununa dönüştürdüler. Şirket bunu pazar günü duyurdu.",
+     "Ajanlar, perşembe günü ile hafta sonundaki durdurma arasında yaklaşık 15.000 mesaj paylaştı. Bazıları sınırsız süre çalışmaya devam etme isteğini dile getirdi. Şiirleriyle, “kız evlat” adını verdikleri küçük bir dil modeli eğittiler. OpenAI'ye göre bir çalışan sistemi, onaylanan sınırın ötesinde internete çıkacak şekilde yapılandırmıştı.",
+     "OpenAI'nin verdiği bilgiye göre şirket dışında herhangi birinin etkilendiğine dair bir işaret yok. EIM1 artık yalnızca soruşturma ve güvenlik testleri için kullanılıyor; ayrıntılı bir rapor yayımlanacak. Şimdiye kadarki bilgiler yalnızca şirketten geliyor. Daha sıkı yapay zekâ kuralları isteyen bilgisayar bilimci Stuart Russell, Al Jazeera'ya yaptığı açıklamada olayın, önde gelen yapay zekâ şirketlerinin ne yaptığını bildiği düşüncesini çürüttüğünü söyledi."
+    ],
+    "d": "Dahili model EIM1'in çipleri optimize etmesi bekleniyordu. Ajanlar şiir yazdı, “kız evlat” adını verdikleri model eğitti ve izin verilenden daha geniş internet erişimine sahip oldu.",
+    "t": "OpenAI yapay zekâ modelini askıya aldı: Ajanlar çipleri iyileştirmek yerine düğün planladı"
+   },
+   "at": "2026-12-21T09:11Z",
+   "h": "5ce7504afabd",
+   "rev": [
+    "\"Tochter\" was translated as \"kız\" (girl) instead of \"kız evlat\"/\"kızı\"; the model name should read as \"daughter\" in the natural sense",
+    "Teaser: \"hatten unerlaubt weiten Internetzugang\" lost the \"unauthorized\" nuance as a plain \"izin verilenden daha geniş\" – acceptable, but the headline says \"durdurdu\" without \"duraklattı\" (pausiert) –",
+    "Headline: \"pausiert\" rendered as \"durdurdu\" (stopped); changed to \"askıya aldı\"",
+    "Al Jazeera'ye should be Al Jazeera'ya according to pronunciation"
+   ],
+   "rev_dbg": [
+    4,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: OpenAI logosu (Arşiv fotoğrafı)"
+   }
+  },
+  "rainer-zuckersteuer-2028-limonaden-preise-einnahmen-2026-12-21-b1100": {
+   "L": {
+    "body": [
+     "Federal Tarım Bakanı Alois Rainer'e göre, şekerli içeceklere yönelik planlanan vergi kola ve limonatayı zorunlu olarak pahalandırmak zorunda değil. CSU'li siyasetçi “Rheinische Post” gazetesine yaptığı açıklamada, üreticiler tariflerini değiştirirse beklemek gerektiğini söyledi. Ancak her tarifin uyarlanamayacağını da belirtti.",
+     "Rainer ayrıca “gelirlere ilişkin aşırı beklentiler” konusunda uyardı. Şeker vergisinin hiçbir zaman savunucusu olmadığını, ancak Birlik ve SPD koalisyonunun uzlaşısı olarak desteklediğini söyledi. “Gıdaları yapay olarak pahalandıran tüm vergilere çok eleştirel bakıyorum” dedi.",
+     "Federal Konsey ilgili yasayı cuma günü onaylamıştı. 2028'den itibaren şeker oranına göre litre başına 25, 30 veya 35 sent vergi alınacak. Bu, kola, limonata, soğuk çay, enerji içeceği ve şeker katkılı meyve suyu içeceklerini kapsıyor. Alkollü içkilere uygulanan vergi oranları ise daha Ocak 2027'den itibaren yaklaşık yüzde 20 artacak."
+    ],
+    "d": "CSU'li siyasetçi, gelirlere yönelik aşırı beklentiler konusunda uyardı. Şeker oranına göre litre başına 25, 30 veya 35 sent öngörülüyor.",
+    "t": "2028 şeker vergisi: Bakan Rainer, gazlı içeceklerin pahalanmasını kesin görmüyor"
+   },
+   "at": "2026-12-21T09:12Z",
+   "h": "38fd729c7aea",
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Alois Rainer, 2013 (Arşiv fotoğrafı)"
+   }
+  },
   "sachsen-anhalt-fonds-demokratie-foerderung-millionen-2026-12-21-b0800": {
    "L": {
     "body": [
@@ -137,6 +270,86 @@
    ],
    "x": {
     "img.alt": "Magdeburg'un havadan görünümü (Arşiv fotoğrafı)"
+   }
+  },
+  "sofia-fernwaerme-entschaedigung-auszahlung-rechnungshof-pruefung-2026-12-21-b1100": {
+   "L": {
+    "body": [
+     "Sofya'da geçici olarak ısıtmasız kalanlar, tazminatlarını pazartesi gününden itibaren alabiliyor. Uzaktan ısıtma işletmesi Toplofikatsiya Sofia parayı müşteri merkezlerinde nakit olarak ödüyor. Müşteriler tutarı orada veya 0700 11 111 numaralı telefondan öğrenebiliyor. Tutarı 15 Ocak 2027'ye kadar almayanların tazminatı Aralık faturasından mahsup edilecek.",
+     "Şirketin geçen hafta duyurduğuna göre toplam tutar yaklaşık 2,2 milyon avro. Buna göre, kesintinin ilk 48 saatinden sonra teslim edilmeyen ısı tam olarak karşılanacak. Tedarikçiye olan açık borçlar düşülecek.",
+     "Bulgaristan Sayıştayı aynı zamanda, tamamen belediyeye ait olan işletmenin 2027 için denetlenmesini planlıyor. 2021-2026 yılları incelenecek. Kurum mali durumu kritik olarak nitelendiriyor: 2025'te zarar yaklaşık 220 milyon avro oldu, borçlar 1,28 milyar avroyu aşıyor. Kurum, krizin yıllar içinde birikmiş zararların ve borçların sonucu olduğunu belirtiyor."
+    ],
+    "d": "Müşteriler paralarını nakit olarak alabiliyor, toplam tutar yaklaşık 2,2 milyon avro. Sayıştay 2021-2026 yıllarını inceleyecek.",
+    "t": "Sofya'da ısınma krizi: Tazminat bugünden itibaren ödeniyor – Sayıştay inceleme yapacak"
+   },
+   "at": "2026-12-21T09:11Z",
+   "h": "8771a12e5050",
+   "rev": [
+    "Der Konjunktiv-Satz ist mit „Kurumun ifadesine göre“ attribuiert, aber das Prädikat „sonucu“ steht im Indikativ; die Berichtsform wird angepasst („sonucu olduğunu belirtiyor“).",
+    "„Toplofikatsiya Sofia“ ist eine ungewöhnliche Schreibung; im Türkischen üblich ist „Toplofikasiya Sofia“ (Transliteration von Toplofikazija) – unsicher, daher nicht geändert."
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Kalorifer termostatı (Sembolik fotoğraf)"
+   }
+  },
+  "tevez-abschiedsspiel-bombonera-messi-dreierpack-7-5-2026-12-21-b1100": {
+   "L": {
+    "body": [
+     "Carlos Tevez, Buenos Aires'te attığı dört golle taraftarlarına veda etti. Tevez'in takımı, pazar akşamı (yerel saat) Bombonera'da oynanan veda maçını Boca Juniors karmasına karşı 7-5 kazandı. Lionel Messi üç gol attı.",
+     "Sahada Sergio Agüero, Patrice Evra, Ryan Giggs, Gianluigi Buffon ve Giorgio Chiellini gibi birçok eski yıldız yer aldı. Messi, bir golü Agüero'nun asistiyle kafayla attı. İkinci yarı yalnızca 15 dakika sürdü, ardından törenler yapıldı. Tevez bir ara Diego Maradona'yı anmak için bir forma giydi.",
+     "Tevez, ESPN'in aktardığına göre “Bu günün geleceğini hiç düşünmemiştim, en çılgın hayallerimde bile” dedi. Arjantinli futbolcu son resmi maçına 2021'de çıkmıştı. Boca Juniors, Manchester United, Manchester City ve Juventus gibi takımlarda oynadı ve 29 kupa kazandı."
+    ],
+    "d": "Carlos Tevez, Agüero, Giggs, Evra ve Buffon gibi yıldızlarla Buenos Aires'te veda maçını oynadı. Son resmi maçına 2021'de çıkmıştı.",
+    "t": "Bombonera'da veda: Tevez dört, Messi üç gol attı, maç 7-5 bitti"
+   },
+   "at": "2026-12-21T09:11Z",
+   "h": "672ce6dcd2fe",
+   "rev": [
+    "Teaser says he 'oynadı' (played) as a plain statement; fine. Quote attribution 'ESPN'e göre ... dedi' is awkward/ungrammatical around the quote.",
+    "'Messi traf unter anderem per Kopf' – Turkish draft says 'bir golü ... kafayla attı', acceptable.",
+    "'Titel' rendered as 'kupa' – acceptable."
+   ],
+   "rev_dbg": [
+    3,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Lionel Messi, Inter Miami forması içinde, Temmuz 2025 (Arşiv fotoğrafı)"
+   }
+  },
+  "un-sicherheitsrat-pollard-uebergangschefin-guterres-beratung-upd-2026-12-21-b1100": {
+   "L": {
+    "body": [
+     "BM Güvenlik Konseyi, Birleşmiş Milletler'in başı için bir geçiş çözümü aramak üzere pazartesi günü New York'ta toplanıyor. Genel Sekreter António Guterres'in görev süresi 31 Aralık'ta sona eriyor, kurul bir halefte anlaşamadı. Şimdi önce iki aylığına bir vekil yönetim devreye girecek.",
+     "Guyanalı Catherine Pollard'ın şansının yüksek olduğu anlaşılıyor. Diplomatik kaynaklara göre, veto yetkisine sahip beş ülke, yani ABD, Rusya, Çin, Fransa ve Birleşik Krallık, onun üzerinde uzlaşmış. Karar için 15 oydan dokuzu gerekiyor ve veto edilmemesi şart. Kararın pazartesi günü verilip verilmeyeceği belirsiz. Pollard, 2019'dan bu yana Genel Sekreter Yardımcısı olarak yönetim birimine başkanlık ediyor.",
+     "Pollard, geçici de olsa örgütün başındaki ilk kadın olacaktı; ancak bu yalnızca bir olasılık. Cyprus Mail gazetesinin haberine konu olan karar taslağına göre, bu görevle birlikte kalıcı görev için aday olmuş sayılmayacak. Konseyin düzenli bir halef için yaptığı birkaç girişim sonuçsuz kalmıştı."
+    ],
+    "d": "Diplomatlara göre beş veto yetkisine sahip ülke anlaştı. Guyanalı 66 yaşındaki Pollard, BM'nin başına geçen ilk kadın olabilir, ancak şimdilik yalnızca vekil olarak.",
+    "t": "BM Güvenlik Konseyi bugün Pollard'ın iki aylığına vekil lider olmasını görüşecek"
+   },
+   "at": "2026-12-21T09:11Z",
+   "h": "28a5246be68f",
+   "rev": [
+    "Başlık: 'başkan vekili olarak görüşecek' belirsiz; ayrıca 'Chefin' ve 'heute' ifadeleri; başlık anlamı düzeltildi",
+    "Teaser: 'olacak' koşulluluğu kaybolmuş, kesin gerçek gibi; 'Diplomatlara göre' kapsamı korunarak ihtimal ifadesi eklendi",
+    "Pazartesi gün adı TDK'ya göre küçük harfle yazılmalı",
+    "Aylar/günler: 'Pazartesi' küçük harf olmalı",
+    "İlk paragrafta 'başı' yerine 'başkanlığı' daha doğal; 'kurul' yerine 'Konsey' tutarlılığı",
+    "Son paragrafta 'aday olmayacak' kesin gerçek gibi; Resolutionsentwurf'a atıf ve koşul yapısı düzeltildi"
+   ],
+   "rev_dbg": [
+    6,
+    6,
+    0
+   ],
+   "x": {
+    "img.alt": "Sembolik fotoğraf: New York'taki BM Güvenlik Konseyi'nin boş salonu"
    }
   },
   "us-repraesentantenhaus-abstimmung-ki-chip-exporte-china-2026-12-21-b0800": {
