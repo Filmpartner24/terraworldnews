@@ -10,7 +10,7 @@
   "de": "World Boxing Association",
   "en": "World Boxing Association"
  },
- "asof": "2026-12-19",
+ "asof": "2026-12-21",
  "champions": [
   {
    "div": {
@@ -260,22 +260,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-19",
-   "place": "Belfast, Großbritannien",
-   "f1": "Anthony Cacace",
-   "f2": "Nick Ball",
-   "div": {
-    "bg": "Втора перо категория",
-    "de": "Superfedergewicht",
-    "en": "Super Featherweight"
-   },
-   "title": {
-    "bg": "Световна титла на WBA",
-    "de": "WBA-WM",
-    "en": "WBA world title"
-   }
-  },
-  {
    "date": "2026-12-31",
    "place": "Tokio, Japan",
    "f1": "Daiya Kira",
@@ -362,6 +346,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-19",
+   "place": "SSE Arena, Belfast, Großbritannien",
+   "f1": "Anthony Cacace",
+   "f2": "Nick Ball",
+   "res": {
+    "bg": "единодушно по точки (116:114, 116:112, 115:113)",
+    "de": "einstimmig nach Punkten (116:114, 116:112, 115:113)",
+    "en": "unanimous decision (116-114, 116-112, 115-113)"
+   },
+   "div": {
+    "bg": "Втора перо категория",
+    "de": "Superfedergewicht",
+    "en": "Super Featherweight"
+   },
+   "title": {
+    "bg": "Световна титла на WBA",
+    "de": "WBA-WM",
+    "en": "WBA world title"
+   }
+  },
   {
    "date": "2026-12-13",
    "place": "Cbus Super Stadium, Gold Coast, Australien",
@@ -917,6 +922,10 @@
   {
    "n": "WBA, 17.12.2026 (Schofield)",
    "u": "https://www.wbaboxing.com/boxing-news/bash-boxing-to-promote-floyd-schofield-vs-jose-valenzuela"
+  },
+  {
+   "n": "BoxingScene (Cacace–Ball), 19.12.2026",
+   "u": "https://www.boxingscene.com/articles/anthony-cacace-outpoints-nick-ball-to-set-sights-on-oshaquie-foster"
   }
  ]
 }

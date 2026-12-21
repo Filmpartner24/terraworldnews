@@ -10,7 +10,7 @@
   "de": "World Boxing Organization",
   "en": "World Boxing Organization"
  },
- "asof": "2026-12-19",
+ "asof": "2026-12-21",
  "champions": [
   {
    "div": {
@@ -100,7 +100,12 @@
    },
    "limit": "bis 66,7 kg (147 lb)",
    "name": "Devin Haney",
-   "country": "USA"
+   "country": "USA",
+   "note": {
+    "de": "Seit 19.12.2026 auch IBF-Weltmeister (Sieg gegen Liam Paro)",
+    "bg": "От 19.12.2026 и шампион на IBF (победа над Лиъм Паро)",
+    "en": "Also IBF champion since 19 Dec 2026 (win over Liam Paro)"
+   }
   },
   {
    "div": {
@@ -214,23 +219,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-19",
-   "place": "Chase Center, San Francisco, USA",
-   "f1": "Devin Haney",
-   "f2": "Liam Paro",
-   "div": {
-    "bg": "Полусредна категория",
-    "de": "Weltergewicht",
-    "en": "Welterweight"
-   },
-   "title": {
-    "bg": "Обединителен мач WBO/IBF",
-    "de": "WBO-/IBF-Vereinigung",
-    "en": "WBO/IBF unification"
-   },
-   "note": "DAZN PPV; Hauptprogramm ab 2 Uhr MEZ (20.12.), Hauptkampf gegen 5 Uhr MEZ (laut The Independent); im Vorprogramm WBC-Interims-WM im Mittelgewicht Jesus Ramos Jr. vs. Francis Hogan; Haney absolvierte am 04.12. einen VADA-Test (laut Fight Sports)"
-  },
   {
    "date": "2027-01-11",
    "place": "Toyota Arena Tokyo, Tokio, Japan",
@@ -368,6 +356,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-19",
+   "place": "Chase Center, San Francisco, USA",
+   "f1": "Devin Haney",
+   "f2": "Liam Paro",
+   "res": {
+    "bg": "единодушно по точки (118:109, 117:110, 119:108)",
+    "de": "einstimmig nach Punkten (118:109, 117:110, 119:108)",
+    "en": "unanimous decision (118-109, 117-110, 119-108)"
+   },
+   "div": {
+    "bg": "Полусредна категория",
+    "de": "Weltergewicht",
+    "en": "Welterweight"
+   },
+   "title": {
+    "bg": "Обединителен мач WBO/IBF",
+    "de": "WBO-/IBF-Vereinigung",
+    "en": "WBO/IBF unification"
+   }
+  },
   {
    "date": "2026-12-12",
    "place": "UMMC Arena, Jekaterinburg, Russland",
@@ -798,6 +807,10 @@
   {
    "n": "FightBook MMA, 18.12.2026",
    "u": "https://www.fightbookmma.com/junto-nakatani-ramon-cardenas-tokyo-four-title-card-february-2027/"
+  },
+  {
+   "n": "BoxingScene (Haney–Paro), 20.12.2026",
+   "u": "https://www.boxingscene.com/articles/devin-haney-dominates-liam-paro-to-unify-welterweight-titles"
   }
  ]
 }

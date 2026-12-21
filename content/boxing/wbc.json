@@ -10,7 +10,7 @@
   "de": "World Boxing Council",
   "en": "World Boxing Council"
  },
- "asof": "2026-12-19",
+ "asof": "2026-12-21",
  "champions": [
   {
    "div": {
@@ -80,7 +80,12 @@
    },
    "limit": "bis 72,6 kg (160 lb)",
    "name": "Carlos Adames",
-   "country": "Dominikanische Republik"
+   "country": "Dominikanische Republik",
+   "note": {
+    "de": "Interims-Champion: Jesus Ramos Jr. (USA)",
+    "bg": "Временен шампион: Хесус Рамос-младши (САЩ)",
+    "en": "Interim champion: Jesus Ramos Jr. (USA)"
+   }
   },
   {
    "div": {
@@ -145,7 +150,12 @@
    },
    "limit": "bis 57,2 kg (126 lb)",
    "name": "Bruce Carrington",
-   "country": "USA"
+   "country": "USA",
+   "note": {
+    "de": "Verteidigt den Titel am 09.03.2027 in Tokio gegen Naoya Inoue",
+    "bg": "Защитава титлата на 09.03.2027 в Токио срещу Наоя Иноуе",
+    "en": "Defends the title against Naoya Inoue in Tokyo on 9 March 2027"
+   }
   },
   {
    "div": {
@@ -219,23 +229,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-19",
-   "place": "Chase Center, San Francisco, USA",
-   "f1": "Jesus Ramos Jr.",
-   "f2": "Francis Hogan",
-   "div": {
-    "bg": "Средна категория",
-    "de": "Mittelgewicht",
-    "en": "Middleweight"
-   },
-   "title": {
-    "bg": "Временна световна титла на WBC",
-    "de": "WBC-Interims-WM",
-    "en": "WBC interim world title"
-   },
-   "note": "Im Vorprogramm von Haney vs. Paro (laut The Independent und BoxingNews.com, 14.12.2026)"
-  },
   {
    "date": "2027-01-09",
    "place": "BIC, Bournemouth, England",
@@ -336,7 +329,24 @@
     "de": "WBC-WM",
     "en": "WBC world title"
    },
-   "note": "laut BoxingScene (15.12.2026); noch nicht offiziell angekündigt, Pressekonferenz am 21.12.2026 in Tokio geplant"
+   "note": "Am 21.12.2026 in Tokio offiziell bestätigt; live auf Netflix"
+  },
+  {
+   "date": "2027-03-09",
+   "place": "Tokyo Dome, Tokio, Japan",
+   "f1": "Takuma Inoue",
+   "f2": "Andrew Cain",
+   "div": {
+    "bg": "Петел категория",
+    "de": "Bantamgewicht",
+    "en": "Bantamweight"
+   },
+   "title": {
+    "bg": "Световна титла на WBC",
+    "de": "WBC-WM",
+    "en": "WBC world title"
+   },
+   "note": "laut Ring Magazine (21.12.2026) im Vorprogramm von Carrington vs. Naoya Inoue; Netflix"
   },
   {
    "date": "2027-03-13",
@@ -357,6 +367,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-19",
+   "place": "Chase Center, San Francisco, USA",
+   "f1": "Jesus Ramos Jr.",
+   "f2": "Francis Hogan",
+   "res": {
+    "bg": "Технически нокаут в 12-ия рунд (0:17), два нокдауна в 11-ия рунд",
+    "de": "TKO 12. Runde (0:17), zwei Niederschläge in Runde 11",
+    "en": "TKO round 12 (0:17), two knockdowns in round 11"
+   },
+   "div": {
+    "bg": "Средна категория",
+    "de": "Mittelgewicht",
+    "en": "Middleweight"
+   },
+   "title": {
+    "bg": "Временна световна титла на WBC",
+    "de": "WBC-Interims-WM",
+    "en": "WBC interim world title"
+   }
+  },
   {
    "date": "2026-12-05",
    "place": "Glendale (Arizona), USA",
@@ -566,27 +597,6 @@
     "de": "vakante WBC-WM",
     "en": "vacant WBC world title"
    }
-  },
-  {
-   "date": "2026-09-19",
-   "place": "San Diego, USA",
-   "f1": "Isaac Cruz",
-   "f2": "Nestor Bravo",
-   "res": {
-    "bg": "нокаут в 6-и рунд",
-    "de": "KO 6. Runde",
-    "en": "KO round 6"
-   },
-   "div": {
-    "bg": "Първа полусредна категория",
-    "de": "Halbweltergewicht",
-    "en": "Super Lightweight"
-   },
-   "title": {
-    "bg": "Временна титла на WBC",
-    "de": "WBC-Interims-WM",
-    "en": "WBC interim title"
-   }
   }
  ],
  "src": [
@@ -785,6 +795,14 @@
   {
    "n": "FightBook MMA, 18.12.2026",
    "u": "https://www.fightbookmma.com/junto-nakatani-ramon-cardenas-tokyo-four-title-card-february-2027/"
+  },
+  {
+   "n": "BoxingScene (Ramos–Hogan), 19.12.2026",
+   "u": "https://www.boxingscene.com/articles/brian-norman-jnr-knocks-around-julio-luna-in-wide-points-win"
+  },
+  {
+   "n": "Netflix Japan (Inoue–Carrington), 21.12.2026",
+   "u": "https://about.netflix.com/ja/news/naoya-inoue-and-bruce-carrington-live-on-netflix"
   }
  ]
 }
