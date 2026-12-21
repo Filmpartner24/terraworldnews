@@ -2894,21 +2894,30 @@
        "date": "2026-12-20",
        "team1": "Olympique Lyonnais",
        "team2": "AS Nancy Lorraine",
-       "ft": null,
-       "note": ""
+       "ft": [
+        2,
+        2
+       ],
+       "note": "i.E. 4:1"
       },
       {
        "date": "2026-12-20",
        "team1": "Paris FC",
        "team2": "FC Sochaux-Montbéliard",
-       "ft": null,
+       "ft": [
+        2,
+        3
+       ],
        "note": ""
       },
       {
        "date": "2026-12-20",
        "team1": "Valenciennes FC",
        "team2": "Lille OSC",
-       "ft": null,
+       "ft": [
+        1,
+        3
+       ],
        "note": ""
       },
       {
@@ -2945,14 +2954,20 @@
        "date": "2026-12-20",
        "team1": "Riviera FC",
        "team2": "AS Monaco FC",
-       "ft": null,
+       "ft": [
+        0,
+        6
+       ],
        "note": ""
       },
       {
        "date": "2026-12-20",
        "team1": "Castanet",
        "team2": "Olympique de Marseille",
-       "ft": null,
+       "ft": [
+        0,
+        5
+       ],
        "note": ""
       },
       {
@@ -2969,7 +2984,10 @@
        "date": "2026-12-20",
        "team1": "Sablé FC",
        "team2": "Stade Rennais FC 1901",
-       "ft": null,
+       "ft": [
+        0,
+        6
+       ],
        "note": ""
       },
       {
@@ -3006,7 +3024,10 @@
        "date": "2026-12-20",
        "team1": "Reipertswiller",
        "team2": "Racing Club de Lens",
-       "ft": null,
+       "ft": [
+        0,
+        2
+       ],
        "note": ""
       },
       {
@@ -3093,7 +3114,10 @@
        "date": "2026-12-20",
        "team1": "FC Fleury 91",
        "team2": "US Concarneau",
-       "ft": null,
+       "ft": [
+        1,
+        2
+       ],
        "note": ""
       },
       {
@@ -3130,7 +3154,10 @@
        "date": "2026-12-20",
        "team1": "Endoume",
        "team2": "Bourg-Péronnas",
-       "ft": null,
+       "ft": [
+        1,
+        0
+       ],
        "note": ""
       },
       {
@@ -3147,7 +3174,10 @@
        "date": "2026-12-20",
        "team1": "Bressuire",
        "team2": "Anglet",
-       "ft": null,
+       "ft": [
+        2,
+        3
+       ],
        "note": ""
       },
       {
@@ -3164,6 +3194,131 @@
        "date": "2026-12-20",
        "team1": "Pays de Saint-Omer",
        "team2": "Racing Besançon",
+       "ft": [
+        1,
+        3
+       ],
+       "note": ""
+      }
+     ]
+    },
+    {
+     "name": {
+      "bg": "1/16-финали",
+      "de": "Sechzehntelfinale",
+      "en": "Round of 32"
+     },
+     "date": "2027-01-09/2027-01-10",
+     "matches": [
+      {
+       "date": "2027-01-09",
+       "team1": "Thaon",
+       "team2": "Olympique de Marseille",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "RC Strasbourg Alsace",
+       "team2": "Le Havre AC",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Stade Brestois 29",
+       "team2": "Stade Rennais FC 1901",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "FC Chambly",
+       "team2": "AS Monaco FC",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Nîmes Olympique",
+       "team2": "Montpellier HSC",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Saint-Pryvé Saint-Hilaire",
+       "team2": "FC Sochaux-Montbéliard",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Anglet",
+       "team2": "FC Annecy",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Racing Club de Lens",
+       "team2": "AJ Auxerre",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Les Ulis",
+       "team2": "FC Lorient",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Aviron Bayonnais",
+       "team2": "OGC Nice",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "US Concarneau",
+       "team2": "Paris Saint-Germain FC",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Endoume",
+       "team2": "Olympique Lyonnais",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Clermont Foot",
+       "team2": "Le Mans FC",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Stade de Reims",
+       "team2": "FC Versailles",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Racing Besançon",
+       "team2": "AS Saint-Étienne",
+       "ft": null,
+       "note": ""
+      },
+      {
+       "date": "2027-01-09",
+       "team1": "Lille OSC",
+       "team2": "ES Troyes AC",
        "ft": null,
        "note": ""
       }
@@ -3180,7 +3335,10 @@
     "https://morning-foot.com/coupe-de-france/coupe-de-france-lasse-souffre-nantes-angers-et-le-tfc-deja-dehors-les-resultats-du-vendredi-18-decembre/",
     "https://peuple-vert.fr/asse-actualite/coupe-de-france-resultats-vendredi-18-decembre-asse-ogcn-tfc-fcn-rcsa/",
     "https://www.ouest-france.fr/sport/football/coupe-de-france/coupe-de-france-le-programme-complet-et-lensemble-des-resultats-des-32es-de-finale-de-la-competition-en-direct-60ddd352-fb02-11f1-ac39-07ca3283b1bc",
-    "https://peuple-vert.fr/a-la-une/coupe-de-france-resultats-samedi-19-decembre-psg-aja-estac-sb29-mhsc/"
+    "https://peuple-vert.fr/a-la-une/coupe-de-france-resultats-samedi-19-decembre-psg-aja-estac-sb29-mhsc/",
+    "https://peuple-vert.fr/asse-actualite/coupe-de-france-resultats-dimanche-20-decembre-ol-om-losc-monaco-lens/",
+    "https://news.footeo.com/2026/12/20/coupe-de-france-thaon-om-concarneau-psg-brest-rennes-le-tirage-complet-des-16es-de-finale-20718",
+    "https://www.parisfans.fr/autour-du-psg/coupe-de-france-le-tirage-complet-des-16es-de-finale-930960.html"
    ]
   }
  ],
