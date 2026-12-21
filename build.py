@@ -871,15 +871,16 @@ def bk_block(cur, l, last):
 
 EXL = {'bg': 'Ексклузивно', 'de': 'Exklusiv', 'en': 'Exclusive'}
 EXB = {'bg': '▶ Гледай видеото и прочети статията', 'de': '▶ Video ansehen & Artikel lesen', 'en': '▶ Watch the video & read the article'}
-def ex_block(it, l):
+def ex_block(it, l, lab=None):
+    lb = lab or EXL[l]   # eigene Überschrift, z. B. „Im Fokus“ (Nedy 21.12.2026)
     T = it[l]; im = it.get('img')
     st = f' style="background-image:url({im["f"]})"' if im else ''
     kind = (it.get('exk') or {}).get(l, '')
     ch = (it.get('yt') or {}).get('ch', '')
     vl = LX({'bg': 'Видео', 'de': 'Video', 'en': 'Video'})[l]
-    return (f'<section class="exband gp gp-home gp-ex" aria-label="{e(EXL[l])}"><div class="gp-head"><h2 class="gp-title">★ {e(EXL[l])}</h2>{gp_slogan(l)}</div>'
+    return (f'<section class="exband gp gp-home gp-ex" aria-label="{e(lb)}"><div class="gp-head"><h2 class="gp-title">★ {e(lb)}</h2>{gp_slogan(l)}</div>'
             f'<div class="gp-panel vb-panel ex-panel"><div class="ex-card"><a class="ex-img" href="{art_url(it, l)}"{st}><span class="ex-play" aria-hidden="true">▶</span>'
-            f'<span class="ex-badge">{e(EXL[l])}{(" · " + e(kind)) if kind else ""}</span></a>'
+            f'<span class="ex-badge">{e(lb)}{(" · " + e(kind)) if kind else ""}</span></a>'
             f'<div class="ex-txt">{(f'<p class="ov-line">{e(T["ov"])}</p>' if T.get("ov") else "")}<h3><a href="{art_url(it, l)}">{e(T["t"])}</a></h3>{(f'<p class="sub-h">{e(T["st"])}</p>' if T.get("st") else "")}<p>{e(T["d"])}</p><a class="ex-more" href="{art_url(it, l)}">{e(EXB[l])}</a>'
             f'<span class="ex-cr">{vl}: {ch_html(ch)}</span></div></div></div></section>')
 
@@ -3309,6 +3310,9 @@ def build():
             bkh = bk_block(cur, l, last)
         _exl = sorted([it for it in items_l if it.get('ex') and not it.get('nohome') and it['date'] >= (datetime.date.fromisoformat(latest['date']) - datetime.timedelta(days=7)).isoformat()], key=lambda x: (x['date'], x['time']), reverse=True)
         exh = ex_block(_exl[0], l) if _exl else ''
+        # „Im Fokus“ (Nedy 21.12.2026): Beitrag mit "feat": {"until": "JJJJ-MM-TT"} steht bis dahin als großer Kasten unter Exklusiv
+        _ft = sorted([it for it in items_l if (it.get('feat') or {}).get('until', '') >= latest['date'] >= it['date']], key=lambda x: (x['date'], x['time']), reverse=True)
+        if _ft: exh += ex_block(_ft[0], l, LX({'bg': 'На фокус', 'de': 'Im Fokus', 'en': 'In focus', 'es': 'En el foco', 'tr': 'Odakta'})[l])
         popular = ''.join(f'<div class="rank"><span class="n">{i + 1}</span>{rthumb(it)}<a href="{art_url(it, l)}">{kick(it, l)}<h3>{e(it[l]["t"])}</h3></a></div>' for i, it in enumerate(most_read(items_l, l, latest['date'])))
         body = bkh + disc_strip(l) + exh + svc_strip(l) + home_widgets(l) + (f'<section class="lead"><div class="lead-main"><a href="{art_url(lead, l)}">{plate(lead, l, eager=True)}</a>{kick(lead, l, e(u["lead"]) + " · ")}'
                 f'<a href="{art_url(lead, l)}"><h1>{e(lead[l]["t"])}</h1></a><p class="dek">{e(lead[l]["d"])}</p><span class="src">{u["src"]}: {e(SNAMES(lead["src"]))}</span></div>'
