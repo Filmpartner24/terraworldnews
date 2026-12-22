@@ -630,6 +630,18 @@ def sec_home(s, l, sub=None):  # Rubriken mit Unterrubriken (Sport) haben keine 
     return sub_url(s, sub, l) if (s in SUBS and sub in SUBS[s]) or (s in LSUBS and sub in LSUBS[s]) else sec_url(s, l)   # Sport: eigene Übersichtsseite (seit 04.10.2026)
 def legal_url(k, l): return f"{pre(l)}{LEGAL_SLUG[l][k]}"
 def iso(it): return f"{it['date']}T{it['time']}:00{TZ}"
+# Dünne Artikel (Nedy 22.12.2026): Seit Ende Oktober schickt Google kaum noch Leser. Viele kurze Meldungen
+# ohne eigenen Mehrwert schwächen nach Googles Richtlinien die ganze Website. Artikel mit weniger als
+# THIN_WORDS Wörtern Fließtext und ohne Video bleiben für Leser sichtbar, werden aber nicht indexiert
+# (noindex, follow) und stehen nicht in den Sitemaps. Auf 0 setzen, um die Regel abzuschalten.
+THIN_WORDS = 200
+def is_thin(it, l):
+    if not THIN_WORDS or it.get('yt') or it.get('biz'): return False
+    try:
+        return sum(len(str(p).split()) for p in (it[l].get('body') or []) if not str(p).startswith('[[')) < THIN_WORDS
+    except Exception:
+        return False
+
 def read_min(it, l):
     words = sum(len(p.split()) for p in it[l].get('body', [])) + len(it[l]['d'].split())
     return max(1, round(words / 200))
@@ -3699,10 +3711,12 @@ def build():
                   "citation": CIT(it['src'])},
                   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": u['home'], "item": SITE + home(l)}, {"@type": "ListItem", "position": 2, "name": SEC[l][it['s']][0], "item": SITE + sec_home(it['s'], l, it.get('sub'))}, {"@type": "ListItem", "position": 3, "name": T['t']}]}]}
             extra = f'<meta property="article:published_time" content="{iso(it)}"><meta property="article:section" content="{e(SEC[l][it["s"]][0])}">'
+            _thin = is_thin(it, l)
+            if _thin: extra += '<meta name="robots" content="noindex, follow">'
             _html = page(l, act, f'{T["t"]} | TWN', T['d'], art_url(it, l), body, aalts, ld, og_type='article', issue=latest.get('issue', 1), date=it['date'], extra_head=extra, og_img=(it['img']['f'] if it.get('img') else None))
             if it['date'] >= (STATIC_FROM_X if l in lang_extra.EXTRA else STATIC_FROM): STATIC_ARTS.append((it['date'], l, it['id'], write(art_url(it, l), _html)))
             else: ARCH.setdefault((l, it['date'], arch_bucket(it['id'])), {})[it['id']] = _html
-            urls.append((art_url(it, l), aalts, it['date']))
+            if not _thin: urls.append((art_url(it, l), aalts, it['date']))
         # ---- legal
         for k in ('about', 'imprint', 'privacy', 'principles'):
             txt = open(os.path.join(HERE, 'legal', f'{k}.{l}.html'), encoding='utf-8').read()
@@ -3814,7 +3828,7 @@ def build():
     _nn = 0
     for it in sorted(recent, key=lambda x: (x['date'], x['time']), reverse=True):   # neueste zuerst, max. 1000 URLs (Google-News-Sitemap-Grenze)
         for l in act:
-            if l in it and _nn < 1000:
+            if l in it and _nn < 1000 and not is_thin(it, l):
                 _nn += 1
                 ns += f'  <url><loc>{SITE}{art_url(it, l)}</loc><news:news><news:publication><news:name>TWN World News</news:name><news:language>{l}</news:language></news:publication><news:publication_date>{iso(it)}</news:publication_date><news:title>{e(it[l]["t"])}</news:title></news:news></url>\n'
     ns += '</urlset>\n'

@@ -38,7 +38,13 @@ Andere gesperrte Datenquellen (z. B. match.uefa.com, standings.uefa.com) ebenfal
 - Gibt es kein passendes Commons-Bild: eigene Titelgrafik erzeugen – python3 -c "import sys; sys.path.insert(0,'tools'); import title_card; title_card.make('static/assets/news/<Datum>/<id>-tg.webp','<RUBRIK>','<deutscher Titel>','<Farbe>')" und img {"f":"/assets/news/<Datum>/<id>-tg.webp","w":1200,"h":675,"own":true,"alt":{bg,de,en}}. Ergebnisgrafiken (Sport) wie bisher mit own:true.
 
 ## 5. Inhalt und Recht
-- Jede Meldung: bg/de/en (t ≤ 90, d ≤ 220), body = JSON-Liste mit 2–3 Absätzen, Quellen src [{n,u}] nur mit tatsächlich gesehenen, datierten URLs; eigene Worte; Zitate nur wörtlich belegt mit Sprecher; Gerüchte nur gekennzeichnet.
+- Jede Meldung: bg/de/en (t ≤ 90, d ≤ 220), body = JSON-Liste mit 4–6 Absätzen, Quellen src [{n,u}] nur mit tatsächlich gesehenen, datierten URLs; eigene Worte; Zitate nur wörtlich belegt mit Sprecher; Gerüchte nur gekennzeichnet.
+- QUALITÄT VOR MENGE (Nedy 22.12.2026 – gilt vor allen Mengenvorgaben der einzelnen Aufgaben): Google schickt seit Ende Oktober kaum noch Leser, weil zu viele kurze, austauschbare Meldungen auf der Seite stehen. Ab sofort gilt für JEDE Meldung ohne Video:
+  · body mindestens 300 Wörter je Sprache (Absätze beginnend mit „[[“ zählen nicht). Meldungen unter 200 Wörtern werden automatisch nicht mehr von Google erfasst (build.py, THIN_WORDS) – sie sind verschenkte Arbeit.
+  · Ein eigener Absatz „Einordnung“: Hintergrund, Vorgeschichte und was das konkret für Leser in Deutschland bzw. Bulgarien bedeutet. Das ist der Mehrwert, den andere Seiten nicht haben – nie nur die Quelle nacherzählen.
+  · Mindestens zwei unabhängige Quellen, wo es sie gibt; nie den Aufbau eines einzelnen Quellartikels nachbauen.
+  · Lieber eine Meldung weniger als eine dünne: Reicht die Zeit nicht für die volle Zahl, die vorhandenen Meldungen vollständig ausarbeiten und die Zahl im Bericht nennen.
+  · Bevorzugt Themen mit Bezug zu Bulgarien und Deutschland zugleich (Bulgaren in Deutschland, Wirtschaft, Energie, Reisen, Recht zwischen beiden Ländern) – das ist TWNs Alleinstellungsmerkmal.
 - Pressekodex: Unschuldsvermutung, keine identifizierenden Details von Verdächtigen/Opfern, Verletzungen/Erkrankungen (auch bei Sportlern) nur nach offizieller Mitteilung von Person/Team/Verband, sachlich, ohne medizinische Spekulation.
 - time = Veröffentlichungszeit (HH:MM Berlin), NIE in der Zukunft.
 - Nichts wiederholen, was in den letzten Tagen schon auf der Seite steht: vor dem Schreiben die relevanten content/*.json lesen (mindestens content/<heute>*.json und content/<gestern>*.json, dazu die eigenen Rubrikdateien der letzten 7 Tage).
