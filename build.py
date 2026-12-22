@@ -635,6 +635,11 @@ def iso(it): return f"{it['date']}T{it['time']}:00{TZ}"
 # THIN_WORDS Wörtern Fließtext und ohne Video bleiben für Leser sichtbar, werden aber nicht indexiert
 # (noindex, follow) und stehen nicht in den Sitemaps. Auf 0 setzen, um die Regel abzuschalten.
 THIN_WORDS = 200
+# Maschinelle Übersetzungen (Nedy 22.12.2026): Seit dem Start von ES/TR am 27.10.2026 sind die Google-Klicks
+# eingebrochen; Google meldet über 30.000 Seiten „Gefunden – zurzeit nicht indexiert“. Die Übersetzungen
+# bleiben für Leser online, werden aber nicht indexiert, nicht per hreflang verknüpft und stehen nicht in
+# den Sitemaps. Leeres Tupel = wieder indexieren.
+NOINDEX_LANGS = tuple(lang_extra.EXTRA)
 def is_thin(it, l):
     if not THIN_WORDS or it.get('yt') or it.get('biz'): return False
     try:
@@ -675,6 +680,7 @@ def page(l, act, title, desc, canon, body, alternates=None, ld=None, og_type='we
     alts = ''
     if alternates:
         for al, url in alternates.items():
+            if al in NOINDEX_LANGS: continue
             alts += f'<link rel="alternate" hreflang="{al}" href="{SITE}{url}">'
         xd = alternates.get('en') or alternates.get('bg')
         if xd: alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{xd}">'
@@ -728,7 +734,7 @@ def page(l, act, title, desc, canon, body, alternates=None, ld=None, og_type='we
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="{"noindex, follow" if l in NOINDEX_LANGS else "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}">
 <meta name="tdm-reservation" content="1">
 <link rel="canonical" href="{SITE}{canon}">
 {alts}
@@ -3812,6 +3818,8 @@ def build():
         sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
         _lm_max = ''
         for url, alts, lm in urls[_i:_i + SM_CHUNK]:
+            if any(h == url for a, h in alts.items() if a in NOINDEX_LANGS) or any(url.startswith(pre(x)) for x in NOINDEX_LANGS): continue   # Übersetzungsseiten nicht in die Sitemap (22.12.2026)
+            alts = {a: h for a, h in alts.items() if a not in NOINDEX_LANGS}
             _xd = alts.get('en') or alts.get('bg')   # x-default wie in den Seiten-Köpfen (Nedy 29.10.2026)
             sm += f'  <url><loc>{SITE}{url}</loc><lastmod>{lm}</lastmod>' + ''.join(f'<xhtml:link rel="alternate" hreflang="{a}" href="{SITE}{h}"/>' for a, h in alts.items()) + (f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{_xd}"/>' if _xd else '') + '</url>\n'
             _lm_max = max(_lm_max, lm or '')
@@ -3828,7 +3836,7 @@ def build():
     _nn = 0
     for it in sorted(recent, key=lambda x: (x['date'], x['time']), reverse=True):   # neueste zuerst, max. 1000 URLs (Google-News-Sitemap-Grenze)
         for l in act:
-            if l in it and _nn < 1000 and not is_thin(it, l):
+            if l in it and _nn < 1000 and l not in NOINDEX_LANGS and not is_thin(it, l):
                 _nn += 1
                 ns += f'  <url><loc>{SITE}{art_url(it, l)}</loc><news:news><news:publication><news:name>TWN World News</news:name><news:language>{l}</news:language></news:publication><news:publication_date>{iso(it)}</news:publication_date><news:title>{e(it[l]["t"])}</news:title></news:news></url>\n'
     ns += '</urlset>\n'
