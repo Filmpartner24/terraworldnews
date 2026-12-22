@@ -55,7 +55,7 @@ ST = {
 }
 WD = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag']
 MO = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
-COUNTRIES = {'DE': 'Deutschland', 'BG': 'Bulgarien', 'US': 'USA', 'AT': 'Österreich', 'CH': 'Schweiz', 'GB': 'Großbritannien', 'FR': 'Frankreich',
+COUNTRIES = {'MY': 'Malaysia', 'CO': 'Kolumbien', 'VE': 'Venezuela', 'TH': 'Thailand', 'EC': 'Ecuador', 'MX': 'Mexiko', 'BD': 'Bangladesch', 'DO': 'Dominikanische Republik', 'PH': 'Philippinen', 'NP': 'Nepal', 'TW': 'Taiwan', 'NG': 'Nigeria', 'DE': 'Deutschland', 'BG': 'Bulgarien', 'US': 'USA', 'AT': 'Österreich', 'CH': 'Schweiz', 'GB': 'Großbritannien', 'FR': 'Frankreich',
              'NL': 'Niederlande', 'IT': 'Italien', 'ES': 'Spanien', 'GR': 'Griechenland', 'RO': 'Rumänien', 'TR': 'Türkei', 'RU': 'Russland',
              'UA': 'Ukraine', 'PL': 'Polen', 'SE': 'Schweden', 'IE': 'Irland', 'BE': 'Belgien', 'CZ': 'Tschechien', 'SG': 'Singapur', 'CN': 'China',
              'IN': 'Indien', 'JP': 'Japan', 'CA': 'Kanada', 'MK': 'Nordmazedonien', 'RS': 'Serbien', 'FI': 'Finnland', 'DK': 'Dänemark', 'NO': 'Norwegen',
@@ -193,6 +193,39 @@ def delta_txt(p, label):
     c = '#0a7d5a' if p >= 0 else '#d4161c'; arrow = '▲' if p >= 0 else '▼'
     return f'<font color="{c}">{arrow} {p:+.0f} %</font> <font color="#6b7280">{label}</font>'
 
+# Echte Leser vs. automatisierte Abrufe (Nedy 22.12.2026): Seit Ende Oktober kommen die meisten "Besuche" aus
+# China, Singapur, Malaysia und Hongkong – fast immer genau 1 Aufruf pro Besuch, ohne Verweisquelle, viel nachts.
+# Das ist das Muster von Crawlern/Bots. Damit die Berichte nicht täuschen, zeigen sie zusätzlich die Kernmärkte
+# und die Besuche über Suchmaschinen und soziale Netzwerke.
+CORE = ('DE', 'AT', 'CH', 'LI', 'BG')
+BOTLIKE = ('CN', 'SG', 'MY', 'HK')
+SEARCH = ('google', 'bing', 'duckduckgo', 'yahoo', 'ecosia', 'yandex', 'qwant', 'startpage', 'brave')
+SOCIAL = ('facebook', 'instagram', 't.co', 'x.com', 'twitter', 'tiktok', 'youtube', 'linkedin', 'telegram', 'whatsapp', 'reddit', 'threads', 'pinterest')
+
+def reader_stats(days):
+    core = botlike = search = social = 0
+    for d in days:
+        for c in d.get('countries') or []:
+            if c['k'] in CORE: core += c.get('visits', 0)
+            elif c['k'] in BOTLIKE: botlike += c.get('visits', 0)
+        for r in d.get('referers') or []:
+            k = (r.get('k') or '').lower()
+            if any(s in k for s in SEARCH): search += r.get('visits', 0)
+            elif any(s in k for s in SOCIAL): social += r.get('visits', 0)
+    return core, botlike, search, social
+
+def reader_row(days, total, prev_days=None, prev_label='zum Vortag'):
+    core, botlike, search, social = reader_stats(days)
+    pcore = reader_stats(prev_days)[0] if prev_days else None
+    return [Paragraph('Echte Leser – ohne automatisierte Abrufe', ST['h2']),
+            kpi_row([(fmt(core), 'Besuche DE · AT · CH · BG', delta_txt(pct(core, pcore), prev_label) if prev_days else ''),
+                     (fmt(search), 'über Suchmaschinen', ''),
+                     (fmt(social), 'über soziale Netzwerke', ''),
+                     (share(botlike, total), 'vermutlich Bots (CN · SG · MY · HK)', '')]),
+            Spacer(1, 2),
+            Paragraph('Die Gesamtzahl der Besuche enthält viele automatisierte Abrufe. Für die Entwicklung der Leserschaft zählen vor allem '
+                      'die Besuche aus den Kernmärkten und die Besuche über Suche und soziale Netzwerke.', ST['small'])]
+
 def table(head, rows, widths, num_cols=()):
     data = [[Paragraph(f'<font color="white"><b>{h}</b></font>', ST['cell']) for h in head]] + [[Paragraph(str(c), ST['cell']) for c in r] for r in rows]
     sty = [('BACKGROUND', (0, 0), (-1, 0), NAVY), ('LINEBELOW', (0, 0), (-1, -1), .4, LINE),
@@ -301,6 +334,7 @@ def daily(args):
                       (f1(day["views"] / day["visits"]) if day['visits'] else '–', 'Seiten pro Besuch', ''),
                       (fmt(wk['visits']) if wk else '–', f'Besuche {WD[(d - dt.timedelta(days=7)).weekday()][:2]}. Vorwoche',
                        delta_txt(pct(day['visits'], wk and wk['visits']), 'Veränderung'))]))
+    s += reader_row([day], day['visits'], [prev] if prev else None, 'zum Vortag')
     s += notes_flow(args.notes)
     if day.get('hours'):
         hv = sorted(day['hours'], key=lambda r: -r.get('visits', 0))[0]
@@ -329,6 +363,7 @@ def weekly(args):
                       (fmt(tw), 'Seitenaufrufe (Woche)', delta_txt(pct(tw, pw), 'zur Vorwoche')),
                       (fmt(round(tv / len(have))) if have else '–', 'Ø Besuche pro Tag', ''),
                       (f1(tw / tv) if tv else '–', 'Seiten pro Besuch', '')]))
+    s += reader_row(have, tv, haveP or None, 'zur Vorwoche')
     s += notes_flow(args.notes)
     labels = [f'{WD[(start + dt.timedelta(days=i)).weekday()][:2]} {(start + dt.timedelta(days=i)).strftime("%d.%m.")}' for i in range(7)]
     s.append(Paragraph('Besuche pro Tag – diese Woche und Vorwoche', ST['h2']))
