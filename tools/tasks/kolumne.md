@@ -2,6 +2,10 @@
 
 Nedy John Cross (Chefredakteur) schreibt ab Januar 2027 jeden Freitag eine Kolumne für TERRA WORLD NEWS – ein Meinungsbeitrag unter seinem Namen. Diese Aufgabe läuft donnerstags und SCHREIBT DIE KOLUMNE NICHT. Sie bereitet nur vor, damit Nedy am Freitag mit Claude schnell und gut schreiben kann. Nichts veröffentlichen.
 
+## Leitthema der Kolumne (Nedy 22.12.2026)
+Nedys Herzensthema und roter Faden der Kolumne: **Energie für Künstliche Intelligenz und Rechenzentren – und warum sie grün sein muss.** KI und Rechenzentren brauchen künftig enorm viel Strom; dieser Bedarf soll aus erneuerbaren Quellen (Wind, Sonne, Wasser, Speicher, Netze) gedeckt werden, damit die Umwelt nicht zusätzlich belastet wird – das ist gut für alle. Blickwinkel, die sich über die Wochen abwechseln: Strombedarf von KI und Rechenzentren in Zahlen (IEA, Bundesnetzagentur, ESO/ЕСО, EU-Kommission), Standorte von Rechenzentren in Deutschland und Bulgarien und ihr Energiebezug, Windkraft und Solar als Versorgung, Netze und Speicher, Abwärmenutzung, Verträge der großen Tech-Konzerne über grünen Strom, Chancen für Bulgarien als Standort, Nedys eigene Erfahrung aus über 20 Jahren Windenergie.
+- Mindestens 1 der 3 Vorschläge gehört jede Woche zu diesem Leitthema; für die erste Kolumne im Januar 2027 sind alle 3 Vorschläge aus diesem Leitthema.
+
 ## 1. Themenvorschläge (genau 3)
 - Aktuelle Themen der Woche, zu denen Nedy aus eigener Erfahrung etwas zu sagen hat. Seine Fachgebiete: Energie und Windenergie (seit 2004 in der Branche, 2007 einer der ersten Windparks Bulgariens bei Kavarna), Deutschland–Bulgarien (Wirtschaft, Bulgaren in Deutschland, Politik zwischen beiden Ländern), Film, Musik und Kultur, Medien und Journalismus.
 - Mindestens 1 Vorschlag aus Energie, mindestens 1 aus Deutschland–Bulgarien.

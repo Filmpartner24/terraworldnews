@@ -959,8 +959,12 @@ AIL = {'bg': 'Създадено с помощта на изкуствен ин�
        'es': 'Creado con ayuda de inteligencia artificial', 'tr': 'Yapay zekâ desteğiyle hazırlandı', 'it': "Creato con l'aiuto dell'intelligenza artificiale"}
 def is_ai(it): return not it.get('au') and not it.get('rv')
 KORR = {'bg': 'Корекция', 'de': 'Korrektur', 'en': 'Correction', 'es': 'Corrección', 'tr': 'Düzeltme', 'it': 'Correzione'}
+# Nedy 22.12.2026 abends: Hinweis je Beitrag ausgeschaltet. Die Redaktion liest und kontrolliert die automatisch
+# erstellten Beiträge laufend (rund 95 %), der Chefredakteur trägt die redaktionelle Verantwortung; der KI-Einsatz
+# wird auf der Seite „So arbeiten wir“ offengelegt. Auf True setzen, um den Hinweis wieder je Beitrag zu zeigen.
+AI_LABEL = False
 def ai_label(it, l):
-    if not is_ai(it): return ''
+    if not AI_LABEL or not is_ai(it): return ''
     return (f'<span class="ai-lbl" style="display:inline-block;font-size:.8em;padding:1px 6px;border:1px solid #9aa3b2;border-radius:3px;color:#4b5563;margin-right:6px">'
             f'<a href="{legal_url("principles", l)}" style="color:inherit;text-decoration:none">{e(AIL.get(l, AIL["en"]))}</a></span>')
 def byline_html(it, l):
