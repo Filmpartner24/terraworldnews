@@ -2174,3 +2174,26 @@ background:linear-gradient(135deg,color-mix(in srgb,var(--c1) 26%,#0a1030),color
 @media (prefers-reduced-motion:reduce){.utd::after,.utd-dot{animation:none}.utd{transition:none}}
 @media (max-width:900px){.utd{min-height:0;padding:150px 18px 32px;background-position:70% 0;background-size:auto 260px;background-color:#03060b}.utd::before{background:linear-gradient(0deg,#03060b 0%,rgba(3,6,11,.95) 52%,rgba(3,6,11,.2) 75%,rgba(3,6,11,0) 100%)}.utd-logo{max-width:380px}}
 @media (max-width:520px){.utd-intro{font-size:14.5px}.utd-tri span{font-size:11px}}
+
+/* FilmPartner24-Shorts (Startseite, unter „Im Fokus“, Nedy 23.12.2026) */
+.gp-fp .gp-head{align-items:center;gap:18px;background:linear-gradient(100deg,#050b24 0%,#1a0f2e 55%,#d4161c 100%)}
+.fp-logo{flex:0 0 auto;display:block;line-height:0}
+.fp-logo img{height:70px;width:auto;filter:drop-shadow(0 3px 10px rgba(0,0,0,.55))}
+.fp-hd{flex:1 1 auto;min-width:0}
+.fp-k{display:block;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#ff8a8d;margin-bottom:4px}
+.fp-sub{flex:0 0 auto;background:#d4161c;color:#fff;font-family:var(--label);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:14px;padding:10px 16px;border-radius:4px;text-decoration:none;white-space:nowrap}
+.fp-sub:hover{background:#b01217}
+.fp-panel{padding:22px 24px 18px}
+.fp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.fp-t{display:block;color:#fff;text-decoration:none}
+.fp-img{position:relative;display:block;aspect-ratio:9/16;border-radius:8px;overflow:hidden;background:#1e1a33;box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.fp-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.fp-t:hover .fp-img img{transform:scale(1.04)}
+.fp-img .ex-play{width:64px;height:64px;font-size:26px}
+.fp-t:hover .ex-play{transform:translate(-50%,-50%) scale(1.08)}
+.fp-sh{position:absolute;left:10px;top:10px;background:#d4161c;color:#fff;font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:3px}
+.fp-t h3{font-family:var(--head);font-size:18px;line-height:1.25;margin:12px 0 0;color:#fff;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.fp-t:hover h3{text-decoration:underline}
+.fp-note{margin:16px 0 0;color:#9aa3c0;font-size:12.5px}
+.bk2+.svc{margin-top:18px}
+@media (max-width:860px){.fp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.fp-panel{padding:16px 14px}.fp-logo img{height:50px}.gp-fp .gp-head{flex-wrap:wrap;padding:14px 16px}.fp-sub{font-size:13px;padding:8px 12px}.fp-t h3{font-size:16px}}

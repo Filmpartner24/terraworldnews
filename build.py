@@ -902,6 +902,30 @@ def ex_block(it, l, lab=None):
             f'<div class="ex-txt">{(f'<p class="ov-line">{e(T["ov"])}</p>' if T.get("ov") else "")}<h3><a href="{art_url(it, l)}">{e(T["t"])}</a></h3>{(f'<p class="sub-h">{e(T["st"])}</p>' if T.get("st") else "")}<p>{e(T["d"])}</p><a class="ex-more" href="{art_url(it, l)}">{e(EXB[l])}</a>'
             f'<span class="ex-cr">{vl}: {ch_html(ch)}</span></div></div></div></section>')
 
+# ---- FilmPartner24-Shorts (Nedy 23.12.2026): Kasten unter „Im Fokus“ mit den neuesten Shorts des Herausgebers.
+# Daten aus static/fp24/shorts.json (tools/fp24_shorts.py, stündlich); Bilder liegen bei uns, Klick öffnet YouTube.
+FP24_CH = 'https://www.youtube.com/@FilmPartner24'
+FP24U = {'bg': dict(k='От нашата къща', t='Най-новите Shorts', sub='▶ Абонирай се за канала', note='Предложение на FilmPartner24, издател на TERRA WORLD NEWS. Видеоклиповете се отварят в YouTube.'),
+         'de': dict(k='Aus unserem Haus', t='Neueste Shorts', sub='▶ Kanal abonnieren', note='Ein Angebot von FilmPartner24, dem Herausgeber von TERRA WORLD NEWS. Die Videos öffnen sich auf YouTube.'),
+         'en': dict(k='From our house', t='Latest Shorts', sub='▶ Subscribe to the channel', note='Brought to you by FilmPartner24, publisher of TERRA WORLD NEWS. Videos open on YouTube.'),
+         'es': dict(k='De nuestra casa', t='Últimos Shorts', sub='▶ Suscríbete al canal', note='Una oferta de FilmPartner24, editor de TERRA WORLD NEWS. Los vídeos se abren en YouTube.'),
+         'tr': dict(k='Kendi yapımımız', t='En yeni Shorts', sub='▶ Kanala abone ol', note='TERRA WORLD NEWS yayıncısı FilmPartner24’ün sunumudur. Videolar YouTube’da açılır.'),
+         'it': dict(k='Dalla nostra casa', t='Ultimi Shorts', sub='▶ Iscriviti al canale', note='Un’offerta di FilmPartner24, editore di TERRA WORLD NEWS. I video si aprono su YouTube.')}
+def fp24_block(l):
+    try: sh = json.load(open(os.path.join(HERE, 'static', 'fp24', 'shorts.json'), encoding='utf-8'))
+    except (FileNotFoundError, ValueError): return ''
+    sh = [x for x in sh if os.path.exists(os.path.join(HERE, 'static', 'fp24', x['id'] + '.jpg'))][:4]
+    if len(sh) < 3: return ''
+    u = FP24U.get(l, FP24U['en'])
+    tiles = ''.join(f'<a class="fp-t" href="https://www.youtube.com/shorts/{x["id"]}" target="_blank" rel="noopener">'
+                    f'<span class="fp-img"><img src="/fp24/{x["id"]}.jpg" width="360" height="640" alt="" loading="lazy" decoding="async">'
+                    f'<span class="ex-play" aria-hidden="true">▶</span><span class="fp-sh">Shorts</span></span><h3>{e(x["t"])}</h3></a>' for x in sh)
+    return (f'<section class="fpband gp gp-home gp-fp" aria-label="FilmPartner24 – {e(u["t"])}"><div class="gp-head">'
+            f'<a class="fp-logo" href="{FP24_CH}/shorts" target="_blank" rel="noopener"><img src="/assets/fp24-logo.png" width="117" height="70" alt="FilmPartner24"></a>'
+            f'<div class="fp-hd"><span class="fp-k">{e(u["k"])}</span><h2 class="gp-title">{e(u["t"])}</h2></div>'
+            f'<a class="fp-sub" href="{FP24_CH}?sub_confirmation=1" target="_blank" rel="noopener">{e(u["sub"])}</a></div>'
+            f'<div class="gp-panel fp-panel"><div class="fp-grid">{tiles}</div><p class="fp-note">{e(u["note"])}</p></div></section>')
+
 BYP = {'bg': 'Автор: {n}', 'de': 'Von {n}', 'en': 'By {n}'}
 def au_name(it, l):  # Autorin/Autor eines eigenen Artikels: "au" als Text oder {bg,de,en}
     a = it.get('au')
@@ -3354,7 +3378,8 @@ def build():
         _ft = sorted([it for it in items_l if (it.get('feat') or {}).get('until', '') >= latest['date'] >= it['date']], key=lambda x: (x['date'], x['time']), reverse=True)
         if _ft: exh += ex_block(_ft[0], l, LX({'bg': 'На фокус', 'de': 'Im Fokus', 'en': 'In focus', 'es': 'En el foco', 'tr': 'Odakta'})[l])
         popular = ''.join(f'<div class="rank"><span class="n">{i + 1}</span>{rthumb(it)}<a href="{art_url(it, l)}">{kick(it, l)}<h3>{e(it[l]["t"])}</h3></a></div>' for i, it in enumerate(most_read(items_l, l, latest['date'])))
-        body = bkh + disc_strip(l) + exh + svc_strip(l) + home_widgets(l) + (f'<section class="lead"><div class="lead-main"><a href="{art_url(lead, l)}">{plate(lead, l, eager=True)}</a>{kick(lead, l, e(u["lead"]) + " · ")}'
+        # Reihenfolge (Nedy 23.12.2026): Breaking News → Wetter/Kurse → TWN entdecken → Exklusiv/Im Fokus → FilmPartner24-Shorts
+        body = bkh + svc_strip(l) + disc_strip(l) + exh + fp24_block(l) + home_widgets(l) + (f'<section class="lead"><div class="lead-main"><a href="{art_url(lead, l)}">{plate(lead, l, eager=True)}</a>{kick(lead, l, e(u["lead"]) + " · ")}'
                 f'<a href="{art_url(lead, l)}"><h1>{e(lead[l]["t"])}</h1></a><p class="dek">{e(lead[l]["d"])}</p><span class="src">{u["src"]}: {e(SNAMES(lead["src"]))}</span></div>'
                 + (f'<div class="ranked rk-tabs"><input type="radio" name="rk" id="rk1" checked><input type="radio" name="rk" id="rk2"><h2 class="rh rk-h"><label for="rk1">{e(u["most"])}</label><label for="rk2">{e(MRU[l])}</label></h2><div class="rk-p rk-p1">{ranked}</div><div class="rk-p rk-p2">{popular}</div></div>' if popular else f'<div class="ranked"><h2 class="rh">{e(u["most"])}</h2>{ranked}</div>') + f'</section>{vband}{rails}')
         alts = {x: home(x) for x in act}
