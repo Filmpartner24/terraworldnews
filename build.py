@@ -941,7 +941,9 @@ try: REVIEW = json.load(open(os.path.join(HERE, 'authors', 'review.json'), encod
 except (FileNotFoundError, ValueError): REVIEW = {}
 RVP = {'bg': 'Проверено от', 'de': 'Geprüft von', 'en': 'Reviewed by', 'es': 'Revisado por', 'tr': 'Kontrol eden', 'it': 'Verificato da'}
 def reviewer_of(it):
-    k = it.get('rv') or (REVIEW.get('sections') or {}).get(it.get('s'))
+    # Seit 22.12.2026 (Nedy, Echtheit/EU-KI-Verordnung Art. 50 Abs. 4): „Geprüft von“ nur, wenn ein Mensch den Beitrag
+    # tatsächlich geprüft hat und das im Feld "rv" vermerkt ist – keine automatische Zuordnung nach Rubrik mehr.
+    k = it.get('rv')
     if not k or it.get('au'): return None   # eigene Artikel haben schon Autor/in
     return next((x for x in AUTHORS if x['key'] == k), None)
 def review_html(it, l):
@@ -950,12 +952,23 @@ def review_html(it, l):
     nm = r['name'].get(l) or r['name'].get('en') or r['name']['de']
     ph = f'<img src="{r["img"]}" alt="" width="24" height="24" loading="lazy" style="width:24px;height:24px;border-radius:50%;object-fit:cover;vertical-align:middle;margin:0 4px 0 2px">' if r.get('img') else ''
     return f'<span class="rv" style="display:inline-flex;align-items:center;gap:2px">{e(RVP.get(l, RVP["en"]))} <a class="au-link" href="{au_url(r, l)}" style="display:inline-flex;align-items:center">{ph}{e(nm)}</a></span>'
+# KI-Kennzeichnung (Nedy 22.12.2026, EU-KI-Verordnung Art. 50 Abs. 4 seit 02.08.2026): Beiträge, die automatisch und
+# ohne menschliche Prüfung erscheinen (kein Autor "au", kein Prüfvermerk "rv"), tragen einen sichtbaren Hinweis mit
+# Link zur Seite „So arbeiten wir“. Eigene Artikel der Redaktion und geprüfte Beiträge tragen ihn nicht.
+AIL = {'bg': 'Създадено с помощта на изкуствен интелект', 'de': 'Mit KI-Unterstützung erstellt', 'en': 'Created with AI assistance',
+       'es': 'Creado con ayuda de inteligencia artificial', 'tr': 'Yapay zekâ desteğiyle hazırlandı', 'it': "Creato con l'aiuto dell'intelligenza artificiale"}
+def is_ai(it): return not it.get('au') and not it.get('rv')
+KORR = {'bg': 'Корекция', 'de': 'Korrektur', 'en': 'Correction', 'es': 'Corrección', 'tr': 'Düzeltme', 'it': 'Correzione'}
+def ai_label(it, l):
+    if not is_ai(it): return ''
+    return (f'<span class="ai-lbl" style="display:inline-block;font-size:.8em;padding:1px 6px;border:1px solid #9aa3b2;border-radius:3px;color:#4b5563;margin-right:6px">'
+            f'<a href="{legal_url("principles", l)}" style="color:inherit;text-decoration:none">{e(AIL.get(l, AIL["en"]))}</a></span>')
 def byline_html(it, l):
     a = author_of(it)
     if not a:
-        if not CHIEF or it.get('au'): return e(byline(it, l))
+        if not CHIEF or it.get('au'): return ai_label(it, l) + e(byline(it, l))
         nm = au_txt(CHIEF, 'name', l)
-        return (au_av(CHIEF, l, nm) + f'<span class="au-tx">{e(UI[l]["by"])} · {e(RESP.get(l, RESP["en"]))}: '
+        return (ai_label(it, l) + au_av(CHIEF, l, nm) + f'<span class="au-tx">{e(UI[l]["by"])} · {e(RESP.get(l, RESP["en"]))}: '
                 f'<a class="au-link" href="{au_url(CHIEF, l)}">{e(nm)}</a></span>')
     lk = f'<a class="au-link" href="{au_url(a, l)}" rel="author">{e(au_name(it, l))}</a>'
     a2 = author2_of(it)
@@ -3700,6 +3713,11 @@ def build():
                 _bz = it['biz']
                 paras = biz_asof(_bz, l) + biz_kpis(_bz, l) + paras + biz_explain(_bz, l) + biz_tables(_bz, l)
             facts = f'<aside class="facts"><h2>{e(u["facts"])}</h2><ul>{LI(T["facts"])}</ul></aside>' if T.get('facts') else ''
+            # Korrekturhinweise (Nedy 22.12.2026): Feld "korr": [{"date":"YYYY-MM-DD","t":{"bg":…,"de":…,"en":…}}] – sichtbar unter dem Artikel
+            _kr = [k for k in (it.get('korr') or []) if isinstance(k, dict) and k.get('date') and (k.get('t') or {}).get(l)]
+            if _kr:
+                facts += (f'<aside class="korr" style="border-left:3px solid #d4161c;padding:6px 12px;margin:16px 0;background:#fdf3f3"><h2 style="font-size:1rem;margin:0 0 4px">{e(KORR.get(l, KORR["en"]))}</h2>'
+                          + ''.join(f'<p style="margin:4px 0"><b>{e(num_date(k["date"]))}:</b> {e(k["t"][l])}</p>' for k in _kr) + '</aside>')
             rel = [x for x in items_l if x['s'] == it['s'] and x is not it][:3]
             relh = f'<section class="rail" style="--c:{SEC_COLOR[it["s"]]}"><div class="rail-h"><h2>{e(u["more"])}</h2><a href="{sec_home(it["s"], l, it.get('sub'))}">{e(SEC[l][it["s"]][0])} →</a></div><div class="cards">{"".join(card(x, l) for x in rel)}</div></section>' if rel else ''
             body = (f'<article class="article"><a class="back" href="{sec_home(it["s"], l, it.get('sub'))}">← {e(SEC[l][it["s"]][0])}</a>{kick(it, l)}{(f'<p class="ov-line">{e(T["ov"])}</p>' if T.get("ov") else "")}<h1>{e(T["t"])}</h1>{(f'<p class="sub-h">{e(T["st"])}</p>' if T.get("st") else "")}<p class="dek">{e(T["d"])}</p>'
@@ -3739,9 +3757,11 @@ def build():
             tops = ''.join(f'<li>{e(t)}</li>' for t in (a['topics'].get(l) or a['topics'].get('en') or []))
             con = f'<p class="au-con"><b>{e(AU_CON[l])}:</b> <a href="mailto:{a["email"]}">{a["email"]}</a></p>' if a.get('email') else ''
             arts = f'<section class="au-arts"><h2>{e(AU_ART[l])}</h2><div class="cards">{"".join(card(x, l) for x in mine[:60])}</div></section>' if mine else ''
+            # Profile im Netz (Nedy 22.12.2026): "links": [{"n":"Wikipedia","u":"https://…"}] – sichtbar und als sameAs für Google
+            if a.get('links'): con += '<p class="au-links">' + ' · '.join(f'<a href="{e(x["u"])}" rel="me noopener" target="_blank">{e(x.get("n") or x["u"])}</a>' for x in a['links'] if x.get('u')) + '</p>'
             body = (f'<article class="author"><div class="au-head"><img class="au-ph" src="{a["img"]}" width="336" height="384" alt="{e(nm)}"><div><p class="au-k">{e(AU_T[l])}</p><h1>{e(nm)}</h1><p class="au-role">{e(rl)}</p>'
                     f'<p class="au-bio">{e(bio)}</p>{(f"<h2 class=au-th>{e(AU_TOP[l])}</h2><ul class=au-tops>{tops}</ul>") if tops else ""}{con}</div></div>{arts}</article>')
-            ld = {"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE + au_url(a, l), "inLanguage": l, "mainEntity": {"@type": "Person", "name": nm, "jobTitle": rl, "description": bio, "image": SITE + a['img'], "url": SITE + au_url(a, l), "knowsAbout": a['topics'].get(l) or a['topics'].get('en') or [], "worksFor": {"@id": SITE + "/#org"}}}
+            ld = {"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE + au_url(a, l), "inLanguage": l, "mainEntity": {"@type": "Person", "name": nm, "jobTitle": rl, "description": bio, "image": SITE + a['img'], "url": SITE + au_url(a, l), "knowsAbout": a['topics'].get(l) or a['topics'].get('en') or [], "worksFor": {"@id": SITE + "/#org"}, **({"sameAs": [x['u'] for x in a['links'] if x.get('u')]} if a.get('links') else {})}}
             write(au_url(a, l), page(l, act, f'{nm} – {rl} | TWN', bio[:155], au_url(a, l), body, aalts, ld, og_type='profile', issue=latest.get('issue', 1), date=latest['date'], og_img=a['img']))
             urls.append((au_url(a, l), aalts, (mine[0]['date'] if mine else latest['date'])))
         # ---- search index: inverted index sharded by token prefix (scales over years) + search page
