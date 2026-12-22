@@ -68,3 +68,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-12-17 – Vignette 2027: Österreich nur noch digital – so teuer wird die Fahrt nach Bulgarien – Entwurf
 - 2026-12-18 – Geschenk verkauft, Konto leer? So schützt du dich auf Kleinanzeigen, Vinted und OLX – Entwurf
 - 2026-12-21 – Geschenk umtauschen: Was in DE und BG gilt – und warum sich eine Reparatur jetzt lohnt – Entwurf
+- 2026-12-22 – Über die Feiertage weg? So schützt du die Wohnung vor Einbruch und Frost – in DE und BG – Entwurf
