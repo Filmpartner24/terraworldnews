@@ -22,6 +22,34 @@
     "img.alt": "El director de Anthropic, Dario Amodei (Foto de archivo)"
    }
   },
+  "berlin-bvg-fahrgastanzeigen-daisy-senat-2026-12-22-b1100": {
+   "L": {
+    "body": [
+     "El Senado de Berlín ha admitido deficiencias en las pantallas digitales de información a los pasajeros de la BVG. Así se desprende de la respuesta a una pregunta parlamentaria del diputado de la CDU Martin Pätzold. Según ella, el sistema DAISY tiene en parte más de 25 años de antigüedad.",
+     "DAISY contrasta las posiciones en tiempo real de los vehículos con un horario que la BVG solo puede modificar una vez al día. Por ello, las pantallas pueden mostrar viajes que no se realizan y omitir viajes que sí se realizan. En casos extremos, tras una avería repentina pasan varios días hasta que se muestra.",
+     "La disponibilidad técnica fue del 99,1 por ciento en 2025 y del 98,4 por ciento de enero a septiembre de 2026; el contrato exige un 97 por ciento. Solo se mide si los aparatos funcionan, no si los horarios son correctos. El 10 de noviembre DAISY sufrió una avería en toda la ciudad de 16.50 a 19.30 horas. Está previsto un nuevo sistema, pero el Senado no indicó ninguna fecha."
+    ],
+    "d": "El sistema DAISY tiene en parte más de 25 años de antigüedad y solo puede incorporar cambios de horario una vez al día. Está previsto un sustituto, pero no hay fecha.",
+    "t": "Berlín: el Senado admite deficiencias en las pantallas de información de la BVG"
+   },
+   "at": "2026-12-22T09:29Z",
+   "h": "373c269a2936",
+   "rev": [
+    "\"interpelación parlamentaria\" no corresponde a \"parlamentarische Anfrage\" (en Berlín: pregunta parlamentaria/consulta); \"Senado\" is acceptable for Berlin's Senat",
+    "\"tiene en parte más de 25 años\" is awkward; use \"tiene en parte más de 25 años de antigüedad\"",
+    "\"Gemessen wird dabei nur\" lost the link to the availability figures; \"Solo se mide\" is acceptable",
+    "\"16.50 a 19.30 horas\" should follow Spanish convention with a colon or period; kept as is"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Gráfico de portada de TERRA WORLD NEWS",
+    "kl": "Berlín"
+   }
+  },
   "berlin-rigaer-94-polizeieinsatz-27-festnahmen-2026-12-22-b0800": {
    "L": {
     "body": [
@@ -46,6 +74,59 @@
    "x": {
     "img.alt": "Imagen de portada de TERRA WORLD NEWS",
     "kl": "Berlín"
+   }
+  },
+  "bulgarien-haushalt-2027-verkuendet-2026-12-22-b1100": {
+   "L": {
+    "body": [
+     "El presupuesto estatal de Bulgaria para 2027 ha entrado en vigor: la ley se publicó en la edición de hoy, n.º 115, del Boletín Oficial, junto con los presupuestos del Fondo Nacional del Seguro de Salud (NZOK) y de la seguridad social estatal. La presidenta Iliana Yotova firmó el decreto de promulgación sin hacer uso de su derecho de veto, que la oposición había reclamado.",
+     "El Parlamento aprobó definitivamente el presupuesto hace unos diez días, tras casi 20 horas de debate. Según Economic.bg, prevé un déficit del 4,2 % del PIB, un límite de deuda de 44.300 millones de euros e inversiones de 6.000 millones de euros. El salario mínimo sube a 660 euros y las pensiones se ajustarán a partir del 1 de julio según la «regla suiza».",
+     "Según el informe, entre los cambios fiscales figuran un impuesto extraordinario único sobre los beneficios extraordinarios en seis sectores, un nuevo impuesto especial sobre los automóviles de combustión de más de 250 kW y un umbral de registro del IVA de 60.000 euros a partir del 1 de enero de 2027."
+    ],
+    "d": "La ley presupuestaria aparece en el Boletín Oficial de hoy, junto con los presupuestos del seguro de salud y de la seguridad social. La oposición había pedido el veto.",
+    "t": "Publicado el presupuesto búlgaro de 2027: la presidenta Yotova no ejerce el veto"
+   },
+   "at": "2026-12-22T09:29Z",
+   "h": "4884c685ee2c",
+   "rev": [
+    "'Sondersteuer auf Übergewinne' rendered as 'impuesto especial', which is the term for excise duty (Verbrauchsteuer) and creates confusion with the second tax; a windfall tax should be 'impuesto extrao",
+    "'Wirtschaftsleistung' rendered as 'producción económica'; the usual Spanish term is PIB"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "Gráfico de portada de TERRA WORLD NEWS"
+   }
+  },
+  "china-mobile-huawei-ascend-chips-auftrag-2026-12-22-b1100": {
+   "L": {
+    "body": [
+     "El grupo chino de telefonía móvil China Mobile quiere adquirir 52.160 tarjetas aceleradoras de IA por un valor de unos 26.660 millones de yuanes sin impuestos (unos 3.900 millones de dólares). Según un informe del portal tecnológico TechNode, los siete proveedores preseleccionados pertenecen al ecosistema de los chips de IA Ascend de Huawei.",
+     "Las cuotas previstas oscilan entre el 8,77 y el 21,05 por ciento; Zhejiang Huaqicomputing, filial de Dahua Technology, recibiría unos 3.690 millones de yuanes (12,28 por ciento). El precio por tarjeta bajó en torno a un diez por ciento respecto a la ronda de licitación de septiembre, hasta unos 510.900 yuanes.",
+     "Según el informe, China Mobile quiere invertir en 2027 más de 100.000 millones de yuanes en capacidad de cómputo."
+    ],
+    "d": "El pedido está valorado en unos 26.660 millones de yuanes (unos 3.900 millones de dólares). Los siete proveedores seleccionados son todos socios de la plataforma de chips Ascend de Huawei.",
+    "t": "China Mobile adjudica 52.160 aceleradores de IA, todos del entorno Ascend de Huawei"
+   },
+   "at": "2026-12-22T09:29Z",
+   "flag": [
+    "Zahlen fehlen oder weichen ab: 66, 69, 9"
+   ],
+   "h": "5ee69b42df7a",
+   "rev": [
+    "Teaser: 'Alle sieben' rendered as 'Los siete', losing 'todos/all'",
+    "Teaser: 'Auftrag' is a procurement order, 'pedido' is acceptable, so no change; only the omitted 'all' was fixed"
+   ],
+   "rev_dbg": [
+    2,
+    1,
+    0
+   ],
+   "x": {
+    "img.alt": "Gráfico de portada de TERRA WORLD NEWS"
    }
   },
   "daad-cyberangriff-daten-abgeflossen-2026-12-22-b0800": {
@@ -74,6 +155,53 @@
     "img.alt": "Edificio principal del DAAD en Bonn (Foto de archivo)"
    }
   },
+  "eberl-stern-der-liga-watzke-macher-2026-12-22-b1100": {
+   "L": {
+    "body": [
+     "Max Eberl, director deportivo del Bayern de Múnich, será distinguido como «Estrella de la Liga» y Hans-Joachim Watzke como «Artífice del Año». Los premios se entregarán el 30 de enero de 2027 en la gala del fútbol alemán, en el Deutsches Theater de Múnich. El discurso de homenaje a Eberl correrá a cargo de Hans Meyer y el dedicado a Watzke, a cargo de Matthias Sammer.",
+     "Eberl declaró: «Los homenajes en el fútbol nunca pertenecen a personas individuales, sino a equipos y clubes enteros».",
+     "El ex seleccionador nacional Joachim Löw recibirá un premio honorífico y Stefan Effenberg el premio de televisión. Guido Buchwald y Pierre Littbarski serán homenajeados como «Embajadores del Fútbol Alemán»."
+    ],
+    "d": "El director deportivo del Bayern y el directivo del Dortmund serán homenajeados el 30 de enero en la gala del fútbol alemán en Múnich. Joachim Löw también recibe un premio.",
+    "t": "Eberl, «Estrella de la Liga», y Watzke, «Artífice del Año»"
+   },
+   "at": "2026-12-22T09:29Z",
+   "h": "e0ac4b915148",
+   "rev": [
+    "\"Macher des Jahres\" rendered as \"Hombre del Año\", which loses the meaning (doer/driving force)",
+    "\"Laudatio\" left untranslated; \"discurso de homenaje\" is more natural",
+    "Awkward repeated \"a cargo de\" in the laudatio sentence"
+   ],
+   "rev_dbg": [
+    3,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Imagen de portada de TERRA WORLD NEWS"
+   }
+  },
+  "gaethje-sherdog-kaempfer-des-jahres-2026-12-22-b1100": {
+   "L": {
+    "body": [
+     "El portal de MMA Sherdog ha elegido a Justin Gaethje Peleador del Año 2026. El jurado de redacción, formado por doce miembros, se decidió por unanimidad por el estadounidense.",
+     "En enero, en UFC 324, Gaethje derrotó a Paddy Pimblett por decisión unánime y se hizo con el título interino del peso ligero. En junio, en UFC Freedom 250, en la Casa Blanca, y como claro desfavorito, venció a Ilia Topuria, hasta entonces invicto: el rincón de Topuria se rindió tras el cuarto asalto y Gaethje se convirtió en campeón indiscutible.",
+     "Ambos combates fueron premiados como «Pelea de la Noche». Sobre Topuria, Gaethje dijo: «He's very good … My liver still hurts right now»."
+    ],
+    "d": "El jurado de doce miembros del portal especializado eligió por unanimidad al campeón de peso ligero de UFC. En 2026, Gaethje derrotó a Paddy Pimblett e Ilia Topuria.",
+    "t": "Sherdog elige a Justin Gaethje Peleador del Año 2026 de MMA"
+   },
+   "at": "2026-12-22T09:29Z",
+   "h": "45566945ab4a",
+   "rev_dbg": [
+    2,
+    0,
+    0
+   ],
+   "x": {
+    "img.alt": "Gráfico de portada de TERRA WORLD NEWS"
+   }
+  },
   "klopp-bilanz-dfb-team-kein-traumlos-2026-12-22-b0800": {
    "L": {
     "body": [
@@ -98,6 +226,33 @@
    ],
    "x": {
     "img.alt": "Signal Iduna Park en Dortmund (Foto de archivo)"
+   }
+  },
+  "kretschmer-afd-verbotsverfahren-falscher-weg-2026-12-22-b1100": {
+   "L": {
+    "body": [
+     "El primer ministro de Sajonia, Michael Kretschmer (CDU), se ha pronunciado contra un proceso de ilegalización de la AfD. Un procedimiento así sería el camino equivocado, dijo a la agencia alemana de noticias dpa. «El trato histérico hacia este partido populista de derechas le ha beneficiado y no perjudicado», afirmó Kretschmer.",
+     "Según sus propias palabras, también rechaza los grupos de trabajo para examinar una ilegalización, así como las normas con las que un primer ministro regional de la AfD sería excluido de la Conferencia de Ministros Presidentes. En relación con el procedimiento en curso, dijo: «Hay razones por las que el Tribunal Administrativo de Colonia aún no ha decidido sobre el conjunto del partido».",
+     "Kretschmer se pronunció en el debate sobre un examen conjunto de la Federación y los Länder, que el Bundesrat impulsó el 18 de diciembre con los votos de doce de los 16 Länder. Con vistas a las próximas elecciones federales, Kretschmer dijo: «Todavía tenemos por delante dos buenos años»."
+    ],
+    "d": "El primer ministro de Sajonia rechaza también los grupos de trabajo sobre una posible ilegalización. Considera contraproducente la forma en que se ha tratado hasta ahora a la AfD.",
+    "t": "Kretschmer considera que un proceso de ilegalización de la AfD es el camino equivocado"
+   },
+   "at": "2026-12-22T09:29Z",
+   "h": "572d86dcdf02",
+   "rev": [
+    "\"Deutsche Presse-Agentur\" is a proper name (dpa); the draft's \"agencia Deutsche Presse-Agentur\" is redundant, so it is changed to the established form \"la agencia alemana de noticias dpa\"",
+    "Inconsistent use of \"primer ministro\" and \"Ministros-Presidentes\" for Ministerpräsident; made consistent",
+    "Unnatural literal rendering \"buenos dos años de tiempo\"",
+    "\"Ein solches Verfahren sei...\" rendered as conditional \"sería\", which is acceptable but better with an explicit \"según dijo\" marker"
+   ],
+   "rev_dbg": [
+    4,
+    3,
+    0
+   ],
+   "x": {
+    "img.alt": "Gráfico de portada de TERRA WORLD NEWS"
    }
   },
   "nordkorea-kim-plenum-atomstreitkraefte-ausbau-2026-12-22-b0800": {
@@ -173,6 +328,63 @@
    ],
    "x": {
     "img.alt": "Gráfico de portada TERRA WORLD NEWS"
+   }
+  },
+  "staatsschulden-q3-2807-milliarden-2026-12-22-b1100": {
+   "L": {
+    "body": [
+     "La deuda del conjunto del sector público ascendió en el tercer trimestre de 2026 a 2.807.100 millones de euros. Esto supone 52.600 millones de euros, o un 1,9 por ciento, más que a finales de junio, según informó la Oficina Federal de Estadística a partir de resultados provisionales.",
+     "La deuda del Gobierno federal fue de 1.950.400 millones de euros, un aumento de 43.300 millones de euros o del 2,3 por ciento. Los fondos especiales crecieron con fuerza: el de infraestructuras y neutralidad climática un 20,0 por ciento, hasta 58.700 millones de euros, y el del Ejército alemán un 11,0 por ciento, hasta 57.200 millones de euros.",
+     "Los estados federados alcanzaron 650.300 millones de euros (un 0,6 por ciento más) y los municipios 206.400 millones de euros (un 2,6 por ciento más). La deuda de los estados aumentó más en Mecklemburgo-Pomerania Occidental (un 9,8 por ciento), Brandenburg y Hamburg; en Sajonia, Baja Sajonia y el Sarre disminuyó."
+    ],
+    "d": "La deuda del conjunto del sector público aumentó a finales de septiembre en 52.600 millones de euros respecto al trimestre anterior. La mayor parte del incremento corresponde al Gobierno federal.",
+    "t": "La deuda pública sube en el tercer trimestre a 2.807.100 millones de euros"
+   },
+   "at": "2026-12-22T09:29Z",
+   "flag": [
+    "Zahlen fehlen oder weichen ab: 1, 3, 4, 6"
+   ],
+   "h": "d6653a2477bc",
+   "rev": [
+    "Headline: '2.807,1 millones de millones de euros' is wrong; the Spanish convention is '2.807.100 millones de euros'",
+    "Untranslated 'Bundeswehr' (should be 'Ejército alemán' / 'Fuerzas Armadas alemanas')",
+    "German state names left untranslated: Sachsen -> Sajonia, Niedersachsen -> Baja Sajonia (Mecklenburg-Vorpommern -> Mecklemburgo-Pomerania Occidental)",
+    "'Saarland' -> 'Sarre' (established Spanish name)",
+    "Headline says 'deuda pública' while 'Staatsschulden' is correct, but its length must stay ≤ 90 characters"
+   ],
+   "rev_dbg": [
+    5,
+    4,
+    0
+   ],
+   "x": {
+    "img.alt": "Gráfico de portada de TERRA WORLD NEWS"
+   }
+  },
+  "trump-eisenkot-mar-a-lago-treffen-2026-12-22-b1100": {
+   "L": {
+    "body": [
+     "El presidente de EE. UU., Donald Trump, recibirá el martes al nuevo primer ministro de Israel, Gadi Eisenkot, en su residencia de Mar-a-Lago, en Palm Beach (Florida). Según Al Jazeera, la reunión está prevista para las 17:00 hora local (23:00 hora de Europa Central) y no estará abierta a la prensa. Eisenkot sustituyó a Benjamin Netanyahu en el cargo el 10 de diciembre.",
+     "Según el informe, en el orden del día figuran el acuerdo de ayuda de 38.000 millones de dólares a diez años, firmado en 2016 y que expira en septiembre de 2028, las ventas de armas previstas por casi 7.000 millones de dólares, la guerra de EE. UU. e Israel contra Irán, Gaza, un posible acercamiento a Arabia Saudí y los planes para 3.028 viviendas en asentamientos de Cisjordania.",
+     "Trump declaró el 3 de noviembre que había acordado con Netanyahu poner fin a la ayuda anual a finales de 2026 y añadió que se ayudaría a Israel si necesitara ayuda. Aaron David Miller, antiguo negociador estadounidense para Oriente Medio y miembro de la Fundación Carnegie, dijo que nunca había visto las relaciones entre ambos países sometidas a una presión tan fuerte como ahora."
+    ],
+    "d": "Es el primer encuentro en persona desde que Eisenkot asumió el cargo el 10 de diciembre. Se esperan conversaciones sobre la ayuda militar de EE. UU., la guerra con Irán y Gaza.",
+    "t": "Trump recibe hoy en Mar-a-Lago al primer ministro israelí Eisenkot"
+   },
+   "at": "2026-12-22T09:29Z",
+   "h": "817875547dd7",
+   "rev": [
+    "Tense error: 'recibirá' (future) in body vs. headline 'hoy'. Acceptable, but 'Es el primer encuentro' fine; 'tan presionadas' is unnatural wording",
+    "Hedge 'según el informe' became vague 'Según la información' (German: laut dem Bericht, i.e. Al Jazeera)"
+   ],
+   "rev_dbg": [
+    2,
+    2,
+    0
+   ],
+   "x": {
+    "img.alt": "La residencia de Trump, Mar-a-Lago, en Palm Beach (Foto de archivo)",
+    "kl": "EE. UU."
    }
   },
   "unwetterwarnung-regen-sturm-19-bezirke-2026-12-22-b0800": {
