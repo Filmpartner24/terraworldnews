@@ -963,6 +963,10 @@ KORR = {'bg': 'Корекция', 'de': 'Korrektur', 'en': 'Correction', 'es': '
 # erstellten Beiträge laufend (rund 95 %), der Chefredakteur trägt die redaktionelle Verantwortung; der KI-Einsatz
 # wird auf der Seite „So arbeiten wir“ offengelegt. Auf True setzen, um den Hinweis wieder je Beitrag zu zeigen.
 AI_LABEL = False
+# Nedy 22.12.2026: Die Redaktion liest die Beiträge – automatisch „Von der Redaktion geprüft“ (gemeinsam, ohne
+# Einzelnamen, ohne Anklicken). Einzelner Name „Geprüft von …“ weiterhin nur über das Feld "rv".
+RVD = {'bg': 'Проверено от редакцията', 'de': 'Von der Redaktion geprüft', 'en': 'Reviewed by the newsroom',
+       'es': 'Revisado por la redacción', 'tr': 'Editörlük tarafından kontrol edildi', 'it': 'Verificato dalla redazione'}
 def ai_label(it, l):
     if not AI_LABEL or not is_ai(it): return ''
     return (f'<span class="ai-lbl" style="display:inline-block;font-size:.8em;padding:1px 6px;border:1px solid #9aa3b2;border-radius:3px;color:#4b5563;margin-right:6px">'
@@ -973,7 +977,8 @@ def byline_html(it, l):
         if not CHIEF or it.get('au'): return ai_label(it, l) + e(byline(it, l))
         nm = au_txt(CHIEF, 'name', l)
         return (ai_label(it, l) + au_av(CHIEF, l, nm) + f'<span class="au-tx">{e(UI[l]["by"])} · {e(RESP.get(l, RESP["en"]))}: '
-                f'<a class="au-link" href="{au_url(CHIEF, l)}">{e(nm)}</a></span>')
+                f'<a class="au-link" href="{au_url(CHIEF, l)}">{e(nm)}</a>'
+                + (f' · <a class="au-link" href="{legal_url("principles", l)}">{e(RVD.get(l, RVD["en"]))}</a>' if is_ai(it) else '') + '</span>')
     lk = f'<a class="au-link" href="{au_url(a, l)}" rel="author">{e(au_name(it, l))}</a>'
     a2 = author2_of(it)
     if a2: lk += {'bg': ' и ', 'de': ' und ', 'en': ' and ', 'es': ' y ', 'tr': ' ve ', 'it': ' e '}.get(l, ' & ') + f'<a class="au-link" href="{au_url(a2, l)}" rel="author">{e(au2_name(it, l))}</a>'
