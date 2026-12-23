@@ -55,7 +55,7 @@ def main():
         n = 0
         for x in new:
             if n >= MAX_RUN or done_today + n >= MAX_DAY: break
-            cap = f"{x['t']}\n\n{x['d']}\n\n🔗 Full story: link in bio · terraworldnews.com" + "\n\n#news #worldnews #terraworldnews"
+            cap = f"{x['d']}\n\n🔗 Full story: link in bio · terraworldnews.com" + "\n\n#news #worldnews #terraworldnews"
             try:
                 c = call(f'{API}/{uid}/media', {'image_url': x['img'], 'caption': cap[:2200], 'access_token': tok})
                 for _ in range(10):   # warten, bis Instagram das Bild verarbeitet hat
