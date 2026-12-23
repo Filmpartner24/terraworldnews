@@ -30,7 +30,7 @@ def fix(m):
     return f'<enclosure url="{SITE}{j}" type="image/jpeg"' if j else m.group(0)
 
 n = 0
-for f in glob.glob(os.path.join(OUT, '**', 'social.xml'), recursive=True):
+for f in glob.glob(os.path.join(OUT, '**', 'social*.xml'), recursive=True):
     s = open(f, encoding='utf-8').read()
     t = re.sub(r'<enclosure url="' + re.escape(SITE) + r'([^"]+)" type="image/webp"', fix, s)
     if t != s: open(f, 'w', encoding='utf-8').write(t); n += 1

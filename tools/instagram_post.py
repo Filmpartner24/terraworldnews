@@ -11,7 +11,7 @@ Höchstens MAX_RUN Posts pro Lauf und MAX_DAY pro Tag."""
 import datetime, json, os, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FEED = os.path.join(HERE, 'out', 'en', 'social.xml')
+FEED = os.path.join(HERE, 'out', 'en', 'social-ig.xml')
 STATE = os.path.expanduser('~/.cache/twn/instagram-posted.json')   # über actions/cache von Lauf zu Lauf
 API = 'https://graph.instagram.com/v21.0'
 MAX_RUN, MAX_DAY = 2, 8

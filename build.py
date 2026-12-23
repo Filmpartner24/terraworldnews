@@ -3854,14 +3854,17 @@ def build():
             rss_items += f'<item><title>{e(it[l]["t"])}</title><link>{SITE}{art_url(it, l)}</link><guid>{SITE}{art_url(it, l)}</guid><pubDate>{format_datetime(dt)}</pubDate><category>{e(SEC[l][it["s"]][0])}</category><description>{e(it[l]["d"])}</description></item>'
         write(pre(l) + 'rss.xml', f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>TWN – World News ({l.upper()})</title><link>{SITE}{home(l)}</link><description>{e(u["desc_home"])}</description><language>{l}</language>{rss_items}</channel></rss>')
         # ---- Social-Feed (Nedy 23.12.2026): nur ausgewählte Beiträge für Facebook & Co. (Aufmacher, Exklusiv, hervorgehoben) – automatisches Posten über IFTTT/Buffer
-        soc = [it for it in sorted(items_l, key=lambda x: (x['date'], x['time']), reverse=True)
-               if it.get('img') and (it.get('lead') or it.get('ex') or it.get('feat') or it.get('featfilm'))][:20]
-        soc_items = ''.join(
+        # Breaking News (Nedy 23.12.2026): je Ausgabe die Top-Meldung (pos 1) – nur social.xml (Facebook, Threads); social-ig.xml (Instagram/Zapier) ohne Breaking, damit das Gratis-Kontingent reicht
+        def _soc_pick(brk):
+            return [it for it in sorted(items_l, key=lambda x: (x['date'], x['time']), reverse=True)
+                    if it.get('img') and (it.get('lead') or it.get('ex') or it.get('feat') or it.get('featfilm') or (brk and it.get('brk') and it.get('pos') == 1 and (it['date'], it['time']) >= ('2026-12-23', '18:30')))][:20]   # ältere Breaking nicht nachträglich (sonst postet IFTTT alle auf einmal)
+        def _soc_items(soc): return ''.join(
             f'<item><title>{e(it[l]["t"])}</title><link>{SITE}{art_url(it, l)}</link><guid>{SITE}{art_url(it, l)}</guid>'
             f'<pubDate>{format_datetime(datetime.datetime.fromisoformat(iso(it)))}</pubDate><description>{e(it[l]["t"] + chr(10) + chr(10) + it[l]["d"] + ("" if it["img"].get("own") else chr(10) + chr(10) + "📷 " + (it["img"].get("art") or "Wikimedia Commons") + " / Wikimedia Commons" + (", " + it["img"]["lic"] if it["img"].get("lic") else "")))}</description>'   # Bildnachweis im Text, damit er bei Instagram (Zapier) mitkommt
             f'<enclosure url="{SITE}{e(it["img"]["f"])}" type="image/{"webp" if it["img"]["f"].endswith(".webp") else "jpeg"}" length="0"/>'
             f'<media:credit>{e("TERRA WORLD NEWS" if it["img"].get("own") else ("Photo: " + (it["img"].get("art") or "Wikimedia Commons") + " / Wikimedia Commons" + (", " + it["img"]["lic"] if it["img"].get("lic") else "")))}</media:credit></item>' for it in soc)   # Bildnachweis für Instagram-Text (CC BY/BY-SA verlangt Namensnennung)
-        write(pre(l) + 'social.xml', f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>TERRA WORLD NEWS ({l.upper()})</title><link>{SITE}{home(l)}</link><description>{e(u["desc_home"])}</description><language>{l}</language>{soc_items}</channel></rss>')
+        for _fn, _brk in (('social.xml', True), ('social-ig.xml', False)):
+            write(pre(l) + _fn, f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>TERRA WORLD NEWS ({l.upper()})</title><link>{SITE}{home(l)}</link><description>{e(u["desc_home"])}</description><language>{l}</language>{_soc_items(_soc_pick(_brk))}</channel></rss>')
 
     # ---- 404 page (needed so that missing files return 404 and the archive function can step in)
     l0 = 'bg' if 'bg' in act else act[0]
