@@ -3193,7 +3193,8 @@ ORG = {"@type": "NewsMediaOrganization", "@id": SITE + "/#org", "name": "TERRA W
        "parentOrganization": {"@type": "Organization", "name": "FILMPARTNER 24 EOOD", "legalName": "„ФИЛМПАРТНЕР 24“ ЕООД", "url": "https://filmpartner24.com/", "vatID": "BG208477411"},
        "founder": {"@type": "Person", "name": "Nedy John Cross", "url": "https://nedyjcross.com/"},
        "publishingPrinciples": SITE + "/redaktsionni-printsipi", "correctionsPolicy": SITE + "/redaktsionni-printsipi#korekcii",
-       "email": "media@filmpartner24.com", "areaServed": "Worldwide", "knowsLanguage": ["bg", "de", "en", "tr", "es", "it"]}
+       "email": "media@filmpartner24.com", "areaServed": "Worldwide", "knowsLanguage": ["bg", "de", "en", "tr", "es", "it"],
+       "sameAs": ["https://www.youtube.com/@TERRAWORLDNEWS"]}   # offizielle TWN-Profile (Nedy 23.12.2026) – FilmPartner24-Kanäle nicht hier, nur beim Herausgeber
 
 TICKER = {}
 GTRL = {'bg': 'Трейлъри към ревютата', 'de': 'Trailer zu den Reviews', 'en': 'Review trailers'}
