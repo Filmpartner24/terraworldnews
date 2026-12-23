@@ -57,6 +57,10 @@ jobs:
         env:
           TWN_IMAGES_EXTERNAL: ${{ secrets.R2_ACCESS_KEY_ID != '' && '1' || '0' }}   # Fotos kommen aus R2 → zählen nicht zur Dateigrenze
         run: PYTHONHASHSEED=1 python3 build.py
+      - name: JPEG-Bilder für Instagram-Feed (social.xml)
+        if: ${{ steps.build.outcome == 'success' }}
+        continue-on-error: true
+        run: python3 tools/social_jpg.py
       - name: Fotos nach R2 (bilder.terraworldnews.com) und aus dem Paket nehmen, wenn alle geprüft
         if: ${{ steps.build.outcome == 'success' }}
         env:
