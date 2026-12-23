@@ -3857,7 +3857,8 @@ def build():
         # Breaking News (Nedy 23.12.2026): je Ausgabe die Top-Meldung (pos 1) – nur social.xml (Facebook, Threads); social-ig.xml (Instagram/Zapier) ohne Breaking, damit das Gratis-Kontingent reicht
         # Mehr Artikel (Nedy 24.12.2026): je Tagesausgabe die 5 wichtigsten Meldungen (Reihenfolge der Ausgabe = höchste Uhrzeit zuerst),
         # über den Tag verteilt freigegeben – Platz 1 sofort, dann je eine zu den Breaking-Ausgaben 08:00, 11:00, 15:30, 18:30 (keine Post-Flut am Morgen)
-        _now = _bd.datetime.now(_bz.ZoneInfo('Europe/Berlin')).strftime('%Y-%m-%d %H:%M')
+        import datetime as _sdt, zoneinfo as _szi
+        _now = _sdt.datetime.now(_szi.ZoneInfo('Europe/Berlin')).strftime('%Y-%m-%d %H:%M')
         _slots = ('00:00', '08:00', '11:00', '15:30', '18:30')
         _daily = {}
         for it in sorted([x for x in items_l if not x.get('brk') and x.get('img') and x['date'] >= '2026-12-24'], key=lambda x: x['time'], reverse=True):
