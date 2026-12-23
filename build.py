@@ -767,11 +767,16 @@ def page(l, act, title, desc, canon, body, alternates=None, ld=None, og_type='we
   <footer>
     <div><a href="{home(l)}" class="brand-s"><img src="/assets/twn-logo2-480.webp" srcset="/assets/twn-logo2-480.webp 480w, /assets/twn-logo2-960.webp 960w" sizes="240px" width="480" height="133" alt="TWN – TERRA WORLD NEWS" loading="lazy"></a>{e(u['foot'])}<br>{e(u['publisher'])}<br><span class="wxcredit">{e(WXT[l])} · <a href="https://api.met.no/" rel="noopener nofollow" target="_blank">api.met.no</a></span></div>
     <nav><a href="{legal_url('about', l)}">{e(u['about'])}</a><a href="{legal_url('imprint', l)}">{e(u['imprint'])}</a><a href="{legal_url('privacy', l)}">{e(u['privacy'])}</a><a href="{legal_url('principles', l)}">{e(u['principles'])}</a><a href="{pre(l)}rss.xml">{e(u['rss'])}</a><a class="g-pref" href="https://google.com/preferences/source?q=terraworldnews.com" rel="noopener" target="_blank">{e(GPREF[l])}</a></nav>
+    <nav class="social" aria-label="Social Media">{SOCIAL_LINKS}</nav>
   </footer>
 </div>
 <script src="/assets/terra.{ASSET_V['terra.js']}.js" defer></script>
 </body>
 </html>'''
+
+# Offizielle TWN-Profile (Nedy 23.12.2026) – Footer-Links und sameAs im ORG-JSON-LD
+SOCIAL = [("X", "https://x.com/terraworldnews_"), ("Facebook", "https://www.facebook.com/profile.php?id=61595166179249"), ("Instagram", "https://www.instagram.com/terraworldnews/"), ("YouTube", "https://www.youtube.com/@TERRAWORLDNEWS"), ("TikTok", "https://www.tiktok.com/@terraworldnews")]
+SOCIAL_LINKS = ''.join(f'<a href="{u}" rel="me noopener" target="_blank">{n}</a>' for n, u in SOCIAL)
 
 def SN(x): return x['n'] if isinstance(x, dict) else x
 def SNAMES(xs, n=3):   # Listen/Teaser: höchstens 3 Quellen, je max. 60 Zeichen (Nedy 31.10.2026 – „Quellen ewig lang“); vollständige Liste im Artikel
@@ -3194,7 +3199,7 @@ ORG = {"@type": "NewsMediaOrganization", "@id": SITE + "/#org", "name": "TERRA W
        "founder": {"@type": "Person", "name": "Nedy John Cross", "url": "https://nedyjcross.com/"},
        "publishingPrinciples": SITE + "/redaktsionni-printsipi", "correctionsPolicy": SITE + "/redaktsionni-printsipi#korekcii",
        "email": "media@filmpartner24.com", "areaServed": "Worldwide", "knowsLanguage": ["bg", "de", "en", "tr", "es", "it"],
-       "sameAs": ["https://www.youtube.com/@TERRAWORLDNEWS", "https://www.facebook.com/profile.php?id=61595166179249", "https://www.tiktok.com/@terraworldnews", "https://www.instagram.com/terraworldnews/"]}   # offizielle TWN-Profile (Nedy 23.12.2026) – FilmPartner24-Kanäle nicht hier, nur beim Herausgeber
+       "sameAs": [u for _, u in SOCIAL]}   # offizielle TWN-Profile (Nedy 23.12.2026) – FilmPartner24-Kanäle nicht hier, nur beim Herausgeber
 
 TICKER = {}
 GTRL = {'bg': 'Трейлъри към ревютата', 'de': 'Trailer zu den Reviews', 'en': 'Review trailers'}
