@@ -1,9 +1,7 @@
 name: FilmPartner24-Shorts
 # Prüft stündlich, ob auf youtube.com/@FilmPartner24 neue Shorts erschienen sind (Nedy 23.12.2026).
 # Bei neuen Shorts: Daten nach static/fp24 und Startseite neu bauen und veröffentlichen.
-on:
-  schedule:
-    - cron: '41 * * * *'
+on:   # stündlicher Abruf ausgeschaltet (Nedy 23.12.2026: Shorts-Kasten von der Startseite entfernt)
   workflow_dispatch:
 permissions:
   contents: write

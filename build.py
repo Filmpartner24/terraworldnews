@@ -3378,8 +3378,9 @@ def build():
         _ft = sorted([it for it in items_l if (it.get('feat') or {}).get('until', '') >= latest['date'] >= it['date']], key=lambda x: (x['date'], x['time']), reverse=True)
         if _ft: exh += ex_block(_ft[0], l, LX({'bg': 'На фокус', 'de': 'Im Fokus', 'en': 'In focus', 'es': 'En el foco', 'tr': 'Odakta'})[l])
         popular = ''.join(f'<div class="rank"><span class="n">{i + 1}</span>{rthumb(it)}<a href="{art_url(it, l)}">{kick(it, l)}<h3>{e(it[l]["t"])}</h3></a></div>' for i, it in enumerate(most_read(items_l, l, latest['date'])))
-        # Reihenfolge (Nedy 23.12.2026): Breaking News → Wetter/Kurse → TWN entdecken → Exklusiv/Im Fokus → FilmPartner24-Shorts
-        body = bkh + svc_strip(l) + disc_strip(l) + exh + fp24_block(l) + home_widgets(l) + (f'<section class="lead"><div class="lead-main"><a href="{art_url(lead, l)}">{plate(lead, l, eager=True)}</a>{kick(lead, l, e(u["lead"]) + " · ")}'
+        # Reihenfolge (Nedy 23.12.2026): Breaking News → Wetter/Kurse → TWN entdecken → Exklusiv/Im Fokus
+        # FilmPartner24-Shorts wieder entfernt (Nedy 23.12.2026: TWN bleibt seriös und neutral, keine Vermischung mit FilmPartner24)
+        body = bkh + svc_strip(l) + disc_strip(l) + exh + home_widgets(l) + (f'<section class="lead"><div class="lead-main"><a href="{art_url(lead, l)}">{plate(lead, l, eager=True)}</a>{kick(lead, l, e(u["lead"]) + " · ")}'
                 f'<a href="{art_url(lead, l)}"><h1>{e(lead[l]["t"])}</h1></a><p class="dek">{e(lead[l]["d"])}</p><span class="src">{u["src"]}: {e(SNAMES(lead["src"]))}</span></div>'
                 + (f'<div class="ranked rk-tabs"><input type="radio" name="rk" id="rk1" checked><input type="radio" name="rk" id="rk2"><h2 class="rh rk-h"><label for="rk1">{e(u["most"])}</label><label for="rk2">{e(MRU[l])}</label></h2><div class="rk-p rk-p1">{ranked}</div><div class="rk-p rk-p2">{popular}</div></div>' if popular else f'<div class="ranked"><h2 class="rh">{e(u["most"])}</h2>{ranked}</div>') + f'</section>{vband}{rails}')
         alts = {x: home(x) for x in act}

@@ -28,9 +28,6 @@ jobs:
       - name: Music video cards (Nedy 26.10.2026)
         run: python3 tools/video_card.py
       - run: python3 tools/fetch_images.py
-      - name: FilmPartner24-Shorts (Startseite, Nedy 23.12.2026)
-        continue-on-error: true
-        run: python3 tools/fp24_shorts.py
       - name: Commit
         id: commit
         run: |
