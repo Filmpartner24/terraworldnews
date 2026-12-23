@@ -775,7 +775,7 @@ def page(l, act, title, desc, canon, body, alternates=None, ld=None, og_type='we
 </html>'''
 
 # Offizielle TWN-Profile (Nedy 23.12.2026) – Footer-Links und sameAs im ORG-JSON-LD
-SOCIAL = [("X", "https://x.com/terraworldnews_"), ("Facebook", "https://www.facebook.com/profile.php?id=61595166179249"), ("Instagram", "https://www.instagram.com/terraworldnews/"), ("YouTube", "https://www.youtube.com/@TERRAWORLDNEWS"), ("TikTok", "https://www.tiktok.com/@terraworldnews")]
+SOCIAL = [("X", "https://x.com/terraworldnews_"), ("Facebook", "https://www.facebook.com/profile.php?id=61595166179249"), ("Facebook EN", "https://www.facebook.com/profile.php?id=61597994820164"), ("Facebook BG", "https://www.facebook.com/profile.php?id=61597652355218"), ("Threads", "https://www.threads.com/@terraworldnews"),("Instagram", "https://www.instagram.com/terraworldnews/"), ("YouTube", "https://www.youtube.com/@TERRAWORLDNEWS"), ("TikTok", "https://www.tiktok.com/@terraworldnews")]
 SOCIAL_LINKS = ''.join(f'<a href="{u}" rel="me noopener" target="_blank">{n}</a>' for n, u in SOCIAL)
 
 def SN(x): return x['n'] if isinstance(x, dict) else x
