@@ -91,6 +91,28 @@ jobs:
           done
           [ "$ok" = 1 ] || exit 1
           git tag -f deployed HEAD && git push -f -q origin refs/tags/deployed || echo "::warning::Tag deployed nicht gesetzt"
+      - name: Restore Instagram log
+        if: ${{ steps.build.outcome == 'success' }}
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/twn/instagram-posted.json
+          key: ig-posted-${{ github.run_id }}
+          restore-keys: ig-posted-
+      - name: Instagram (neue Beiträge aus /en/social.xml, Nedy 23.12.2026)
+        if: ${{ steps.build.outcome == 'success' }}
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 tools/instagram_post.py
+      - name: Save Instagram log
+        if: ${{ always() && steps.build.outcome == 'success' }}
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.cache/twn/instagram-posted.json
+          key: ig-posted-${{ github.run_id }}
       - name: Restore Bing submission log
         if: ${{ steps.build.outcome == 'success' }}
         continue-on-error: true

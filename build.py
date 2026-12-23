@@ -3859,8 +3859,9 @@ def build():
         soc_items = ''.join(
             f'<item><title>{e(it[l]["t"])}</title><link>{SITE}{art_url(it, l)}</link><guid>{SITE}{art_url(it, l)}</guid>'
             f'<pubDate>{format_datetime(datetime.datetime.fromisoformat(iso(it)))}</pubDate><description>{e(it[l]["d"])}</description>'
-            f'<enclosure url="{SITE}{e(it["img"]["f"])}" type="image/{"webp" if it["img"]["f"].endswith(".webp") else "jpeg"}" length="0"/></item>' for it in soc)
-        write(pre(l) + 'social.xml', f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>TERRA WORLD NEWS ({l.upper()})</title><link>{SITE}{home(l)}</link><description>{e(u["desc_home"])}</description><language>{l}</language>{soc_items}</channel></rss>')
+            f'<enclosure url="{SITE}{e(it["img"]["f"])}" type="image/{"webp" if it["img"]["f"].endswith(".webp") else "jpeg"}" length="0"/>'
+            f'<media:credit>{e("TERRA WORLD NEWS" if it["img"].get("own") else ("Photo: " + (it["img"].get("art") or "Wikimedia Commons") + " / Wikimedia Commons" + (", " + it["img"]["lic"] if it["img"].get("lic") else "")))}</media:credit></item>' for it in soc)   # Bildnachweis für Instagram-Text (CC BY/BY-SA verlangt Namensnennung)
+        write(pre(l) + 'social.xml', f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>TERRA WORLD NEWS ({l.upper()})</title><link>{SITE}{home(l)}</link><description>{e(u["desc_home"])}</description><language>{l}</language>{soc_items}</channel></rss>')
 
     # ---- 404 page (needed so that missing files return 404 and the archive function can step in)
     l0 = 'bg' if 'bg' in act else act[0]
