@@ -2028,7 +2028,9 @@ def utd_banner(l):
 def film_extras(l, its, day0, cat=None):
     """(oben, mitte, nach Festivals) für die Film-Seite."""
     Z = FZU[l]
-    top = film_grid(l, cat) + ('' if cat else utd_banner(l))
+    # Hervorgehobener Film-Beitrag (Nedy 23.12.2026, z. B. Nachruf): "featfilm": {"until": "JJJJ-MM-TT"} → großer Kasten ganz oben
+    _fx = sorted([x for x in (FILM.get('hist') or []) + list(its) if x.get(l) and (x.get('featfilm') or {}).get('until', '') >= str(day0)[:10] >= x.get('date', '9')], key=lambda x: (x['date'], x['time']), reverse=True)
+    top = film_grid(l, cat) + ('' if cat else (ex_block(_fx[0], l, (_fx[0].get('featfilm') or {}).get('lab', {}).get(l)) if _fx else '') + utd_banner(l))
     if cat:
         mid = ''
         if cat == 'f_fest': top += film_pe(l, day0, big=True)
