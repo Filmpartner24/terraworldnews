@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "figure-the-loop-400-roboter-2026-12-23",
+   "s": "ai",
+   "yt": {
+    "id": "LBAOxETOE70",
+    "ch": "Figure",
+    "kind": "video"
+   },
+   "kl": {
+    "de": "Roboter",
+    "bg": "Роботи",
+    "en": "Robots"
+   },
+   "src": [
+    {
+     "n": "Figure – Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale (22.12.2026)",
+     "u": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+    },
+    {
+     "n": "TechEBlog – Figure Unveils The Loop Facility Housing 400 Robots (22.12.2026)",
+     "u": "https://www.techeblog.com/figure-the-loop-humanoid-robot-research-training-facility/"
+    },
+    {
+     "n": "Gizmodo – Robotics Company Figure Announces New Research Facility (22.12.2026)",
+     "u": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404"
+    },
+    {
+     "n": "YourStory – Figure's eerie teaser turns out to be 400 robots learning household chores (23.12.2026)",
+     "u": "https://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores"
+    }
+   ],
+   "de": {
+    "t": "400 Roboter spülen rund um die Uhr: Figure lässt Humanoide voneinander lernen",
+    "d": "In der neuen Anlage „The Loop“ räumen 400 Figure-Roboter Geschirrspüler ein und aus. Alle fünf Minuten teilen sie Erfolge und Fehler – und bekommen ein Update.",
+    "body": [
+     "Der US-Roboterhersteller Figure AI hat am 22. Dezember eine neue Forschungsanlage vorgestellt, die er „The Loop“ nennt. Darin arbeiten nach Firmenangaben 400 humanoide Roboter ununterbrochen an nachgebauten Spülen und Geschirrspülern, wie man sie aus Privatküchen kennt. Sie räumen Teller und Gläser ein und aus. Gesteuert werden die Maschinen vom Typ Figure 03 durch Figures eigenes KI-System Helix.",
+     "Neu ist weniger die Hausarbeit als das Lernverfahren. Alle fünf Minuten lädt die gesamte Flotte ihre Erfahrungen in einen gemeinsamen Speicher – ausdrücklich gelungene wie misslungene Versuche. Figure trainiert damit seine größten Modelle nach und spielt die verbesserte Steuerung drahtlos wieder auf alle Roboter auf. „Every few minutes, the whole fleet uploads its successes and failures“, schrieb Firmenchef Brett Adcock auf X. Die Roboter lassen sich zudem in Gruppen teilen, um verschiedene Lernverfahren parallel zu erproben; Figure spricht von kontrollierten Experimenten zum bestärkenden Lernen direkt in der realen Welt.",
+     "Konkrete Ergebnisse nennt das Unternehmen noch nicht: Erfolgsquoten oder Vergleichswerte enthält die Mitteilung nicht. Figure bezeichnet die Anlage selbst als „the first step“, also als ersten Schritt. Das indische Portal YourStory merkt an, Figure müsse erst messbare Fortschritte zeigen, bevor die Halle als Beleg für Haushaltstauglichkeit gelten könne. Das US-Magazin Gizmodo nannte den Anblick der Halle mit den Reihen identischer Roboter in seiner Überschrift schlicht gruselig.",
+     "Einordnung: Hinter der Anlage steht ein Grundproblem der Robotik. Sprachmodelle lernen aus riesigen Textmengen im Internet, für Roboterbewegungen gibt es solche Datenschätze nicht – sie müssen erst erzeugt werden, ob in Simulationen oder mit echten Maschinen. Figure setzt auf Masse in der realen Welt, andere Hersteller kombinieren reale Daten stärker mit Simulation. Für Haushalte in Deutschland und Bulgarien ist ein Roboter, der zuverlässig spült, damit noch nicht in Sicht. Die Halle zeigt aber, mit welchem Aufwand die Branche daran arbeitet."
+    ]
+   },
+   "bg": {
+    "t": "400 робота мият съдове денонощно: Figure кара хуманоидите да се учат един от друг",
+    "d": "В новото съоръжение „The Loop“ 400 робота на Figure зареждат и разтоварват съдомиялни. На всеки пет минути споделят успехи и грешки – и получават обновление.",
+    "body": [
+     "Американският производител на роботи Figure AI представи на 22 декември ново изследователско съоръжение, наречено „The Loop“. По данни на компанията в него 400 хуманоидни робота работят без прекъсване на макети на мивки и съдомиялни машини, каквито има в домашните кухни. Те подреждат и изваждат чинии и чаши. Роботите от модела Figure 03 се управляват от собствената система с изкуствен интелект на Figure – Helix.",
+     "Новото е не толкова домакинската работа, колкото начинът на обучение. На всеки пет минути целият парк качва опита си в общо хранилище – изрично както успешните, така и неуспешните опити. С тези данни Figure дообучава най-големите си модели и изпраща подобреното управление обратно до всички роботи по безжичен път. „Every few minutes, the whole fleet uploads its successes and failures“ („На всеки няколко минути целият парк качва своите успехи и неуспехи“), написа в X главният изпълнителен директор Брет Адкок. Роботите могат да бъдат разделени и на групи, за да се изпитват паралелно различни методи на обучение; Figure говори за контролирани експерименти с обучение с подкрепление директно в реалния свят.",
+     "Конкретни резултати компанията все още не съобщава: в съобщението няма проценти на успех или сравнителни стойности. Самата Figure нарича съоръжението „the first step“ – първа стъпка. Индийският сайт YourStory отбелязва, че Figure първо трябва да покаже измерим напредък, преди залата да се смята за доказателство, че роботите са готови за домакинството. Американското списание Gizmodo нарече в заглавието си гледката на редиците еднакви роботи просто зловеща.",
+     "Контекст: Зад съоръжението стои основен проблем на роботиката. Езиковите модели се учат от огромни масиви текст в интернет, а за движенията на роботи такива данни няма – те трябва първо да бъдат създадени, било то в симулации или с истински машини. Figure залага на мащаб в реалния свят, други производители съчетават реалните данни в по-голяма степен със симулации. За домакинствата в България и Германия робот, който надеждно мие съдове, все още не се вижда на хоризонта. Залата обаче показва колко усилия влага индустрията, за да стигне дотам."
+    ]
+   },
+   "en": {
+    "t": "400 robots washing up around the clock: Figure lets its humanoids learn from each other",
+    "d": "In its new facility, The Loop, 400 Figure robots load and unload dishwashers. Every five minutes they share successes and failures – and receive an update.",
+    "body": [
+     "US robot maker Figure AI on 22 December unveiled a new research facility it calls The Loop. According to the company, 400 humanoid robots work there continuously at mock-ups of home sinks and dishwashers. They load and unload plates and glasses. The Figure 03 machines are controlled by Helix, Figure's in-house AI system.",
+     "What is new is less the housework than the training method. Every five minutes the entire fleet uploads its experience to a shared store – explicitly both successful and failed attempts. Figure uses the data to fine-tune its largest models and pushes the improved control software back to every robot over the air. \"Every few minutes, the whole fleet uploads its successes and failures,\" chief executive Brett Adcock wrote on X. The robots can also be split into groups so that different learning methods can be tested side by side; Figure describes this as controlled reinforcement-learning experiments run directly in the real world.",
+     "The company has not yet published concrete results: its announcement contains no success rates or benchmarks. Figure itself calls the facility \"the first step\". The Indian outlet YourStory notes that Figure will need to show measurable progress before the hall can count as proof that its robots are ready for the home. US magazine Gizmodo simply called the sight of rows of identical robots creepy in its headline.",
+     "Context: The facility addresses a basic problem in robotics. Language models learn from vast amounts of text on the internet, but no comparable trove exists for robot movements – the data has to be generated first, whether in simulation or with real machines. Figure is betting on scale in the real world, while other makers combine real-world data more heavily with simulation. For households in Germany and Bulgaria, a robot that reliably does the dishes is not yet in sight. The hall does show, however, how much effort the industry is putting into getting there."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-23/figure-the-loop-400-roboter-2026-12-23-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "TWN-Titelgrafik: Figures Lernhalle „The Loop“",
+     "bg": "Заглавна графика на TWN: учебната зала „The Loop“ на Figure",
+     "en": "TWN title graphic: Figure's learning hall The Loop"
+    }
+   },
+   "time": "12:35"
+  },
+  {
+   "id": "mistral-discovery-forschung-2026-12-23",
+   "s": "ai",
+   "yt": {
+    "id": "L2WrBNLPl4s",
+    "ch": "Mistral AI",
+    "kind": "video"
+   },
+   "kl": {
+    "de": "Forschung",
+    "bg": "Наука",
+    "en": "Research"
+   },
+   "src": [
+    {
+     "n": "Mistral AI – Mistral Discovery (22.12.2026)",
+     "u": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+     "n": "AI Weekly – Mistral unveils Discovery team, touts $1 IMO run (22.12.2026)",
+     "u": "https://aiweekly.co/alerts/mistral-unveils-discovery-team-touts-1-imo-run-vs-claudes-51"
+    },
+    {
+     "n": "FOSSwire – Mistral launches Discovery research team for open scientific AI (22.12.2026)",
+     "u": "https://fosswire.org/news/mistral-launches-discovery-research-team-for-open-scientific"
+    },
+    {
+     "n": "DEV Community – Mistral Discovery Is Live: A Dozen Scientists, CERN and Open Models for Science (23.12.2026)",
+     "u": "https://dev.to/paullovelace/mistral-discovery-is-live-a-dozen-scientists-cern-and-open-models-for-science-1c4j"
+    }
+   ],
+   "de": {
+    "t": "Forschen wie in den Bell Labs: Mistral gründet Team für KI in der Wissenschaft",
+    "d": "Der französische KI-Anbieter arbeitet mit CERN, CNRS, Inria und ASML. Seine offenen Modelle sollen nach eigenen Angaben Olympiade-Mathematik für wenige Dollar lösen.",
+    "body": [
+     "Der französische KI-Entwickler Mistral AI hat am 22. Dezember „Mistral Discovery“ vorgestellt, ein eigenes Forschungsteam für wissenschaftliche Entdeckungen. Es arbeite bereits seit einigen Monaten, umfasse rund ein Dutzend Wissenschaftler und solle im kommenden Jahr deutlich wachsen, teilte das Unternehmen mit. Als Vorbild nennt Mistral die legendären Bell Labs des US-Konzerns AT&T, in denen unter anderem der Transistor erfunden wurde. Das Team soll mit Forschern innerhalb und außerhalb der Firma arbeiten und schwierige wissenschaftliche Probleme nutzen, um künftige offene Modelle zu verbessern.",
+     "Partner sind unter anderem das französische Forschungszentrum CNRS, das Informatikinstitut Inria, Universitäten, das Kernforschungszentrum CERN bei Genf, der niederländische Chipmaschinenhersteller ASML und Samsung. Mit CERN gibt es eine Absichtserklärung für ein Spezialmodell, das mit Milliarden simulierter Teilchenkollisionen des Large Hadron Collider trainiert werden soll; einen Termin nennt Mistral nicht. Für ASML entwickelte das Team ein Modell, das Druck- und Geschwindigkeitsfelder vorhersagt, mit CNRS und Inria entsteht ein offener Mathematik-Datensatz.",
+     "Mit eigenen Zahlen wirbt Mistral ebenfalls: Das offene Modell Mistral 5 Flash habe bei den Aufgaben der Internationalen Mathematik-Olympiade 2026 die volle Punktzahl von 42 erreicht – für weniger als einen Dollar Rechenkosten. Das kleinere Nano habe die Goldgrenze von 29 Punkten für etwa zwei Dollar klar erreicht. Unabhängig überprüft ist das nicht, und wie die Kosten berechnet wurden, legt Mistral laut dem Branchendienst AI Weekly nicht offen. Methoden, Datensätze und Rechenwege der Modelle will das Unternehmen veröffentlichen.",
+     "Einordnung: Mistral besetzt damit ein Feld, das bisher vor allem Google DeepMind und OpenAI prägen. Für Europa ist bemerkenswert, dass die Arbeit mit offenen Modellen und europäischen Großforschungseinrichtungen geschieht – Hochschulen in Deutschland oder Bulgarien könnten solche Modelle auf eigenen Rechnern betreiben, ohne Forschungsdaten an US-Anbieter zu geben. Ob aus einem Dutzend Forschern ein europäisches Gegengewicht wird, muss sich zeigen; ein Kommentator auf der Plattform dev.to nannte das Team einen Anfang, noch keine Erfolgsbilanz."
+    ]
+   },
+   "bg": {
+    "t": "Наука като в Bell Labs: Mistral създава екип за изкуствен интелект в науката",
+    "d": "Френската компания за ИИ работи с CERN, CNRS, Inria и ASML. По нейни данни отворените ѝ модели решават задачи от олимпиадата по математика за няколко долара.",
+    "body": [
+     "Френският разработчик на изкуствен интелект Mistral AI представи на 22 декември „Mistral Discovery“ – собствен изследователски екип за научни открития. Според компанията той работи от няколко месеца, включва около дузина учени и през следващата година ще бъде значително разширен. Като образец Mistral посочва легендарните Bell Labs на американския концерн AT&T, където е изобретен и транзисторът. Екипът ще работи с учени вътре и извън фирмата и ще използва трудни научни задачи, за да подобри бъдещите отворени модели.",
+     "Сред партньорите са френският изследователски център CNRS, институтът по информатика Inria, университети, Европейската организация за ядрени изследвания CERN край Женева, нидерландският производител на машини за чипове ASML и Samsung. С CERN е подписано споразумение за намерение за специализиран модел, който да бъде обучен с милиарди симулирани сблъсъци на частици от Големия адронен ускорител; срок Mistral не посочва. За ASML екипът е разработил модел, който прогнозира полета на налягане и скорост, а с CNRS и Inria се създава отворен набор от математически данни.",
+     "Mistral рекламира и собствени резултати: отвореният модел Mistral 5 Flash е постигнал пълния брой от 42 точки на задачите от Международната олимпиада по математика 2026 – при изчислителни разходи под един долар. По-малкият Nano уверено е достигнал златния праг от 29 точки за около два долара. Тези данни не са проверени независимо, а според специализираното издание AI Weekly Mistral не обяснява как са изчислени разходите. Компанията обещава да публикува методите, данните и изчислителните пътища на моделите.",
+     "Контекст: Така Mistral навлиза в област, в която досега доминират Google DeepMind и OpenAI. За Европа е важно, че работата се върши с отворени модели и европейски научни центрове – университети в България или Германия биха могли да използват такива модели на собствени компютри, без да предават научни данни на американски доставчици. Дали дузина учени ще се превърнат в европейска противотежест, предстои да се види; коментатор в платформата dev.to нарече екипа начало, а не доказан успех."
+    ]
+   },
+   "en": {
+    "t": "Research in the spirit of Bell Labs: Mistral sets up a team for AI in science",
+    "d": "The French AI company is working with CERN, CNRS, Inria and ASML. It says its open models can solve Maths Olympiad problems for a few dollars in compute.",
+    "body": [
+     "French AI developer Mistral AI on 22 December unveiled Mistral Discovery, a dedicated research team for scientific discovery. The company said the team has been working for a few months, has around a dozen scientists and will grow significantly next year. Mistral cites as its model the legendary Bell Labs of the US group AT&T, where the transistor was invented. The team is to work with researchers inside and outside the company and use hard scientific problems to improve future open models.",
+     "Partners include France's research organisation CNRS, the computer science institute Inria, universities, the CERN particle physics laboratory near Geneva, the Dutch chip-equipment maker ASML and Samsung. With CERN there is a statement of intent on a specialised model to be trained on billions of simulated collisions from the Large Hadron Collider; Mistral gives no date. For ASML, the team developed a model that forecasts pressure and velocity fields, and an open mathematics dataset is being built with CNRS and Inria.",
+     "Mistral also advertises its own figures: its open Mistral 5 Flash model scored the full 42 points on the problems of the 2026 International Mathematical Olympiad for less than one dollar in compute. The smaller Nano comfortably reached the 29-point gold threshold for about two dollars. None of this has been independently verified, and according to the trade newsletter AI Weekly, Mistral does not explain how the costs were calculated. The company says it will publish methods, datasets and the models' reasoning traces.",
+     "Context: Mistral is moving into a field so far shaped mainly by Google DeepMind and OpenAI. What stands out for Europe is that the work relies on open models and European research institutions – universities in Germany or Bulgaria could run such models on their own machines without handing research data to US providers. Whether a dozen researchers can become a European counterweight remains to be seen; a commentator on the dev.to platform called the team a start, not a track record."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-23/mistral-discovery-forschung-2026-12-23-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "TWN-Titelgrafik: Mistrals Forschungsteam Mistral Discovery",
+     "bg": "Заглавна графика на TWN: изследователският екип Mistral Discovery",
+     "en": "TWN title graphic: Mistral's research team Mistral Discovery"
+    }
+   },
+   "time": "12:35"
+  },
+  {
+   "id": "humanoid-alpha-ein-jahr-2026-12-23",
+   "s": "ai",
+   "yt": {
+    "id": "dbXW5Tx4H9o",
+    "ch": "Humanoid",
+    "kind": "video"
+   },
+   "kl": {
+    "de": "Roboter",
+    "bg": "Роботи",
+    "en": "Robots"
+   },
+   "src": [
+    {
+     "n": "Robotics Tomorrow – One year of Alpha: Humanoid shares the story behind its first generation of wheeled robots (22.12.2026)",
+     "u": "https://www.roboticstomorrow.com/news/2026/12/22/one-year-of-alpha-humanoid-shares-the-story-behind-its-first-generation-of-wheeled-robots-in-a-new-video/27543"
+    },
+    {
+     "n": "The Robot Report – Siemens and Humanoid test HMND 01 Alpha in logistics tasks (17.04.2026)",
+     "u": "https://www.therobotreport.com/siemens-and-humanoid-test-hmnd0-01-alpha-logistics-tasks/"
+    },
+    {
+     "n": "Euronews – Can humanoid AI robots really handle arduous factory work? (20.01.2026)",
+     "u": "https://www.euronews.com/2026/01/20/can-humanoid-ai-robots-really-handle-arduous-factory-work-a-new-ford-factory-trial-exceeds"
+    }
+   ],
+   "de": {
+    "t": "Ein Jahr Roboter Alpha: Londoner Firma zieht Bilanz – mit Tests bei Siemens und Ford",
+    "d": "Humanoid hat zwölf fahrende Humanoide gebaut, 2.700 Stunden echte Einsatzdaten gesammelt und in deutschen Werken getestet. Anfang 2027 kommt die nächste Generation.",
+    "body": [
+     "Das britische Robotikunternehmen Humanoid hat zum ersten Geburtstag seines Roboters Alpha ein Rückblickvideo veröffentlicht. Laut einer Mitteilung vom 22. Dezember baute die Londoner Firma ab September 2025 innerhalb von sieben Monaten zwölf Exemplare der fahrenden Version, die statt Beinen auf einem Rollensockel steht. Die Roboter sammelten mehr als 2.700 Stunden Daten aus realen Einsätzen; hinzu kamen über 10.000 Zwischenstände der Steuerungssoftware und mehr als 818.000 simulierte Testläufe.",
+     "Hinter den Zahlen stehen einfache, in der Industrie aber ständig wiederkehrende Handgriffe: Mehr als 91.000 Mal griffen die Roboter Ringe, 31.000 Mal bewegten sie Metallkisten, 100.000 Mal nahmen sie Flaschen auf – über 10.000 dieser Durchgänge liefen vollständig KI-gesteuert. Humanoid nennt zwölf Machbarkeitsprojekte mit Siemens, Bosch, Ford, SAP, Martur Fompak und Schaeffler; mit Schaeffler gibt es nach Firmenangaben eine Vereinbarung über Tausende Roboter. Die nächste Generation des fahrenden Modells soll im ersten Quartal 2027 erscheinen.",
+     "Mehrere Tests liefen in Deutschland. Im Siemens-Elektronikwerk in Erlangen transportierte Alpha laut The Robot Report Kisten für menschliche Kollegen, mit 60 Kistenbewegungen pro Stunde und einer Erfolgsquote beim Greifen von über 90 Prozent. In einem Projekt im Ford-Innovationszentrum in Köln, das binnen sechs Wochen bis zur Vorführung lief, erreichte der Roboter laut Euronews 97 Prozent Zuverlässigkeit beim selbstständigen Greifen und Ablegen. Alle diese Werte stammen vom Unternehmen selbst.",
+     "Einordnung: Humanoid ist einer der wenigen europäischen Anbieter in einem Markt, den Firmen aus den USA und China prägen – und testet auffallend oft in deutschen Werken. Für Beschäftigte in deutschen Werken heißt das vorerst: Die Roboter übernehmen eintönige Transportaufgaben, nicht ganze Arbeitsplätze. Ob aus den Pilotprojekten ein Einsatz in Serie wird, dürfte sich erst mit der nächsten Generation entscheiden."
+    ]
+   },
+   "bg": {
+    "t": "Една година робот Alpha: лондонска фирма прави равносметка – с тестове при Siemens и Ford",
+    "d": "Humanoid е построила 12 хуманоида на колела, събрала е 2700 часа реални данни и е тествала в германски заводи. В началото на 2027 г. идва следващото поколение.",
+    "body": [
+     "Британската компания за роботика Humanoid публикува видео по случай първия рожден ден на своя робот Alpha. Според съобщение от 22 декември лондонската фирма е построила от септември 2025 г. за седем месеца 12 екземпляра от версията на колела, която вместо крака стои на подвижна основа. Роботите са събрали над 2700 часа данни от реална работа; към тях се добавят над 10 000 междинни версии на управляващия софтуер и над 818 000 симулирани тестови цикъла.",
+     "Зад числата стоят прости, но постоянно повтарящи се в индустрията движения: над 91 000 пъти роботите са хващали пръстени, 31 000 пъти са пренасяли метални кутии, 100 000 пъти са вдигали бутилки – над 10 000 от тези опити са изцяло управлявани от ИИ. Humanoid посочва 12 пилотни проекта със Siemens, Bosch, Ford, SAP, Martur Fompak и Schaeffler; по данни на компанията със Schaeffler има споразумение за хиляди роботи. Следващото поколение на модела на колела трябва да излезе през първото тримесечие на 2027 г.",
+     "Няколко от тестовете са проведени в Германия. В завода за електроника на Siemens в Ерланген Alpha е пренасял кутии за колегите си хора според The Robot Report – с 60 премествания на час и успеваемост при хващането над 90 процента. При проект в иновационния център на Ford в Кьолн, стигнал за шест седмици до демонстрация, роботът е постигнал според Euronews 97 процента надеждност при самостоятелно хващане и поставяне. Всички тези стойности са на самата компания.",
+     "Контекст: Humanoid е един от малкото европейски производители на пазар, доминиран от фирми от САЩ и Китай – и тества забележимо често в германски заводи. За работниците в германските заводи това засега означава, че роботите поемат монотонни транспортни задачи, а не цели работни места. Дали пилотните проекти ще прераснат в серийна употреба, вероятно ще стане ясно едва със следващото поколение."
+    ]
+   },
+   "en": {
+    "t": "A year of the Alpha robot: London firm takes stock – with trials at Siemens and Ford",
+    "d": "Humanoid has built twelve wheeled humanoids, gathered 2,700 hours of real-world data and run trials at plants in Germany. The next generation is due in early 2027.",
+    "body": [
+     "British robotics company Humanoid has released a look-back video to mark the first birthday of its Alpha robot. According to a statement dated 22 December, the London-based firm built twelve units of the wheeled version, which stands on a rolling base instead of legs, within seven months starting in September 2025. The robots gathered more than 2,700 hours of data from real-world work, alongside over 10,000 checkpoints of the control software and more than 818,000 simulated test runs.",
+     "Behind the figures are simple but constantly recurring industrial tasks: the robots picked rings more than 91,000 times, moved metal totes 31,000 times and picked up bottles 100,000 times – more than 10,000 of those runs were fully AI-driven. Humanoid lists twelve proof-of-concept projects with Siemens, Bosch, Ford, SAP, Martur Fompak and Schaeffler; with Schaeffler, the company says, there is an agreement covering thousands of robots. The next generation of the wheeled model is due in the first quarter of 2027.",
+     "Several trials took place in Germany. At Siemens' electronics plant in Erlangen, Alpha moved totes for human co-workers, according to The Robot Report, managing 60 tote moves per hour with a picking success rate above 90 per cent. In a project at Ford's innovation centre in Cologne that went from start to live demonstration within six weeks, the robot reached 97 per cent reliability in autonomous pick-and-place, Euronews reported. All of these figures come from the company itself.",
+     "Context: Humanoid is one of the few European suppliers in a market shaped by US and Chinese firms – and it tests strikingly often at plants in Germany. For workers in German factories, this means for now that the robots take over monotonous transport jobs rather than entire positions. Whether the pilot projects turn into series deployment is likely to be decided only with the next generation."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-23/humanoid-alpha-ein-jahr-2026-12-23-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "TWN-Titelgrafik: Ein Jahr Roboter Alpha von Humanoid",
+     "bg": "Заглавна графика на TWN: една година робот Alpha на Humanoid",
+     "en": "TWN title graphic: One year of Humanoid's Alpha robot"
+    }
+   },
+   "time": "12:35"
+  },
+  {
+   "id": "deepmind-sicherheitsagent-ki-agenten-2026-12-23",
+   "s": "ai",
+   "mn": true,
+   "kl": {
+    "de": "Sicherheit",
+    "bg": "Сигурност",
+    "en": "Security"
+   },
+   "src": [
+    {
+     "n": "Google DeepMind – Bringing real-time security oversight to AI agents (21.12.2026)",
+     "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+     "n": "Google Blog – Bringing real-time security oversight to AI agents (22.12.2026)",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+    },
+    {
+     "n": "DEV Community – AI Daily Digest December 23, 2026 (23.12.2026)",
+     "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+    }
+   ],
+   "de": {
+    "t": "Ein Wächter für KI-Agenten: Google DeepMind stoppt riskante Aktionen vor der Ausführung",
+    "d": "Ein neues Kontrollsystem prüft jede Aktion eines KI-Agenten, bevor sie ausgeführt wird. In Tests gelangen deutlich weniger Angriffe – ganz verhindern lassen sie sich nicht.",
+    "body": [
+     "Google DeepMind hat ein Schutzsystem vorgestellt, das KI-Agenten in Echtzeit überwacht. Der sogenannte Security Oversight Agent prüft jede Handlung eines Agenten – etwa einen Befehl auf dem Rechner oder den Aufruf einer Webseite –, bevor sie ausgeführt wird. Routineaktionen sollen ohne Unterbrechung durchlaufen, erkannte Angriffe automatisch blockiert werden. Heikle Schritte wie das Senden von Daten an eine unbekannte Seite oder das Löschen ungesicherter Arbeit sollen anhalten, bis ein Mensch zustimmt. Den Bericht veröffentlichten die DeepMind-Forscher Pushmeet Kohli und Raluca Ada Popa am 21. Dezember.",
+     "Technisch setzt Google auf eine Mischung. Die meisten Entscheidungen trifft fest programmierter Code, eine KI wird nur für gezielte Prüfungen hinzugezogen. Das System gleicht Softwarepakete mit Googles Datenbank Open Source Insights ab, um bekannte Schadsoftware vor dem Start zu stoppen. Zudem verfolgt es innerhalb einer Sitzung, woher Dateien und Daten stammen. So sollen auch Angriffe auffallen, die sich über mehrere harmlos wirkende Einzelschritte verteilen.",
+     "Die Ergebnisse bezeichnet DeepMind ausdrücklich als frühe Einschätzung. Gegen einen angreifenden Agenten mit einem frei verfügbaren Angriffswerkzeug gelangen viermal weniger Angriffe als bei einer rein KI-basierten Überwachung. In Tests der Sicherheitsfirma Gray Swan AI mit einem Agenten auf Basis von Gemini 3.8 Flash verringerte der Wächter erfolgreiche Prompt-Injections – in Webseiten oder Dokumenten versteckte Befehle – laut Google fast auf ein Drittel. Nach einer Zusammenfassung auf der Plattform dev.to gelangen ohne jeden Schutz 1,287 Prozent der Angriffe, mit den bisherigen Schutzmechanismen 0,999 Prozent und mit dem Wächter 0,445 Prozent; gegenüber den bisherigen Mechanismen allein ist das etwas mehr als eine Halbierung. In automatisierten Angriffstests halbierte sich der Erfolg der Angreifer. Intern schützt das System nach Googles Angaben bereits zig Millionen Aktionen von Entwicklern, fast 99 Prozent davon laufen ohne Unterbrechung durch.",
+     "Für Nutzer kommt der Wächter schrittweise: zuerst im Auto-Modus von Googles Programmierumgebung Antigravity, beginnend mit dem Ausführen von Befehlen und dem Aufruf von Weblinks, sowie bei der Code-Ausführung in der Gemini-App. Die Forscher bleiben vorsichtig. „No single safeguard stops every attack“, schreiben sie – keine einzelne Schutzmaßnahme halte jeden Angriff auf, die Abwehr bleibe ein offenes Forschungsfeld. Absolute Ausgangswerte und den genauen Testaufbau nennt der Blogbeitrag nicht; Einzelheiten stehen in einem technischen Begleitpapier.",
+     "Einordnung: KI-Agenten, die selbstständig E-Mails lesen, Dateien bearbeiten oder Programme starten, gelten als nächster großer Schritt der Branche – und als ihr größtes Sicherheitsrisiko. Ein Agent, der eine präparierte Webseite liest, kann dort versteckte Anweisungen befolgen und etwa vertrauliche Daten weitergeben, ohne dass sein Nutzer es merkt. Für Unternehmen und Behörden in Deutschland und Bulgarien kommt eine rechtliche Seite hinzu: Wer Agenten auf personenbezogene Daten zugreifen lässt, bleibt nach der Datenschutz-Grundverordnung für deren Schutz verantwortlich. Ein Wächter, der riskante Schritte vor der Ausführung anhält, ist deshalb mehr als ein Komfortmerkmal. Er dürfte zu den Voraussetzungen gehören, damit europäische Firmen solche Agenten verantwortbar einsetzen können – sofern sich die Laborwerte im Alltag bestätigen."
+    ]
+   },
+   "bg": {
+    "t": "Пазач за ИИ агенти: Google DeepMind спира рисковите действия, преди да бъдат изпълнени",
+    "d": "Нова система проверява всяко действие на ИИ агент, преди то да бъде изпълнено. В тестовете успешните атаки намаляват значително – но не могат да бъдат спрени напълно.",
+    "body": [
+     "Google DeepMind представи защитна система, която следи ИИ агентите в реално време. Т.нар. Security Oversight Agent проверява всяко действие на агента – например команда на компютъра или отваряне на уебстраница – преди то да бъде изпълнено. Рутинните действия трябва да преминават без прекъсване, а разпознатите атаки да се блокират автоматично. Рисковани стъпки като изпращане на данни към непознат сайт или изтриване на незапазена работа трябва да спират, докато човек не ги одобри. Доклада публикуваха на 21 декември изследователите от DeepMind Пушмийт Коли и Ралука Ада Попа.",
+     "Технически Google залага на комбинация. Повечето решения се вземат от твърдо програмиран код, а изкуственият интелект се включва само за целеви проверки. Системата сверява софтуерните пакети с базата данни на Google Open Source Insights, за да спре известен зловреден код, преди да бъде стартиран. Освен това в рамките на една сесия тя проследява откъде идват файловете и данните. Така трябва да бъдат засичани и атаки, разпределени в няколко на пръв поглед безобидни стъпки.",
+     "DeepMind изрично нарича резултатите ранна оценка. Срещу атакуващ агент със свободно достъпен инструмент за атаки успешните опити са четири пъти по-малко, отколкото при наблюдение само с ИИ. При тестове на компанията за сигурност Gray Swan AI с агент на базата на Gemini 3.8 Flash пазачът е намалил успешните т.нар. prompt injections – скрити команди в уебстраници или документи – според Google почти до една трета. По обобщение в платформата dev.to без никаква защита успяват 1,287 процента от атаките, със съществуващите защити – 0,999 процента, а с пазача – 0,445 процента; спрямо досегашните защити самостоятелно това е малко повече от двукратно намаление. При автоматизирани тестове успехът на нападателите е намалял наполовина. По данни на Google системата вече защитава десетки милиони действия на разработчици в компанията, като почти 99 процента от тях преминават без прекъсване.",
+     "За потребителите пазачът ще бъде въвеждан постепенно: първо в автоматичния режим на средата за програмиране Antigravity на Google, като се започне с изпълнението на команди и отварянето на уеб връзки, както и при изпълнението на код в приложението Gemini. Изследователите остават предпазливи. „No single safeguard stops every attack“ („Нито една отделна защита не спира всяка атака“), пишат те – защитата остава отворена област за изследвания. Абсолютни изходни стойности и точната постановка на тестовете публикацията не дава; подробностите са в придружаващ технически документ.",
+     "Контекст: ИИ агентите, които сами четат имейли, редактират файлове или стартират програми, се смятат за следващата голяма стъпка в отрасъла – и за най-големия му риск за сигурността. Агент, който прочете подправена уебстраница, може да изпълни скрити там инструкции и например да предаде поверителни данни, без потребителят да разбере. За фирмите и институциите в България и Германия има и правна страна: който допуска агенти до лични данни, остава отговорен за защитата им според Общия регламент за защита на данните. Затова пазач, който спира рисковите стъпки преди изпълнението им, е повече от удобство. Той вероятно ще бъде сред предпоставките европейските фирми да използват такива агенти отговорно – стига лабораторните резултати да се потвърдят в практиката."
+    ]
+   },
+   "en": {
+    "t": "A guard for AI agents: Google DeepMind stops risky actions before they are carried out",
+    "d": "A new oversight system checks every action of an AI agent before it runs. In tests, far fewer attacks succeeded – but they cannot be prevented entirely.",
+    "body": [
+     "Google DeepMind has presented a protection system that monitors AI agents in real time. The so-called security oversight agent inspects every action an agent takes – a command on a computer, say, or a request to open a web page – before it is executed. Routine actions are meant to pass without interruption and detected attacks to be blocked automatically. Sensitive steps such as sending data to an unfamiliar site or deleting unsaved work are designed to pause until a human approves. DeepMind researchers Pushmeet Kohli and Raluca Ada Popa published the report on 21 December.",
+     "Technically, Google relies on a mix. Most decisions are made by fixed code, with AI called in only for targeted checks. The system compares software packages against Google's Open Source Insights database to stop known malicious code before it runs. It also tracks, within a session, where files and data come from. That is meant to catch attacks spread across several harmless-looking individual steps.",
+     "DeepMind explicitly calls the results an early assessment. Against an attacking agent using a freely available attack framework, four times fewer attacks succeeded than with a purely AI-based monitor. In tests by the security firm Gray Swan AI on an agent built on Gemini 3.8 Flash, the guard cut successful prompt injections – commands hidden in web pages or documents – to roughly a third, according to Google. A summary on the dev.to platform gives success rates of 1.287 per cent with no defence, 0.999 per cent with existing safeguards and 0.445 per cent with the guard; compared with the existing safeguards alone, that is slightly more than a halving. In automated red-teaming, the attackers' success was halved. Internally, Google says, the system already protects tens of millions of developer actions, nearly 99 per cent of which pass without interruption.",
+     "For users, the guard is arriving step by step: first in the Auto mode of Google's Antigravity coding environment, starting with running commands and opening web links, and for code execution in the Gemini app. The researchers remain cautious. \"No single safeguard stops every attack,\" they write, adding that defence remains an active area of research. The blog post gives no absolute baseline figures or detailed test set-up; those are in an accompanying technical paper.",
+     "Context: AI agents that read emails, edit files or launch programs on their own are seen as the industry's next big step – and its biggest security risk. An agent that reads a booby-trapped web page can follow instructions hidden there and, for example, pass on confidential data without its user noticing. For companies and public bodies in Germany and Bulgaria there is a legal dimension too: anyone who lets agents access personal data remains responsible for protecting it under the General Data Protection Regulation. A guard that halts risky steps before they run is therefore more than a convenience. It is likely to become one of the preconditions for European firms to deploy such agents responsibly – provided the lab results hold up in everyday use."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-23/deepmind-sicherheitsagent-ki-agenten-2026-12-23-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "TWN-Titelgrafik: DeepMinds Sicherheitswächter für KI-Agenten",
+     "bg": "Заглавна графика на TWN: пазачът за сигурност на DeepMind за ИИ агенти",
+     "en": "TWN title graphic: DeepMind's security guard for AI agents"
+    }
+   },
+   "time": "12:35"
+  },
+  {
+   "id": "claude-3d-builds-beta-2026-12-23",
+   "s": "ai",
+   "mn": true,
+   "kl": {
+    "de": "Neue Funktion",
+    "bg": "Нова функция",
+    "en": "New feature"
+   },
+   "src": [
+    {
+     "n": "Claude – Turn ideas into physical objects with Claude 3D Builds (21.12.2026)",
+     "u": "https://claude.com/resources/articles/claude-3d-builds"
+    },
+    {
+     "n": "The New Stack – Anthropic's Claude can now design 3D objects and simulate how they work (21.12.2026)",
+     "u": "https://thenewstack.io/claude-3d-builds-cad/"
+    },
+    {
+     "n": "StartupHub.ai – Claude 3D Builds Is Not CAD, and Anthropic Knows It (21.12.2026)",
+     "u": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/claude-3d-builds-is-not-cad-and-anthropic-knows-it"
+    },
+    {
+     "n": "Unite.AI – Anthropic Launches Claude 3D Builds Beta for Physical Object Design (21.12.2026)",
+     "u": "https://www.unite.ai/anthropic-launches-claude-3d-builds-beta-for-physical-object-design/"
+    }
+   ],
+   "de": {
+    "t": "Vom Foto zum Druckteil: Claude entwirft jetzt 3D-Modelle für den Drucker",
+    "d": "Anthropic testet „Claude 3D Builds“: Nutzer beschreiben ein Objekt oder laden eine Skizze hoch, die KI baut ein bearbeitbares Modell. Belastungstests sind nur Schätzungen.",
+    "body": [
+     "Der KI-Entwickler Anthropic hat am 21. Dezember eine Testversion von „Claude 3D Builds“ gestartet. Damit lassen sich im Chat mit dem KI-Assistenten Claude dreidimensionale Gegenstände entwerfen: Nutzer beschreiben, was sie brauchen, oder laden ein Foto, eine Skizze oder eine CAD-Datei hoch, und Claude erzeugt daraus ein bearbeitbares 3D-Modell. Erfahrung mit Konstruktionssoftware sei nicht nötig, schreibt das Unternehmen. Die Funktion steht in den kostenpflichtigen Tarifen Pro, Max und Ultra zur Verfügung, nicht in der Gratisversion.",
+     "Die Oberfläche hat drei Bereiche. Unter „Design it“ wird das Modell per Chat, per Markierung direkt am Objekt oder mit exakten Maßen verändert; frühere Versionen lassen sich wiederherstellen. „Try it“ setzt den Gegenstand in eine simulierte Physikszene und bietet auf Wunsch Belastungstests. „Build it“ liefert eine Teileliste, Hinweise zur Fertigung jedes Teils, Montageschritte und Druckvorlagen. Exportiert wird in den gängigen Formaten STL, 3MF und STEP; importieren lassen sich unter anderem STEP-, STL-, 3MF- und OBJ-Dateien. Anthropic führt die Funktion auf bessere räumliche Fähigkeiten seiner neuen Modelle Claude Opus 5.6 und Sonnet 5.6 zurück.",
+     "Auf die Grenzen weist Anthropic in seinen Hinweisen selbst hin, wie Unite.AI zusammenfasst. Die Belastungstests seien Schätzungen: Sie prüfen jeweils nur ein Teil und berücksichtigen weder Verbindungen noch Kippen oder plötzliche Stöße. Für alles, dessen Versagen Menschen verletzen könnte, empfiehlt das Unternehmen eine qualifizierte Prüfung und Tests in der Praxis. Waffen und Waffenteile – auch Nachbildungen und Requisiten – sowie urheberrechtlich geschützte Figuren entwirft Claude nicht. Wer vertrauliche Entwürfe weitergibt, sollte laut den Hinweisen STL oder 3MF verwenden, weil eine STEP-Datei Daten bereits gelöschter Teile enthalten kann. Entwürfe zählen zum Nutzungskontingent des jeweiligen Tarifs.",
+     "Die Fachpresse ordnet das Angebot unterschiedlich ein. Das Portal StartupHub.ai urteilt schon in der Überschrift, 3D Builds sei kein CAD-Programm – und Anthropic wisse das; der Belastungstest sei eine Schätzung, keine Analyse, und ersetze weder eine Finite-Elemente-Berechnung noch einen Ingenieur. The New Stack beschreibt die Funktion wohlwollender, merkt aber an, dass Anthropic weder die verwendete Physik-Engine nennt noch erklärt, wie die Belastungstests überprüft wurden. Wann die Testphase endet, hat das Unternehmen nicht mitgeteilt.",
+     "Einordnung: Bezahlbare 3D-Drucker stehen heute in vielen Hobbykellern, Schulen und offenen Werkstätten. Der eigentliche Engpass war bisher die Konstruktion: Wer eine Halterung oder ein einfaches Ersatzteil drucken wollte, musste sich in Programme wie Fusion oder FreeCAD einarbeiten oder fertige Vorlagen aus dem Netz suchen. Werkzeuge wie 3D Builds senken diese Hürde deutlich – auch für Nutzer in Deutschland und Bulgarien, selbst wenn die Bedienelemente vorerst nur auf Englisch sind. Zugleich gilt die Warnung des Herstellers: Für tragende oder sicherheitsrelevante Teile ersetzt eine KI-Schätzung keine echte Prüfung, im Haushalt ebenso wenig wie in der Werkstatt."
+    ]
+   },
+   "bg": {
+    "t": "От снимка до отпечатана част: Claude вече проектира 3D модели за принтера",
+    "d": "Anthropic тества „Claude 3D Builds“: потребителят описва предмет или качва скица, а ИИ създава модел, който може да се редактира. Тестовете за натоварване са само оценки.",
+    "body": [
+     "Разработчикът на изкуствен интелект Anthropic пусна на 21 декември тестова версия на „Claude 3D Builds“. С нея в чата с ИИ асистента Claude могат да се проектират триизмерни предмети: потребителят описва какво му трябва или качва снимка, скица или CAD файл, а Claude създава от тях 3D модел, който може да се редактира. Според компанията не е нужен опит със софтуер за конструиране. Функцията е достъпна в платените планове Pro, Max и Ultra, но не и в безплатната версия.",
+     "Интерфейсът има три части. В „Design it“ моделът се променя чрез чата, чрез маркиране директно върху обекта или с точни размери; по-ранните версии могат да бъдат възстановени. „Try it“ поставя предмета в симулирана физична сцена и при желание предлага тестове за натоварване. „Build it“ дава списък с части, указания за изработката на всяка от тях, стъпки за сглобяване и шаблони за печат. Експортът е в стандартните формати STL, 3MF и STEP, а за внос се приемат между другото файлове STEP, STL, 3MF и OBJ. Anthropic обяснява функцията с подобрените пространствени способности на новите си модели Claude Opus 5.6 и Sonnet 5.6.",
+     "Самата Anthropic посочва ограниченията в указанията си, обобщава Unite.AI. Тестовете за натоварване са оценки: те проверяват само по една част наведнъж и не отчитат връзките, преобръщането или внезапните удари. За всичко, чиято повреда може да нарани хора, компанията препоръчва проверка от специалисти и изпитания на практика. Оръжия и части от оръжия – включително реплики и реквизит – както и защитени с авторско право персонажи Claude не проектира. При споделяне на поверителни проекти указанията съветват да се използва STL или 3MF, тъй като STEP файлът може да съдържа данни за вече изтрити части. Проектите се отчитат в лимита за използване на съответния план.",
+     "Специализираните медии оценяват предложението различно. Порталът StartupHub.ai отсъжда още в заглавието, че 3D Builds не е CAD програма – и Anthropic го знае; тестът за натоварване бил оценка, а не анализ, и не заменял нито изчисление по метода на крайните елементи, нито инженер. The New Stack описва функцията по-благосклонно, но отбелязва, че Anthropic не посочва използвания физичен двигател и не обяснява как са проверени тестовете за натоварване. Кога ще приключи тестовата фаза, компанията не е съобщила.",
+     "Контекст: Достъпните 3D принтери днес стоят в много домашни работилници, училища и отворени ателиета. Истинското препятствие досега беше конструирането: който искаше да отпечата стойка или проста резервна част, трябваше да усвои програми като Fusion или FreeCAD или да търси готови шаблони в интернет. Инструменти като 3D Builds значително понижават този праг – и за потребители в България и Германия, макар бутоните и менютата засега да са само на английски. В същото време важи предупреждението на производителя: за носещи или свързани с безопасността части оценката на ИИ не замества истинско изпитание – нито у дома, нито в работилницата."
+    ]
+   },
+   "en": {
+    "t": "From photo to printed part: Claude now designs 3D models for the printer",
+    "d": "Anthropic is testing Claude 3D Builds: users describe an object or upload a sketch, and the AI builds an editable model. Its stress tests are only estimates.",
+    "body": [
+     "AI developer Anthropic on 21 December launched a beta of Claude 3D Builds. It lets users design three-dimensional objects in a chat with the AI assistant Claude: they describe what they need, or upload a photo, a sketch or a CAD file, and Claude turns it into an editable 3D model. No experience with design software is needed, the company says. The feature is available on the paid Pro, Max and Ultra plans, not on the free tier.",
+     "The interface has three areas. Under \"Design it\", the model is changed via chat, by marking a spot directly on the object or by entering exact dimensions; earlier versions can be restored. \"Try it\" places the object in a simulated physics scene and offers optional stress tests. \"Build it\" provides a parts list, instructions for making each part, assembly steps and print templates. Export is in the common STL, 3MF and STEP formats, and imports include STEP, STL, 3MF and OBJ files. Anthropic attributes the feature to improved spatial abilities in its new Claude Opus 5.6 and Sonnet 5.6 models.",
+     "Anthropic itself spells out the limits in its guidance, as summarised by Unite.AI. The stress tests are estimates: they check one part at a time and take no account of joints, tipping or sudden impacts. For anything whose failure could injure people, the company recommends review by qualified experts and real-world testing. Claude will not design weapons or weapon parts – including replicas and props – or copyrighted characters. Anyone sharing confidential designs should use STL or 3MF, the guidance says, because a STEP file can retain data from deleted parts. Designs count towards each plan's usage limits.",
+     "The trade press is divided. StartupHub.ai declares in its headline that 3D Builds is not CAD – and that Anthropic knows it; the stress test, it says, is an estimate rather than an analysis and replaces neither finite element analysis nor an engineer. The New Stack describes the feature more favourably but notes that Anthropic names neither the physics engine it uses nor how the stress tests were validated. The company has not said when the beta will end.",
+     "Context: Affordable 3D printers now sit in many hobby workshops, schools and makerspaces. Until now the real bottleneck has been design: anyone wanting to print a bracket or a simple spare part had to learn programs such as Fusion or FreeCAD, or hunt for ready-made templates online. Tools like 3D Builds lower that barrier considerably – for users in Germany and Bulgaria too, even though the buttons and menus are English-only for now. At the same time, the maker's own warning applies: for load-bearing or safety-critical parts, an AI estimate is no substitute for a real test, at home or in the workshop."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-23/claude-3d-builds-beta-2026-12-23-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "de": "TWN-Titelgrafik: Claude 3D Builds entwirft 3D-Modelle",
+     "bg": "Заглавна графика на TWN: Claude 3D Builds проектира 3D модели",
+     "en": "TWN title graphic: Claude 3D Builds designs 3D models"
+    }
+   },
+   "time": "12:35"
+  }
+ ]
+}
