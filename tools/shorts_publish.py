@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, 'tools'))
 FEED = 'https://terraworldnews.com/en/social.xml'
 STATE = os.path.join(HERE, 'shorts', 'posted.json')
-PLATFORMS = ['tiktok', 'youtube', 'x']   # Instagram und Facebook PAUSIERT: Meta-Konten am 24.12.2026 gesperrt, Einsprüche laufen (Nedy) – erst nach Freigabe langsam wieder
+PLATFORMS = ['tiktok', 'youtube', 'x', 'bluesky']   # Bluesky seit 25.12.2026 (Nedy: regelmäßig wie die anderen) – Instagram und Facebook PAUSIERT: Meta-Konten am 24.12.2026 gesperrt, Einsprüche laufen (Nedy) – erst nach Freigabe langsam wieder
 USER = os.environ.get('UPLOADPOST_USER', 'default')
 MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 40, 2
 IG_FROM = '2026-12-25'   # Instagram nach Sperre: 25.–27.12. je 3 Reels, ab 28.12. wie alle Kanäle 6 (Nedy 24.12.2026)
@@ -157,6 +157,7 @@ def main():
             kw = dict(description=cap, youtube_title=it['en']['t'][:100], youtube_description=cap,
                       instagram_title=cap, facebook_title=it['en']['t'], facebook_description=cap, tiktok_title=cap[:2200],
                       x_title=(it['en']['t'][:220] + ' ' + x['u']),
+                      bluesky_title=(it['en']['t'][:180] + ' ' + x['u'] + ' #news'),   # Bluesky: max. 300 Zeichen
                       privacyStatus='public', categoryId='25', tags=['news', 'world news', 'TERRA WORLD NEWS'],
                       privacy_level='PUBLIC_TO_EVERYONE', is_aigc=True,
                       media_type='REELS', share_to_feed=True, facebook_media_type='REELS', async_upload=True)
