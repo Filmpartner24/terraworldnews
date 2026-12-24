@@ -10,31 +10,37 @@
    "at": "start"
   },
   "https://terraworldnews.com/en/news/2026/12/23/hotel-adlon-verkauf-anleger-2026-12-23-b2100": {
-   "tries": 2,
+   "tries": 3,
    "ok": true,
-   "at": "2026-12-24T01:20+00:00",
-   "retries": 1,
+   "at": "2026-12-24T11:12+00:00",
+   "retries": 2,
+   "request_id": "781abfd2b00d421db019c7842543e8cb"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24": {
+   "tries": 1,
+   "ok": true,
+   "at": "2026-12-24T07:39+00:00",
    "result": {
     "status": "completed",
     "results": [
      {
       "user_email": "media@terraworldnews.com",
       "profile_username": "default",
-      "platform": "youtube",
+      "platform": "facebook",
       "media_type": "video",
       "upload_timestamp": {
-       "$date": "2026-12-24T01:21:39.750Z"
+       "$date": "2026-12-24T07:40:03.120Z"
       },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-24 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
-      "error_signature": "b7daf2ceaac99e76",
-      "error_code": "youtube_project_daily_upload_limit",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 5931669,
-      "post_title": "Berlin's Hotel Adlon to be sold after investors back second sale bid",
-      "post_caption": "Berlin's Hotel Adlon to be sold after investors back second sale bid\n\nAlmost 92 percent of fund investors have approved the sale of the luxury hotel on Pariser Platz. Two brokers will look for buyers worldwide from the new year; the Kempinski lease runs until 2032.\n\nFull story: https://terraworldnews.com/en/news/2026/12/23/hotel-adlon-verkauf-anleger-2026-12-23-b2100\n📷 Matthias Süßen / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "success": true,
+      "platform_post_id": "1761691905340882",
+      "post_url": "https://www.facebook.com/reel/1761691905340882",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4165538,
+      "post_title": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly",
+      "post_caption": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly\n\nThe first of three holiday pauses took effect at 23:01 Kyiv time on Wednesday. Kyiv and Moscow both threaten to respond to violations, while mediator Trump expects full compliance.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24\n📷 Halibutt / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
       "is_async": true,
       "dashboard": false,
       "source": "api",
@@ -46,16 +52,182 @@
        "width": 1080,
        "height": 1920,
        "fps": 30.0,
-       "duration": 23.97,
+       "duration": 24.48,
        "container": "mov,mp4,m4a,3gp,3g2,mj2",
        "video_codec": "h264",
        "audio_codec": "aac"
       },
       "target_linkedin_page_id": null,
-      "request_id": "b9c631aa86fb48f7a67fff83ce6cf0e9",
-      "request_id_logs": "b9c631aa86fb48f7a67fff83ce6cf0e9",
-      "job_id": "bf387defd3724c6688b34db2b0c10f53",
-      "request_total_platforms": 1
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "request_id_logs": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "job_id": "b7a0b3dfa7ee48caa31aa0bc8edaf47b",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:40:11.781Z"
+      },
+      "success": true,
+      "platform_post_id": "2136003992853348488",
+      "post_url": "https://x.com/terraworldnews_/status/2136003992853348488",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4165538,
+      "post_title": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24",
+      "post_caption": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly\n\nThe first of three holiday pauses took effect at 23:01 Kyiv time on Wednesday. Kyiv and Moscow both threaten to respond to violations, while mediator Trump expects full compliance.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24\n📷 Halibutt / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.48,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "request_id_logs": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "job_id": "b7a0b3dfa7ee48caa31aa0bc8edaf47b",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:40:45.554Z"
+      },
+      "success": true,
+      "platform_post_id": "18032798009870791",
+      "post_url": "https://www.instagram.com/reel/DhUsCJKB5hl/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4165538,
+      "post_title": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly\n\nThe first of three holiday pauses took effect at 23:01 Kyiv time on Wednesday. Kyiv and Moscow both threaten to respond to violations, while mediator Trump expects full compliance.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24\n📷 Halibutt / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly\n\nThe first of three holiday pauses took effect at 23:01 Kyiv time on Wednesday. Kyiv and Moscow both threaten to respond to violations, while mediator Trump expects full compliance.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24\n📷 Halibutt / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.48,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "request_id_logs": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "job_id": "b7a0b3dfa7ee48caa31aa0bc8edaf47b",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:40:47.300Z"
+      },
+      "success": true,
+      "platform_post_id": "7722772123260964129",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7722772123260964129",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4165538,
+      "post_title": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly\n\nThe first of three holiday pauses took effect at 23:01 Kyiv time on Wednesday. Kyiv and Moscow both threaten to respond to violations, while mediator Trump expects full compliance.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24\n📷 Halibutt / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.48,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7722771755718346791",
+      "request_id": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "request_id_logs": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "job_id": "b7a0b3dfa7ee48caa31aa0bc8edaf47b",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:40:47.402Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-24 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
+      "error_signature": "b7daf2ceaac99e76",
+      "error_code": "youtube_project_daily_upload_limit",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 4165538,
+      "post_title": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly",
+      "post_caption": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly\n\nThe first of three holiday pauses took effect at 23:01 Kyiv time on Wednesday. Kyiv and Moscow both threaten to respond to violations, while mediator Trump expects full compliance.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24\n📷 Halibutt / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.48,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "request_id_logs": "9a1a7d9bf59a4700886ff51171a6bdd3",
+      "job_id": "b7a0b3dfa7ee48caa31aa0bc8edaf47b",
+      "request_total_platforms": 5
      }
     ]
    },
@@ -63,17 +235,242 @@
     "youtube"
    ]
   },
-  "https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24": {
-   "tries": 1,
-   "ok": true,
-   "at": "2026-12-24T07:39+00:00",
-   "request_id": "9a1a7d9bf59a4700886ff51171a6bdd3"
-  },
   "https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800": {
    "tries": 1,
    "ok": true,
    "at": "2026-12-24T07:39+00:00",
-   "request_id": "615f8c11857d4e88b6144eb2b56344cd"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:40:24.069Z"
+      },
+      "success": true,
+      "platform_post_id": "2276682139950370",
+      "post_url": "https://www.facebook.com/reel/2276682139950370",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1714720,
+      "post_title": "Steinmeier's last Christmas address: gratitude against hatred and outrage",
+      "post_caption": "Steinmeier's last Christmas address: gratitude against hatred and outrage\n\nFor the final time in his term, Germany's president addresses the nation at Christmas. He urges gratitude, praises diversity and volunteers, and says their work matters \"no matter who governs\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800\n📷 Jnwnklr / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.63,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "615f8c11857d4e88b6144eb2b56344cd",
+      "request_id_logs": "615f8c11857d4e88b6144eb2b56344cd",
+      "job_id": "3fead25e9c3c43539c8acfae0293e5f1",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:40:32.916Z"
+      },
+      "success": true,
+      "platform_post_id": "2136004081286021435",
+      "post_url": "https://x.com/terraworldnews_/status/2136004081286021435",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1714720,
+      "post_title": "Steinmeier's last Christmas address: gratitude against hatred and outrage https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800",
+      "post_caption": "Steinmeier's last Christmas address: gratitude against hatred and outrage\n\nFor the final time in his term, Germany's president addresses the nation at Christmas. He urges gratitude, praises diversity and volunteers, and says their work matters \"no matter who governs\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800\n📷 Jnwnklr / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.63,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "615f8c11857d4e88b6144eb2b56344cd",
+      "request_id_logs": "615f8c11857d4e88b6144eb2b56344cd",
+      "job_id": "3fead25e9c3c43539c8acfae0293e5f1",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:40:52.373Z"
+      },
+      "success": true,
+      "platform_post_id": "18108715475541391",
+      "post_url": "https://www.instagram.com/reel/DhUsCkFBoXD/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1714720,
+      "post_title": "Steinmeier's last Christmas address: gratitude against hatred and outrage\n\nFor the final time in his term, Germany's president addresses the nation at Christmas. He urges gratitude, praises diversity and volunteers, and says their work matters \"no matter who governs\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800\n📷 Jnwnklr / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Steinmeier's last Christmas address: gratitude against hatred and outrage\n\nFor the final time in his term, Germany's president addresses the nation at Christmas. He urges gratitude, praises diversity and volunteers, and says their work matters \"no matter who governs\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800\n📷 Jnwnklr / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.63,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "615f8c11857d4e88b6144eb2b56344cd",
+      "request_id_logs": "615f8c11857d4e88b6144eb2b56344cd",
+      "job_id": "3fead25e9c3c43539c8acfae0293e5f1",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:41:08.520Z"
+      },
+      "success": true,
+      "platform_post_id": "7722772215762193697",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7722772215762193697",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1714720,
+      "post_title": "Steinmeier's last Christmas address: gratitude against hatred and outrage\n\nFor the final time in his term, Germany's president addresses the nation at Christmas. He urges gratitude, praises diversity and volunteers, and says their work matters \"no matter who governs\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800\n📷 Jnwnklr / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.63,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7722771933279979553",
+      "request_id": "615f8c11857d4e88b6144eb2b56344cd",
+      "request_id_logs": "615f8c11857d4e88b6144eb2b56344cd",
+      "job_id": "3fead25e9c3c43539c8acfae0293e5f1",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T07:41:08.611Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube's daily upload limit for Upload-Post's Google Cloud project has been reached. It's a temporary YouTube limit on our side, not a limit of your channel or account. It resets at midnight Pacific Time (2026-12-24 08:00 UTC). All Upload-Post customers share it and raising it depends on YouTube: we are already asking them. Details: https://docs.upload-post.com/guides/youtube-upload-limit - Retrying before then fails again: send the post again after that time. Learn more: https://docs.upload-post.com/resources/common-errors.",
+      "error_signature": "b7daf2ceaac99e76",
+      "error_code": "youtube_project_daily_upload_limit",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 1714720,
+      "post_title": "Steinmeier's last Christmas address: gratitude against hatred and outrage",
+      "post_caption": "Steinmeier's last Christmas address: gratitude against hatred and outrage\n\nFor the final time in his term, Germany's president addresses the nation at Christmas. He urges gratitude, praises diversity and volunteers, and says their work matters \"no matter who governs\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800\n📷 Jnwnklr / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.63,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "615f8c11857d4e88b6144eb2b56344cd",
+      "request_id_logs": "615f8c11857d4e88b6144eb2b56344cd",
+      "job_id": "3fead25e9c3c43539c8acfae0293e5f1",
+      "request_total_platforms": 5
+     }
+    ]
+   },
+   "retry": [
+    "youtube"
+   ]
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100": {
+   "tries": 1,
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "request_id": "1948bed700344017b6b3ac24b3c629ea"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/mackage-luka-modric-kampagne": {
+   "tries": 1,
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "request_id": "75cc8422c7b84b8dbc350240d7aca60f"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/quelle-onlineshop-geschlossen": {
+   "tries": 1,
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "request_id": "a5c577a59fba42f1840d462ac451b0c2"
   }
  },
  "photos": {
@@ -84,6 +481,9 @@
   "https://terraworldnews.com/en/news/2026/12/23/hotel-adlon-verkauf-anleger-2026-12-23-b2100": "start",
   "https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24": "2026-12-24T07:39+00:00",
   "https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800": "2026-12-24T07:39+00:00",
-  "https://terraworldnews.com/en/news/2026/12/24/mcgregor-nicht-fertig-antwort-white": "2026-12-24T07:39+00:00"
+  "https://terraworldnews.com/en/news/2026/12/24/mcgregor-nicht-fertig-antwort-white": "2026-12-24T07:39+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100": "2026-12-24T11:12+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/mackage-luka-modric-kampagne": "2026-12-24T11:12+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/quelle-onlineshop-geschlossen": "2026-12-24T11:12+00:00"
  }
 }
