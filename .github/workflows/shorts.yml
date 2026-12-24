@@ -12,6 +12,10 @@ on:
       lang:
         description: 'Sprache der Vorschau'
         default: 'en'
+      brand:
+        description: 'Marke der Vorschau: leer = TWN, fp24, pef'
+        required: false
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -35,7 +39,7 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
-          python3 tools/shorts.py --id "${{ inputs.id }}" --lang "${{ inputs.lang }}" --tts --out "/tmp/short-${{ inputs.lang }}.mp4"
+          python3 tools/shorts.py --id "${{ inputs.id }}" --lang "${{ inputs.lang }}" --tts --brand "${{ inputs.brand }}" --out "/tmp/short-${{ inputs.lang }}${{ inputs.brand }}.mp4"
           git config user.name "TWN Shorts"; git config user.email "actions@users.noreply.github.com"
           if git fetch -q origin shorts-preview; then git checkout -q -f -B shorts-preview origin/shorts-preview; else git checkout -q --orphan shorts-preview; git rm -rq --cached . >/dev/null 2>&1 || true; fi
           cp /tmp/short-*.mp4 . && git add short-*.mp4 && git commit -qm "Vorschau ${{ inputs.id }}" && git push -q origin shorts-preview

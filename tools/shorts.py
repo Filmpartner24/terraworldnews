@@ -222,9 +222,15 @@ if __name__ == '__main__':
     ap.add_argument('--id', required=True); ap.add_argument('--lang', default='de'); ap.add_argument('--out', required=True)
     ap.add_argument('--voice'); ap.add_argument('--seconds', type=float)
     ap.add_argument('--tts', action='store_true', help='Stimme über ElevenLabs erzeugen (ELEVENLABS_API_KEY)')
+    ap.add_argument('--brand', default='', help="'fp24' oder 'pef' (Planet Earth Films)")
     a = ap.parse_args()
     it = find(a.id)
+    text, script = None, None
+    if a.brand == 'pef':   # Vorschau genau wie im Planet-Earth-Betrieb (Festival-Schluss, Nachrufe lang)
+        sys.path.insert(0, os.path.join(HERE, 'tools')); import shorts_pef as pe
+        lng = pe.is_obit(it); text = speech(it, a.lang, outro=pe.OUTRO, long=lng)
+        script = text.rsplit(pe.OUTRO, 1)[0].split('. ', 1)[-1] if lng else None
     if a.tts and not a.voice:
-        print(len(speech(it, a.lang)), 'Zeichen')
-        a.voice = tts_file(it, a.lang)
-    print(render(it, a.lang, a.out, a.voice, a.seconds))
+        print(len(text or speech(it, a.lang)), 'Zeichen')
+        a.voice = tts_file(it, a.lang, text=text)
+    print(render(it, a.lang, a.out, a.voice, a.seconds, brand=a.brand or None, script=script))
