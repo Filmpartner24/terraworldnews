@@ -70,3 +70,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-12-21 – Geschenk umtauschen: Was in DE und BG gilt – und warum sich eine Reparatur jetzt lohnt – Entwurf
 - 2026-12-22 – Über die Feiertage weg? So schützt du die Wohnung vor Einbruch und Frost – in DE und BG – Entwurf
 - 2026-12-23 – Teilzeit: Bulgariens Stunden-Regel für Arbeitsjahre gestoppt – was in DE und BG gilt – Entwurf
+- 2026-12-24 – Bettensteuer 2027: Diese Städte verlangen mehr – und was Bulgarien pro Nacht kostet – Entwurf
