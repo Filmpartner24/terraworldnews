@@ -7,7 +7,7 @@ Secrets: UPLOADPOST_API_KEY, ELEVENLABS_API_KEY. Gemerkt wird in shorts/posted.j
 Beim allerersten Lauf: nur die neueste Meldung als Test, die übrigen werden als erledigt gemerkt.
   python3 tools/shorts_publish.py [--dry]
 """
-import argparse, datetime as dt, email.utils, glob, json, os, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
+import argparse, re, datetime as dt, email.utils, glob, json, os, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, 'tools'))
@@ -148,7 +148,19 @@ def main():
                 plats = [p for p in plats if p != 'youtube']; rec['yt_wait'] = True
                 if not plats: print('YouTube wartet aufs Zeitfenster:', x['t']); continue
             if plats is not PLATFORMS: rec['retries'] = rec.get('retries', 0) + 1; rec.pop('result', None)
-            r = client.upload_video(mp4, title=it['en']['t'][:100], user=USER, platforms=plats, **kw)
+            capped = [p for p in st.setdefault('capped', {}) if st['capped'][p] > now.isoformat()]
+            plats = [p for p in plats if p not in capped]
+            if not plats: print('Alle Plattformen am Tageslimit:', x['t']); rec['tries'] -= 1; continue
+            while True:
+                try:
+                    r = client.upload_video(mp4, title=it['en']['t'][:100], user=USER, platforms=plats, **kw); break
+                except Exception as ex:
+                    m = re.search(r'daily posting cap on (\w+)', str(ex))
+                    if not m or m.group(1) not in plats or len(plats) == 1: raise
+                    # Tageslimit einer Plattform (z. B. X: 10 in 24 h) – die übrigen Kanäle sofort bedienen, diese Plattform 6 h aussetzen (Nedy 24.12.2026)
+                    p = m.group(1); plats = [q for q in plats if q != p]
+                    st['capped'][p] = (now + dt.timedelta(hours=6)).isoformat()
+                    print(f'{p}: Tageslimit erreicht – ohne {p} weiter:', x['t'])
             print('Hochgeladen:', x['t'], json.dumps(r)[:300])
             rec.update(ok=True, at=now.isoformat(timespec='minutes'), request_id=r.get('request_id'))
             done += 1
