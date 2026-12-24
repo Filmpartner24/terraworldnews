@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, 'tools'))
 FEED = 'https://terraworldnews.com/en/social.xml'
 STATE = os.path.join(HERE, 'shorts', 'posted.json')
-PLATFORMS = ['tiktok', 'youtube', 'facebook', 'x']   # Instagram PAUSIERT: Konto am 24.12.2026 gesperrt, Einspruch läuft (Nedy) – erst nach Freigabe langsam wieder
+PLATFORMS = ['tiktok', 'youtube', 'x']   # Instagram und Facebook PAUSIERT: Meta-Konten am 24.12.2026 gesperrt, Einsprüche laufen (Nedy) – erst nach Freigabe langsam wieder
 USER = os.environ.get('UPLOADPOST_USER', 'default')
 MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 40, 2
 DAILY_MAX = 6   # neue Videos pro Tag, überall gleich (Nedy 24.12.2026)
