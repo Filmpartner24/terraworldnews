@@ -143,16 +143,12 @@ def render(it, lang, out, voice=None, seconds=None):
             u = 'terraworldnews.com'
             d.text(((W - d.textlength(u, font=f_url)) / 2, 1080), u, font=f_url, fill=RED)
         fr.save(os.path.join(tmp, f'{i:05d}.jpg'), quality=90)
-    # Ton: Stimme (ab 0,6 s) + leise Musik (selbst erzeugt, tools/shorts_music), Musik am Ende ausblenden
-    mus = os.path.join(HERE, 'tools', 'shorts_music', f'music-{1 + sum(map(ord, it["id"])) % 4}.m4a')
-    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(tmp, '%05d.jpg'), '-stream_loop', '-1', '-i', mus]
-    fade = f'afade=t=in:d=1,afade=t=out:st={max(0, dur - 2):.2f}:d=2'
+    # Ton: nur Stimme (ab 0,6 s), keine Musik (Nedy 24.12.2026: „alle ohne Musik, nur Sprache“)
+    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(tmp, '%05d.jpg')]
     if voice:
-        cmd += ['-i', voice, '-filter_complex',
-                f'[1:a]volume=0.3,{fade}[m];[2:a]adelay=600|600,volume=1.0[v];[v][m]amix=inputs=2:duration=longest:dropout_transition=0:normalize=0,atrim=0:{dur:.2f}[a]',
-                '-map', '0:v', '-map', '[a]']
+        cmd += ['-i', voice, '-filter_complex', f'[1:a]adelay=600|600,apad,atrim=0:{dur:.2f}[a]', '-map', '0:v', '-map', '[a]']
     else:
-        cmd += ['-filter_complex', f'[1:a]volume=0.35,{fade},atrim=0:{dur:.2f}[a]', '-map', '0:v', '-map', '[a]']
+        cmd += ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-map', '0:v', '-map', '1:a']
     cmd += ['-t', f'{dur:.2f}', '-c:a', 'aac', '-b:a', '160k', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]
     subprocess.check_call(cmd)
     return out
