@@ -66,14 +66,104 @@
    "ok": true,
    "at": "2026-12-24T11:51+00:00",
    "retries": 1,
-   "request_id": "578a19df93234be7886748dd2187d958"
+   "request_id": "578a19df93234be7886748dd2187d958",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T11:52:00.324Z"
+      },
+      "success": true,
+      "platform_post_id": "JrrURUJUVv4",
+      "post_url": "https://www.youtube.com/watch?v=JrrURUJUVv4",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3327436,
+      "post_title": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly",
+      "post_caption": "Ukraine's Christmas truce: first night of the ceasefire passes largely quietly\n\nThe first of three holiday pauses took effect at 23:01 Kyiv time on Wednesday. Kyiv and Moscow both threaten to respond to violations, while mediator Trump expects full compliance.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24\n📷 Halibutt / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "578a19df93234be7886748dd2187d958",
+      "request_id_logs": "578a19df93234be7886748dd2187d958",
+      "job_id": "78fef6e02d544c0b9036ef205de2e8bb",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800": {
    "tries": 2,
    "ok": true,
    "at": "2026-12-24T11:51+00:00",
    "retries": 1,
-   "request_id": "45f09e8c36a64c9a93792f1d8adc83ea"
+   "request_id": "45f09e8c36a64c9a93792f1d8adc83ea",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T11:52:19.116Z"
+      },
+      "success": true,
+      "platform_post_id": "22sC5cOkrAs",
+      "post_url": "https://www.youtube.com/watch?v=22sC5cOkrAs",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1312333,
+      "post_title": "Steinmeier's last Christmas address: gratitude against hatred and outrage",
+      "post_caption": "Steinmeier's last Christmas address: gratitude against hatred and outrage\n\nFor the final time in his term, Germany's president addresses the nation at Christmas. He urges gratitude, praises diversity and volunteers, and says their work matters \"no matter who governs\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800\n📷 Jnwnklr / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "45f09e8c36a64c9a93792f1d8adc83ea",
+      "request_id_logs": "45f09e8c36a64c9a93792f1d8adc83ea",
+      "job_id": "5a342e792d9e41fd90bfa223e554d409",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100": {
    "tries": 1,
@@ -730,7 +820,236 @@
    "tries": 1,
    "ok": true,
    "at": "2026-12-24T11:51+00:00",
-   "request_id": "61d52672804d4a8c9ac0aa5496a2e27e"
+   "request_id": "61d52672804d4a8c9ac0aa5496a2e27e",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T11:52:36.796Z"
+      },
+      "success": true,
+      "platform_post_id": "UHQJv2EUer8",
+      "post_url": "https://www.youtube.com/watch?v=UHQJv2EUer8",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1373210,
+      "post_title": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again",
+      "post_caption": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again\n\nFormer Galeria owner Bernd Beetz has formed a consortium to bid, Der Spiegel reports. His plan focuses on fashion, shoes, cosmetics and jewellery – and halves the store network.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "request_id_logs": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "job_id": "ba64b373beaf402fa20af9e7b231aed2",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T11:52:42.118Z"
+      },
+      "success": true,
+      "platform_post_id": "1556175683013330",
+      "post_url": "https://www.facebook.com/reel/1556175683013330",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1373210,
+      "post_title": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again",
+      "post_caption": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again\n\nFormer Galeria owner Bernd Beetz has formed a consortium to bid, Der Spiegel reports. His plan focuses on fashion, shoes, cosmetics and jewellery – and halves the store network.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "request_id_logs": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "job_id": "ba64b373beaf402fa20af9e7b231aed2",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T11:52:50.700Z"
+      },
+      "success": true,
+      "platform_post_id": "2136067573938545040",
+      "post_url": "https://x.com/terraworldnews_/status/2136067573938545040",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1373210,
+      "post_title": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot",
+      "post_caption": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again\n\nFormer Galeria owner Bernd Beetz has formed a consortium to bid, Der Spiegel reports. His plan focuses on fashion, shoes, cosmetics and jewellery – and halves the store network.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "request_id_logs": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "job_id": "ba64b373beaf402fa20af9e7b231aed2",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T11:53:10.325Z"
+      },
+      "success": true,
+      "platform_post_id": "17922961827259228",
+      "post_url": "https://www.instagram.com/reel/DhVI6a9shH_/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1373210,
+      "post_title": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again\n\nFormer Galeria owner Bernd Beetz has formed a consortium to bid, Der Spiegel reports. His plan focuses on fashion, shoes, cosmetics and jewellery – and halves the store network.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again\n\nFormer Galeria owner Bernd Beetz has formed a consortium to bid, Der Spiegel reports. His plan focuses on fashion, shoes, cosmetics and jewellery – and halves the store network.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "request_id_logs": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "job_id": "ba64b373beaf402fa20af9e7b231aed2",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T11:53:26.687Z"
+      },
+      "success": true,
+      "platform_post_id": "7722837243467025703",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7722837243467025703",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1373210,
+      "post_title": "Only 40 to 45 stores: former co-owner Beetz wants to take over Galeria again\n\nFormer Galeria owner Bernd Beetz has formed a consortium to bid, Der Spiegel reports. His plan focuses on fashion, shoes, cosmetics and jewellery – and halves the store network.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7722837023618238503",
+      "request_id": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "request_id_logs": "61d52672804d4a8c9ac0aa5496a2e27e",
+      "job_id": "ba64b373beaf402fa20af9e7b231aed2",
+      "request_total_platforms": 5
+     }
+    ]
+   }
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/f1-teilnehmerliste-2027-ohne-nummer-1-2026-12-24": {
+   "tries": 1,
+   "ok": true,
+   "at": "2026-12-24T11:54+00:00",
+   "request_id": "188adcb4c1594d60b8ef7b87269c5707"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/f1-tv-quoten-2026-rtl-sky-servustv-2026-12-24": {
+   "tries": 1,
+   "ok": true,
+   "at": "2026-12-24T11:54+00:00",
+   "request_id": "87d4854b73f142adaa6a8911addf9b9c"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/tn-sinner-reha-looking-forward-2026-12-24": {
+   "tries": 1,
+   "ok": true,
+   "at": "2026-12-24T11:54+00:00",
+   "request_id": "04fb66832590456abdd7658ca6e27e43"
   }
  },
  "photos": {
@@ -745,6 +1064,9 @@
   "https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100": "2026-12-24T11:12+00:00",
   "https://terraworldnews.com/en/news/2026/12/24/mackage-luka-modric-kampagne": "2026-12-24T11:12+00:00",
   "https://terraworldnews.com/en/news/2026/12/24/quelle-onlineshop-geschlossen": "2026-12-24T11:12+00:00",
-  "https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot": "2026-12-24T11:51+00:00"
+  "https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot": "2026-12-24T11:51+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/f1-teilnehmerliste-2027-ohne-nummer-1-2026-12-24": "2026-12-24T11:54+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/f1-tv-quoten-2026-rtl-sky-servustv-2026-12-24": "2026-12-24T11:54+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/tn-sinner-reha-looking-forward-2026-12-24": "2026-12-24T11:54+00:00"
  }
 }
