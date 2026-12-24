@@ -73,7 +73,7 @@ def main():
     if first and items:
         for x in items[:-1]: st['posted'][x['u']] = {'at': 'start'}
         print(f'Erster Lauf: {len(items) - 1} ältere Meldungen übersprungen, Test mit der neuesten')
-    todo = [x for x in items if x['u'] not in st['posted'] or (not st['posted'][x['u']].get('ok') and st['posted'][x['u']].get('tries', 0) < MAX_TRIES and st['posted'][x['u']].get('at') != 'start')]
+    todo = [x for x in items if st['posted'].get(x['u'], {}).get('retry') or x['u'] not in st['posted'] or (not st['posted'][x['u']].get('ok') and st['posted'][x['u']].get('tries', 0) < MAX_TRIES and st['posted'][x['u']].get('at') != 'start')]
     cmap = content_by_title()
     client = None
     if not a.dry:
@@ -88,6 +88,9 @@ def main():
                     print('Status', u, json.dumps(s)[:900])
                     if str(s.get('status', '')).lower() in ('completed', 'finished', 'done', 'success', 'failed', 'error'):
                         rec['result'] = {k: v for k, v in s.items() if k in ('status', 'results', 'platforms')}
+                        bad = [x.get('platform') for x in (s.get('results') or []) if not x.get('success')]
+                        for x in (s.get('results') or []): print(' ', x.get('platform'), 'OK' if x.get('success') else 'FEHLER', x.get('post_url') or (x.get('error_message') or '')[:160])
+                        if bad and rec.get('retries', 0) < 3: rec['retry'] = bad; rec.pop('request_id', None)
                 except Exception as ex: print('Status nicht abrufbar:', ex)
     import shorts
     done = 0
@@ -114,7 +117,9 @@ def main():
                       privacy_level='PUBLIC_TO_EVERYONE', is_aigc=True,
                       media_type='REELS', share_to_feed=True, facebook_media_type='REELS', async_upload=True)
             if page: kw['facebook_page_id'] = page
-            r = client.upload_video(mp4, title=it['en']['t'][:100], user=USER, platforms=PLATFORMS, **kw)
+            plats = rec.pop('retry', None) or PLATFORMS   # bei Teil-Fehlern (z. B. YouTube-Tageslimit) nur die fehlenden Plattformen nachholen
+            if plats is not PLATFORMS: rec['retries'] = rec.get('retries', 0) + 1; rec.pop('result', None)
+            r = client.upload_video(mp4, title=it['en']['t'][:100], user=USER, platforms=plats, **kw)
             print('Hochgeladen:', x['t'], json.dumps(r)[:300])
             rec.update(ok=True, at=now.isoformat(timespec='minutes'), request_id=r.get('request_id'))
             done += 1

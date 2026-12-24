@@ -224,7 +224,11 @@
       "request_total_platforms": 5
      }
     ]
-   }
+   },
+   "retry": [
+    "youtube"
+   ],
+   "retries": 0
   }
  }
 }
