@@ -3861,20 +3861,21 @@ def build():
         _now = _sdt.datetime.now(_szi.ZoneInfo('Europe/Berlin')).strftime('%Y-%m-%d %H:%M')
         _slots = ('00:00', '08:00', '11:00', '15:30', '18:30')
         _daily = {}
-        for it in sorted([x for x in items_l if not x.get('brk') and x.get('img') and x['date'] >= '2026-12-24'], key=lambda x: x['time'], reverse=True):
+        _all3 = lambda x: all((x.get(k) or {}).get('t') for k in ('bg', 'de', 'en'))   # Nedy 24.12.2026: auf allen Seiten dieselben Beiträge – nur Artikel, die es in allen drei Sprachen gibt
+        for it in sorted([x for x in items_l if not x.get('brk') and x.get('img') and _all3(x) and x['date'] >= '2026-12-24'], key=lambda x: x['time'], reverse=True):
             _r = len(_daily.setdefault(it['date'], []))
             if _r < len(_slots) and _now >= f"{it['date']} {_slots[_r]}": _daily[it['date']].append(it['id'])
             elif _r < len(_slots): _daily[it['date']].append(None)
         _dids = {i for v in _daily.values() for i in v if i}
         def _soc_pick(brk):
             return [it for it in sorted(items_l, key=lambda x: (x['date'], x['time']), reverse=True)
-                    if it.get('img') and (it.get('lead') or it.get('ex') or it.get('feat') or it.get('featfilm') or (brk and it['id'] in _dids) or (brk and it.get('brk') and it.get('pos') == 1 and (it['date'], it['time']) >= ('2026-12-23', '18:30')))][:25]   # ältere Breaking nicht nachträglich (sonst postet IFTTT alle auf einmal)
+                    if it.get('img') and _all3(it) and (it.get('lead') or it.get('ex') or it.get('feat') or it.get('featfilm') or (brk and it['id'] in _dids) or (brk and it.get('brk') and it.get('pos') == 1 and (it['date'], it['time']) >= ('2026-12-23', '18:30')))][:25]   # ältere Breaking nicht nachträglich (sonst postet IFTTT alle auf einmal)
         def _soc_items(soc): return ''.join(
             f'<item><title>{e(it[l]["t"])}</title><link>{SITE}{art_url(it, l)}</link><guid>{SITE}{art_url(it, l)}</guid>'
             f'<pubDate>{format_datetime(datetime.datetime.fromisoformat(iso(it)))}</pubDate><description>{e(it[l]["t"] + chr(10) + chr(10) + it[l]["d"] + ("" if it["img"].get("own") else chr(10) + chr(10) + "📷 " + (it["img"].get("art") or "Wikimedia Commons") + " / Wikimedia Commons" + (", " + it["img"]["lic"] if it["img"].get("lic") else "")))}</description>'   # Bildnachweis im Text, damit er bei Instagram (Zapier) mitkommt
             f'<enclosure url="{SITE}{e(it["img"]["f"])}" type="image/{"webp" if it["img"]["f"].endswith(".webp") else "jpeg"}" length="0"/>'
             f'<media:credit>{e("TERRA WORLD NEWS" if it["img"].get("own") else ("Photo: " + (it["img"].get("art") or "Wikimedia Commons") + " / Wikimedia Commons" + (", " + it["img"]["lic"] if it["img"].get("lic") else "")))}</media:credit></item>' for it in soc)   # Bildnachweis für Instagram-Text (CC BY/BY-SA verlangt Namensnennung)
-        for _fn, _brk in (('social.xml', True), ('social-ig.xml', False)):
+        for _fn, _brk in (('social.xml', True), ('social-ig.xml', True)):   # Nedy 24.12.2026: Instagram dieselben Beiträge wie Facebook (vorher ohne Breaking)
             write(pre(l) + _fn, f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>TERRA WORLD NEWS ({l.upper()})</title><link>{SITE}{home(l)}</link><description>{e(u["desc_home"])}</description><language>{l}</language>{_soc_items(_soc_pick(_brk))}</channel></rss>')
 
     # ---- 404 page (needed so that missing files return 404 and the archive function can step in)
