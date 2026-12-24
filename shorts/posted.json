@@ -11,21 +11,18 @@
   },
   "https://terraworldnews.com/en/news/2026/12/23/hotel-adlon-verkauf-anleger-2026-12-23-b2100": {
    "ok": true,
-   "yt_wait": true,
    "at": "2026-12-24T11:12+00:00",
    "tries": 1,
    "redo": "2026-12-24"
   },
   "https://terraworldnews.com/en/news/2026/12/24/welt-ukraine-weihnachtswaffenruhe-beginnt-nach-angriffen-2026-12-24": {
    "ok": true,
-   "yt_wait": true,
    "at": "2026-12-24T11:51+00:00",
    "tries": 1,
    "redo": "2026-12-24"
   },
   "https://terraworldnews.com/en/news/2026/12/24/steinmeier-letzte-weihnachtsansprache-2026-12-24-b0800": {
    "ok": true,
-   "yt_wait": true,
    "at": "2026-12-24T11:51+00:00",
    "tries": 1,
    "redo": "2026-12-24"
@@ -440,15 +437,11 @@
   },
   "https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100": {
    "tries": 1,
-   "yt_wait": true,
    "retries": 1,
-   "later": [
-    "tiktok",
-    "x"
-   ],
    "ok": true,
    "at": "2026-12-24T14:18+00:00",
-   "request_id": "cfa4ab1f973243a881d9a6189e25a54d"
+   "request_id": "cfa4ab1f973243a881d9a6189e25a54d",
+   "redo_stop": true
   },
   "https://terraworldnews.com/en/news/2026/12/24/film-i-want-your-sex-trailer-2026-12-24": {
    "tries": 1,
@@ -485,6 +478,36 @@
    "ok": true,
    "at": "2026-12-24T14:18+00:00",
    "request_id": "df6a9e16d46c4903995a2402fc8608c0"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/mackage-luka-modric-kampagne": {
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "skip": "nicht neu posten (Nedy 24.12.)"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/quelle-onlineshop-geschlossen": {
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "skip": "nicht neu posten (Nedy 24.12.)"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/galeria-beetz-neues-angebot": {
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "skip": "nicht neu posten (Nedy 24.12.)"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/f1-teilnehmerliste-2027-ohne-nummer-1-2026-12-24": {
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "skip": "nicht neu posten (Nedy 24.12.)"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/f1-tv-quoten-2026-rtl-sky-servustv-2026-12-24": {
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "skip": "nicht neu posten (Nedy 24.12.)"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/tn-sinner-reha-looking-forward-2026-12-24": {
+   "ok": true,
+   "at": "2026-12-24T11:12+00:00",
+   "skip": "nicht neu posten (Nedy 24.12.)"
   }
  },
  "photos": {
