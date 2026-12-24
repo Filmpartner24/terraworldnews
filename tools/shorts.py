@@ -69,6 +69,21 @@ def shadow_text(d, xy, text, fnt, fill=(255, 255, 255)):
     d.text((x + 3, y + 3), text, font=fnt, fill=(0, 0, 0))
     d.text((x, y), text, font=fnt, fill=fill)
 
+OUTRO = {'de': 'Mehr auf terraworldnews.com.', 'en': 'More at terraworldnews.com.', 'bg': 'Още на terraworldnews.com.'}
+
+def speech(it, lang):
+    """Sprechtext: genau Schlagzeile + Kurztext des Artikels (geprüfte Texte, keine neuen Fakten) + Hinweis auf die Website."""
+    T = it[lang]
+    dot = lambda s: s.strip() if s.strip()[-1:] in '.!?…' else s.strip() + '.'
+    return f"{dot(T['t'])} {dot(T['d'])} {OUTRO[lang]}"
+
+def tts_file(it, lang):
+    sys.path.insert(0, os.path.join(HERE, 'tools'))
+    import audio_bulletin as ab
+    dest = os.path.join(tempfile.mkdtemp(), 'voice.mp3')
+    ab.tts(speech(it, lang), lang, dest)
+    return dest
+
 def render(it, lang, out, voice=None, seconds=None):
     T = it[lang]
     src = os.path.join(HERE, 'static', it['img']['f'].lstrip('/'))
@@ -81,7 +96,7 @@ def render(it, lang, out, voice=None, seconds=None):
     dur = seconds or (4.0 + 4.5 * len(texts) + 3.0)
     if voice:
         try:
-            dur = max(dur, float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', voice]).decode().strip()) + 2.5)
+            dur = max(dur, float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', voice]).decode().strip()) + 2.1)
         except Exception: pass
     n = int(dur * FPS)
     end_at = dur - 3.0
@@ -128,10 +143,17 @@ def render(it, lang, out, voice=None, seconds=None):
             u = 'terraworldnews.com'
             d.text(((W - d.textlength(u, font=f_url)) / 2, 1080), u, font=f_url, fill=RED)
         fr.save(os.path.join(tmp, f'{i:05d}.jpg'), quality=90)
-    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(tmp, '%05d.jpg')]
-    if voice: cmd += ['-i', voice, '-c:a', 'aac', '-b:a', '160k', '-af', 'apad', '-shortest']
-    else: cmd += ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-c:a', 'aac', '-shortest']
-    cmd += ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]
+    # Ton: Stimme (ab 0,6 s) + leise Musik (selbst erzeugt, tools/shorts_music), Musik am Ende ausblenden
+    mus = os.path.join(HERE, 'tools', 'shorts_music', f'music-{1 + sum(map(ord, it["id"])) % 4}.m4a')
+    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(tmp, '%05d.jpg'), '-stream_loop', '-1', '-i', mus]
+    fade = f'afade=t=in:d=1,afade=t=out:st={max(0, dur - 2):.2f}:d=2'
+    if voice:
+        cmd += ['-i', voice, '-filter_complex',
+                f'[1:a]volume=0.3,{fade}[m];[2:a]adelay=600|600,volume=1.0[v];[v][m]amix=inputs=2:duration=longest:dropout_transition=0:normalize=0,atrim=0:{dur:.2f}[a]',
+                '-map', '0:v', '-map', '[a]']
+    else:
+        cmd += ['-filter_complex', f'[1:a]volume=0.35,{fade},atrim=0:{dur:.2f}[a]', '-map', '0:v', '-map', '[a]']
+    cmd += ['-t', f'{dur:.2f}', '-c:a', 'aac', '-b:a', '160k', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]
     subprocess.check_call(cmd)
     return out
 
@@ -139,5 +161,10 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--id', required=True); ap.add_argument('--lang', default='de'); ap.add_argument('--out', required=True)
     ap.add_argument('--voice'); ap.add_argument('--seconds', type=float)
+    ap.add_argument('--tts', action='store_true', help='Stimme über ElevenLabs erzeugen (ELEVENLABS_API_KEY)')
     a = ap.parse_args()
-    print(render(find(a.id), a.lang, a.out, a.voice, a.seconds))
+    it = find(a.id)
+    if a.tts and not a.voice:
+        print(len(speech(it, a.lang)), 'Zeichen')
+        a.voice = tts_file(it, a.lang)
+    print(render(it, a.lang, a.out, a.voice, a.seconds))

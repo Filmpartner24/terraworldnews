@@ -1,0 +1,30 @@
+name: Kurzvideos (Shorts)
+# Nedy 24.12.2026: Kurzvideos auf Englisch für YouTube Shorts, TikTok, Instagram Reels.
+# Vorerst nur Testlauf von Hand: Video wird als Artefakt abgelegt (noch kein Hochladen).
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Artikel-ID'
+        required: true
+      lang:
+        description: 'Sprache'
+        default: 'en'
+permissions:
+  contents: read
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q num2words pillow
+      - name: Video erzeugen
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python3 tools/shorts.py --id "${{ inputs.id }}" --lang "${{ inputs.lang }}" --tts --out "short-${{ inputs.lang }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short
+          path: short-*.mp4
