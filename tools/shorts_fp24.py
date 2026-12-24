@@ -13,7 +13,7 @@ import argparse, datetime as dt, glob, json, os, sys, tempfile, zoneinfo
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, 'tools'))
 STATE = os.path.join(HERE, 'shorts', 'fp24.json')
-USER = os.environ.get('UPLOADPOST_FP24_USER', 'filmpartner24')
+USER = os.environ.get('UPLOADPOST_FP24_USER', 'Filmpartner24')
 PLATFORMS = ['youtube', 'tiktok', 'instagram', 'facebook']
 SLOTS = ('08:00', '13:00', '18:00')          # je Slot ein Video → höchstens 3 pro Tag
 MAX_AGE_H = 14                               # keine alten Meldungen nachschieben
