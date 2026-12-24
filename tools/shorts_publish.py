@@ -16,6 +16,7 @@ STATE = os.path.join(HERE, 'shorts', 'posted.json')
 PLATFORMS = ['tiktok', 'youtube', 'facebook', 'x']   # Instagram PAUSIERT: Konto am 24.12.2026 gesperrt, Einspruch läuft (Nedy) – erst nach Freigabe langsam wieder
 USER = os.environ.get('UPLOADPOST_USER', 'default')
 MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 40, 2
+DAILY_MAX = 6   # neue Videos pro Tag, überall gleich (Nedy 24.12.2026)
 TAGS = '#news #worldnews #breakingnews #terraworldnews'
 
 def get(url):
@@ -127,8 +128,15 @@ def main():
         except Exception as ex: print('Fehler Instagram-Foto', x['t'], '–', str(ex)[:300])
     import shorts
     done = 0
+    # Höchstens 6 neue Videos pro Tag (Berliner Datum), auf allen Kanälen gleich (Nedy 24.12.2026)
+    import zoneinfo
+    today = now.astimezone(zoneinfo.ZoneInfo('Europe/Berlin')).date().isoformat()
+    new_today = sum(1 for r in st['posted'].values() if r.get('day') == today)
     for x in todo:
         if done >= MAX_RUN: break
+        if not st['posted'].get(x['u'], {}).get('ok'):
+            if new_today >= DAILY_MAX: print(f'Tagesgrenze {DAILY_MAX} erreicht – kein neues Video:', x['t']); continue
+            if (now - x['date']).total_seconds() > 20 * 3600: continue   # nichts Veraltetes nachschieben
         it = cmap.get(x['t'])
         if not it:
             print('Kein Artikel zum Titel:', x['t']); st['posted'][x['u']] = {'at': now.isoformat(timespec='minutes'), 'skip': 'kein Artikel'}; continue
@@ -176,6 +184,7 @@ def main():
                     capped_now.add(p); rec['later'] = sorted(set(rec.get('later', []) + [p]))
                     print(f'{p}: Tageslimit erreicht – ohne {p} weiter:', x['t'])
             print('Hochgeladen:', x['t'], json.dumps(r)[:300])
+            if not rec.get('ok'): rec['day'] = today; new_today += 1
             rec.update(ok=True, at=now.isoformat(timespec='minutes'), request_id=r.get('request_id'))
             done += 1
         except Exception as ex:
