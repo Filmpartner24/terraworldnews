@@ -71,17 +71,24 @@ def shadow_text(d, xy, text, fnt, fill=(255, 255, 255)):
 
 OUTRO = {'de': 'Mehr auf terraworldnews.com.', 'en': 'More at terraworldnews.com.', 'bg': 'Още на terraworldnews.com.'}
 
-def speech(it, lang):
-    """Sprechtext: genau Schlagzeile + Kurztext des Artikels (geprüfte Texte, keine neuen Fakten) + Hinweis auf die Website."""
+def speech(it, lang, outro=None, long=False):
+    """Sprechtext: genau Schlagzeile + Kurztext des Artikels (geprüfte Texte, keine neuen Fakten) + Hinweis auf die Website.
+    long=True (Nachrufe, Planet Earth): zusätzlich die ersten Absätze des Artikels, bis etwa 2,5 Minuten Sprechzeit."""
     T = it[lang]
     dot = lambda s: s.strip() if s.strip()[-1:] in '.!?…' else s.strip() + '.'
-    return f"{dot(T['t'])} {dot(T['d'])} {OUTRO[lang]}"
+    body = ''
+    if long:
+        for p in (T.get('body') or []):
+            p = re.sub(r'<[^>]+>', '', p if isinstance(p, str) else str(p.get('t', '') if isinstance(p, dict) else '')).strip()
+            if not p or len(body) + len(p) > 2100: continue
+            body += ' ' + dot(p)
+    return f"{dot(T['t'])} {dot(T['d'])}{body} {outro or OUTRO[lang]}"
 
-def tts_file(it, lang):
+def tts_file(it, lang, text=None):
     sys.path.insert(0, os.path.join(HERE, 'tools'))
     import audio_bulletin as ab
     dest = os.path.join(tempfile.mkdtemp(), 'voice.mp3')
-    ab.tts(speech(it, lang), lang, dest)
+    ab.tts(text or speech(it, lang), lang, dest)
     return dest
 
 def media_seconds(path):
@@ -96,7 +103,10 @@ def media_seconds(path):
     h, m, sec = ts[-1]
     return int(h) * 3600 + int(m) * 60 + float(sec)
 
-def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
+BRAND_LOGO = {'fp24': 'fp24-video-logo.png', 'pef': 'pe-films-logo.png'}
+GOLD = (168, 118, 22)
+
+def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None, script=None):
     T = it[lang]
     src = img_path or os.path.join(HERE, 'static', it['img']['f'].lstrip('/'))
     photo = Image.open(src).convert('RGB')
@@ -104,8 +114,8 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
     bg = Image.blend(bg, Image.new('RGB', (W, H), (0, 0, 0)), 0.55)
     logo = Image.open(os.path.join(HERE, 'static', 'assets', 'terra-masthead5-master.png')).convert('RGBA')
     fp = None
-    if brand == 'fp24':   # FilmPartner24-Videos (Nedy 24.12.2026): beide Logos – TWN und FilmPartner24
-        fp = Image.open(os.path.join(HERE, 'static', 'assets', 'fp24-video-logo.png')).convert('RGBA')
+    if brand in BRAND_LOGO:   # FilmPartner24 / Planet Earth Films (Nedy 24.12.2026): beide Logos – TWN und Partner
+        fp = Image.open(os.path.join(HERE, 'static', 'assets', BRAND_LOGO[brand])).convert('RGBA')
         # beide Logos gleich hoch, oben und unten auf einer Linie (Nedy 24.12.2026)
         r_t, r_f = logo.height / logo.width, fp.width / fp.height
         tw = int((W - 50 - 40 - 40) / (1 + r_t * r_f)); th = int(tw * r_t)
@@ -114,7 +124,7 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
         fp = fp.resize((int(th * r_f), th), Image.LANCZOS)
     else:
         logo = logo.resize((760, int(logo.height * 760 / logo.width)), Image.LANCZOS)
-    texts = chunks(T['d'])
+    texts = chunks(script or T['d'])   # bei langen Videos (Nachrufe) läuft der ganze gesprochene Text mit
     dur = seconds or (4.0 + 4.5 * len(texts) + 3.0)
     if voice:
         # Länge richtet sich nach der Stimme (Nedy 24.12.2026: Videos wurden bei 16 s abgeschnitten, weil ffprobe fehlte).
@@ -129,6 +139,7 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
     credit = 'TERRA WORLD NEWS' if it['img'].get('own') else f"{PHOTO[lang]}: {it['img'].get('art', 'Wikimedia Commons')} / Wikimedia Commons" + (f", {it['img']['lic']}" if it['img'].get('lic') else '')
     tmp = tempfile.mkdtemp()
     PH = 720   # Bildbereich oben
+    end_card = None
     for i in range(n):
         t = i / FPS
         fr = bg.copy()
@@ -163,6 +174,23 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
         else:
             fr = Image.new('RGB', (W, H), (255, 255, 255))
             d = ImageDraw.Draw(fr)
+            if brand == 'pef':   # Abspann Planet Earth: Festival-Werbung, präsentiert von TERRA WORLD NEWS (Nedy 24.12.2026)
+                if end_card is None:
+                    ec = Image.new('RGB', (W, H), (255, 255, 255)); de = ImageDraw.Draw(ec)
+                    fl = Image.open(os.path.join(HERE, 'static', 'assets', 'pe-festival-logo.png')).convert('RGBA')
+                    fl = fl.resize((900, int(fl.height * 900 / fl.width)), Image.LANCZOS)
+                    ec.paste(fl, ((W - fl.width) // 2, 230), fl)
+                    y0 = 230 + fl.height + 50
+                    for txt, fnt, col, dy in (('JULY 19–24, 2027', f_url, GOLD, 70), ('BAYREUTH, GERMANY & PLOVDIV, BULGARIA', f_sec, (60, 60, 60), 70),
+                                              ('planet-earth.net', f_url, GOLD, 130), ('presented by', f_sec, (90, 90, 90), 60)):
+                        de.text(((W - de.textlength(txt, font=fnt)) / 2, y0), txt, font=fnt, fill=col); y0 += dy
+                    tl = logo.resize((620, int(logo.height * 620 / logo.width)), Image.LANCZOS)
+                    ec.paste(tl, ((W - tl.width) // 2, y0), tl); y0 += tl.height + 20
+                    u = 'terraworldnews.com'; de.text(((W - de.textlength(u, font=f_txt)) / 2, y0), u, font=f_txt, fill=RED)
+                    c = 'Planet Earth Films LLC'; de.text(((W - de.textlength(c, font=f_sec)) / 2, H - 150), c, font=f_sec, fill=(110, 110, 110))
+                    end_card = ec
+                fr = end_card
+                fr.save(os.path.join(tmp, f'{i:05d}.jpg'), quality=90); continue
             big = logo.resize((960, int(logo.height * 960 / logo.width)), Image.LANCZOS)
             fr.paste(big, ((W - big.width) // 2, 640 if not fp else 420), big)
             if fp:
