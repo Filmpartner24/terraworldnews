@@ -106,8 +106,8 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
     fp = None
     if brand == 'fp24':   # FilmPartner24-Videos (Nedy 24.12.2026): beide Logos – TWN und FilmPartner24
         fp = Image.open(os.path.join(HERE, 'static', 'assets', 'fp24-video-logo.png')).convert('RGBA')
-        fp = fp.resize((int(fp.width * 190 / fp.height), 190), Image.LANCZOS)
-        logo = logo.resize((600, int(logo.height * 600 / logo.width)), Image.LANCZOS)
+        fp = fp.resize((int(fp.width * 130 / fp.height), 130), Image.LANCZOS)
+        logo = logo.resize((720, int(logo.height * 720 / logo.width)), Image.LANCZOS)
     else:
         logo = logo.resize((760, int(logo.height * 760 / logo.width)), Image.LANCZOS)
     texts = chunks(T['d'])
@@ -164,8 +164,8 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
             if fp:
                 fb = fp.resize((int(fp.width * 300 / fp.height), 300), Image.LANCZOS)
                 fr.paste(fb, ((W - fb.width) // 2, 1300), fb)
-                h2 = '@FilmPartner24'
-                d.text(((W - d.textlength(h2, font=f_url)) / 2, 1630), h2, font=f_url, fill=(40, 40, 40))
+                h2 = 'filmpartner24.com'
+                d.text(((W - d.textlength(h2, font=f_url)) / 2, 1630), h2, font=f_url, fill=RED)
             m = MORE[lang]
             ty = 1000 if not fp else 780
             d.text(((W - d.textlength(m, font=f_txt)) / 2, ty), m, font=f_txt, fill=(40, 40, 40))
