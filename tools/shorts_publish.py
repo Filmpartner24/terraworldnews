@@ -73,7 +73,9 @@ def main():
     if first and items:
         for x in items[:-1]: st['posted'][x['u']] = {'at': 'start'}
         print(f'Erster Lauf: {len(items) - 1} ältere Meldungen übersprungen, Test mit der neuesten')
-    todo = [x for x in items if st['posted'].get(x['u'], {}).get('retry') or x['u'] not in st['posted'] or (not st['posted'][x['u']].get('ok') and st['posted'][x['u']].get('tries', 0) < MAX_TRIES and st['posted'][x['u']].get('at') != 'start')]
+    # YouTube nur im Zeitfenster 08:15–12:00 UTC: Upload-Posts gemeinsames YouTube-Tageskontingent ist sonst meist aufgebraucht (Nedy 24.12.2026)
+    yt_ok = (now.hour, now.minute) >= (8, 15) and now.hour < 12
+    todo = [x for x in items if (yt_ok and st['posted'].get(x['u'], {}).get('yt_wait')) or st['posted'].get(x['u'], {}).get('retry') or x['u'] not in st['posted'] or (not st['posted'][x['u']].get('ok') and st['posted'][x['u']].get('tries', 0) < MAX_TRIES and st['posted'][x['u']].get('at') != 'start')]
     cmap = content_by_title()
     client = None
     if not a.dry:
@@ -81,7 +83,7 @@ def main():
         client = UploadPostClient(os.environ['UPLOADPOST_API_KEY'])
         page = fb_page_id(client)
         # Ergebnis früherer Uploads je Plattform nachsehen (Upload-Post arbeitet im Hintergrund)
-        for u, rec in list(st['posted'].items())[-10:]:
+        for u, rec in list(st['posted'].items())[-30:]:
             if rec.get('request_id') and not rec.get('result'):
                 try:
                     s = client.get_status(rec['request_id'])
@@ -90,7 +92,10 @@ def main():
                         rec['result'] = {k: v for k, v in s.items() if k in ('status', 'results', 'platforms')}
                         bad = [x.get('platform') for x in (s.get('results') or []) if not x.get('success')]
                         for x in (s.get('results') or []): print(' ', x.get('platform'), 'OK' if x.get('success') else 'FEHLER', x.get('post_url') or (x.get('error_message') or '')[:160])
-                        if bad and rec.get('retries', 0) < 12: rec['retry'] = bad; rec.pop('request_id', None)
+                        if bad and rec.get('retries', 0) < 12:
+                            rec.pop('request_id', None)
+                            if set(bad) == {'youtube'}: rec['yt_wait'] = True; rec['retries'] = rec.get('retries', 0) + 1   # nur YouTube fehlt: im nächsten Zeitfenster
+                            else: rec['retry'] = bad
                 except Exception as ex: print('Status nicht abrufbar:', ex)
     # Instagram-Artikel als Foto-Post (Nedy 24.12.2026: statt Zapier, im Upload-Post-Plan enthalten)
     ph = st.setdefault('photos', {})
@@ -138,6 +143,10 @@ def main():
                       media_type='REELS', share_to_feed=True, facebook_media_type='REELS', async_upload=True)
             if page: kw['facebook_page_id'] = page
             plats = rec.pop('retry', None) or PLATFORMS   # bei Teil-Fehlern (z. B. YouTube-Tageslimit) nur die fehlenden Plattformen nachholen
+            if yt_ok and rec.pop('yt_wait', None): plats = sorted(set(list(plats if plats is not PLATFORMS else []) + ['youtube']))
+            if not yt_ok and 'youtube' in plats:
+                plats = [p for p in plats if p != 'youtube']; rec['yt_wait'] = True
+                if not plats: print('YouTube wartet aufs Zeitfenster:', x['t']); continue
             if plats is not PLATFORMS: rec['retries'] = rec.get('retries', 0) + 1; rec.pop('result', None)
             r = client.upload_video(mp4, title=it['en']['t'][:100], user=USER, platforms=plats, **kw)
             print('Hochgeladen:', x['t'], json.dumps(r)[:300])
