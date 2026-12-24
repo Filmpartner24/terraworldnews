@@ -106,8 +106,12 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
     fp = None
     if brand == 'fp24':   # FilmPartner24-Videos (Nedy 24.12.2026): beide Logos – TWN und FilmPartner24
         fp = Image.open(os.path.join(HERE, 'static', 'assets', 'fp24-video-logo.png')).convert('RGBA')
-        fp = fp.resize((int(fp.width * 130 / fp.height), 130), Image.LANCZOS)
-        logo = logo.resize((720, int(logo.height * 720 / logo.width)), Image.LANCZOS)
+        # beide Logos gleich hoch, oben und unten auf einer Linie (Nedy 24.12.2026)
+        r_t, r_f = logo.height / logo.width, fp.width / fp.height
+        tw = int((W - 50 - 40 - 40) / (1 + r_t * r_f)); th = int(tw * r_t)
+        logo = logo.resize((tw, th), Image.LANCZOS)
+        fp_big = fp
+        fp = fp.resize((int(th * r_f), th), Image.LANCZOS)
     else:
         logo = logo.resize((760, int(logo.height * 760 / logo.width)), Image.LANCZOS)
     texts = chunks(T['d'])
@@ -139,7 +143,7 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
             d.rectangle((0, 0, W, 300), fill=(255, 255, 255))   # weißer Kopf, damit das schwarze TERRA lesbar ist
             if fp:
                 fr.paste(logo, (50, (300 - logo.height) // 2), logo)
-                fr.paste(fp, (W - fp.width - 40, (300 - fp.height) // 2), fp)
+                fr.paste(fp, (W - fp.width - 40, (300 - logo.height) // 2), fp)
             else:
                 fr.paste(logo, ((W - logo.width) // 2, 50), logo)
             if sec:
@@ -162,7 +166,7 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
             big = logo.resize((960, int(logo.height * 960 / logo.width)), Image.LANCZOS)
             fr.paste(big, ((W - big.width) // 2, 640 if not fp else 420), big)
             if fp:
-                fb = fp.resize((int(fp.width * 300 / fp.height), 300), Image.LANCZOS)
+                fb = fp_big.resize((int(fp_big.width * 300 / fp_big.height), 300), Image.LANCZOS)
                 fr.paste(fb, ((W - fb.width) // 2, 1300), fb)
                 h2 = 'filmpartner24.com'
                 d.text(((W - d.textlength(h2, font=f_url)) / 2, 1630), h2, font=f_url, fill=RED)
