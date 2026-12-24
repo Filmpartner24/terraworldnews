@@ -448,7 +448,52 @@
    "at": "2026-12-24T23:07+00:00",
    "redo_stop": true,
    "day": "2026-12-24",
-   "request_id": "e8f5b23ac34a479e8b2cd8c30fb642fa"
+   "request_id": "e8f5b23ac34a479e8b2cd8c30fb642fa",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:08:43.847Z"
+      },
+      "success": true,
+      "platform_post_id": "18151172611594525",
+      "post_url": "https://www.instagram.com/reel/DhWWLjTNHWQ/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2813455,
+      "post_title": "German asylum appeals take 15.5 months on average, Saxony slowest\n\nPeople appealing asylum rulings in Germany are again waiting longer for a verdict. The federal interior ministry puts the average for the first nine months of 2026 at 15.5 months, with wide gaps between states.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100\n📷 Jörg Blobelt / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "German asylum appeals take 15.5 months on average, Saxony slowest\n\nPeople appealing asylum rulings in Germany are again waiting longer for a verdict. The federal interior ministry puts the average for the first nine months of 2026 at 15.5 months, with wide gaps between states.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100\n📷 Jörg Blobelt / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 25.4,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "e8f5b23ac34a479e8b2cd8c30fb642fa",
+      "request_id_logs": "e8f5b23ac34a479e8b2cd8c30fb642fa",
+      "job_id": "5f09fbda071c4b309c26e1ba3be4ce95",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/film-i-want-your-sex-trailer-2026-12-24": {
    "tries": 1,
@@ -742,7 +787,94 @@
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-24T23:07+00:00",
-   "request_id": "f407afbd65da477894d44cf7b230b28d"
+   "request_id": "f407afbd65da477894d44cf7b230b28d",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:08:36.999Z"
+      },
+      "success": true,
+      "platform_post_id": "1229218356450924",
+      "post_url": "https://www.facebook.com/reel/1229218356450924",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4299828,
+      "post_title": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge",
+      "post_caption": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge\n\nFamily benefit offices will keep paying 259 euros per child in January instead of 267. The Greens want the governing coalition to promise a retroactive increase before New Year’s.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530\n📷 Chaddy / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 25.12,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "f407afbd65da477894d44cf7b230b28d",
+      "request_id_logs": "f407afbd65da477894d44cf7b230b28d",
+      "job_id": "1267bf8cd7d44727a1276a55cb1b3d5e",
+      "request_total_platforms": 2
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:09:09.110Z"
+      },
+      "success": true,
+      "platform_post_id": "18105081464397594",
+      "post_url": "https://www.instagram.com/reel/DhWWQkWu0XK/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4299828,
+      "post_title": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge\n\nFamily benefit offices will keep paying 259 euros per child in January instead of 267. The Greens want the governing coalition to promise a retroactive increase before New Year’s.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530\n📷 Chaddy / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge\n\nFamily benefit offices will keep paying 259 euros per child in January instead of 267. The Greens want the governing coalition to promise a retroactive increase before New Year’s.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530\n📷 Chaddy / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 25.12,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "f407afbd65da477894d44cf7b230b28d",
+      "request_id_logs": "f407afbd65da477894d44cf7b230b28d",
+      "job_id": "1267bf8cd7d44727a1276a55cb1b3d5e",
+      "request_total_platforms": 2
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24": {
    "tries": 1,
@@ -757,7 +889,87 @@
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-24T23:07+00:00",
-   "request_id": "fb4dbf18102546199a8ba2db8b3fc8cf"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:08:50.629Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "You have reached the daily posting cap on instagram (50 posts per 24 hours). The post was not sent. Spread your posts across more time or connect an additional account.",
+      "error_signature": "01426aeee1715685",
+      "error_code": "daily_cap_reached",
+      "failure_stage": "precheck",
+      "media_size_bytes": null,
+      "post_title": "Brage Vestavik's most creative freeride line yet",
+      "post_caption": "Brage Vestavik's most creative freeride line yet\n\nPOV: Brage Vestavik rides his self-built backcountry line “Dragons Back” from his project “Norse Shore”.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24\n📷 Steve Bennett / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": null,
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "fb4dbf18102546199a8ba2db8b3fc8cf",
+      "job_id": "3bf424dced8b4dd09191ddbcd4b933e5",
+      "request_total_platforms": 2
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:08:59.967Z"
+      },
+      "success": true,
+      "platform_post_id": "1249428244277688",
+      "post_url": "https://www.facebook.com/reel/1249428244277688",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1853980,
+      "post_title": "Brage Vestavik's most creative freeride line yet",
+      "post_caption": "Brage Vestavik's most creative freeride line yet\n\nPOV: Brage Vestavik rides his self-built backcountry line “Dragons Back” from his project “Norse Shore”.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24\n📷 Steve Bennett / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.81,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "fb4dbf18102546199a8ba2db8b3fc8cf",
+      "request_id_logs": "fb4dbf18102546199a8ba2db8b3fc8cf",
+      "job_id": "3bf424dced8b4dd09191ddbcd4b933e5",
+      "request_total_platforms": 2
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
    "tries": 1,
@@ -771,7 +983,72 @@
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-24T23:07+00:00",
-   "request_id": "61a54e26ae08438595e4664361d9946b"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:09:27.026Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "You have reached the daily posting cap on instagram (50 posts per 24 hours). The post was not sent. Spread your posts across more time or connect an additional account.",
+      "error_signature": "01426aeee1715685",
+      "error_code": "daily_cap_reached",
+      "failure_stage": "precheck",
+      "media_size_bytes": null,
+      "post_title": "Lucas Chianca in the giant waves of Nazaré",
+      "post_caption": "Lucas Chianca in the giant waves of Nazaré\n\nLucas “Chumbo” Chianca earned Best Male Performance at the 2025 Nazaré Big Wave Challenge in Portugal.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24\n📷 Luis Ascenso from Lisbon, Portugal / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": null,
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "61a54e26ae08438595e4664361d9946b",
+      "job_id": "131d2f52b4844ba1a1b5ece49c3bcec5",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24": {
+   "tries": 0,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ]
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24": {
+   "tries": 0,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ]
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24": {
+   "tries": 0,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ]
   }
  },
  "photos": {
