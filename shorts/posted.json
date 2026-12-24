@@ -36,7 +36,135 @@
    "retries": 1,
    "ok": true,
    "at": "2026-12-24T14:05+00:00",
-   "request_id": "b34e88809a7b4ef1a263c2f27b286f34"
+   "request_id": "b34e88809a7b4ef1a263c2f27b286f34",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:05:50.887Z"
+      },
+      "success": true,
+      "platform_post_id": "2266347084294006",
+      "post_url": "https://www.facebook.com/reel/2266347084294006",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3556492,
+      "post_title": "Why robotaxis aren't everywhere yet: Michigan video takes stock after 20 years",
+      "post_caption": "Why robotaxis aren't everywhere yet: Michigan video takes stock after 20 years\n\nA driving function is not driving intelligence, says Mcity director Henry Liu. In a video and a Nature Perspective he explains where autonomous cars still fall short.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/michigan-autonomes-fahren-video\n📷 Dwight Burdette / Wikimedia Commons, CC BY 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.75,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "b34e88809a7b4ef1a263c2f27b286f34",
+      "request_id_logs": "b34e88809a7b4ef1a263c2f27b286f34",
+      "job_id": "3d3be9c5dc2a44d1a7696004b47d70e4",
+      "request_total_platforms": 3
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:06:22.153Z"
+      },
+      "success": true,
+      "platform_post_id": "17935528365427588",
+      "post_url": "https://www.instagram.com/reel/DhVYJH2ABm8/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3556492,
+      "post_title": "Why robotaxis aren't everywhere yet: Michigan video takes stock after 20 years\n\nA driving function is not driving intelligence, says Mcity director Henry Liu. In a video and a Nature Perspective he explains where autonomous cars still fall short.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/michigan-autonomes-fahren-video\n📷 Dwight Burdette / Wikimedia Commons, CC BY 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Why robotaxis aren't everywhere yet: Michigan video takes stock after 20 years\n\nA driving function is not driving intelligence, says Mcity director Henry Liu. In a video and a Nature Perspective he explains where autonomous cars still fall short.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/michigan-autonomes-fahren-video\n📷 Dwight Burdette / Wikimedia Commons, CC BY 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.75,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "b34e88809a7b4ef1a263c2f27b286f34",
+      "request_id_logs": "b34e88809a7b4ef1a263c2f27b286f34",
+      "job_id": "3d3be9c5dc2a44d1a7696004b47d70e4",
+      "request_total_platforms": 3
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:06:32.417Z"
+      },
+      "success": true,
+      "platform_post_id": "7722871545277812007",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7722871545277812007",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3556492,
+      "post_title": "Why robotaxis aren't everywhere yet: Michigan video takes stock after 20 years\n\nA driving function is not driving intelligence, says Mcity director Henry Liu. In a video and a Nature Perspective he explains where autonomous cars still fall short.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/michigan-autonomes-fahren-video\n📷 Dwight Burdette / Wikimedia Commons, CC BY 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.75,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7722871453074475047",
+      "request_id": "b34e88809a7b4ef1a263c2f27b286f34",
+      "request_id_logs": "b34e88809a7b4ef1a263c2f27b286f34",
+      "job_id": "3d3be9c5dc2a44d1a7696004b47d70e4",
+      "request_total_platforms": 3
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/chalmers-drei-minuten-test-altbatterien": {
    "tries": 1,
@@ -44,7 +172,135 @@
    "retries": 1,
    "ok": true,
    "at": "2026-12-24T14:05+00:00",
-   "request_id": "bbc9ff943f7542b09595775fa845e712"
+   "request_id": "bbc9ff943f7542b09595775fa845e712",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:06:10.915Z"
+      },
+      "success": true,
+      "platform_post_id": "1728988191949015",
+      "post_url": "https://www.facebook.com/reel/1728988191949015",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2290139,
+      "post_title": "Three minutes instead of days: quick test shows how much an old battery has left",
+      "post_caption": "Three minutes instead of days: quick test shows how much an old battery has left\n\nChalmers researchers estimate the remaining capacity of used battery cells with short current pulses. The method could make reusing retired car batteries cheaper.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/chalmers-drei-minuten-test-altbatterien\n📷 RudolfSimon / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 21.45,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "bbc9ff943f7542b09595775fa845e712",
+      "request_id_logs": "bbc9ff943f7542b09595775fa845e712",
+      "job_id": "6b5e0cce01884e9493b6a1711e43fbca",
+      "request_total_platforms": 3
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:06:45.067Z"
+      },
+      "success": true,
+      "platform_post_id": "18064688252559402",
+      "post_url": "https://www.instagram.com/reel/DhVYLqChAmF/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2290139,
+      "post_title": "Three minutes instead of days: quick test shows how much an old battery has left\n\nChalmers researchers estimate the remaining capacity of used battery cells with short current pulses. The method could make reusing retired car batteries cheaper.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/chalmers-drei-minuten-test-altbatterien\n📷 RudolfSimon / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Three minutes instead of days: quick test shows how much an old battery has left\n\nChalmers researchers estimate the remaining capacity of used battery cells with short current pulses. The method could make reusing retired car batteries cheaper.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/chalmers-drei-minuten-test-altbatterien\n📷 RudolfSimon / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 21.45,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "bbc9ff943f7542b09595775fa845e712",
+      "request_id_logs": "bbc9ff943f7542b09595775fa845e712",
+      "job_id": "6b5e0cce01884e9493b6a1711e43fbca",
+      "request_total_platforms": 3
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:06:52.188Z"
+      },
+      "success": true,
+      "platform_post_id": "7722871632506801447",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7722871632506801447",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2290139,
+      "post_title": "Three minutes instead of days: quick test shows how much an old battery has left\n\nChalmers researchers estimate the remaining capacity of used battery cells with short current pulses. The method could make reusing retired car batteries cheaper.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/chalmers-drei-minuten-test-altbatterien\n📷 RudolfSimon / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 21.45,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7722871519516461089",
+      "request_id": "bbc9ff943f7542b09595775fa845e712",
+      "request_id_logs": "bbc9ff943f7542b09595775fa845e712",
+      "job_id": "6b5e0cce01884e9493b6a1711e43fbca",
+      "request_total_platforms": 3
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/berkeley-lab-biokraftstoff-drohne-video": {
    "tries": 1,
@@ -52,7 +308,183 @@
    "retries": 1,
    "ok": true,
    "at": "2026-12-24T14:05+00:00",
-   "request_id": "929712b55f2a4388940b571b0f184998"
+   "request_id": "929712b55f2a4388940b571b0f184998",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:06:46.519Z"
+      },
+      "success": true,
+      "platform_post_id": "1497850458348763",
+      "post_url": "https://www.facebook.com/reel/1497850458348763",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 8751501,
+      "post_title": "Fuel from bacteria: Berkeley Lab video shows drone flight on biosynthetic fuel",
+      "post_caption": "Fuel from bacteria: Berkeley Lab video shows drone flight on biosynthetic fuel\n\nDMCO, made with the help of engineered E. coli, packs about 10 per cent more energy than conventional jet fuel. A drone flew on it for 20 minutes.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/berkeley-lab-biokraftstoff-drohne-video\n📷 U.S. Department of Energy from United States / Wikimedia Commons, Public domain\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.56,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "929712b55f2a4388940b571b0f184998",
+      "request_id_logs": "929712b55f2a4388940b571b0f184998",
+      "job_id": "5e340edd86634b55b8125facf89eebe4",
+      "request_total_platforms": 3
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:07:28.093Z"
+      },
+      "success": true,
+      "platform_post_id": "7722871796009078049",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7722871796009078049",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 8751501,
+      "post_title": "Fuel from bacteria: Berkeley Lab video shows drone flight on biosynthetic fuel\n\nDMCO, made with the help of engineered E. coli, packs about 10 per cent more energy than conventional jet fuel. A drone flew on it for 20 minutes.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/berkeley-lab-biokraftstoff-drohne-video\n📷 U.S. Department of Energy from United States / Wikimedia Commons, Public domain\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.56,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7722871685938087969",
+      "request_id": "929712b55f2a4388940b571b0f184998",
+      "request_id_logs": "929712b55f2a4388940b571b0f184998",
+      "job_id": "5e340edd86634b55b8125facf89eebe4",
+      "request_total_platforms": 3
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T14:08:16.198Z"
+      },
+      "success": true,
+      "platform_post_id": "18126509276072539",
+      "post_url": "https://www.instagram.com/reel/DhVYW1NM_PT/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 8751501,
+      "post_title": "Fuel from bacteria: Berkeley Lab video shows drone flight on biosynthetic fuel\n\nDMCO, made with the help of engineered E. coli, packs about 10 per cent more energy than conventional jet fuel. A drone flew on it for 20 minutes.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/berkeley-lab-biokraftstoff-drohne-video\n📷 U.S. Department of Energy from United States / Wikimedia Commons, Public domain\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Fuel from bacteria: Berkeley Lab video shows drone flight on biosynthetic fuel\n\nDMCO, made with the help of engineered E. coli, packs about 10 per cent more energy than conventional jet fuel. A drone flew on it for 20 minutes.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/berkeley-lab-biokraftstoff-drohne-video\n📷 U.S. Department of Energy from United States / Wikimedia Commons, Public domain\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.56,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "929712b55f2a4388940b571b0f184998",
+      "request_id_logs": "929712b55f2a4388940b571b0f184998",
+      "job_id": "5e340edd86634b55b8125facf89eebe4",
+      "request_total_platforms": 3
+     }
+    ]
+   }
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ],
+   "ok": true,
+   "at": "2026-12-24T14:18+00:00",
+   "request_id": "cfa4ab1f973243a881d9a6189e25a54d"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/film-i-want-your-sex-trailer-2026-12-24": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ],
+   "ok": true,
+   "at": "2026-12-24T14:18+00:00",
+   "request_id": "ee4e174a0e184f6e806d4dd96db7eb68"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/film-weihnachten-kinokassen-2026-12-24": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ],
+   "ok": true,
+   "at": "2026-12-24T14:18+00:00",
+   "request_id": "5c751f5a564249819e8e5766bea54148"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/film-cliff-booth-netflix-dicaprio-2026-12-24": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ],
+   "ok": true,
+   "at": "2026-12-24T14:18+00:00",
+   "request_id": "df6a9e16d46c4903995a2402fc8608c0"
   }
  },
  "photos": {
@@ -79,9 +511,13 @@
   "https://terraworldnews.com/en/news/2026/12/24/ksc-fink-senft-trainerwechsel-2026-12-24": "2026-12-24T12:32+00:00",
   "https://terraworldnews.com/en/news/2026/12/24/michigan-autonomes-fahren-video": "2026-12-24T13:41+00:00",
   "https://terraworldnews.com/en/news/2026/12/24/chalmers-drei-minuten-test-altbatterien": "2026-12-24T13:41+00:00",
-  "https://terraworldnews.com/en/news/2026/12/24/berkeley-lab-biokraftstoff-drohne-video": "2026-12-24T13:41+00:00"
+  "https://terraworldnews.com/en/news/2026/12/24/berkeley-lab-biokraftstoff-drohne-video": "2026-12-24T13:41+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/film-i-want-your-sex-trailer-2026-12-24": "2026-12-24T14:18+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/film-weihnachten-kinokassen-2026-12-24": "2026-12-24T14:18+00:00",
+  "https://terraworldnews.com/en/news/2026/12/24/film-cliff-booth-netflix-dicaprio-2026-12-24": "2026-12-24T14:18+00:00"
  },
  "capped": {
-  "x": "2026-12-24T20:05:15.173910+00:00"
+  "x": "2026-12-24T20:05:15.173910+00:00",
+  "tiktok": "2026-12-24T20:18:11.256355+00:00"
  }
 }
