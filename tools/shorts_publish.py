@@ -15,7 +15,7 @@ FEED = 'https://terraworldnews.com/en/social.xml'
 STATE = os.path.join(HERE, 'shorts', 'posted.json')
 PLATFORMS = ['tiktok', 'youtube', 'instagram', 'facebook', 'x']
 USER = os.environ.get('UPLOADPOST_USER', 'default')
-MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 36, 2
+MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 40, 2
 TAGS = '#news #worldnews #breakingnews #terraworldnews'
 
 def get(url):
@@ -80,7 +80,9 @@ def main():
         print(f'Erster Lauf: {len(items) - 1} ältere Meldungen übersprungen, Test mit der neuesten')
     # YouTube nur im Zeitfenster 08:15–12:00 UTC: Upload-Posts gemeinsames YouTube-Tageskontingent ist sonst meist aufgebraucht (Nedy 24.12.2026)
     yt_ok = (now.hour, now.minute) >= (8, 15) and now.hour < 12
-    todo = [x for x in items if (yt_ok and st['posted'].get(x['u'], {}).get('yt_wait')) or st['posted'].get(x['u'], {}).get('retry') or x['u'] not in st['posted'] or (not st['posted'][x['u']].get('ok') and st['posted'][x['u']].get('tries', 0) < MAX_TRIES and st['posted'][x['u']].get('at') != 'start')]
+    capped_now = {p for p, until in st.setdefault('capped', {}).items() if until > now.isoformat()}
+    later_ok = lambda r: any(q not in capped_now for q in r.get('later', []))
+    todo = [x for x in items if (yt_ok and st['posted'].get(x['u'], {}).get('yt_wait')) or later_ok(st['posted'].get(x['u'], {})) or st['posted'].get(x['u'], {}).get('retry') or x['u'] not in st['posted'] or (not st['posted'][x['u']].get('ok') and st['posted'][x['u']].get('tries', 0) < MAX_TRIES and st['posted'][x['u']].get('at') != 'start')]
     cmap = content_by_title()
     client = None
     if not a.dry:
@@ -150,13 +152,17 @@ def main():
                       media_type='REELS', share_to_feed=True, facebook_media_type='REELS', async_upload=True)
             if page: kw['facebook_page_id'] = page
             plats = rec.pop('retry', None) or PLATFORMS   # bei Teil-Fehlern (z. B. YouTube-Tageslimit) nur die fehlenden Plattformen nachholen
+            if rec.get('ok') and plats is PLATFORMS:   # schon veröffentlicht: nur nachholen, was noch fehlt (Tageslimit / YouTube-Zeitfenster)
+                plats = [q for q in rec.get('later', []) if q not in capped_now]
+                rec['later'] = [q for q in rec.get('later', []) if q in capped_now]
             if yt_ok and rec.pop('yt_wait', None): plats = sorted(set(list(plats if plats is not PLATFORMS else []) + ['youtube']))
             if not yt_ok and 'youtube' in plats:
                 plats = [p for p in plats if p != 'youtube']; rec['yt_wait'] = True
                 if not plats: print('YouTube wartet aufs Zeitfenster:', x['t']); continue
             if plats is not PLATFORMS: rec['retries'] = rec.get('retries', 0) + 1; rec.pop('result', None)
-            capped = [p for p in st.setdefault('capped', {}) if st['capped'][p] > now.isoformat()]
-            plats = [p for p in plats if p not in capped]
+            skipped = [p for p in plats if p in capped_now]
+            plats = [p for p in plats if p not in capped_now]
+            if skipped: rec['later'] = sorted(set(rec.get('later', []) + skipped))
             if not plats: print('Alle Plattformen am Tageslimit:', x['t']); rec['tries'] -= 1; continue
             while True:
                 try:
@@ -167,6 +173,7 @@ def main():
                     # Tageslimit einer Plattform (z. B. X: 10 in 24 h) – die übrigen Kanäle sofort bedienen, diese Plattform 6 h aussetzen (Nedy 24.12.2026)
                     p = m.group(1); plats = [q for q in plats if q != p]
                     st['capped'][p] = (now + dt.timedelta(hours=6)).isoformat()
+                    capped_now.add(p); rec['later'] = sorted(set(rec.get('later', []) + [p]))
                     print(f'{p}: Tageslimit erreicht – ohne {p} weiter:', x['t'])
             print('Hochgeladen:', x['t'], json.dumps(r)[:300])
             rec.update(ok=True, at=now.isoformat(timespec='minutes'), request_id=r.get('request_id'))
