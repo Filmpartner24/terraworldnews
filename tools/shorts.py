@@ -5,7 +5,7 @@ Abspann mit Logo und terraworldnews.com. Optional Sprecherstimme (ElevenLabs, wi
 
   python3 tools/shorts.py --id <artikel-id> --lang de --out out.mp4 [--voice voice.mp3]
 """
-import argparse, glob, json, os, subprocess, sys, tempfile, textwrap
+import argparse, glob, json, os, re, subprocess, sys, tempfile, textwrap
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -84,6 +84,18 @@ def tts_file(it, lang):
     ab.tts(speech(it, lang), lang, dest)
     return dest
 
+def media_seconds(path):
+    """Dauer einer Audio-/Videodatei in Sekunden – mit ffprobe, sonst aus der Ausgabe von ffmpeg."""
+    try:
+        return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path], stderr=subprocess.DEVNULL).decode().strip())
+    except Exception:
+        pass
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', path, '-f', 'null', '-'], capture_output=True, text=True)
+    ts = re.findall(r'time=(\d+):(\d+):(\d+(?:\.\d+)?)', r.stderr) or re.findall(r'Duration: (\d+):(\d+):(\d+(?:\.\d+)?)', r.stderr)
+    if not ts: raise RuntimeError('Länge nicht messbar: ' + path)
+    h, m, sec = ts[-1]
+    return int(h) * 3600 + int(m) * 60 + float(sec)
+
 def render(it, lang, out, voice=None, seconds=None, img_path=None):
     T = it[lang]
     src = img_path or os.path.join(HERE, 'static', it['img']['f'].lstrip('/'))
@@ -95,9 +107,10 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None):
     texts = chunks(T['d'])
     dur = seconds or (4.0 + 4.5 * len(texts) + 3.0)
     if voice:
-        try:
-            dur = max(dur, float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', voice]).decode().strip()) + 2.1)
-        except Exception: pass
+        # Länge richtet sich nach der Stimme (Nedy 24.12.2026: Videos wurden bei 16 s abgeschnitten, weil ffprobe fehlte).
+        # Ohne messbare Stimmlänge wird kein Video gebaut – lieber keins als ein abgeschnittenes.
+        vlen = media_seconds(voice)
+        dur = max(16.0, dur, vlen + 0.6 + 2.0)
     n = int(dur * FPS)
     end_at = dur - 3.0
     seg = (end_at - 4.0) / max(1, len(texts))
@@ -151,6 +164,9 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None):
         cmd += ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-map', '0:v', '-map', '1:a']
     cmd += ['-t', f'{dur:.2f}', '-c:a', 'aac', '-b:a', '160k', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]
     subprocess.check_call(cmd)
+    if voice:   # Endkontrolle: Stimme muss vollständig drin sein, sonst kein Upload
+        got = media_seconds(out)
+        if got + 0.05 < vlen + 0.6 + 0.8: raise RuntimeError(f'Video zu kurz ({got:.1f} s) für die Stimme ({vlen:.1f} s)')
     return out
 
 if __name__ == '__main__':
