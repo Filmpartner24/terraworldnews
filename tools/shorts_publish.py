@@ -80,6 +80,15 @@ def main():
         from upload_post import UploadPostClient
         client = UploadPostClient(os.environ['UPLOADPOST_API_KEY'])
         page = fb_page_id(client)
+        # Ergebnis früherer Uploads je Plattform nachsehen (Upload-Post arbeitet im Hintergrund)
+        for u, rec in list(st['posted'].items())[-10:]:
+            if rec.get('request_id') and not rec.get('result'):
+                try:
+                    s = client.get_status(rec['request_id'])
+                    print('Status', u, json.dumps(s)[:900])
+                    if str(s.get('status', '')).lower() in ('completed', 'finished', 'done', 'success', 'failed', 'error'):
+                        rec['result'] = {k: v for k, v in s.items() if k in ('status', 'results', 'platforms')}
+                except Exception as ex: print('Status nicht abrufbar:', ex)
     import shorts
     done = 0
     for x in todo:
