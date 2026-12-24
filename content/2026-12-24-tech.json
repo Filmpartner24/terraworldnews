@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "michigan-autonomes-fahren-video",
+   "s": "ki",
+   "hk": "forschung",
+   "time": "14:09",
+   "yt": {
+    "id": "mwTQgj6PAF0",
+    "ch": "Michigan Engineering",
+    "kind": "video",
+    "t": {
+     "de": "Why aren't self-driving cars everywhere yet?",
+     "bg": "Why aren't self-driving cars everywhere yet?",
+     "en": "Why aren't self-driving cars everywhere yet?"
+    }
+   },
+   "img": {
+    "f": "/assets/news/2026-12-24/michigan-autonomes-fahren-video.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Dwight Burdette",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:McDivitt-White_Plaza,_University_of_Michigan,_Ann_Arbor,_Michigan.JPG",
+    "alt": {
+     "de": "Archivbild: McDivitt-White Plaza auf dem Campus der University of Michigan in Ann Arbor",
+     "bg": "Архивна снимка: площад McDivitt-White в кампуса на Университета на Мичиган в Ан Арбър",
+     "en": "File photo: McDivitt-White Plaza on the University of Michigan campus in Ann Arbor"
+    }
+   },
+   "src": [
+    {
+     "n": "University of Michigan via EurekAlert: Why self-driving cars aren't everywhere yet (09.12.2026)",
+     "u": "https://www.eurekalert.org/news-releases/1154884"
+    },
+    {
+     "n": "Newswise: Expert Q&A – Why self-driving cars aren't everywhere yet (09.12.2026)",
+     "u": "https://www.newswise.com/articles/why-self-driving-cars-aren-t-everywhere-yet"
+    },
+    {
+     "n": "Nature: The safety and scalability trade-off over 20 years of autonomous driving (DOI 10.1038/s41586-026-11374-x)",
+     "u": "https://doi.org/10.1038/s41586-026-11374-x"
+    },
+    {
+     "n": "Michigan Engineering – YouTube",
+     "u": "https://www.youtube.com/watch?v=mwTQgj6PAF0"
+    }
+   ],
+   "de": {
+    "t": "Warum Robotaxis noch nicht überall fahren: Michigan-Video zieht Bilanz nach 20 Jahren",
+    "d": "Eine Fahrfunktion ist noch keine Fahrintelligenz, sagt Mcity-Direktor Henry Liu. Im Video und in einem Beitrag in „Nature“ erklärt er, woran autonome Autos scheitern.",
+    "body": [
+     "Mehr als zwanzig Jahre nach dem ersten großen Wettbewerb für selbstfahrende Autos, der DARPA Grand Challenge von 2004, ziehen Forscher der University of Michigan eine nüchterne Bilanz. In einem Video des Kanals Michigan Engineering spricht Henry Liu, Professor für Bau- und Umweltingenieurwesen und Direktor des Verkehrsforschungsinstituts UMTRI und des Testzentrums Mcity, über die Frage, warum autonome Fahrzeuge noch nicht überall unterwegs sind. Grundlage ist ein Perspektiv-Beitrag in der Fachzeitschrift „Nature“, den Liu mit seinem Kollegen Zhong Cao sowie Fachleuten unter anderem der University of Hong Kong, der Tsinghua-Universität, von NVIDIA, VisLab und TIER IV verfasst hat; die Universität stellte ihn am 9. Dezember vor.",
+     "Die Autoren teilen die Entwicklung in drei Wellen ein: zuerst handgeschriebene Regeln und detaillierte Karten, dann Systeme, die aus Beispielen lernen, und seit etwa 2022 große Modelle mit allgemeinem Weltwissen, die allerdings auch selbstbewusst Fehler machen können. Das Kernproblem bleibe der Zielkonflikt zwischen Sicherheit und Übertragbarkeit: Ein für eine Stadt entwickeltes System müsse für andere Orte aufwendig angepasst werden, und Fehler träten noch in alltäglichen Lagen auf, etwa beim Platzmachen für einen Rettungswagen. „Die wichtigste Lehre ist, dass eine Fahrfunktion nicht dasselbe ist wie Fahrintelligenz“, sagt Liu. Zugleich verweist die Mitteilung auf Fortschritte: Waymo meldet nach eigenen Angaben mehr als 500.000 bezahlte Fahrten pro Woche.",
+     "Als Ausweg schlagen die Forscher eine unabhängige Prüfung des Fahrverhaltens vor, ähnlich einer Führerscheinprüfung, sowie eine öffentliche Datenbank seltener Verkehrssituationen. Wie sicher sicher genug sei, müsse die Gesellschaft entscheiden, nicht Ingenieure allein, sagt Liu. Für Deutschland ist die Debatte aktuell, weil hier seit 2021 ein Gesetz fahrerlose Fahrzeuge in festgelegten Betriebsbereichen erlaubt und mehrere Städte Robotaxi- und Shuttle-Projekte erproben."
+    ]
+   },
+   "bg": {
+    "t": "Защо роботаксита още не карат навсякъде: видео от Мичиган прави равносметка след 20 години",
+    "d": "Функцията за шофиране още не е интелигентност в шофирането, казва директорът на Mcity Хенри Лиу. Във видео и в статия в „Nature“ той обяснява къде се провалят автономните коли.",
+    "body": [
+     "Повече от двадесет години след първото голямо състезание за самоуправляващи се коли – DARPA Grand Challenge от 2004 г. – изследователи от Университета на Мичиган правят трезва равносметка. Във видео на канала Michigan Engineering Хенри Лиу, професор по строително и екологично инженерство и директор на транспортния изследователски институт UMTRI и на тестовия център Mcity, говори за това защо автономните превозни средства още не са навсякъде. В основата е перспективна статия в научното списание „Nature“, която Лиу написа заедно с колегата си Чжун Цао и специалисти от Университета на Хонконг, университета Цинхуа, NVIDIA, VisLab и TIER IV, наред с други; университетът я представи на 9 декември.",
+     "Авторите разделят развитието на три вълни: първо ръчно написани правила и подробни карти, после системи, които се учат от примери, и от около 2022 г. големи модели с общи познания за света, които обаче могат и уверено да грешат. Основният проблем остава конфликтът между безопасност и преносимост: система, разработена за един град, трябва да се адаптира скъпо за други места, а грешки се случват и в обичайни ситуации, например при отбиване, за да се направи път на линейка. „Най-големият урок е, че функцията за шофиране не е същото като интелигентност в шофирането“, казва Лиу. Съобщението посочва и напредък: по собствени данни Waymo отчита над 500 000 платени пътувания седмично.",
+     "Като изход изследователите предлагат независима проверка на поведението при шофиране, подобна на изпит за шофьорска книжка, както и публична база данни с редки пътни ситуации. Колко безопасно е достатъчно безопасно, трябва да реши обществото, а не само инженерите, казва Лиу. За Германия дебатът е актуален, защото там от 2021 г. закон разрешава безпилотни превозни средства в определени зони на движение, а няколко града изпробват проекти с роботаксита и совалки."
+    ]
+   },
+   "en": {
+    "t": "Why robotaxis aren't everywhere yet: Michigan video takes stock after 20 years",
+    "d": "A driving function is not driving intelligence, says Mcity director Henry Liu. In a video and a Nature Perspective he explains where autonomous cars still fall short.",
+    "body": [
+     "More than twenty years after the first big competition for self-driving cars, the 2004 DARPA Grand Challenge, researchers at the University of Michigan are taking a sober look at the field. In a video on the Michigan Engineering channel, Henry Liu, professor of civil and environmental engineering and director of the University of Michigan Transportation Research Institute (UMTRI) and of Mcity, discusses why autonomous vehicles are not yet everywhere. It builds on a Perspective in the journal Nature that Liu wrote with his colleague Zhong Cao and experts from the University of Hong Kong, Tsinghua University, NVIDIA, VisLab and TIER IV, among others; the university presented it on 9 December.",
+     "The authors divide the field's history into three waves: first hand-written rules and detailed maps, then systems that learn from examples, and since around 2022 large models with general world knowledge that can, however, make confident mistakes. The core problem remains the trade-off between safety and scalability: a system built for one city needs costly rework elsewhere, and failures still occur in everyday situations such as pulling over for an ambulance. “The biggest lesson is that a driving function is not the same as driving intelligence,” Liu says. The release also points to progress: Waymo reports more than 500,000 paid rides a week.",
+     "As a way forward, the researchers propose an independent test of driving behaviour, similar to a driving licence exam, and a public database of rare traffic situations. How safe is safe enough is a question for society, not for engineers alone, Liu says. The debate matters in Germany, where a 2021 law allows driverless vehicles in defined operating areas and several cities are trialling robotaxi and shuttle projects."
+    ]
+   }
+  },
+  {
+   "id": "chalmers-drei-minuten-test-altbatterien",
+   "s": "ki",
+   "hk": "forschung",
+   "time": "14:09",
+   "mn": true,
+   "img": {
+    "f": "/assets/news/2026-12-24/chalmers-drei-minuten-test-altbatterien.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "RudolfSimon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithium-Ion_Battery_for_BMW_i3_-_SB-LiMotive_Cells.JPG",
+    "alt": {
+     "de": "Symbolbild: Lithium-Ionen-Zellen für die Batterie des Elektroautos BMW i3 (Muster) – nicht aus der Studie",
+     "bg": "Символна снимка: литиево-йонни клетки за батерията на електромобила BMW i3 (мостра) – не са от изследването",
+     "en": "Symbol image: lithium-ion cells for the BMW i3 electric car battery (sample) – not from the study"
+    }
+   },
+   "src": [
+    {
+     "n": "Chalmers University of Technology: Three-minute test reveals battery cell health (11.12.2026)",
+     "u": "https://www.chalmers.se/en/current/news/e2-three-minute-test-reveals-battery-cell-health/"
+    },
+    {
+     "n": "electrive.net: Restkapazität von Akkuzellen: Forscher entwickeln 3-Minuten-Schnelltest (14.12.2026)",
+     "u": "https://www.electrive.net/2026/12/14/restkapazitaet-akkuzellen-schnelltest/"
+    },
+    {
+     "n": "SciTechDaily: A 3-Minute Test Could Give Old EV Batteries a Second Life (23.12.2026)",
+     "u": "https://scitechdaily.com/a-3-minute-test-could-give-old-ev-batteries-a-second-life/"
+    },
+    {
+     "n": "Joule: A rapid and scalable observable for battery capacity loss detection … (DOI 10.1016/j.joule.2026.102758)",
+     "u": "https://doi.org/10.1016/j.joule.2026.102758"
+    }
+   ],
+   "de": {
+    "t": "Drei Minuten statt mehrerer Tage: Schnelltest zeigt, wie viel ein alter Akku noch kann",
+    "d": "Forscher der Chalmers-Universität schätzen die Restkapazität gebrauchter Batteriezellen mit kurzen Strompulsen. Das könnte das Weiterverwenden ausgedienter Auto-Akkus billiger machen.",
+    "body": [
+     "Wie viel Energie eine gebrauchte Batteriezelle noch speichern kann, lässt sich nach einer Studie aus Schweden in rund drei Minuten abschätzen. Ein Team der Technischen Hochschule Chalmers in Göteborg hat dafür ein elektrisches Prüfverfahren entwickelt, das mit üblichen Messgeräten auskommt und keine Angaben zur Vorgeschichte der Zelle braucht. Ein herkömmlicher Kapazitätstest dauere dagegen „ein paar Tage“, sagt Professor Changfu Zou, der die Arbeit leitete. Die Studie erschien in der Fachzeitschrift „Joule“; Chalmers stellte sie am 11. Dezember vor, beteiligt war auch die University of New South Wales in Australien.",
+     "Das Prinzip: Kurze Strompulse laden die Zelle ein wenig auf und entnehmen anschließend genau dieselbe Ladungsmenge wieder. Weil sich die Ladung unter dem Strich nicht ändert, müsste die Spannung danach auf ihren Ausgangswert zurückkehren. Tatsächlich bleibt eine kleine Abweichung. Aus deren Größe schließen die Forscher darauf, wie viel Kapazität die Zelle seit ihrer Herstellung verloren hat. „Man kann das als dreiminütigen elektrischen Gesundheitscheck der Batteriezelle beschreiben“, sagt Erstautor Shengyu Tao, Postdoktorand an der Chalmers.",
+     "Geprüft wurde das Verfahren an 673 ausgedienten Zellen dreier verschiedener Batteriechemien. Ein Teil stammte aus Elektro- und Hybridautos, ein anderer aus stationären Speichern für Haushalte und Stromnetze. Bei Zellen, die das Auswertemodell zuvor nicht kannte, lag die Schätzung im Mittel um weniger als zwei Prozentpunkte daneben. Für Recycling- und Aufbereitungsbetriebe ist das der springende Punkt: Sie wissen nach Zous Worten oft sehr wenig darüber, wie die einzelnen Batterien genutzt wurden, die bei ihnen ankommen.",
+     "Noch sind die Ergebnisse vorläufig. Getestet wurden bisher nur einzelne Zellen; ein Batteriemodul besteht laut Chalmers aus etwa zehn bis einigen Dutzend davon, ein ganzes Fahrzeugpaket aus vielen Modulen. Als Nächstes will das Team prüfen, ob die Genauigkeit erhalten bleibt, wenn die Pulse direkt an ausgebaute Module oder Pakete angelegt werden und dabei die Spannung einzelner Zellen oder parallel geschalteter Gruppen gemessen wird – ohne die Batterie zu zerlegen. Tao betont, dass weitere Forschung nötig sei, um den Ansatz zu bestätigen. Das deutsche Fachportal electrive verweist darauf, dass ein solcher Test die Kosten für das Sortieren gebrauchter Zellen senken könnte.",
+     "Einordnung: Mit den Elektroautos der ersten großen Verkaufsjahre wächst die Zahl ausgedienter Antriebsbatterien. Viele Zellen haben dann noch einen großen Teil ihrer Kapazität und könnten in einem zweiten Leben etwa als Heim- oder Netzspeicher dienen, bevor sie ins Recycling gehen. Bisher scheitert das oft am Aufwand: Wer jede Zelle tagelang vermessen muss, für den lohnt sich die Weiterverwendung kaum. Ein Schnelltest, der zudem ohne Daten des Herstellers oder Vorbesitzers auskommt, würde genau dieses Nadelöhr weiten. Für Deutschland mit seinem großen Bestand an Elektroautos und für Bulgarien, wo Photovoltaik-Anlagen mit Batteriespeichern zunehmend verbreitet sind, könnten günstige Second-Life-Speicher interessant werden – vorausgesetzt, das Verfahren bewährt sich auch an kompletten Modulen und in der industriellen Praxis."
+    ]
+   },
+   "bg": {
+    "t": "Три минути вместо няколко дни: бърз тест показва колко още може стара батерия",
+    "d": "Изследователи от университета Чалмърс оценяват оставащия капацитет на употребявани батерийни клетки с кратки токови импулси. Това може да поевтини повторната употреба на стари батерии от автомобили.",
+    "body": [
+     "Колко енергия може още да съхранява една употребявана батерийна клетка, може да се оцени за около три минути, показва изследване от Швеция. Екип на Технологичния университет Чалмърс в Гьотеборг е разработил електрически метод за проверка, който работи със стандартна измервателна апаратура и не изисква данни за досегашната употреба на клетката. Традиционният тест за капацитет отнема „няколко дни“, казва професор Чангфу Цзоу, който ръководи работата. Изследването е публикувано в научното списание „Joule“; Чалмърс го представи на 11 декември, а в него участва и Университетът на Нов Южен Уелс в Австралия.",
+     "Принципът е следният: кратки токови импулси леко зареждат клетката, след което от нея се изважда точно същото количество заряд. Тъй като зарядът като краен резултат не се променя, напрежението би трябвало да се върне на изходната си стойност. В действителност остава малко отклонение. По неговия размер изследователите съдят колко капацитет е загубила клетката от производството си насам. „Това може да се опише като триминутна електрическа здравна проверка на батерийната клетка“, обяснява първият автор Шънгю Тао, постдокторант в Чалмърс.",
+     "Методът е изпитан върху 673 излезли от употреба клетки с три различни химични състава. Част от тях идват от електрически и хибридни автомобили, а други – от стационарни хранилища за домакинства и електроенергийни мрежи. При клетки, които моделът за оценка не е виждал преди, грешката е средно под два процентни пункта. За предприятията за рециклиране и преработка това е ключово: по думите на Цзоу те често знаят много малко за това как са били използвани отделните батерии, които получават.",
+     "Резултатите засега са предварителни. Досега са тествани само отделни клетки; според Чалмърс един батериен модул се състои от около десет до няколко десетки клетки, а цял автомобилен пакет – от много модули. Като следваща стъпка екипът иска да провери дали точността се запазва, когато импулсите се подават директно към демонтирани модули или пакети и същевременно се измерва напрежението на отделни клетки или паралелно свързани групи – без батерията да се разглобява. Тао подчертава, че са нужни още изследвания, за да се потвърди подходът. Германският специализиран портал electrive отбелязва, че подобен тест може да намали разходите за сортиране на употребявани клетки.",
+     "Контекст: с електромобилите от първите години на масови продажби расте броят на излезлите от употреба тягови батерии. Много клетки тогава още имат голяма част от капацитета си и биха могли да получат втори живот, например като домашни или мрежови хранилища, преди да бъдат рециклирани. Досега това често се проваля заради разходите: ако всяка клетка трябва да се измерва дни наред, повторната употреба почти не се изплаща. Бърз тест, който освен това не се нуждае от данни на производителя или предишния собственик, би разширил именно това тясно място. За Германия с големия ѝ брой електромобили и за България, където фотоволтаичните системи с батерийни хранилища стават все по-разпространени, евтините хранилища с втори живот могат да станат интересни – при условие че методът се докаже и при цели модули и в индустриалната практика."
+    ]
+   },
+   "en": {
+    "t": "Three minutes instead of days: quick test shows how much an old battery has left",
+    "d": "Chalmers researchers estimate the remaining capacity of used battery cells with short current pulses. The method could make reusing retired car batteries cheaper.",
+    "body": [
+     "How much energy a used battery cell can still store can be estimated in about three minutes, according to a study from Sweden. A team at Chalmers University of Technology in Gothenburg has developed an electrical test that works with standard equipment and needs no information about the cell's history. A traditional capacity test, by contrast, “can take a couple of days,” says Professor Changfu Zou, who led the work. The study appeared in the journal Joule; Chalmers presented it on 11 December, and the University of New South Wales in Australia was also involved.",
+     "The principle is simple. Short current pulses add a little charge to the cell and then draw exactly the same amount out again. Because the net charge does not change, the voltage ought to return to its starting value afterwards. In practice a small deviation remains, and its size tells the researchers how much capacity the cell has lost since it was made. “This can be described as a three-minute electrical health check of the battery cell,” says first author Shengyu Tao, a postdoctoral researcher at Chalmers.",
+     "The team tested the method on 673 retired cells covering three different battery chemistries. Some came from electric and hybrid vehicles, others from stationary storage for households and power grids. For cells the model had not seen before, the estimate was off by less than two percentage points on average. That matters for recyclers and refurbishers, who, as Zou puts it, often know very little about how the individual batteries arriving at their plants have been used.",
+     "The results are still preliminary. So far only individual cells have been tested; according to Chalmers, a battery module contains roughly ten to a few dozen of them, and a full vehicle pack many modules. Next, the team wants to find out whether the accuracy holds when the pulses are applied directly to retired modules or packs while the voltage of individual cells or parallel groups is measured – without taking the battery apart. Tao stresses that further research is needed to validate the approach. The German trade site electrive notes that such a test could lower the cost of sorting used cells.",
+     "Context: as the electric cars from the first big sales years age, the number of retired traction batteries is growing. Many of their cells still hold much of their capacity and could serve a second life, for instance as home or grid storage, before being recycled. So far the effort involved has often stood in the way: if every cell has to be measured for days, reuse hardly pays. A quick test that also works without data from the manufacturer or previous owner would widen exactly this bottleneck. For Germany, with its large fleet of electric cars, and for Bulgaria, where solar installations with battery storage are becoming more common, affordable second-life storage could become attractive – provided the method also proves itself on complete modules and in industrial practice."
+    ]
+   }
+  },
+  {
+   "id": "berkeley-lab-biokraftstoff-drohne-video",
+   "s": "ki",
+   "hk": "forschung",
+   "time": "14:09",
+   "yt": {
+    "id": "7vQ-E5bmixw",
+    "ch": "Berkeley Lab",
+    "kind": "video",
+    "t": {
+     "de": "Biosynthetic Fuel Gives a Boost to the U.S. Navy",
+     "bg": "Biosynthetic Fuel Gives a Boost to the U.S. Navy",
+     "en": "Biosynthetic Fuel Gives a Boost to the U.S. Navy"
+    }
+   },
+   "img": {
+    "f": "/assets/news/2026-12-24/berkeley-lab-biokraftstoff-drohne-video.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "U.S. Department of Energy from United States",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Molecular_Foundry_at_Lawrence_Berkeley_National_Laboratory_(52230758982).jpg",
+    "alt": {
+     "de": "Archivbild: Luftaufnahme von Gebäuden des Lawrence Berkeley National Laboratory, darunter die Molecular Foundry",
+     "bg": "Архивна снимка: въздушен изглед на сгради на Националната лаборатория „Лорънс Бъркли“, сред тях Molecular Foundry",
+     "en": "File photo: aerial view of buildings at Lawrence Berkeley National Laboratory, including the Molecular Foundry"
+    }
+   },
+   "src": [
+    {
+     "n": "Berkeley Lab News Center: Biosynthetic Fuel Gives a Boost to the U.S. Navy (03.12.2026)",
+     "u": "https://newscenter.lbl.gov/2026/12/03/biosynthetic-fuel-gives-a-boost-to-the-u-s-navy/"
+    },
+    {
+     "n": "The Defense Post: US drone flies on microbe-made fuel (07.12.2026)",
+     "u": "https://thedefensepost.com/2026/12/07/us-drone-microbe-made-fuel/"
+    },
+    {
+     "n": "Berkeley Lab – YouTube",
+     "u": "https://www.youtube.com/watch?v=7vQ-E5bmixw"
+    }
+   ],
+   "de": {
+    "t": "Treibstoff aus Bakterien: Berkeley-Lab-Video zeigt Drohnenflug mit Bio-Kraftstoff",
+    "d": "Der Stoff DMCO aus gentechnisch veränderten Darmbakterien soll rund zehn Prozent mehr Energie liefern als herkömmliches Kerosin. Eine Drohne flog damit 20 Minuten.",
+    "body": [
+     "Ein Kraftstoff, dessen Vorstufe Mikroben herstellen, hat in den USA eine unbemannte Senkrechtstarter-Drohne angetrieben. Wie das Lawrence Berkeley National Laboratory am 3. Dezember mitteilte, flog die Drohne der Klasse III am 24. Juni 20 Minuten lang mit einer Mischung, die den Stoff DMCO (1,4-Dimethylcyclooctan) enthielt. Beteiligt waren das Joint BioEnergy Institute (JBEI), die Pilotanlage ABPDU des Berkeley Lab, die Waffenabteilung des Luftkriegszentrums der US-Marine (NAWCWD) und das indische Unternehmen Praj Industries. Ein Video des Labors stellt das Projekt vor.",
+     "Ausgangspunkt sind gentechnisch veränderte Escherichia-coli-Bakterien, die das Team um Taek Soon Lee am JBEI so umbaute, dass sie die Vorstufe Isoprenylacetat herstellen. Fachleute der ABPDU und von Praj erzeugten sie gemeinsam in einem 5.000-Liter-Fermenter; Praj verarbeitete sie anschließend im Pilotmaßstab zu DMCO. Nach Angaben des Labors hat der Kraftstoff eine um rund zehn Prozent höhere Energiedichte als herkömmlicher Düsentreibstoff aus Erdöl. Ben Harvey, leitender Wissenschaftler für Hochleistungskraftstoffe beim NAWCWD, nennt DMCO ein „Goldlöckchen“-Molekül mit höherer Energiedichte, geringerer Viskosität und besseren Verbrennungseigenschaften.",
+     "Bis zu großen Mengen ist es noch ein weiter Weg: Angaben zur produzierten Menge DMCO oder zu den Kosten machen die Mitteilungen nicht. Für die Luftfahrt in Europa ist das Thema dennoch relevant, weil die EU über die Verordnung ReFuelEU Aviation steigende Anteile nachhaltiger Flugkraftstoffe vorschreibt – Kraftstoffe mit hoher Energiedichte aus biologischer Herstellung gehören zu den Wegen, die dafür erforscht werden."
+    ]
+   },
+   "bg": {
+    "t": "Гориво от бактерии: видео на Berkeley Lab показва полет на дрон с биогориво",
+    "d": "Веществото DMCO от генетично модифицирани чревни бактерии дава около 10% повече енергия от обичайния керосин. Дрон е летял с него 20 минути.",
+    "body": [
+     "Гориво, чиито суровини се произвеждат от микроби, е задвижило безпилотен дрон с вертикално излитане в САЩ. Както съобщи Националната лаборатория „Лорънс Бъркли“ на 3 декември, дронът от клас III е летял на 24 юни в продължение на 20 минути със смес, съдържаща веществото DMCO (1,4-диметилциклооктан). В проекта участват Joint BioEnergy Institute (JBEI), пилотната инсталация ABPDU на Berkeley Lab, оръжейното подразделение на центъра за военноморска авиация на САЩ (NAWCWD) и индийската компания Praj Industries. Видео на лабораторията представя проекта.",
+     "Отправна точка са генетично модифицирани бактерии Escherichia coli, които екипът на Таек Сун Ли в JBEI е преустроил така, че да произвеждат прекурсора изопренилацетат. Специалисти от ABPDU и Praj са го произвели заедно във ферментатор с обем 5000 литра, след което Praj го е преработила в DMCO в пилотен мащаб. Според лабораторията горивото има с около 10% по-висока енергийна плътност от обичайното реактивно гориво от нефт. Бен Харви, главен учен за високоефективни горива в NAWCWD, нарича DMCO молекула „Златокоска“ – с по-висока енергийна плътност, по-нисък вискозитет и по-добри свойства на горене.",
+     "До големи количества има още дълъг път: съобщенията не дават данни за произведеното количество DMCO или за разходите. За авиацията в Европа темата все пак е важна, защото ЕС с регламента ReFuelEU Aviation изисква нарастващ дял на устойчивите авиационни горива – а биологично произведените горива с висока енергийна плътност са сред пътищата, които се изследват за целта."
+    ]
+   },
+   "en": {
+    "t": "Fuel from bacteria: Berkeley Lab video shows drone flight on biosynthetic fuel",
+    "d": "DMCO, made with the help of engineered E. coli, packs about 10 per cent more energy than conventional jet fuel. A drone flew on it for 20 minutes.",
+    "body": [
+     "A fuel whose building blocks are made by microbes has powered an unmanned vertical take-off drone in the United States. As Lawrence Berkeley National Laboratory announced on 3 December, the Class III drone flew for 20 minutes on 24 June on a blend containing DMCO (1,4-dimethylcyclooctane). The project involved the Joint BioEnergy Institute (JBEI), Berkeley Lab's Advanced BioProcess Development Unit (ABPDU), the Naval Air Warfare Center Weapons Division (NAWCWD) and the Indian company Praj Industries. A video from the lab presents the work.",
+     "The starting point is engineered Escherichia coli bacteria, which Taek Soon Lee's team at JBEI modified to produce the precursor isoprenyl acetate. ABPDU and Praj scientists produced it together in a 5,000-litre fermenter, and Praj then converted it into DMCO at pilot scale. According to the lab, the fuel has an energy density about 10 per cent higher than conventional petroleum-based jet fuel. Ben Harvey, NAWCWD's chief scientist for high-performance fuels, calls DMCO a “Goldilocks” molecule with higher energy density, lower viscosity and better combustion properties.",
+     "Large volumes are still a long way off: the announcements give no figures for the amount of DMCO produced or its cost. The topic is nonetheless relevant for aviation in Europe, where the EU's ReFuelEU Aviation regulation requires rising shares of sustainable aviation fuels – and high-energy fuels made through biology are among the routes being researched to meet them."
+    ]
+   }
+  },
+  {
+   "id": "linkoeping-transparentes-holz-balsa",
+   "s": "ki",
+   "hk": "forschung",
+   "time": "14:09",
+   "mn": true,
+   "img": {
+    "f": "/assets/news/2026-12-24/linkoeping-transparentes-holz-balsa.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Peter Larsson",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KTH-forskare_har_uppfunnit_genomskinligt_tr%C3%A4_prov_1.jpg",
+    "alt": {
+     "de": "Symbolbild: transparentes Holz aus einem früheren Projekt der KTH Stockholm – nicht das Material aus Linköping",
+     "bg": "Символна снимка: прозрачна дървесина от по-ранен проект на KTH в Стокхолм – не е материалът от Линшьопинг",
+     "en": "Symbol image: transparent wood from an earlier KTH Stockholm project – not the Linköping material"
+    }
+   },
+   "src": [
+    {
+     "n": "Linköping University via EurekAlert: Strong, flexible and transparent wood (02.12.2026)",
+     "u": "https://www.eurekalert.org/news-releases/1154183"
+    },
+    {
+     "n": "ScienceDaily: Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum (23.12.2026)",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+    },
+    {
+     "n": "Alliance Chemical (Fachblog): Transparent wood from balsa – self-densification (04.12.2026)",
+     "u": "https://alliancechemical.com/blogs/news/transparent-wood-balsa-film-self-densification-linkoping-2026"
+    },
+    {
+     "n": "Advanced Functional Materials: Chemical Insights Into Wood Self-Densification … (DOI 10.1002/adfm.79780)",
+     "u": "https://doi.org/10.1002/adfm.79780"
+    }
+   ],
+   "de": {
+    "t": "Für sein Gewicht fest wie Aluminium: Schwedisches Team macht Balsaholz durchsichtig",
+    "d": "Forscher der Universität Linköping verdichten Holz allein mit Chemie zu einem transparenten, biegsamen Material. Es könnte eines Tages bestimmte Kunststoffe ersetzen.",
+    "body": [
+     "Aus Balsaholz, einem der leichtesten Hölzer überhaupt, haben Forscher der schwedischen Universität Linköping ein durchsichtiges, biegsames und zugleich sehr festes Material hergestellt. Bezogen auf ihre Dichte erreicht die neue Folie nach Angaben der Universität eine Zugfestigkeit wie Aluminium und eine mehrfach höhere als verbreitete Kunststoffe wie Nylon oder Polypropylen. Die Arbeit des Laboratoriums für organische Elektronik am Campus Norrköping erschien in der Fachzeitschrift „Advanced Functional Materials“; die Universität stellte sie Anfang Dezember vor, ScienceDaily berichtete am 23. Dezember darüber.",
+     "Der Kniff liegt in der Chemie. Holz besteht aus Zellulosefasern, die vom Lignin und von Hemizellulosen zusammengehalten werden – und zum größten Teil aus Hohlräumen. „Holz besteht hauptsächlich aus leerem Raum. Wenn man Wege findet, es zu verdichten, kann man eine sehr hohe Materialfestigkeit erreichen“, sagt Peter Olsén, außerordentlicher Professor am Laboratorium. Sein Team löst Lignin und Hemizellulose in mehreren chemischen Bädern heraus, behandelt das verbleibende Zellulosegerüst mit einem Verfahren namens Succinylierung, spült es mit Aceton und Wasser und lässt es an der Luft trocknen. Dabei zieht sich das Gerüst von selbst zusammen; anders als bei früheren Verfahren wird nichts mechanisch gepresst.",
+     "Heraus kommt eine klare Zellulosefolie. Konkrete Messwerte nennt die Mitteilung der Universität nicht. Ein Fachblog des US-Chemiehändlers Alliance Chemical gibt unter Berufung auf die Studie an, die Folien seien 50 bis 100 Mikrometer dünn, ließen bis zu 80 Prozent des sichtbaren Lichts durch und erreichten in Faserrichtung eine Zugfestigkeit von bis zu 400 Megapascal. Finanziert wurde die Arbeit unter anderem von der Knut-und-Alice-Wallenberg-Stiftung und dem Wallenberg Wood Science Center.",
+     "Die Forscher dämpfen die Erwartungen selbst. „Es gibt immer einen Unterschied zwischen dem Labormaßstab und dem, was man sich im industriellen Maßstab vorstellen kann“, sagt der Postdoktorand Lukas Marcos Celada. Man könne das Material inzwischen dicker und etwas größer herstellen, das erfordere aber mehr Arbeit. In dieser Studie sei es vor allem darum gegangen, den zugrunde liegenden Mechanismus zu verstehen. Für eine Herstellung im großen Stil müsse der Prozess einfacher und umweltfreundlicher werden. Olsén verweist auf ein zweites Motiv neben der Nachhaltigkeit: „Es geht nicht nur um Nachhaltigkeit, sondern auch um Widerstandsfähigkeit“ – also um Werkstoffe aus heimischen statt aus fossilen Rohstoffen.",
+     "Einordnung: Transparentes Holz ist seit rund einem Jahrzehnt ein Forschungsthema, unter anderem in Schweden, den USA und China. Frühere Verfahren tränkten das ausgelaugte Holz meist mit Kunstharz oder pressten es zusammen. Neu am Linköpinger Ansatz ist, dass die Verdichtung allein durch die chemische Behandlung und das Trocknen entsteht – das Material bleibt im Kern Zellulose. Nach Olsén gibt es weltweit um ein Vielfaches mehr Zellulose als fossile Rohstoffe. Bis daraus etwa Verpackungen, Displayfolien oder Bauteile werden, ist es aber ein weiter Weg; die Arbeit steht ausdrücklich noch am Anfang. Für Deutschland und Bulgarien, die beide große Waldflächen und eine Holzindustrie haben, ist das Thema dennoch interessant: Holzbasierte Werkstoffe könnten künftig einen Teil der erdölbasierten Kunststoffe ersetzen."
+    ]
+   },
+   "bg": {
+    "t": "Спрямо теглото си здраво като алуминий: шведски екип прави балсата прозрачна",
+    "d": "Изследователи от университета в Линшьопинг уплътняват дървесина само с химия до прозрачен и гъвкав материал. Един ден той може да замести някои пластмаси.",
+    "body": [
+     "От балсово дърво, един от най-леките видове дървесина, изследователи от шведския университет в Линшьопинг са създали прозрачен, гъвкав и същевременно много здрав материал. Спрямо плътността си новото фолио достига според университета якост на опън, сравнима с алуминия, и няколко пъти по-висока от тази на широко разпространени пластмаси като найлон и полипропилен. Работата на Лабораторията по органична електроника в кампуса в Норшьопинг е публикувана в научното списание „Advanced Functional Materials“; университетът я представи в началото на декември, а ScienceDaily съобщи за нея на 23 декември.",
+     "Тайната е в химията. Дървесината се състои от целулозни влакна, свързани от лигнин и хемицелулози – и в по-голямата си част от празни пространства. „Дървото се състои главно от празно пространство. Ако намериш начини да го уплътниш, можеш да постигнеш много висока якост на материала“, казва Петер Олсен, доцент в лабораторията. Екипът му отстранява лигнина и хемицелулозата в няколко химични вани, обработва останалия целулозен скелет с процес, наречен сукцинилиране, промива го с ацетон и вода и го оставя да изсъхне на въздуха. При това скелетът сам се свива; за разлика от по-ранни методи нищо не се пресова механично.",
+     "Резултатът е прозрачно целулозно фолио. Съобщението на университета не дава конкретни измерени стойности. Специализиран блог на американския търговец на химикали Alliance Chemical посочва, позовавайки се на изследването, че фолиата са с дебелина от 50 до 100 микрометра, пропускат до 80 процента от видимата светлина и достигат якост на опън по посока на влакната до 400 мегапаскала. Работата е финансирана, наред с други, от фондация „Кнут и Алис Валенберг“ и Wallenberg Wood Science Center.",
+     "Самите изследователи охлаждат очакванията. „Винаги има разлика между лабораторния мащаб и това, което може да си представим в индустриален мащаб“, казва постдокторантът Лукас Маркос Селада. Вече можели да правят материала по-дебел и малко по-голям, но това изисквало повече работа. В това изследване ставало дума преди всичко за разбиране на основния механизъм. За производство в голям мащаб процесът трябва да стане по-прост и по-екологичен. Олсен посочва и втори мотив освен устойчивостта: „Не става дума само за устойчивост, а и за издръжливост“ – тоест за материали от местни, а не от изкопаеми суровини.",
+     "Контекст: прозрачната дървесина е тема на изследвания от около десетилетие, наред с други в Швеция, САЩ и Китай. По-ранните методи обикновено напояваха обработената дървесина със синтетична смола или я пресоваха. Новото в подхода от Линшьопинг е, че уплътняването става само чрез химичната обработка и изсушаването – материалът по същество остава целулоза. Според Олсен в света има многократно повече целулоза, отколкото изкопаеми суровини. До опаковки, фолиа за дисплеи или конструктивни елементи обаче има още дълъг път; работата изрично е в начален етап. За Германия и България, които имат големи горски площи и дървообработваща промишленост, темата все пак е интересна: материали на основата на дървесина могат в бъдеще да заместят част от пластмасите на нефтена основа."
+    ]
+   },
+   "en": {
+    "t": "Clear and, for its weight, as strong as aluminium: Swedish team makes balsa transparent",
+    "d": "Linköping University researchers densify wood with chemistry alone into a transparent, flexible material that could one day replace certain plastics.",
+    "body": [
+     "Researchers at Linköping University in Sweden have turned balsa, one of the lightest woods there is, into a transparent, flexible and very strong material. Relative to its density, the new film has a tensile strength comparable to aluminium, according to the university, and several times that of common plastics such as nylon and polypropylene. The work, by the Laboratory of Organic Electronics at Campus Norrköping, was published in the journal Advanced Functional Materials; the university presented it in early December, and ScienceDaily reported on it on 23 December.",
+     "The trick lies in the chemistry. Wood consists of cellulose fibres held together by lignin and hemicelluloses – and mostly of empty space. “Wood mainly consists of empty space. If you can find ways to densify it, you can achieve very high material strength,” says Peter Olsén, associate professor at the laboratory. His team removes the lignin and hemicellulose in a series of chemical baths, treats the remaining cellulose framework with a process called succinylation, rinses it with acetone and water and leaves it to dry in air. The framework then contracts by itself; unlike earlier methods, nothing is pressed mechanically.",
+     "The result is a clear cellulose film. The university's announcement gives no specific measurements. A blog run by the US chemical supplier Alliance Chemical, citing the study, states that the films are 50 to 100 micrometres thick, transmit up to 80 per cent of visible light and reach a tensile strength of up to 400 megapascals along the grain. Funding came from, among others, the Knut and Alice Wallenberg Foundation and the Wallenberg Wood Science Center.",
+     "The researchers themselves temper expectations. “There's always a difference between laboratory scale and what can be imagined on an industrial scale,” says postdoctoral researcher Lukas Marcos Celada. The team can now make the material thicker and a little bigger, he says, but that takes more work; this study focused mainly on understanding the underlying mechanism. For large-scale production the process will have to become simpler and more environmentally friendly. Olsén points to a second motive besides sustainability: “It's not just about sustainability, but also about resilience” – meaning materials made from domestic rather than fossil resources.",
+     "Context: transparent wood has been a research topic for about a decade, in Sweden, the US and China among others. Earlier methods usually impregnated the treated wood with synthetic resin or compressed it. What is new in the Linköping approach is that the densification comes from the chemical treatment and drying alone – the material remains essentially cellulose. According to Olsén, the world has many times more cellulose than fossil raw materials. There is still a long way to go before it becomes packaging, display films or components, and the work is explicitly at an early stage. For Germany and Bulgaria, both with large forests and a timber industry, the topic is nonetheless relevant: wood-based materials could in future replace some oil-based plastics."
+    ]
+   }
+  },
+  {
+   "id": "ntu-haarfarbe-uv-licht-video",
+   "s": "ki",
+   "hk": "forschung",
+   "time": "14:09",
+   "yt": {
+    "id": "J5UsWyjoI9k",
+    "ch": "NTUsg",
+    "kind": "video",
+    "t": {
+     "de": "This new hair dye is activated by UV light",
+     "bg": "This new hair dye is activated by UV light",
+     "en": "This new hair dye is activated by UV light"
+    }
+   },
+   "img": {
+    "f": "/assets/news/2026-12-24/ntu-haarfarbe-uv-licht-video.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "WNakamura",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2016-08-18_Nanyang_Technological_University_Library_Outpost_SG_WMN0002.jpg",
+    "alt": {
+     "de": "Archivbild: Gebäude auf dem Campus der Nanyang Technological University in Singapur (2016)",
+     "bg": "Архивна снимка: сграда в кампуса на Технологичния университет „Нанянг“ в Сингапур (2016 г.)",
+     "en": "File photo: building on the campus of Nanyang Technological University in Singapore (2016)"
+    }
+   },
+   "src": [
+    {
+     "n": "NTU Singapore via EurekAlert: NTU Singapore and P&G develop light-responsive dyes that could change hair color within minutes (23.12.2026)",
+     "u": "https://www.eurekalert.org/news-releases/1157131"
+    },
+    {
+     "n": "NTU Singapore – YouTube",
+     "u": "https://www.youtube.com/watch?v=J5UsWyjoI9k"
+    }
+   ],
+   "de": {
+    "t": "Haarfarbe per Licht: NTU-Video zeigt Farbstoff, der unter UV-Licht erscheint",
+    "d": "Forscher in Singapur und der Konsumgüterkonzern P&G entwickeln farblose Farbstoffe, die sich unter UV-Licht in Minuten magenta oder cyan färben – und mit hellem Licht wieder verschwinden.",
+    "body": [
+     "Die Nanyang Technological University (NTU) in Singapur hat gemeinsam mit dem Konsumgüterkonzern Procter & Gamble eine neue Familie lichtempfindlicher Farbstoffe entwickelt, die Haare innerhalb weniger Minuten umfärben könnten. Die zunächst farblosen Moleküle aus der Stoffgruppe der Diarylethene färben sich unter UV-Licht bestimmter Wellenlängen magenta oder cyan; intensives weißes Licht macht sie wieder farblos. Die Hochschule stellte die Arbeit am 23. Dezember vor, ein kurzes Video auf ihrem Kanal zeigt den Effekt.",
+     "Im Vergleich zu bisherigen photochromen Verbindungen wechselten die neuen Farbstoffe nach NTU-Angaben bis zu fünfmal schneller die Farbe und hielten sie etwa viermal länger. Unter normaler Beleuchtung bleibt die Färbung einige Stunden, im Dunkeln länger; ohne Auswaschen seien nach Schätzung der Forscher Tausende Farbwechsel ohne deutlichen Farbverlust möglich. Das Team um Professorin Lam Yeng Ming hat die Moleküle zudem so gebaut, dass sie weniger langlebige Stoffe enthalten als manche bisherige Farbstoffe und mit weniger Produktionsschritten herstellbar sein sollen. „Stellen Sie sich vor, Sie könnten Ihre Haar- oder Nagelfarbe passend zum Outfit ändern“, sagt Lam.",
+     "Noch sind es Laborversuche an menschlichen Haarproben. In den bisherigen Tests zeigten die Stoffe unter den geprüften Bedingungen keine Giftigkeit für Zellen und keine Phototoxizität; vor einem Einsatz in Kosmetik seien aber weitere Studien nötig, betont die Universität. NTU und P&G streben gemeinsam Patentschutz an. Photochrome Materialien werden weltweit auch für Textilien, Verpackungen und intelligente Fenster erforscht. In der EU müssten neue Haarfarbstoffe zudem vom wissenschaftlichen Verbraucherschutzausschuss SCCS bewertet und in die Liste erlaubter Stoffe der EU-Kosmetikverordnung aufgenommen werden."
+    ]
+   },
+   "bg": {
+    "t": "Цвят на косата със светлина: видео на NTU показва боя, която се появява под UV светлина",
+    "d": "Учени в Сингапур и концернът P&G разработват безцветни багрила, които под UV светлина за минути стават магента или циан – и изчезват отново под ярка светлина.",
+    "body": [
+     "Технологичният университет „Нанянг“ (NTU) в Сингапур заедно с концерна Procter & Gamble е разработил ново семейство светлочувствителни багрила, които биха могли да променят цвета на косата за няколко минути. Първоначално безцветните молекули от групата на диарилетените стават магента или циан под UV светлина с определена дължина на вълната; интензивната бяла светлина ги прави отново безцветни. Университетът представи работата на 23 декември, а кратко видео в канала му показва ефекта.",
+     "В сравнение с досегашните фотохромни съединения новите багрила според NTU сменят цвета си до пет пъти по-бързо и го задържат около четири пъти по-дълго. При нормално осветление оцветяването се запазва няколко часа, на тъмно – по-дълго; ако не се измият, по оценка на изследователите са възможни хиляди смени на цвета без забележима загуба на интензивност. Екипът на професор Лам Йенг Минг е конструирал молекулите и така, че да съдържат по-малко трайни в околната среда вещества от някои досегашни багрила и да се произвеждат с по-малко производствени етапи. „Представете си, че можете да промените цвета на косата или ноктите си според тоалета“, казва Лам.",
+     "Засега става дума за лабораторни опити с проби от човешка коса. В досегашните тестове веществата не показват токсичност за клетките и фототоксичност при изпитаните условия; преди употреба в козметиката обаче са нужни още изследвания, подчертава университетът. NTU и P&G съвместно търсят патентна защита. Фотохромни материали се изследват по света и за текстил, опаковки и интелигентни прозорци. В ЕС новите багрила за коса освен това трябва да бъдат оценени от научния комитет по безопасност на потребителите SCCS и включени в списъка на разрешените вещества по Регламента за козметичните продукти."
+    ]
+   },
+   "en": {
+    "t": "Hair colour by light: NTU video shows dye that appears under UV",
+    "d": "Researchers in Singapore and P&G have developed colourless dyes that turn magenta or cyan within minutes under UV light – and vanish again under bright light.",
+    "body": [
+     "Nanyang Technological University (NTU) in Singapore and the consumer goods group Procter & Gamble have developed a new family of light-responsive dyes that could change hair colour within minutes. The initially colourless molecules, based on compounds called diarylethenes, turn magenta or cyan under UV light of specific wavelengths; intense white light makes them colourless again. The university presented the work on 23 December, and a short video on its channel shows the effect.",
+     "Compared with existing photochromic compounds, the new dyes changed colour up to five times faster and kept it about four times longer, according to NTU. Under normal lighting the colour lasts a few hours, longer in the dark; as long as the dye is not washed out, the researchers estimate that thousands of colour changes are possible without significant loss of intensity. Professor Lam Yeng Ming's team also designed the molecules to avoid some of the persistent substances found in earlier dyes and to need fewer production steps. “Imagine being able to change your hair or nail colour to match your outfit,” Lam says.",
+     "So far these are laboratory tests on human hair samples. Under the conditions tested, the dyes showed no toxicity to cells and no phototoxicity, but further studies are needed before use in cosmetics, the university stresses. NTU and P&G are jointly pursuing patent protection. Photochromic materials are also being researched worldwide for textiles, packaging and smart windows. In the EU, any new hair dye would also have to be assessed by the Scientific Committee on Consumer Safety (SCCS) and added to the list of permitted substances under the Cosmetics Regulation."
+    ]
+   }
+  }
+ ]
+}
