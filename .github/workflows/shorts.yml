@@ -45,10 +45,17 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
         run: python3 tools/shorts_publish.py
+      - name: FilmPartner24 – deutsche Videos (Nedy 24.12.2026)
+        if: ${{ inputs.id == '' || inputs.id == null }}
+        continue-on-error: true
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
+        run: python3 tools/shorts_fp24.py
       - name: Merkliste speichern
         if: ${{ always() && (inputs.id == '' || inputs.id == null) }}
         run: |
           git config user.name "TWN Shorts"; git config user.email "actions@users.noreply.github.com"
-          git add shorts/posted.json 2>/dev/null || exit 0
+          git add shorts/posted.json shorts/fp24.json 2>/dev/null; git add shorts/posted.json 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
           git commit -qm "Shorts: Merkliste [CF-Pages-Skip]" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

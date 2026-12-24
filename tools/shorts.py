@@ -96,14 +96,20 @@ def media_seconds(path):
     h, m, sec = ts[-1]
     return int(h) * 3600 + int(m) * 60 + float(sec)
 
-def render(it, lang, out, voice=None, seconds=None, img_path=None):
+def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None):
     T = it[lang]
     src = img_path or os.path.join(HERE, 'static', it['img']['f'].lstrip('/'))
     photo = Image.open(src).convert('RGB')
     bg = cover(photo, W, H).filter(ImageFilter.GaussianBlur(40))
     bg = Image.blend(bg, Image.new('RGB', (W, H), (0, 0, 0)), 0.55)
     logo = Image.open(os.path.join(HERE, 'static', 'assets', 'terra-masthead5-master.png')).convert('RGBA')
-    logo = logo.resize((760, int(logo.height * 760 / logo.width)), Image.LANCZOS)
+    fp = None
+    if brand == 'fp24':   # FilmPartner24-Videos (Nedy 24.12.2026): beide Logos – TWN und FilmPartner24
+        fp = Image.open(os.path.join(HERE, 'static', 'assets', 'fp24-video-logo.png')).convert('RGBA')
+        fp = fp.resize((int(fp.width * 190 / fp.height), 190), Image.LANCZOS)
+        logo = logo.resize((600, int(logo.height * 600 / logo.width)), Image.LANCZOS)
+    else:
+        logo = logo.resize((760, int(logo.height * 760 / logo.width)), Image.LANCZOS)
     texts = chunks(T['d'])
     dur = seconds or (4.0 + 4.5 * len(texts) + 3.0)
     if voice:
@@ -131,7 +137,11 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None):
             fr.paste(ph_img, (0, 300))
             d.rectangle((0, 300 + PH, W, 300 + PH + 10), fill=RED)
             d.rectangle((0, 0, W, 300), fill=(255, 255, 255))   # weißer Kopf, damit das schwarze TERRA lesbar ist
-            fr.paste(logo, ((W - logo.width) // 2, 50), logo)
+            if fp:
+                fr.paste(logo, (50, (300 - logo.height) // 2), logo)
+                fr.paste(fp, (W - fp.width - 40, (300 - fp.height) // 2), fp)
+            else:
+                fr.paste(logo, ((W - logo.width) // 2, 50), logo)
             if sec:
                 tw = d.textlength(sec, font=f_sec)
                 d.rectangle((60, 1050, 60 + tw + 40, 1110), fill=RED)
@@ -150,11 +160,17 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None):
             fr = Image.new('RGB', (W, H), (255, 255, 255))
             d = ImageDraw.Draw(fr)
             big = logo.resize((960, int(logo.height * 960 / logo.width)), Image.LANCZOS)
-            fr.paste(big, ((W - big.width) // 2, 640), big)
+            fr.paste(big, ((W - big.width) // 2, 640 if not fp else 420), big)
+            if fp:
+                fb = fp.resize((int(fp.width * 300 / fp.height), 300), Image.LANCZOS)
+                fr.paste(fb, ((W - fb.width) // 2, 1300), fb)
+                h2 = '@FilmPartner24'
+                d.text(((W - d.textlength(h2, font=f_url)) / 2, 1630), h2, font=f_url, fill=(40, 40, 40))
             m = MORE[lang]
-            d.text(((W - d.textlength(m, font=f_txt)) / 2, 1000), m, font=f_txt, fill=(40, 40, 40))
+            ty = 1000 if not fp else 780
+            d.text(((W - d.textlength(m, font=f_txt)) / 2, ty), m, font=f_txt, fill=(40, 40, 40))
             u = 'terraworldnews.com'
-            d.text(((W - d.textlength(u, font=f_url)) / 2, 1080), u, font=f_url, fill=RED)
+            d.text(((W - d.textlength(u, font=f_url)) / 2, ty + 80), u, font=f_url, fill=RED)
         fr.save(os.path.join(tmp, f'{i:05d}.jpg'), quality=90)
     # Ton: nur Stimme (ab 0,6 s), keine Musik (Nedy 24.12.2026: „alle ohne Musik, nur Sprache“)
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', os.path.join(tmp, '%05d.jpg')]
