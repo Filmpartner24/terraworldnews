@@ -442,71 +442,13 @@
    "day": "2026-12-24"
   },
   "https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100": {
-   "tries": 5,
-   "retries": 5,
+   "tries": 6,
+   "retries": 6,
    "ok": true,
-   "at": "2026-12-24T22:20+00:00",
+   "at": "2026-12-24T23:07+00:00",
    "redo_stop": true,
    "day": "2026-12-24",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-24T22:31:24.847Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
-      "error_signature": "def25aa1aff8f305",
-      "error_code": "platform_unavailable",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 2898470,
-      "post_title": "German asylum appeals take 15.5 months on average, Saxony slowest\n\nPeople appealing asylum rulings in Germany are again waiting longer for a verdict. The federal interior ministry puts the average for the first nine months of 2026 at 15.5 months, with wide gaps between states.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100\n📷 Jörg Blobelt / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "German asylum appeals take 15.5 months on average, Saxony slowest\n\nPeople appealing asylum rulings in Germany are again waiting longer for a verdict. The federal interior ministry puts the average for the first nine months of 2026 at 15.5 months, with wide gaps between states.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100\n📷 Jörg Blobelt / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 26.51,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "platform_error": {
-       "http_status": 400,
-       "code": -1,
-       "subcode": 2207085,
-       "step": "media_publish",
-       "type": "OAuthException",
-       "fbtrace_id": "ATbomVOyU6Hp48WafdYHCan",
-       "container_id": "18040794860703777",
-       "message": "Fatal",
-       "is_transient": false
-      },
-      "request_id": "3c6ff02364954aa3b0f5aef46b4650f4",
-      "request_id_logs": "3c6ff02364954aa3b0f5aef46b4650f4",
-      "job_id": "4b35d296eb02429bab1a34f63acd68fa",
-      "request_total_platforms": 1
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "request_id": "e8f5b23ac34a479e8b2cd8c30fb642fa"
   },
   "https://terraworldnews.com/en/news/2026/12/24/film-i-want-your-sex-trailer-2026-12-24": {
    "tries": 1,
@@ -786,6 +728,50 @@
    "ok": true,
    "at": "2026-12-24T11:12+00:00",
    "skip": "nicht neu posten (Nedy 24.12.)"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "ig_day": "2026-12-25",
+   "fb_day": "2026-12-25",
+   "later": [
+    "tiktok",
+    "x"
+   ],
+   "day": "2026-12-25",
+   "ok": true,
+   "at": "2026-12-24T23:07+00:00",
+   "request_id": "f407afbd65da477894d44cf7b230b28d"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ],
+   "ig_day": "2026-12-25",
+   "fb_day": "2026-12-25",
+   "day": "2026-12-25",
+   "ok": true,
+   "at": "2026-12-24T23:07+00:00",
+   "request_id": "fb4dbf18102546199a8ba2db8b3fc8cf"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "tiktok",
+    "x"
+   ],
+   "ig_day": "2026-12-25",
+   "day": "2026-12-25",
+   "ok": true,
+   "at": "2026-12-24T23:07+00:00",
+   "request_id": "61a54e26ae08438595e4664361d9946b"
   }
  },
  "photos": {
@@ -818,7 +804,7 @@
   "https://terraworldnews.com/en/news/2026/12/24/film-cliff-booth-netflix-dicaprio-2026-12-24": "2026-12-24T14:18+00:00"
  },
  "capped": {
-  "x": "2026-12-24T20:05:15.173910+00:00",
-  "tiktok": "2026-12-24T20:18:11.256355+00:00"
+  "x": "2026-12-25T05:07:02.376524+00:00",
+  "tiktok": "2026-12-25T05:07:02.376524+00:00"
  }
 }
