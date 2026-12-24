@@ -84,9 +84,9 @@ def tts_file(it, lang):
     ab.tts(speech(it, lang), lang, dest)
     return dest
 
-def render(it, lang, out, voice=None, seconds=None):
+def render(it, lang, out, voice=None, seconds=None, img_path=None):
     T = it[lang]
-    src = os.path.join(HERE, 'static', it['img']['f'].lstrip('/'))
+    src = img_path or os.path.join(HERE, 'static', it['img']['f'].lstrip('/'))
     photo = Image.open(src).convert('RGB')
     bg = cover(photo, W, H).filter(ImageFilter.GaussianBlur(40))
     bg = Image.blend(bg, Image.new('RGB', (W, H), (0, 0, 0)), 0.55)
