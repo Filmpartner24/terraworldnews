@@ -73,6 +73,11 @@ def main():
     if not os.path.exists(os.path.join(HERE, 'shorts', 'fp24.enabled')) and not a.dry:
         print('FilmPartner24-Videos noch nicht eingeschaltet (shorts/fp24.enabled fehlt)'); return
     if not os.environ.get('UPLOADPOST_API_KEY') and not a.dry: print('UPLOADPOST_API_KEY fehlt'); return
+    global PLATFORMS   # welche Kanäle verbunden sind, steht in shorts/fp24.enabled (eine Plattform pro Zeile)
+    try:
+        en = [l.strip() for l in open(os.path.join(HERE, 'shorts', 'fp24.enabled')) if l.strip() and not l.startswith('#')]
+        if en: PLATFORMS = [p for p in PLATFORMS if p in en]
+    except FileNotFoundError: pass
     st = json.load(open(STATE)) if os.path.exists(STATE) else {'posted': {}}
     now = dt.datetime.now(dt.timezone.utc); nb = now.astimezone(BERLIN)
     today = nb.date().isoformat()
