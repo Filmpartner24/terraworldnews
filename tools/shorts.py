@@ -73,14 +73,14 @@ OUTRO = {'de': 'Mehr auf terraworldnews.com.', 'en': 'More at terraworldnews.com
 
 def speech(it, lang, outro=None, long=False):
     """Sprechtext: genau Schlagzeile + Kurztext des Artikels (geprüfte Texte, keine neuen Fakten) + Hinweis auf die Website.
-    long=True (Nachrufe, Planet Earth): zusätzlich die ersten Absätze des Artikels, bis etwa 2,5 Minuten Sprechzeit."""
+    long=True (Nachrufe, Planet Earth): zusätzlich die ersten Absätze des Artikels, bis etwa 2 Minuten Sprechzeit (X: max. 2:20)."""
     T = it[lang]
     dot = lambda s: s.strip() if s.strip()[-1:] in '.!?…' else s.strip() + '.'
     body = ''
     if long:
         for p in (T.get('body') or []):
             p = re.sub(r'<[^>]+>', '', p if isinstance(p, str) else str(p.get('t', '') if isinstance(p, dict) else '')).strip()
-            if not p or len(body) + len(p) > 2100: continue
+            if not p or len(body) + len(p) > 1600: continue
             body += ' ' + dot(p)
     return f"{dot(T['t'])} {dot(T['d'])}{body} {outro or OUTRO[lang]}"
 

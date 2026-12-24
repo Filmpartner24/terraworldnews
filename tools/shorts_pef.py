@@ -124,6 +124,19 @@ def main():
             if (now - t).total_seconds() > MAX_AGE_H * 3600: continue
             jobs.append((it['id'], PLATFORMS if yt_ok else [p for p in PLATFORMS if p != 'youtube'])); break
     items = {it['id']: it for it in candidates(today)}
+    # Einzelne ältere Film-Artikel von Hand nachreichen (Nedy 25.12.2026: Nachruf Clint Eastwood): IDs in shorts/pef.queue
+    try: queue = [l.strip() for l in open(os.path.join(HERE, 'shorts', 'pef.queue')) if l.strip() and not l.startswith('#')]
+    except FileNotFoundError: queue = []
+    want = [q for q in queue if q not in st['posted'] or st['posted'][q].get('yt_wait')]
+    if want:
+        for p in sorted(glob.glob(os.path.join(HERE, 'content', '2*.json')))[-60:]:
+            try: d = json.load(open(p, encoding='utf-8'))
+            except ValueError: continue
+            for it in (d.get('items', []) if isinstance(d, dict) else d):
+                if isinstance(it, dict) and it.get('id') in want and isinstance(it.get('en'), dict):
+                    items[it['id']] = dict(it, date=it.get('date') or d.get('date') or os.path.basename(p)[:10])
+    for q in want:
+        if q in items and q not in st['posted']: jobs.insert(0, (q, PLATFORMS if yt_ok else [x for x in PLATFORMS if x != 'youtube'])); break
     for k, plats in jobs:
         it = items.get(k) or next((x for x in candidates((nb - dt.timedelta(days=1)).date().isoformat()) if x['id'] == k), None)
         if not it: st['posted'].get(k, {}).pop('yt_wait', None); continue
@@ -147,7 +160,7 @@ def main():
             rec = st['posted'].setdefault(k, {})
             if plats == ['youtube']: rec.pop('yt_wait', None); rec['yt_tries'] = rec.get('yt_tries', 0) + 1
             else:
-                rec.update(day=today, at=now.isoformat(timespec='minutes'))
+                rec.update(day=('extra-' + today) if k in queue else today, at=now.isoformat(timespec='minutes'))   # Nachgereichtes zählt nicht zu den 3 pro Tag
                 if 'youtube' not in plats: rec['yt_wait'] = True
             rec.update(request_id=r.get('request_id')); rec.pop('checked', None)
         except Exception as ex:
