@@ -32,6 +32,11 @@ def feed_items():
                     'img': enc.get('url') if enc is not None else None})
     return out
 
+def title_graphic(it):
+    """Platzhalter-Titelgrafik statt Foto (wird von der Fotosuche später ersetzt) – damit nie ein Video ohne Foto entsteht (Nedy 24.12.2026)."""
+    im = it.get('img') or {}
+    return im.get('f', '').endswith('-tg.webp') or str((im.get('alt') or {}).get('de', '')).startswith('Titelgrafik')
+
 def content_by_title():
     m = {}
     since = (dt.date.today() - dt.timedelta(days=4)).isoformat()
@@ -108,6 +113,7 @@ def main():
         if x['u'] in ph or pn >= 3: continue
         it = cmap.get(x['t'])
         if not it or not x['img']: ph[x['u']] = 'skip'; continue
+        if title_graphic(it): continue   # erst posten, wenn das echte Foto da ist
         if a.dry: print('DRY Foto', x['t']); pn += 1; continue
         try:
             T = it['en']; im = it['img']
@@ -124,6 +130,7 @@ def main():
         it = cmap.get(x['t'])
         if not it:
             print('Kein Artikel zum Titel:', x['t']); st['posted'][x['u']] = {'at': now.isoformat(timespec='minutes'), 'skip': 'kein Artikel'}; continue
+        if title_graphic(it): print('Wartet auf echtes Foto:', x['t']); continue
         rec = st['posted'].setdefault(x['u'], {})
         rec['tries'] = rec.get('tries', 0) + 1
         tmp = tempfile.mkdtemp()
