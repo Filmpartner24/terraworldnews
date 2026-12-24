@@ -442,111 +442,13 @@
    "day": "2026-12-24"
   },
   "https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100": {
-   "tries": 1,
-   "retries": 1,
+   "tries": 2,
+   "retries": 2,
    "ok": true,
-   "at": "2026-12-24T14:18+00:00",
+   "at": "2026-12-24T15:39+00:00",
    "redo_stop": true,
    "day": "2026-12-24",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-24T14:19:00.358Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Unsupported post request. Object with ID '17841451113304288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api. If this issue persists, please contact support at info@upload-post.com. Learn more: https://docs.upload-post.com/resources/common-errors.",
-      "error_signature": "c72ebe216538ff5d",
-      "error_code": "unknown_error",
-      "failure_stage": null,
-      "media_size_bytes": 2832382,
-      "post_title": "German asylum appeals take 15.5 months on average, Saxony slowest\n\nPeople appealing asylum rulings in Germany are again waiting longer for a verdict. The federal interior ministry puts the average for the first nine months of 2026 at 15.5 months, with wide gaps between states.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100\n📷 Jörg Blobelt / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "German asylum appeals take 15.5 months on average, Saxony slowest\n\nPeople appealing asylum rulings in Germany are again waiting longer for a verdict. The federal interior ministry puts the average for the first nine months of 2026 at 15.5 months, with wide gaps between states.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100\n📷 Jörg Blobelt / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 25.49,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "platform_error": {
-       "http_status": 400,
-       "code": 100,
-       "subcode": 33,
-       "step": "container_create",
-       "type": "GraphMethodException",
-       "fbtrace_id": "A_Vbne9Mc6CeJ65o0Z5SnW7",
-       "message": "Unsupported post request. Object with ID '17841451113304288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-      },
-      "request_id": "cfa4ab1f973243a881d9a6189e25a54d",
-      "request_id_logs": "cfa4ab1f973243a881d9a6189e25a54d",
-      "job_id": "af78971207c642bf87f7563425dea5db",
-      "request_total_platforms": 2
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "facebook",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-24T14:19:11.113Z"
-      },
-      "success": true,
-      "platform_post_id": "1177042425253286",
-      "post_url": "https://www.facebook.com/reel/1177042425253286",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 2832382,
-      "post_title": "German asylum appeals take 15.5 months on average, Saxony slowest",
-      "post_caption": "German asylum appeals take 15.5 months on average, Saxony slowest\n\nPeople appealing asylum rulings in Germany are again waiting longer for a verdict. The federal interior ministry puts the average for the first nine months of 2026 at 15.5 months, with wide gaps between states.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/asylklagen-verfahrensdauer-2026-12-24-b1100\n📷 Jörg Blobelt / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 25.49,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "facebook_media_type": "REELS",
-      "facebook_page_id": "1591019324091195",
-      "request_id": "cfa4ab1f973243a881d9a6189e25a54d",
-      "request_id_logs": "cfa4ab1f973243a881d9a6189e25a54d",
-      "job_id": "af78971207c642bf87f7563425dea5db",
-      "request_total_platforms": 2
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "request_id": "a101022d47304767981415d1d2304747"
   },
   "https://terraworldnews.com/en/news/2026/12/24/film-i-want-your-sex-trailer-2026-12-24": {
    "tries": 1,
@@ -660,226 +562,30 @@
    ]
   },
   "https://terraworldnews.com/en/news/2026/12/24/film-weihnachten-kinokassen-2026-12-24": {
-   "tries": 1,
+   "tries": 2,
    "yt_wait": true,
-   "retries": 1,
+   "retries": 2,
    "later": [
     "tiktok",
     "x"
    ],
    "ok": true,
-   "at": "2026-12-24T14:18+00:00",
+   "at": "2026-12-24T15:39+00:00",
    "day": "2026-12-24",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-24T14:20:13.032Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Unsupported post request. Object with ID '17841451113304288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api. If this issue persists, please contact support at info@upload-post.com. Learn more: https://docs.upload-post.com/resources/common-errors.",
-      "error_signature": "c72ebe216538ff5d",
-      "error_code": "unknown_error",
-      "failure_stage": null,
-      "media_size_bytes": 2023406,
-      "post_title": "Christmas at the US box office: 'Jumanji' takes aim, 'Doomsday' stays the favourite\n\n'Jumanji: Open World' opens in 3,292 US cinemas on Christmas Day. The industry still expects a second win for 'Avengers: Doomsday' – and possibly a record holiday weekend.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/film-weihnachten-kinokassen-2026-12-24\n📷 Gage Skidmore / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "Christmas at the US box office: 'Jumanji' takes aim, 'Doomsday' stays the favourite\n\n'Jumanji: Open World' opens in 3,292 US cinemas on Christmas Day. The industry still expects a second win for 'Avengers: Doomsday' – and possibly a record holiday weekend.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/film-weihnachten-kinokassen-2026-12-24\n📷 Gage Skidmore / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 24.75,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "platform_error": {
-       "http_status": 400,
-       "code": 100,
-       "subcode": 33,
-       "step": "container_create",
-       "type": "GraphMethodException",
-       "fbtrace_id": "AQfk4roMUKWeRd2eF7CC97C",
-       "message": "Unsupported post request. Object with ID '17841451113304288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-      },
-      "request_id": "5c751f5a564249819e8e5766bea54148",
-      "request_id_logs": "5c751f5a564249819e8e5766bea54148",
-      "job_id": "6af47f4bbe5544f7b41901eb42a13f18",
-      "request_total_platforms": 2
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "facebook",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-24T14:20:22.938Z"
-      },
-      "success": true,
-      "platform_post_id": "1073110199137155",
-      "post_url": "https://www.facebook.com/reel/1073110199137155",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 2023406,
-      "post_title": "Christmas at the US box office: 'Jumanji' takes aim, 'Doomsday' stays the favourite",
-      "post_caption": "Christmas at the US box office: 'Jumanji' takes aim, 'Doomsday' stays the favourite\n\n'Jumanji: Open World' opens in 3,292 US cinemas on Christmas Day. The industry still expects a second win for 'Avengers: Doomsday' – and possibly a record holiday weekend.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/film-weihnachten-kinokassen-2026-12-24\n📷 Gage Skidmore / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 24.75,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "facebook_media_type": "REELS",
-      "facebook_page_id": "1591019324091195",
-      "request_id": "5c751f5a564249819e8e5766bea54148",
-      "request_id_logs": "5c751f5a564249819e8e5766bea54148",
-      "job_id": "6af47f4bbe5544f7b41901eb42a13f18",
-      "request_total_platforms": 2
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "request_id": "6d71a60fe76e43f592e03a2e162325b9"
   },
   "https://terraworldnews.com/en/news/2026/12/24/film-cliff-booth-netflix-dicaprio-2026-12-24": {
-   "tries": 1,
+   "tries": 2,
    "yt_wait": true,
-   "retries": 1,
+   "retries": 2,
    "later": [
     "tiktok",
     "x"
    ],
    "ok": true,
-   "at": "2026-12-24T14:18+00:00",
+   "at": "2026-12-24T15:39+00:00",
    "day": "2026-12-24",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-24T14:20:41.294Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Unsupported post request. Object with ID '17841451113304288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api. If this issue persists, please contact support at info@upload-post.com. Learn more: https://docs.upload-post.com/resources/common-errors.",
-      "error_signature": "c72ebe216538ff5d",
-      "error_code": "unknown_error",
-      "failure_stage": null,
-      "media_size_bytes": 1258914,
-      "post_title": "'Cliff Booth' is now on Netflix – and why Leonardo DiCaprio is missing\n\nDavid Fincher's sequel to 'Once Upon a Time… in Hollywood' has been on Netflix since 23 December. Rick Dalton had 30 pages of script – they were cut.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/film-cliff-booth-netflix-dicaprio-2026-12-24\n📷 Elen Nivrae / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "'Cliff Booth' is now on Netflix – and why Leonardo DiCaprio is missing\n\nDavid Fincher's sequel to 'Once Upon a Time… in Hollywood' has been on Netflix since 23 December. Rick Dalton had 30 pages of script – they were cut.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/film-cliff-booth-netflix-dicaprio-2026-12-24\n📷 Elen Nivrae / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 19.17,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "platform_error": {
-       "http_status": 400,
-       "code": 100,
-       "subcode": 33,
-       "step": "container_create",
-       "type": "GraphMethodException",
-       "fbtrace_id": "A9nr0j7cOiEq-G0PGLSLFSX",
-       "message": "Unsupported post request. Object with ID '17841451113304288' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-      },
-      "request_id": "df6a9e16d46c4903995a2402fc8608c0",
-      "request_id_logs": "df6a9e16d46c4903995a2402fc8608c0",
-      "job_id": "2f168e019eeb49bbbfa0af8b1bc12572",
-      "request_total_platforms": 2
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "facebook",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-24T14:20:49.857Z"
-      },
-      "success": true,
-      "platform_post_id": "1052264947381949",
-      "post_url": "https://www.facebook.com/reel/1052264947381949",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 1258914,
-      "post_title": "'Cliff Booth' is now on Netflix – and why Leonardo DiCaprio is missing",
-      "post_caption": "'Cliff Booth' is now on Netflix – and why Leonardo DiCaprio is missing\n\nDavid Fincher's sequel to 'Once Upon a Time… in Hollywood' has been on Netflix since 23 December. Rick Dalton had 30 pages of script – they were cut.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/film-cliff-booth-netflix-dicaprio-2026-12-24\n📷 Elen Nivrae / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 19.17,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "facebook_media_type": "REELS",
-      "facebook_page_id": "1591019324091195",
-      "request_id": "df6a9e16d46c4903995a2402fc8608c0",
-      "request_id_logs": "df6a9e16d46c4903995a2402fc8608c0",
-      "job_id": "2f168e019eeb49bbbfa0af8b1bc12572",
-      "request_total_platforms": 2
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "request_id": "b99c93f6df274e7aa6b3ebc11d43d428"
   },
   "https://terraworldnews.com/en/news/2026/12/24/mackage-luka-modric-kampagne": {
    "ok": true,
