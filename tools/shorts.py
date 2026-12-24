@@ -181,7 +181,7 @@ def render(it, lang, out, voice=None, seconds=None, img_path=None, brand=None, s
                     fl = fl.resize((900, int(fl.height * 900 / fl.width)), Image.LANCZOS)
                     ec.paste(fl, ((W - fl.width) // 2, 230), fl)
                     y0 = 230 + fl.height + 50
-                    for txt, fnt, col, dy in (('JULY 19–24, 2027', f_url, GOLD, 70), ('BAYREUTH, GERMANY & PLOVDIV, BULGARIA', f_sec, (60, 60, 60), 70),
+                    for txt, fnt, col, dy in (('JULY 19–24, 2027', f_url, GOLD, 70), ('BAYREUTH, GERMANY', f_sec, (60, 60, 60), 70),
                                               ('planet-earth.net', f_url, GOLD, 130), ('presented by', f_sec, (90, 90, 90), 60)):
                         de.text(((W - de.textlength(txt, font=fnt)) / 2, y0), txt, font=fnt, fill=col); y0 += dy
                     tl = logo.resize((620, int(logo.height * 620 / logo.width)), Image.LANCZOS)

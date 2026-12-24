@@ -25,7 +25,7 @@ SLOTS = ('08:00', '13:00', '18:00')          # je Slot ein Video → höchstens 
 MAX_AGE_H = 20                               # keine alten Meldungen nachschieben
 SITE = 'https://terraworldnews.com'
 TAGS = '#film #movies #cinema #filmfestival #planetearthfilmfestival #terraworldnews'
-OUTRO = 'Planet Earth Filmfestival, July 2027 in Bayreuth and Plovdiv. Presented by Terra World News.'
+OUTRO = 'Planet Earth Filmfestival, July 2027 in Bayreuth, Germany. Presented by Terra World News.'
 OBIT = re.compile(r'\\b(dies|died|dead at|has died|passed away|obituary|in memoriam|nachruf|gestorben)\\b', re.I)
 BERLIN = zoneinfo.ZoneInfo('Europe/Berlin')
 
@@ -65,7 +65,7 @@ def url(it):
 def caption(it):
     T, im = it['en'], it['img']
     cr = '' if im.get('own') else f"\n📷 Photo: {im.get('art') or 'Wikimedia Commons'} / Wikimedia Commons" + (f", {im['lic']}" if im.get('lic') else '')
-    return (f"{T['t']}\n\n{T['d']}\n\nFull story: {url(it)}\n\n🎬 Planet Earth Filmfestival · July 19–24, 2027 · Bayreuth & Plovdiv · planet-earth.net\n"
+    return (f"{T['t']}\n\n{T['d']}\n\nFull story: {url(it)}\n\n🎬 Planet Earth Filmfestival · July 19–24, 2027 · Bayreuth, Germany · planet-earth.net\n"
             f"Submit your film: https://filmfreeway.com/PlanetEarthFestival\nPresented by TERRA WORLD NEWS · Planet Earth Films LLC{cr}\n\n{TAGS}")
 
 
