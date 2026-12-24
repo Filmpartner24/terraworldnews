@@ -6,7 +6,7 @@ Output: candidates/<date>/<id>.json      — up to 8 freely licensed candidates 
         candidates/<date>/<id>.jpg       — numbered contact sheet (1..8) to look at before choosing
 Items that already have an output JSON are skipped. Only CC BY, CC BY-SA, CC0, public domain
 and OGL files are kept; NC/ND, unknown licences and files tagged as AI-generated are dropped."""
-import json, glob, os, io, re, html, urllib.parse, urllib.request
+import json, glob, os, io, re, html, time, urllib.parse, urllib.request
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,7 +26,16 @@ def search(q):
     p = {'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': f'{q} filetype:bitmap',
          'gsrnamespace': '6', 'gsrlimit': '20', 'prop': 'imageinfo|categories', 'cllimit': '50',
          'iiprop': 'url|extmetadata|size', 'iiurlwidth': '360'}
-    j = json.loads(get(API + urllib.parse.urlencode(p)))
+    # Commons answers overload/rate limits with HTTP 200 + {"error": ...}; that used to look like "0 hits"
+    # and the empty result was stored for good (Nedy 25.12.2026: Titelgrafiken statt Fotos). Retry, then raise.
+    for attempt in range(4):
+        j = json.loads(get(API + urllib.parse.urlencode(p)))
+        if 'error' not in j:
+            break
+        print('api error', q, j['error'].get('code'), '- retry', attempt + 1)
+        time.sleep(5 * (attempt + 1))
+    else:
+        raise RuntimeError(f"Commons API error: {j['error'].get('code')}")
     pages = sorted((j.get('query') or {}).get('pages', {}).values(), key=lambda x: x.get('index', 99))
     out = []
     for pg in pages:
@@ -71,15 +80,21 @@ def main():
             out = os.path.join(folder, r['id'] + '.json')
             if os.path.exists(out):
                 continue
-            seen, cands = set(), []
+            seen, cands, failed = set(), [], 0
             for q in r.get('q', []):
                 try:
                     for c in search(q):
                         if c['title'] not in seen:
                             seen.add(c['title']); cands.append(c)
                 except Exception as ex:
+                    failed += 1
                     print('search failed', q, ex)
                 if len(cands) >= MAX: break
+                time.sleep(1)
+            if not cands and failed:
+                # nothing stored -> the next Action run searches again instead of keeping an empty result
+                print(r['id'], 'search failed, will retry next run')
+                continue
             cands = cands[:MAX]
             json.dump(cands, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
             if cands: sheet(cands, os.path.join(folder, r['id'] + '.jpg'))
