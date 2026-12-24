@@ -17,6 +17,7 @@ PLATFORMS = ['tiktok', 'youtube', 'x']   # Instagram und Facebook PAUSIERT: Meta
 USER = os.environ.get('UPLOADPOST_USER', 'default')
 MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 40, 2
 IG_FROM = '2026-12-25'   # Instagram nach Sperre: 25.–27.12. je 3 Reels, ab 28.12. wie alle Kanäle 6 (Nedy 24.12.2026)
+FB_FROM, FB_MAX = '2026-12-25', 2   # Facebook (englische TWN-Seite) nach Sperre wieder: ab 25.12. 2 Videos pro Tag (Nedy 24.12.2026)
 DAILY_MAX = 6   # neue Videos pro Tag, überall gleich (Nedy 24.12.2026)
 TAGS = '#news #worldnews #breakingnews #terraworldnews'
 
@@ -176,6 +177,9 @@ def main():
             ig_today = sum(1 for r2 in st['posted'].values() if r2.get('ig_day') == today)
             if not rec.get('ok') and today >= IG_FROM and ig_today < (3 if today < '2026-12-28' else DAILY_MAX) and 'instagram' not in plats:
                 plats = plats + ['instagram']; rec['ig_day'] = today
+            fb_today = sum(1 for r2 in st['posted'].values() if r2.get('fb_day') == today)
+            if not rec.get('ok') and page and today >= FB_FROM and fb_today < FB_MAX and 'facebook' not in plats:
+                plats = plats + ['facebook']; rec['fb_day'] = today
             if not plats: print('Alle Plattformen am Tageslimit:', x['t']); rec['tries'] -= 1; continue
             while True:
                 try:
