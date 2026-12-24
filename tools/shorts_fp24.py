@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, 'tools'))
 STATE = os.path.join(HERE, 'shorts', 'fp24.json')
 USER = os.environ.get('UPLOADPOST_FP24_USER', 'Filmpartner24')
-PLATFORMS = ['youtube', 'tiktok', 'instagram', 'facebook']
+PLATFORMS = ['youtube', 'tiktok', 'instagram', 'facebook', 'bluesky']   # Bluesky seit 25.12.2026 (Nedy)
 SLOTS = ('08:00', '13:00', '18:00')          # je Slot ein Video → höchstens 3 pro Tag
 MAX_AGE_H = 14                               # keine alten Meldungen nachschieben
 SITE = 'https://terraworldnews.com'
@@ -125,7 +125,8 @@ def main():
                       facebook_title=it['de']['t'], facebook_description=cap, tiktok_title=cap[:2200],
                       privacyStatus='public', categoryId='25', tags=['Nachrichten', 'Deutschland', 'TERRA WORLD NEWS', 'FilmPartner24'],
                       privacy_level='PUBLIC_TO_EVERYONE', is_aigc=True, media_type='REELS', share_to_feed=True,
-                      facebook_media_type='REELS', async_upload=True)
+                      facebook_media_type='REELS', async_upload=True,
+                      bluesky_title=(it['de']['t'][:200] + ' ' + url(it))[:300], bluesky_langs='de')
             if page: kw['facebook_page_id'] = page
             r = client.upload_video(mp4, title=it['de']['t'][:100], user=USER, platforms=plats, **kw)
             print('FP24 hochgeladen:', it['de']['t'], plats, json.dumps(r)[:200])
@@ -138,6 +139,29 @@ def main():
         except Exception as ex:
             print('FP24 Fehler bei', it['de']['t'], '–', str(ex)[:400])
             if plats != ['youtube']: st['posted'][k] = {'day': today, 'err': str(ex)[:300]}   # nicht endlos wiederholen
+    # 3) Bluesky: zusätzlich deutsche Deutschland-Artikel als Link-Beitrag (Nedy 25.12.2026: „auch Artikel“)
+    #    höchstens 1 pro Lauf, 12 pro Tag, 7–22 Uhr, mindestens 40 Minuten Abstand; Artikel mit Video werden nicht doppelt gepostet
+    if 'bluesky' in PLATFORMS and client and 7 <= nb.hour < 22:
+        arts = st.setdefault('arts', {})
+        n_today = sum(1 for r in arts.values() if r.get('day') == today)
+        last = max([r.get('at', '') for r in arts.values()] or [''])
+        gap_ok = not last or (now - dt.datetime.fromisoformat(last)).total_seconds() > 40 * 60
+        if n_today < 12 and gap_ok:
+            for it in candidates(today):
+                if it['id'] in arts or it['id'] in st['posted']: continue
+                t = dt.datetime.fromisoformat(f"{it['date']}T{it.get('time') or '00:00'}").replace(tzinfo=BERLIN)
+                if (now - t).total_seconds() > 8 * 3600: continue
+                T = it['de']; txt = T['t'].strip()
+                rest = 295 - len(txt) - 2
+                if rest > 40: txt += '\n\n' + (T['d'].strip() if len(T['d'].strip()) <= rest else T['d'].strip()[:rest - 1].rsplit(' ', 1)[0] + '…')
+                try:
+                    r = client.upload_text(title=txt, user=USER, platforms=['bluesky'], bluesky_link_url=url(it), bluesky_langs='de')
+                    print('FP24 Bluesky-Artikel:', T['t'], json.dumps(r)[:160])
+                    arts[it['id']] = {'day': today, 'at': now.isoformat(timespec='minutes'), 'request_id': r.get('request_id')}
+                except Exception as ex:
+                    print('FP24 Bluesky-Artikel Fehler:', T['t'], str(ex)[:300]); arts[it['id']] = {'day': today, 'at': now.isoformat(timespec='minutes'), 'err': str(ex)[:200]}
+                break
+        st['arts'] = dict(list(arts.items())[-300:])
     st['posted'] = dict(list(st['posted'].items())[-300:])
     if not a.dry:
         os.makedirs(os.path.dirname(STATE), exist_ok=True); json.dump(st, open(STATE, 'w'), ensure_ascii=False, indent=1)
