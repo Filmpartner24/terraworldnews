@@ -92,6 +92,26 @@ def main():
                         for x in (s.get('results') or []): print(' ', x.get('platform'), 'OK' if x.get('success') else 'FEHLER', x.get('post_url') or (x.get('error_message') or '')[:160])
                         if bad and rec.get('retries', 0) < 12: rec['retry'] = bad; rec.pop('request_id', None)
                 except Exception as ex: print('Status nicht abrufbar:', ex)
+    # Instagram-Artikel als Foto-Post (Nedy 24.12.2026: statt Zapier, im Upload-Post-Plan enthalten)
+    ph = st.setdefault('photos', {})
+    if not ph.get('_init'):
+        for x in items: ph[x['u']] = 'start'                # bis hierhin hat Zapier gepostet
+        ph['_init'] = True
+        print(f'Instagram-Fotos: {len(items)} vorhandene Meldungen als erledigt gemerkt (Zapier)')
+    pn = 0
+    for x in items:
+        if x['u'] in ph or pn >= 3: continue
+        it = cmap.get(x['t'])
+        if not it or not x['img']: ph[x['u']] = 'skip'; continue
+        if a.dry: print('DRY Foto', x['t']); pn += 1; continue
+        try:
+            T = it['en']; im = it['img']
+            cr = '' if im.get('own') else f"\n📷 {im.get('art') or 'Wikimedia Commons'} / Wikimedia Commons" + (f", {im['lic']}" if im.get('lic') else '')
+            cap = f"{T['t']}\n\n{T['d']}\n\n🔗 Full story: link in bio · terraworldnews.com{cr}\n\n{TAGS}"
+            r = client.upload_photos([x['img']], title=T['t'][:100], user=USER, platforms=['instagram'], instagram_title=cap, description=cap, async_upload=True)
+            print('Instagram-Foto:', x['t'], json.dumps(r)[:200])
+            ph[x['u']] = now.isoformat(timespec='minutes'); pn += 1
+        except Exception as ex: print('Fehler Instagram-Foto', x['t'], '–', str(ex)[:300])
     import shorts
     done = 0
     for x in todo:
@@ -127,6 +147,7 @@ def main():
             print('Fehler bei', x['t'], '–', str(ex)[:400]); rec['err'] = str(ex)[:300]
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     st['posted'] = dict(list(st['posted'].items())[-400:])
+    st['photos'] = dict([('_init', True)] + [kv for kv in st['photos'].items() if kv[0] != '_init'][-400:])
     if not a.dry: json.dump(st, open(STATE, 'w'), ensure_ascii=False, indent=1)
     print(f'{done} Videos, {max(0, len(todo) - done)} warten')
 
