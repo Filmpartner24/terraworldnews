@@ -69,4 +69,4 @@ jobs:
           git config user.name "TWN Shorts"; git config user.email "actions@users.noreply.github.com"
           git add shorts/posted.json shorts/fp24.json shorts/pef.json 2>/dev/null; git add shorts/posted.json 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
-          git commit -qm "Shorts: Merkliste [CF-Pages-Skip]" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          git commit -qm "Shorts: Merkliste [CF-Pages-Skip]" && for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
