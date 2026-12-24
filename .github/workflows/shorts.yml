@@ -25,7 +25,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: pip install -q num2words pillow upload-post requests && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+      - name: Werkzeuge (ffmpeg ohne apt, Nedy 24.12.2026 – apt-get hing 20 Minuten)
+        run: |
+          pip install -q num2words pillow upload-post requests imageio-ffmpeg
+          if ! command -v ffmpeg >/dev/null; then F=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())"); sudo ln -sf "$F" /usr/local/bin/ffmpeg; fi
+          ffmpeg -version | head -1
       - name: Vorschau (nur von Hand mit Artikel-ID)
         if: ${{ inputs.id != '' && inputs.id != null }}
         env:

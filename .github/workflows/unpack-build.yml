@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: photos-${{ github.ref }}
   cancel-in-progress: false
@@ -134,3 +135,9 @@ jobs:
         with:
           path: ~/.cache/twn/bing-submitted.txt
           key: bing-submitted-${{ github.run_id }}
+      - name: Kurzvideos anstoßen (nach jeder Veröffentlichung, Nedy 24.12.2026 – der stündliche Zeitplan von GitHub fällt oft aus)
+        if: ${{ steps.build.outcome == 'success' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run shorts.yml --ref main -R "${{ github.repository }}"

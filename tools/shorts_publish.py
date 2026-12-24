@@ -15,7 +15,7 @@ FEED = 'https://terraworldnews.com/en/social.xml'
 STATE = os.path.join(HERE, 'shorts', 'posted.json')
 PLATFORMS = ['tiktok', 'youtube', 'instagram', 'facebook', 'x']
 USER = os.environ.get('UPLOADPOST_USER', 'default')
-MAX_RUN, MAX_AGE_H, MAX_TRIES = 2, 36, 2
+MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 36, 2
 TAGS = '#news #worldnews #breakingnews #terraworldnews'
 
 def get(url):
