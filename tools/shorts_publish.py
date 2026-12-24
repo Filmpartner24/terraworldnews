@@ -16,6 +16,7 @@ STATE = os.path.join(HERE, 'shorts', 'posted.json')
 PLATFORMS = ['tiktok', 'youtube', 'x']   # Instagram und Facebook PAUSIERT: Meta-Konten am 24.12.2026 gesperrt, Einsprüche laufen (Nedy) – erst nach Freigabe langsam wieder
 USER = os.environ.get('UPLOADPOST_USER', 'default')
 MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 40, 2
+IG_FROM, IG_MAX = '2026-12-25', 2   # Instagram nach Sperre: langsam wieder
 DAILY_MAX = 6   # neue Videos pro Tag, überall gleich (Nedy 24.12.2026)
 TAGS = '#news #worldnews #breakingnews #terraworldnews'
 
@@ -171,6 +172,10 @@ def main():
             skipped = [p for p in plats if p in capped_now]
             plats = [p for p in plats if p not in capped_now]
             if skipped: rec['later'] = sorted(set(rec.get('later', []) + skipped))
+            # Instagram nach der Sperre vorsichtig wieder: ab 25.12.2026 höchstens 2 Reels pro Tag, keine Foto-Serien (Nedy 24.12.2026)
+            ig_today = sum(1 for r2 in st['posted'].values() if r2.get('ig_day') == today)
+            if not rec.get('ok') and today >= IG_FROM and ig_today < IG_MAX and 'instagram' not in plats:
+                plats = plats + ['instagram']; rec['ig_day'] = today
             if not plats: print('Alle Plattformen am Tageslimit:', x['t']); rec['tries'] -= 1; continue
             while True:
                 try:
