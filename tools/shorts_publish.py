@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, 'tools'))
 FEED = 'https://terraworldnews.com/en/social.xml'
 STATE = os.path.join(HERE, 'shorts', 'posted.json')
-PLATFORMS = ['tiktok', 'youtube', 'instagram', 'facebook', 'x']
+PLATFORMS = ['tiktok', 'youtube', 'facebook', 'x']   # Instagram PAUSIERT: Konto am 24.12.2026 gesperrt, Einspruch läuft (Nedy) – erst nach Freigabe langsam wieder
 USER = os.environ.get('UPLOADPOST_USER', 'default')
 MAX_RUN, MAX_AGE_H, MAX_TRIES = 4, 40, 2
 TAGS = '#news #worldnews #breakingnews #terraworldnews'
@@ -110,7 +110,7 @@ def main():
         for x in items: ph[x['u']] = 'start'                # bis hierhin hat Zapier gepostet
         ph['_init'] = True
         print(f'Instagram-Fotos: {len(items)} vorhandene Meldungen als erledigt gemerkt (Zapier)')
-    pn = 0
+    pn = 99   # Instagram-Fotoposts PAUSIERT (Konto gesperrt 24.12.2026)
     for x in items:
         if x['u'] in ph or pn >= 3: continue
         it = cmap.get(x['t'])
