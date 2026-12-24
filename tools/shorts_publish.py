@@ -90,7 +90,7 @@ def main():
                         rec['result'] = {k: v for k, v in s.items() if k in ('status', 'results', 'platforms')}
                         bad = [x.get('platform') for x in (s.get('results') or []) if not x.get('success')]
                         for x in (s.get('results') or []): print(' ', x.get('platform'), 'OK' if x.get('success') else 'FEHLER', x.get('post_url') or (x.get('error_message') or '')[:160])
-                        if bad and rec.get('retries', 0) < 3: rec['retry'] = bad; rec.pop('request_id', None)
+                        if bad and rec.get('retries', 0) < 12: rec['retry'] = bad; rec.pop('request_id', None)
                 except Exception as ex: print('Status nicht abrufbar:', ex)
     import shorts
     done = 0
