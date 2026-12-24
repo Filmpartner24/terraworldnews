@@ -27,7 +27,6 @@ jobs:
       - name: Vorschau in Branch shorts-preview ablegen (Artefakte sind für die Redaktion nicht erreichbar)
         run: |
           git config user.name "TWN Shorts"; git config user.email "actions@users.noreply.github.com"
-          mkdir -p /tmp/p && cp short-*.mp4 /tmp/p/
-          git fetch -q origin shorts-preview && git checkout -q shorts-preview || git checkout -q --orphan shorts-preview
-          git rm -rq --cached . >/dev/null 2>&1 || true
+          mkdir -p /tmp/p && mv short-*.mp4 /tmp/p/
+          if git fetch -q origin shorts-preview; then git checkout -q -f -B shorts-preview origin/shorts-preview; else git checkout -q --orphan shorts-preview; git rm -rq --cached . >/dev/null 2>&1 || true; fi
           cp /tmp/p/*.mp4 . && git add short-*.mp4 && git commit -qm "Vorschau ${{ inputs.id }}" && git push -q origin shorts-preview
