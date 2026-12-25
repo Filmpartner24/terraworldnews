@@ -776,14 +776,51 @@
   },
   "https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530": {
    "tries": 7,
-   "retries": 11,
+   "retries": 12,
    "ig_day": "2026-12-25",
    "fb_day": "2026-12-25",
    "later": [],
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-25T11:21+00:00",
-   "request_id": "598f3246d6204e02a4fa98f7f9d75930"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T11:22:01.020Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-25 13:08 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
+      "error_signature": "4ffc089ea77257fb",
+      "error_code": "account_restricted",
+      "failure_stage": "precheck",
+      "media_size_bytes": 4275908,
+      "post_title": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge",
+      "post_caption": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge\n\nFamily benefit offices will keep paying 259 euros per child in January instead of 267. The Greens want the governing coalition to promise a retroactive increase before New Year’s.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530\n📷 Chaddy / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "598f3246d6204e02a4fa98f7f9d75930",
+      "request_id_logs": "598f3246d6204e02a4fa98f7f9d75930",
+      "request_total_platforms": 1,
+      "precheck_repeat": true
+     }
+    ]
+   },
+   "yt_wait": true
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24": {
    "tries": 11,
@@ -795,59 +832,28 @@
    "ok": true,
    "at": "2026-12-25T11:21+00:00",
    "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
-   "request_id": "1c9e76205d9c4bb8921923423297578f"
-  },
-  "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
-   "tries": 14,
-   "retries": 14,
-   "later": [],
-   "ig_day": "2026-12-25",
-   "day": "2026-12-25",
-   "ok": true,
-   "at": "2026-12-25T11:21+00:00",
-   "request_id": "5b144a3638c541caafa363801c04a367"
-  },
-  "https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24": {
-   "tries": 9,
-   "retries": 13,
-   "later": [],
-   "ok": true,
-   "at": "2026-12-25T11:21+00:00",
-   "day": "2026-12-25",
-   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
-   "request_id": "1b4c7cb23bca46c88b16ecd250d9ae01"
-  },
-  "https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24": {
-   "tries": 8,
-   "retries": 12,
-   "later": [
-    "x"
-   ],
-   "ok": true,
-   "at": "2026-12-25T11:07+00:00",
-   "day": "2026-12-25",
-   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "request_id": "1c9e76205d9c4bb8921923423297578f",
    "result": {
     "status": "completed",
     "results": [
      {
       "user_email": "media@terraworldnews.com",
       "profile_username": "default",
-      "platform": "youtube",
+      "platform": "x",
       "media_type": "video",
       "upload_timestamp": {
-       "$date": "2026-12-25T11:08:04.094Z"
+       "$date": "2026-12-25T11:22:33.717Z"
       },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "This YouTube channel has reached the number of videos it may upload. The limit is set by YouTube per channel and counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time. This post is not retried automatically. Reduce how many posts you schedule to this channel per day. If this issue persists, please contact support at info@upload-post.com. Learn more: https://docs.upload-post.com/resources/common-errors.",
-      "error_signature": "ae45284bccfc5e2e",
-      "error_code": "youtube_channel_daily_limit",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 3399176,
-      "post_title": "Motörhead at the Whisky A Go Go 1995: Lemmy's 50th – he would have turned 81 today",
-      "post_caption": "Motörhead at the Whisky A Go Go 1995: Lemmy's 50th – he would have turned 81 today\n\nOn 14 December 1995 Lemmy Kilmister celebrated his 50th birthday with a show at the Whisky A Go Go in Los Angeles – with Metallica opening in disguise as \"The Lemmys\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24\n📷 Alejandro Páez (Molcatron on Flickr) / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "success": true,
+      "platform_post_id": "2136422340829315467",
+      "post_url": "https://x.com/terraworldnews_/status/2136422340829315467",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1841721,
+      "post_title": "Brage Vestavik's most creative freeride line yet https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24",
+      "post_caption": "Brage Vestavik's most creative freeride line yet\n\nPOV: Brage Vestavik rides his self-built backcountry line “Dragons Back” from his project “Norse Shore”.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24\n📷 Steve Bennett / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
       "is_async": true,
       "dashboard": false,
       "source": "api",
@@ -859,31 +865,90 @@
        "width": 1080,
        "height": 1920,
        "fps": 30.0,
-       "duration": 29.53,
+       "duration": 16.43,
        "container": "mov,mp4,m4a,3gp,3g2,mj2",
        "video_codec": "h264",
        "audio_codec": "aac"
       },
       "target_linkedin_page_id": null,
-      "request_id": "32499cd2b24541d6b681f0b903152610",
-      "request_id_logs": "32499cd2b24541d6b681f0b903152610",
-      "job_id": "533a68ff20a649389de9463c9960d9ef",
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "1c9e76205d9c4bb8921923423297578f",
+      "request_id_logs": "1c9e76205d9c4bb8921923423297578f",
+      "job_id": "c754ca8fecc24be2b2795f3d59dd4bcc",
       "request_total_platforms": 1
      }
     ]
-   },
-   "yt_wait": true
+   }
   },
-  "https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24": {
-   "tries": 8,
-   "retries": 12,
-   "later": [
-    "x"
-   ],
+  "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
+   "tries": 14,
+   "retries": 14,
+   "later": [],
+   "ig_day": "2026-12-25",
+   "day": "2026-12-25",
    "ok": true,
-   "at": "2026-12-25T11:07+00:00",
+   "at": "2026-12-25T11:21+00:00",
+   "request_id": "5b144a3638c541caafa363801c04a367",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T11:22:52.473Z"
+      },
+      "success": true,
+      "platform_post_id": "2136422419506077779",
+      "post_url": "https://x.com/terraworldnews_/status/2136422419506077779",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2541080,
+      "post_title": "Lucas Chianca in the giant waves of Nazaré https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24",
+      "post_caption": "Lucas Chianca in the giant waves of Nazaré\n\nLucas “Chumbo” Chianca earned Best Male Performance at the 2025 Nazaré Big Wave Challenge in Portugal.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24\n📷 Luis Ascenso from Lisbon, Portugal / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 17.27,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "5b144a3638c541caafa363801c04a367",
+      "request_id_logs": "5b144a3638c541caafa363801c04a367",
+      "job_id": "c7032fdcaa52412aa215bd54ba0acf24",
+      "request_total_platforms": 1
+     }
+    ]
+   }
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24": {
+   "tries": 9,
+   "retries": 13,
+   "later": [],
+   "ok": true,
+   "at": "2026-12-25T11:21+00:00",
    "day": "2026-12-25",
    "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "request_id": "1b4c7cb23bca46c88b16ecd250d9ae01",
    "result": {
     "status": "completed",
     "results": [
@@ -893,7 +958,7 @@
       "platform": "youtube",
       "media_type": "video",
       "upload_timestamp": {
-       "$date": "2026-12-25T11:08:35.983Z"
+       "$date": "2026-12-25T11:22:57.414Z"
       },
       "success": false,
       "platform_post_id": null,
@@ -902,9 +967,9 @@
       "error_signature": "4ffc089ea77257fb",
       "error_code": "account_restricted",
       "failure_stage": "precheck",
-      "media_size_bytes": 1857121,
-      "post_title": "Ricky Martin on MTV Unplugged 2006: \"Tu Recuerdo\" – he turns 55 today",
-      "post_caption": "Ricky Martin on MTV Unplugged 2006: \"Tu Recuerdo\" – he turns 55 today\n\nIn August 2006 Ricky Martin taped his MTV Unplugged concert in Miami. \"Tu Recuerdo\", sung with La Mari of Chambao, shows the Puerto Rican star far from the Latin-pop frenzy.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24\n📷 Eva Rinaldi / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "media_size_bytes": 4585478,
+      "post_title": "Eleven hours to climb Nigeria's tallest wall",
+      "post_caption": "Eleven hours to climb Nigeria's tallest wall\n\nOlympian Shauna Coxsey and amateur climber Rotimi Odukoya open a new route on the 984 ft wall of Zuma Rock – racing nightfall.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24\n📷 Horst Strähle / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
       "is_async": true,
       "dashboard": false,
       "source": "api",
@@ -914,14 +979,76 @@
       "changes": null,
       "prevalidation_metadata": null,
       "target_linkedin_page_id": null,
-      "request_id": "29ce5313be1e4b968593e01d6c4778ce",
-      "request_id_logs": "29ce5313be1e4b968593e01d6c4778ce",
-      "request_total_platforms": 1,
+      "request_id": "1b4c7cb23bca46c88b16ecd250d9ae01",
+      "request_id_logs": "1b4c7cb23bca46c88b16ecd250d9ae01",
+      "request_total_platforms": 2,
       "precheck_repeat": true
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T11:23:15.058Z"
+      },
+      "success": true,
+      "platform_post_id": "2136422514012111067",
+      "post_url": "https://x.com/terraworldnews_/status/2136422514012111067",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4585478,
+      "post_title": "Eleven hours to climb Nigeria's tallest wall https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24",
+      "post_caption": "Eleven hours to climb Nigeria's tallest wall\n\nOlympian Shauna Coxsey and amateur climber Rotimi Odukoya open a new route on the 984 ft wall of Zuma Rock – racing nightfall.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24\n📷 Horst Strähle / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 19.03,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "1b4c7cb23bca46c88b16ecd250d9ae01",
+      "request_id_logs": "1b4c7cb23bca46c88b16ecd250d9ae01",
+      "job_id": "fcd4c7a5800041c7a5974ec6f00f3b2d",
+      "request_total_platforms": 2
      }
     ]
-   },
-   "yt_wait": true
+   }
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24": {
+   "tries": 9,
+   "retries": 13,
+   "later": [],
+   "ok": true,
+   "at": "2026-12-25T11:39+00:00",
+   "day": "2026-12-25",
+   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "request_id": "215765cc843144d1a97d947705e85adf"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24": {
+   "tries": 9,
+   "retries": 13,
+   "later": [],
+   "ok": true,
+   "at": "2026-12-25T11:39+00:00",
+   "day": "2026-12-25",
+   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "request_id": "8590603ccaac47a8ab11937c55ef46a7"
   }
  },
  "photos": {
