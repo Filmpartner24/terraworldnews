@@ -889,7 +889,45 @@
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-24T23:55+00:00",
-   "request_id": "cff5c8b562364eaa9dfc029d3d2acc46"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:56:02.327Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "You have reached the daily posting cap on instagram (50 posts per 24 hours). The post was not sent. Spread your posts across more time or connect an additional account.",
+      "error_signature": "01426aeee1715685",
+      "error_code": "daily_cap_reached",
+      "failure_stage": "precheck",
+      "media_size_bytes": null,
+      "post_title": "Brage Vestavik's most creative freeride line yet",
+      "post_caption": "Brage Vestavik's most creative freeride line yet\n\nPOV: Brage Vestavik rides his self-built backcountry line “Dragons Back” from his project “Norse Shore”.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24\n📷 Steve Bennett / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": null,
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "cff5c8b562364eaa9dfc029d3d2acc46",
+      "job_id": "724168ed4e054d2fa9717cd03acda63e",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
    "tries": 3,
@@ -903,7 +941,45 @@
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-24T23:55+00:00",
-   "request_id": "d3deb28392974bff8851ee02166f4207"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:56:18.527Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "You have reached the daily posting cap on instagram (50 posts per 24 hours). The post was not sent. Spread your posts across more time or connect an additional account.",
+      "error_signature": "01426aeee1715685",
+      "error_code": "daily_cap_reached",
+      "failure_stage": "precheck",
+      "media_size_bytes": null,
+      "post_title": "Lucas Chianca in the giant waves of Nazaré",
+      "post_caption": "Lucas Chianca in the giant waves of Nazaré\n\nLucas “Chumbo” Chianca earned Best Male Performance at the 2025 Nazaré Big Wave Challenge in Portugal.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24\n📷 Luis Ascenso from Lisbon, Portugal / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": null,
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "d3deb28392974bff8851ee02166f4207",
+      "job_id": "c13a24f5b59a47bebb997729e35a76f0",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24": {
    "tries": 3,
@@ -916,7 +992,52 @@
    "ok": true,
    "at": "2026-12-24T23:55+00:00",
    "day": "2026-12-25",
-   "request_id": "0065350b1f114e9ea4c85a560c0de676"
+   "request_id": "0065350b1f114e9ea4c85a560c0de676",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "bluesky",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:56:53.876Z"
+      },
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5hbv4qagn23",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5hbv4qagn23",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4539845,
+      "post_title": "Eleven hours to climb Nigeria's tallest wall https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24 #news",
+      "post_caption": "Eleven hours to climb Nigeria's tallest wall https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24 #news",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 18.11,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "0065350b1f114e9ea4c85a560c0de676",
+      "request_id_logs": "0065350b1f114e9ea4c85a560c0de676",
+      "job_id": "2597668d65d24d87b6cd78923412b569",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24": {
    "tries": 3,
@@ -929,22 +1050,7 @@
    "ok": true,
    "at": "2026-12-24T23:55+00:00",
    "day": "2026-12-25",
-   "request_id": "1696e56e9c8d4d27806be6a83ad37326"
-  },
-  "https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24": {
-   "tries": 2,
-   "yt_wait": true,
-   "retries": 2,
-   "later": [
-    "tiktok",
-    "x"
-   ],
-   "ok": true,
-   "at": "2026-12-24T23:47+00:00",
-   "day": "2026-12-25",
-   "retry": [
-    "bluesky"
-   ],
+   "request_id": "1696e56e9c8d4d27806be6a83ad37326",
    "result": {
     "status": "completed",
     "results": [
@@ -954,18 +1060,18 @@
       "platform": "bluesky",
       "media_type": "video",
       "upload_timestamp": {
-       "$date": "2026-12-24T23:48:53.769Z"
+       "$date": "2026-12-24T23:57:17.321Z"
       },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Bluesky requires a verified email before uploading videos. Please verify the email of this Bluesky account in the Bluesky app (Settings > Account > Email) and try again. If this issue persists, please contact support at info@upload-post.com. Learn more: https://docs.upload-post.com/resources/common-errors.",
-      "error_signature": "4bd122a7ac50d2f3",
-      "error_code": "account_reauth_required",
-      "failure_stage": "precheck",
-      "media_size_bytes": 1858967,
-      "post_title": "Ricky Martin on MTV Unplugged 2006: \"Tu Recuerdo\" – he turns 55 today https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24 #news",
-      "post_caption": "Ricky Martin on MTV Unplugged 2006: \"Tu Recuerdo\" – he turns 55 today https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24 #news",
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5hbvtanxt2g",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5hbvtanxt2g",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3407851,
+      "post_title": "Motörhead at the Whisky A Go Go 1995: Lemmy's 50th – he would have turned 81 today https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24 #news",
+      "post_caption": "Motörhead at the Whisky A Go Go 1995: Lemmy's 50th – he would have turned 81 today https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24 #news",
       "is_async": true,
       "dashboard": false,
       "source": "api",
@@ -977,20 +1083,32 @@
        "width": 1080,
        "height": 1920,
        "fps": 30.0,
-       "duration": 27.67,
+       "duration": 29.48,
        "container": "mov,mp4,m4a,3gp,3g2,mj2",
        "video_codec": "h264",
        "audio_codec": "aac"
       },
       "target_linkedin_page_id": null,
-      "request_id": "24917bc1cd1a46cb99df381e4eba0010",
-      "request_id_logs": "24917bc1cd1a46cb99df381e4eba0010",
-      "job_id": "bdc9341836604b9e80b51491930fdfbb",
-      "request_total_platforms": 1,
-      "precheck_repeat": true
+      "request_id": "1696e56e9c8d4d27806be6a83ad37326",
+      "request_id_logs": "1696e56e9c8d4d27806be6a83ad37326",
+      "job_id": "2b971f839fb14754a4a342f3f29d7fc8",
+      "request_total_platforms": 1
      }
     ]
    }
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24": {
+   "tries": 3,
+   "yt_wait": true,
+   "retries": 3,
+   "later": [
+    "tiktok",
+    "x"
+   ],
+   "ok": true,
+   "at": "2026-12-25T00:01+00:00",
+   "day": "2026-12-25",
+   "request_id": "2f3b40bf9ecf4de5897069a8bdca637e"
   }
  },
  "photos": {
