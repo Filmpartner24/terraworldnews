@@ -784,7 +784,96 @@
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-25T05:14+00:00",
-   "request_id": "51bf82711e8d4f5a81fbabfcd521600c"
+   "request_id": "51bf82711e8d4f5a81fbabfcd521600c",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T05:15:30.490Z"
+      },
+      "success": true,
+      "platform_post_id": "2136329968728539190",
+      "post_url": "https://x.com/terraworldnews_/status/2136329968728539190",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4348811,
+      "post_title": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530",
+      "post_caption": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge\n\nFamily benefit offices will keep paying 259 euros per child in January instead of 267. The Greens want the governing coalition to promise a retroactive increase before New Year’s.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530\n📷 Chaddy / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 25.63,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "51bf82711e8d4f5a81fbabfcd521600c",
+      "request_id_logs": "51bf82711e8d4f5a81fbabfcd521600c",
+      "job_id": "45f987c5d8b04e8b9134b12f42625e2e",
+      "request_total_platforms": 2
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T05:16:05.613Z"
+      },
+      "success": true,
+      "platform_post_id": "7723105803741269281",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7723105803741269281",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4348811,
+      "post_title": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge\n\nFamily benefit offices will keep paying 259 euros per child in January instead of 267. The Greens want the governing coalition to promise a retroactive increase before New Year’s.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530\n📷 Chaddy / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 25.63,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7723104512596232225",
+      "request_id": "51bf82711e8d4f5a81fbabfcd521600c",
+      "request_id_logs": "51bf82711e8d4f5a81fbabfcd521600c",
+      "job_id": "45f987c5d8b04e8b9134b12f42625e2e",
+      "request_total_platforms": 2
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24": {
    "tries": 6,
@@ -798,12 +887,50 @@
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-25T05:14+00:00",
-   "request_id": "f560301f137d44a6bc92942894aaebd9"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T05:15:35.308Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "You have reached the daily posting cap on tiktok (15 posts per 24 hours). The post was not sent. Spread your posts across more time or connect an additional account.",
+      "error_signature": "a5c0573387a548f8",
+      "error_code": "daily_cap_reached",
+      "failure_stage": "precheck",
+      "media_size_bytes": null,
+      "post_title": "Brage Vestavik's most creative freeride line yet",
+      "post_caption": "Brage Vestavik's most creative freeride line yet\n\nPOV: Brage Vestavik rides his self-built backcountry line “Dragons Back” from his project “Norse Shore”.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24\n📷 Steve Bennett / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": null,
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "f560301f137d44a6bc92942894aaebd9",
+      "job_id": "375a5471043147378c9b792fa7c43597",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "tiktok"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
-   "tries": 7,
+   "tries": 8,
    "yt_wait": true,
-   "retries": 7,
+   "retries": 8,
    "later": [
     "tiktok",
     "x"
@@ -811,8 +938,8 @@
    "ig_day": "2026-12-25",
    "day": "2026-12-25",
    "ok": true,
-   "at": "2026-12-25T05:14+00:00",
-   "request_id": "06c2ec7d04bf4128accf4d16e6e870cf"
+   "at": "2026-12-25T05:36+00:00",
+   "request_id": "6fe4dc89bf9c483fafaa1beb7a774212"
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24": {
    "tries": 4,
@@ -825,7 +952,52 @@
    "at": "2026-12-24T23:55+00:00",
    "day": "2026-12-25",
    "request_id": "0065350b1f114e9ea4c85a560c0de676",
-   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later."
+   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "bluesky",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:56:53.876Z"
+      },
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5hbv4qagn23",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5hbv4qagn23",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4539845,
+      "post_title": "Eleven hours to climb Nigeria's tallest wall https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24 #news",
+      "post_caption": "Eleven hours to climb Nigeria's tallest wall https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24 #news",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 18.11,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "0065350b1f114e9ea4c85a560c0de676",
+      "request_id_logs": "0065350b1f114e9ea4c85a560c0de676",
+      "job_id": "2597668d65d24d87b6cd78923412b569",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24": {
    "tries": 4,
@@ -838,7 +1010,52 @@
    "at": "2026-12-24T23:55+00:00",
    "day": "2026-12-25",
    "request_id": "1696e56e9c8d4d27806be6a83ad37326",
-   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later."
+   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "bluesky",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-24T23:57:17.321Z"
+      },
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5hbvtanxt2g",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5hbvtanxt2g",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3407851,
+      "post_title": "Motörhead at the Whisky A Go Go 1995: Lemmy's 50th – he would have turned 81 today https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24 #news",
+      "post_caption": "Motörhead at the Whisky A Go Go 1995: Lemmy's 50th – he would have turned 81 today https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24 #news",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 29.48,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "1696e56e9c8d4d27806be6a83ad37326",
+      "request_id_logs": "1696e56e9c8d4d27806be6a83ad37326",
+      "job_id": "2b971f839fb14754a4a342f3f29d7fc8",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24": {
    "tries": 4,
@@ -851,7 +1068,52 @@
    "at": "2026-12-25T00:01+00:00",
    "day": "2026-12-25",
    "request_id": "2f3b40bf9ecf4de5897069a8bdca637e",
-   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later."
+   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "bluesky",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T00:02:46.283Z"
+      },
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5hc7mrnue23",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5hc7mrnue23",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1845016,
+      "post_title": "Ricky Martin on MTV Unplugged 2006: \"Tu Recuerdo\" – he turns 55 today https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24 #news",
+      "post_caption": "Ricky Martin on MTV Unplugged 2006: \"Tu Recuerdo\" – he turns 55 today https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24 #news",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 26.79,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "2f3b40bf9ecf4de5897069a8bdca637e",
+      "request_id_logs": "2f3b40bf9ecf4de5897069a8bdca637e",
+      "job_id": "9f6cec2d4aa84c57a86920a824c117d1",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   }
  },
  "photos": {
