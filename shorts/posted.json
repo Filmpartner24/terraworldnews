@@ -937,9 +937,9 @@
    }
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
-   "tries": 5,
+   "tries": 6,
    "yt_wait": true,
-   "retries": 5,
+   "retries": 6,
    "later": [
     "tiktok",
     "x"
@@ -947,46 +947,8 @@
    "ig_day": "2026-12-25",
    "day": "2026-12-25",
    "ok": true,
-   "at": "2026-12-25T01:34+00:00",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-25T01:35:29.230Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "You have reached the daily posting cap on instagram (50 posts per 24 hours). The post was not sent. Spread your posts across more time or connect an additional account.",
-      "error_signature": "01426aeee1715685",
-      "error_code": "daily_cap_reached",
-      "failure_stage": "precheck",
-      "media_size_bytes": null,
-      "post_title": "Lucas Chianca in the giant waves of Nazaré",
-      "post_caption": "Lucas Chianca in the giant waves of Nazaré\n\nLucas “Chumbo” Chianca earned Best Male Performance at the 2025 Nazaré Big Wave Challenge in Portugal.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24\n📷 Luis Ascenso from Lisbon, Portugal / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": null,
-      "client_version": null,
-      "video_was_transcoded": null,
-      "changes": null,
-      "prevalidation_metadata": null,
-      "target_linkedin_page_id": null,
-      "request_id": "9bff9e3ca6a14fa39fc998d3bb3aa62e",
-      "job_id": "3578b952dbff49d28dbbbc44c5677004",
-      "request_total_platforms": 1
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "at": "2026-12-25T05:00+00:00",
+   "request_id": "c69080f50ac94209bb8f7ec065678133"
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24": {
    "tries": 3,
