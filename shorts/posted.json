@@ -877,9 +877,9 @@
    }
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24": {
-   "tries": 4,
+   "tries": 5,
    "yt_wait": true,
-   "retries": 4,
+   "retries": 5,
    "later": [
     "tiktok",
     "x"
@@ -888,51 +888,13 @@
    "fb_day": "2026-12-25",
    "day": "2026-12-25",
    "ok": true,
-   "at": "2026-12-25T00:07+00:00",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-25T00:07:32.531Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "You have reached the daily posting cap on instagram (50 posts per 24 hours). The post was not sent. Spread your posts across more time or connect an additional account.",
-      "error_signature": "01426aeee1715685",
-      "error_code": "daily_cap_reached",
-      "failure_stage": "precheck",
-      "media_size_bytes": null,
-      "post_title": "Brage Vestavik's most creative freeride line yet",
-      "post_caption": "Brage Vestavik's most creative freeride line yet\n\nPOV: Brage Vestavik rides his self-built backcountry line “Dragons Back” from his project “Norse Shore”.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24\n📷 Steve Bennett / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": null,
-      "client_version": null,
-      "video_was_transcoded": null,
-      "changes": null,
-      "prevalidation_metadata": null,
-      "target_linkedin_page_id": null,
-      "request_id": "ef80099ae02e4991b2b935f3f61e0a26",
-      "job_id": "cab5d42c62924bc5b16390bae3caafaf",
-      "request_total_platforms": 1
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "at": "2026-12-25T01:34+00:00",
+   "request_id": "79ca9e26bfd04f13ba7e6e37d0bdb880"
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
-   "tries": 4,
+   "tries": 5,
    "yt_wait": true,
-   "retries": 4,
+   "retries": 5,
    "later": [
     "tiktok",
     "x"
@@ -940,46 +902,8 @@
    "ig_day": "2026-12-25",
    "day": "2026-12-25",
    "ok": true,
-   "at": "2026-12-25T00:07+00:00",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-25T00:07:54.766Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "You have reached the daily posting cap on instagram (50 posts per 24 hours). The post was not sent. Spread your posts across more time or connect an additional account.",
-      "error_signature": "01426aeee1715685",
-      "error_code": "daily_cap_reached",
-      "failure_stage": "precheck",
-      "media_size_bytes": null,
-      "post_title": "Lucas Chianca in the giant waves of Nazaré",
-      "post_caption": "Lucas Chianca in the giant waves of Nazaré\n\nLucas “Chumbo” Chianca earned Best Male Performance at the 2025 Nazaré Big Wave Challenge in Portugal.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24\n📷 Luis Ascenso from Lisbon, Portugal / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": null,
-      "client_version": null,
-      "video_was_transcoded": null,
-      "changes": null,
-      "prevalidation_metadata": null,
-      "target_linkedin_page_id": null,
-      "request_id": "99f837bef4894105a0cde2feb997a6a9",
-      "job_id": "0330f6066b114340b2db2c41971ba23a",
-      "request_total_platforms": 1
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "at": "2026-12-25T01:34+00:00",
+   "request_id": "9bff9e3ca6a14fa39fc998d3bb3aa62e"
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24": {
    "tries": 3,
