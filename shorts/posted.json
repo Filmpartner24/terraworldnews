@@ -775,64 +775,19 @@
    "skip": "nicht neu posten (Nedy 24.12.)"
   },
   "https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530": {
-   "tries": 3,
-   "retries": 4,
+   "tries": 4,
+   "retries": 5,
    "ig_day": "2026-12-25",
    "fb_day": "2026-12-25",
    "later": [],
    "day": "2026-12-25",
    "ok": true,
-   "at": "2026-12-25T09:00+00:00",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "youtube",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-25T09:01:14.804Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "This YouTube channel has reached the number of videos it may upload. The limit is set by YouTube per channel and counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time. This post is not retried automatically. Reduce how many posts you schedule to this channel per day. If this issue persists, please contact support at info@upload-post.com. Learn more: https://docs.upload-post.com/resources/common-errors.",
-      "error_signature": "ae45284bccfc5e2e",
-      "error_code": "youtube_channel_daily_limit",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 4342738,
-      "post_title": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge",
-      "post_caption": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge\n\nFamily benefit offices will keep paying 259 euros per child in January instead of 267. The Greens want the governing coalition to promise a retroactive increase before New Year’s.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530\n📷 Chaddy / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 25.54,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "request_id": "e10958480bd04c17b6b43f4c2b6b3c59",
-      "request_id_logs": "e10958480bd04c17b6b43f4c2b6b3c59",
-      "job_id": "50aaa6de26f0430dbd8f418105cc8bbc",
-      "request_total_platforms": 1
-     }
-    ]
-   },
-   "yt_wait": true
+   "at": "2026-12-25T09:37+00:00",
+   "request_id": "9f16c89f92654be39de9b9d0195df04a"
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24": {
-   "tries": 8,
-   "retries": 9,
+   "tries": 9,
+   "retries": 10,
    "later": [
     "x"
    ],
@@ -840,45 +795,9 @@
    "fb_day": "2026-12-25",
    "day": "2026-12-25",
    "ok": true,
-   "at": "2026-12-25T09:00+00:00",
+   "at": "2026-12-25T09:37+00:00",
    "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "youtube",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-25T09:01:38.015Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-25 11:01 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
-      "error_signature": "4ffc089ea77257fb",
-      "error_code": "account_restricted",
-      "failure_stage": "precheck",
-      "media_size_bytes": 1896138,
-      "post_title": "Brage Vestavik's most creative freeride line yet",
-      "post_caption": "Brage Vestavik's most creative freeride line yet\n\nPOV: Brage Vestavik rides his self-built backcountry line “Dragons Back” from his project “Norse Shore”.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24\n📷 Steve Bennett / Wikimedia Commons, CC BY 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": null,
-      "changes": null,
-      "prevalidation_metadata": null,
-      "target_linkedin_page_id": null,
-      "request_id": "0d7a30c3c9074f068bd90a5ea406fc4e",
-      "request_id_logs": "0d7a30c3c9074f068bd90a5ea406fc4e",
-      "request_total_platforms": 1
-     }
-    ]
-   },
-   "yt_wait": true
+   "request_id": "1c8c0dc8bdc64fe0913c988c4d91beb2"
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-chianca-nazare-2026-12-24": {
    "tries": 13,
@@ -971,13 +890,25 @@
    }
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24": {
+   "tries": 6,
+   "retries": 7,
+   "later": [
+    "x"
+   ],
+   "ok": true,
+   "at": "2026-12-25T09:37+00:00",
+   "day": "2026-12-25",
+   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "request_id": "4d7dbb2b2691440a8bb5cc6017e8390a"
+  },
+  "https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24": {
    "tries": 5,
    "retries": 6,
    "later": [
     "x"
    ],
    "ok": true,
-   "at": "2026-12-25T09:00+00:00",
+   "at": "2026-12-25T09:20+00:00",
    "day": "2026-12-25",
    "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
    "result": {
@@ -989,7 +920,7 @@
       "platform": "youtube",
       "media_type": "video",
       "upload_timestamp": {
-       "$date": "2026-12-25T09:02:45.301Z"
+       "$date": "2026-12-25T09:21:23.675Z"
       },
       "success": false,
       "platform_post_id": null,
@@ -998,9 +929,9 @@
       "error_signature": "4ffc089ea77257fb",
       "error_code": "account_restricted",
       "failure_stage": "precheck",
-      "media_size_bytes": 4548170,
-      "post_title": "Eleven hours to climb Nigeria's tallest wall",
-      "post_caption": "Eleven hours to climb Nigeria's tallest wall\n\nOlympian Shauna Coxsey and amateur climber Rotimi Odukoya open a new route on the 984 ft wall of Zuma Rock – racing nightfall.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ext-zuma-klettern-2026-12-24\n📷 Horst Strähle / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "media_size_bytes": 3106953,
+      "post_title": "Motörhead at the Whisky A Go Go 1995: Lemmy's 50th – he would have turned 81 today",
+      "post_caption": "Motörhead at the Whisky A Go Go 1995: Lemmy's 50th – he would have turned 81 today\n\nOn 14 December 1995 Lemmy Kilmister celebrated his 50th birthday with a show at the Whisky A Go Go in Los Angeles – with Metallica opening in disguise as \"The Lemmys\".\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24\n📷 Alejandro Páez (Molcatron on Flickr) / Wikimedia Commons, CC BY 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
       "is_async": true,
       "dashboard": false,
       "source": "api",
@@ -1010,8 +941,8 @@
       "changes": null,
       "prevalidation_metadata": null,
       "target_linkedin_page_id": null,
-      "request_id": "05fdc6f6d27b4186922d29f4b69af932",
-      "request_id_logs": "05fdc6f6d27b4186922d29f4b69af932",
+      "request_id": "7af5318f7677477bb3e390f5e1fa9e7a",
+      "request_id_logs": "7af5318f7677477bb3e390f5e1fa9e7a",
       "request_total_platforms": 1,
       "precheck_repeat": true
      }
@@ -1019,29 +950,54 @@
    },
    "yt_wait": true
   },
-  "https://terraworldnews.com/en/news/2026/12/24/motorhead-whisky-a-go-go-1995-2026-12-24": {
-   "tries": 5,
-   "retries": 5,
-   "later": [
-    "x"
-   ],
-   "ok": true,
-   "at": "2026-12-25T09:20+00:00",
-   "day": "2026-12-25",
-   "request_id": "7af5318f7677477bb3e390f5e1fa9e7a",
-   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later."
-  },
   "https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24": {
    "tries": 5,
-   "retries": 5,
+   "retries": 6,
    "later": [
     "x"
    ],
    "ok": true,
    "at": "2026-12-25T09:20+00:00",
    "day": "2026-12-25",
-   "request_id": "ee4dd0e905544ac5a655542b0e493627",
-   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later."
+   "err": "API request failed: You have reached the daily posting cap on tiktok. Used 15/15 in the last 24 hours. Consider scheduling for later.",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T09:21:49.446Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-25 11:01 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
+      "error_signature": "4ffc089ea77257fb",
+      "error_code": "account_restricted",
+      "failure_stage": "precheck",
+      "media_size_bytes": 2079522,
+      "post_title": "Ricky Martin on MTV Unplugged 2006: \"Tu Recuerdo\" – he turns 55 today",
+      "post_caption": "Ricky Martin on MTV Unplugged 2006: \"Tu Recuerdo\" – he turns 55 today\n\nIn August 2006 Ricky Martin taped his MTV Unplugged concert in Miami. \"Tu Recuerdo\", sung with La Mari of Chambao, shows the Puerto Rican star far from the Latin-pop frenzy.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/ricky-martin-mtv-unplugged-tu-recuerdo-2006-2026-12-24\n📷 Eva Rinaldi / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "ee4dd0e905544ac5a655542b0e493627",
+      "request_id_logs": "ee4dd0e905544ac5a655542b0e493627",
+      "request_total_platforms": 1,
+      "precheck_repeat": true
+     }
+    ]
+   },
+   "yt_wait": true
   }
  },
  "photos": {
