@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "worldlabs-martel-3d-welt-2026-12-25",
+   "s": "ai",
+   "time": "12:55",
+   "yt": {
+    "id": "kAufkn7WNmw",
+    "ch": "World Labs",
+    "kind": "video"
+   },
+   "kl": {
+    "de": "KI-Forschung",
+    "bg": "ИИ изследвания",
+    "en": "AI research"
+   },
+   "src": [
+    {
+     "n": "VP Land – World Labs' new Martel model turns one image into an editable 3D world (21.12.2026)",
+     "u": "https://www.vp-land.com/stories/world-labs-new-martel-model-turns-one-image-into-an-editable-3d-world-from-a-street-block"
+    },
+    {
+     "n": "Futurum – World Labs' Martel turns a single image into an editable 3D world (22.12.2026)",
+     "u": "https://futurumgroup.com/insights/world-labs-martel-turns-a-single-image-into-an-editable-3d-world/"
+    },
+    {
+     "n": "explainx – World Labs Martel: single image to editable 3D world (12/2026)",
+     "u": "https://explainx.ai/blog/world-labs-martel-persistent-3d-world-generator-single-image-gaussian-splats-meshes-december-2026"
+    }
+   ],
+   "de": {
+    "t": "Aus einem Foto wird ein ganzer Straßenzug: World Labs zeigt den 3D-Generator Martel",
+    "d": "Das zu AMD gehörende KI-Labor World Labs baut aus einem einzigen Bild in rund einer Minute einen zehn Meter großen 3D-Block – mit echter Geometrie, die sich weiterbauen und über eine Karte ändern lässt.",
+    "body": [
+     "Das von der Informatikerin Fei-Fei Li mitgegründete KI-Labor World Labs, das seit November zum Chipkonzern AMD gehört, hat am 21. Dezember Martel vorgestellt, ein Forschungsmodell, das aus einem einzigen Bild eine dauerhafte, bearbeitbare 3D-Welt erzeugt. Anders als Videogeneratoren, die nur bewegte Bilder liefern, baut Martel echte Geometrie im realen Maßstab: zuerst ein Raster aus Volumenpunkten (Voxeln), danach das Aussehen der Oberflächen. Heraus kommen wahlweise sogenannte Gaussian Splats oder klassische Dreiecksnetze mit physikalisch basierten Materialien, wie sie Spiele-Engines und 3D-Programme verarbeiten. Martel ist aus Atlas, dem Weltmodell des Unternehmens, weiterentwickelt.",
+     "Ein Bild ergibt nach Angaben des Unternehmens in etwa einer Minute einen Block von rund zehn Metern. Die Szene lässt sich über die Bildränder hinaus fortsetzen; außerdem kann eine Karte aus der Vogelperspektive als Vorlage dienen – wird sie geändert, baut das Modell nur den betroffenen Teil neu. Trainiert wurde unter anderem mit rekonstruierten Spielwelten aus dem Online-Rollenspiel Pax Dei des Studios Mainframe Industries. World Labs selbst bezeichnet Martel als Forschungsexperiment.",
+     "Einschränkungen gibt es reichlich: Eine API oder Preise gibt es nicht, die gezeigten Beispiele sind ausgewählt und unabhängig nicht geprüft. Laut VP Land fehlen Angaben dazu, wie gut benachbarte Blöcke zusammenpassen und auf welcher Hardware die Minute gemessen wurde; Himmel, Wetter und Fernsicht wurden für die Vorzeigewelten ergänzt. Interessant ist der Ansatz dennoch für Spieleentwickler, 3D-Arbeitsabläufe, digitale Zwillinge und das Training von Robotern in simulierten Umgebungen."
+    ]
+   },
+   "bg": {
+    "t": "От една снимка – цяла улица в 3D: World Labs показва генератора на светове Martel",
+    "d": "ИИ лабораторията World Labs, собственост на AMD, създава от едно изображение за около минута 3D блок от десет метра – с истинска геометрия, която може да се разширява и променя чрез карта.",
+    "body": [
+     "ИИ лабораторията World Labs, съоснована от информатичката Фей-Фей Ли и собственост на чиповия концерн AMD от ноември, представи на 21 декември Martel – изследователски модел, който от едно-единствено изображение създава постоянен 3D свят, който може да се редактира. За разлика от видеогенераторите, които дават само движещи се картини, Martel изгражда истинска геометрия в реален мащаб: първо мрежа от обемни точки (воксели), след това външния вид на повърхностите. Резултатът е по избор т.нар. Gaussian splats или класически триъгълни мрежи с физически базирани материали, каквито обработват игровите енджини и 3D програмите. Martel е развит на базата на Atlas – модела на света на компанията.",
+     "Според компанията от едно изображение за около минута се получава блок от около десет метра. Сцената може да се продължи отвъд краищата на кадъра; като основа може да служи и карта от птичи поглед – ако тя бъде променена, моделът изгражда наново само засегнатата част. Обучението включва и реконструирани игрови светове от онлайн ролевата игра Pax Dei на студиото Mainframe Industries. Самата World Labs определя Martel като изследователски експеримент.",
+     "Ограниченията не са малко: няма API и цени, показаните примери са подбрани и не са проверени независимо. Според VP Land липсват данни доколко съседните блокове си пасват и на какъв хардуер е измерена минутата; небето, времето и далечните гледки са добавени към показните светове. Подходът все пак е интересен за разработчиците на игри, 3D производството, дигиталните близнаци и обучението на роботи в симулирани среди."
+    ]
+   },
+   "en": {
+    "t": "One photo becomes a walkable street: World Labs shows its 3D world generator Martel",
+    "d": "AMD-owned AI lab World Labs turns a single image into a ten-metre 3D block in about a minute – with real geometry that can be extended and changed via a map.",
+    "body": [
+     "World Labs, the AI lab co-founded by computer scientist Fei-Fei Li and owned by chipmaker AMD since November, unveiled Martel on December 21, a research model that turns a single image into a persistent, editable 3D world. Unlike video generators, which only produce moving pictures, Martel builds explicit geometry at real-world scale: first a grid of volume points (voxels), then the appearance of the surfaces. The output is either so-called Gaussian splats or conventional triangle meshes with physically based materials of the kind game engines and 3D software handle. Martel was adapted from Atlas, the company's world model.",
+     "According to the company, one image yields a block of about ten metres in roughly a minute. The scene can be extended beyond the edges of the picture, and a top-down map can serve as input – when it is edited, the model rebuilds only the part that changed. Training data included reconstructed game worlds from the online role-playing game Pax Dei by studio Mainframe Industries. World Labs itself describes Martel as a research exploration.",
+     "There are plenty of caveats: there is no API and no pricing, and the demos are hand-picked and have not been tested independently. VP Land notes that the material does not say how well neighbouring blocks match or what hardware the one-minute figure was measured on, and skies, weather and distant scenery were added to the showcase worlds. Still, the approach is of interest for game development, 3D pipelines, digital twins and training robots in simulated environments."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-25/worldlabs-martel-3d-welt-2026-12-25.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "AccuCities",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2016_City_of_London_3D_model.jpg",
+    "alt": {
+     "de": "Symbolbild: 3D-Stadtmodell der City of London aus einer Luftbildvermessung",
+     "bg": "Символна снимка: 3D модел на Сити в Лондон от аерозаснемане",
+     "en": "Symbolic image: 3D model of the City of London from an aerial survey"
+    }
+   }
+  },
+  {
+   "id": "roboter-weihnachtsvideos-labore-2026-12-25",
+   "s": "ai",
+   "time": "12:54",
+   "yt": {
+    "id": "Lu8qy80E3Og",
+    "ch": "ForSight Robotics",
+    "kind": "video"
+   },
+   "kl": {
+    "de": "Roboter",
+    "bg": "Роботи",
+    "en": "Robots"
+   },
+   "src": [
+    {
+     "n": "Robohub – Happy holidays robot videos (23.12.2026)",
+     "u": "https://robohub.org/happy-holidays-robot-videos/"
+    }
+   ],
+   "de": {
+    "t": "Lebkuchenmann und umgestürzter Baum: Roboterlabore schicken ihre Weihnachtsgrüße",
+    "d": "Forschungsgruppen und Firmen von London bis Sydney zeigen Roboter im Festtagseinsatz. Ein Test zeigt, wie schwer Hausarbeit noch ist: Beim Abschmücken fiel 13 von 17 Mal der ganze Baum um.",
+    "body": [
+     "Wie jedes Jahr zum Fest verschicken Robotik-Labore und -Firmen kleine Weihnachtsfilme. Das Fachportal Robohub hat am 23. Dezember die diesjährigen Einsendungen gesammelt – „von einem Mini-Lebkuchen bis zu einem tanzenden Humanoiden“. Im Video oben ist der Beitrag von ForSight Robotics zu sehen, dazu veröffentlichte das Unternehmen Aufnahmen hinter den Kulissen. Weitere Grüße kommen vom Bristol Robotics Laboratory, von Paddington Robotics, vom HaRTCon-Labor der University of Technology Sydney, von TVC Robotics, XRobotix und der Óbuda-Universität in Budapest.",
+     "Am aufschlussreichsten ist der Beitrag von Positronic Robotics. Das Team ließ fünf verschiedene Robotersteuerungen und einen Menschen neun Weihnachtsaufgaben an einem Franka-Roboterarm erledigen – etwa eine Kugel aufhängen, Geschenkkartons stapeln, eine Baumpyramide bauen und die Lichterkette einschalten – und maß dabei Erfolgsquote und Tempo. Die Pannen gibt es als eigenen Film: Bei der Aufgabe, eine Kugel vom Baum zu nehmen und in ihre Schachtel zu legen, fiel in 13 von 17 Versuchen der ganze Baum um.",
+     "Hinter dem Spaß steckt eine ernste Frage: KI-Modelle glänzen inzwischen beim Programmieren und in Prüfungen, Roboter aber scheitern noch an einfachen Handgriffen im Haushalt – eine Lücke, die zeigt, wie weit der Weg zum Haushaltsroboter noch ist. Robohub sammelt solche Festtagsvideos seit mehr als zehn Jahren."
+    ]
+   },
+   "bg": {
+    "t": "Меденка и паднала елха: роботизирани лаборатории изпращат коледни поздрави",
+    "d": "Изследователски групи и фирми от Лондон до Сидни показват роботи в празнична работа. Един тест показва колко трудна е още домакинската работа: 13 от 17 пъти цялата елха падна.",
+    "body": [
+     "Както всяка година по празниците, роботизираните лаборатории и компании изпращат кратки коледни филмчета. Специализираният портал Robohub събра на 23 декември тазгодишните поздрави – „от мини меденка до танцуващ хуманоид“. Във видеото горе е приносът на ForSight Robotics, а компанията публикува и кадри зад кулисите. Други поздрави идват от Bristol Robotics Laboratory, Paddington Robotics, лабораторията HaRTCon на Технологичния университет в Сидни, TVC Robotics, XRobotix и университета „Обуда“ в Будапеща.",
+     "Най-показателен е приносът на Positronic Robotics. Екипът накарал пет различни системи за управление на роботи и един човек да изпълнят девет коледни задачи с роботизирана ръка Franka – например да закачат играчка, да подредят кутии с подаръци, да построят пирамида-елха и да включат лампичките – и измерил успеваемостта и скоростта. Гафовете са събрани в отделен филм: при задачата да се свали играчка от елхата и да се прибере в кутията ѝ цялата елха падала в 13 от 17 опита.",
+     "Зад шегата стои сериозен въпрос: ИИ моделите вече блестят в програмирането и на изпити, но роботите все още се провалят на прости движения в домакинството – пропаст, която показва колко дълъг е пътят до домашния робот. Robohub събира такива празнични видеа от повече от десет години."
+    ]
+   },
+   "en": {
+    "t": "A gingerbread man and a toppled tree: robot labs send their holiday greetings",
+    "d": "Research groups and companies from London to Sydney show robots on festive duty. One test shows how hard housework still is: in 13 of 17 tries to remove an ornament, the whole tree fell.",
+    "body": [
+     "As every year, robotics labs and companies are sending out short holiday films. On December 23, the specialist site Robohub collected this year's contributions – \"from a mini gingerbread to a dancing humanoid.\" The video above is ForSight Robotics' entry, and the company also released behind-the-scenes footage. Other greetings come from the Bristol Robotics Laboratory, Paddington Robotics, the HaRTCon lab at the University of Technology Sydney, TVC Robotics, XRobotix and Óbuda University in Budapest.",
+     "The most revealing entry comes from Positronic Robotics. The team had five different robot control policies and one human attempt nine holiday chores on a Franka robot arm – such as hanging an ornament, stacking gift boxes, building a tree pyramid and switching on the lights – and measured success rate and speed. The mishaps got a film of their own: when asked to take an ornament off the tree and put it in its box, the whole tree fell over in 13 of 17 attempts.",
+     "Behind the fun lies a serious point: AI models now shine at programming and in exams, yet robots still fail at simple household movements – a gap that shows how far away the household robot still is. Robohub has been collecting such holiday videos for more than a decade."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-25/roboter-weihnachtsvideos-labore-2026-12-25.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Anders Sandberg from Oxford, UK",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bristol_robotics_laboratory_(2871380648).jpg",
+    "alt": {
+     "de": "Archivbild: Im Bristol Robotics Laboratory, einem der Labore mit Weihnachtsgruß",
+     "bg": "Архивна снимка: в Bristol Robotics Laboratory, една от лабораториите с коледен поздрав",
+     "en": "Archive photo: inside the Bristol Robotics Laboratory, one of the labs sending greetings"
+    }
+   }
+  },
+  {
+   "id": "altman-ki-bundesbehoerde-2026-12-25",
+   "s": "ai",
+   "time": "12:53",
+   "mn": true,
+   "kl": {
+    "de": "Regulierung",
+    "bg": "Регулация",
+    "en": "Regulation"
+   },
+   "src": [
+    {
+     "n": "TechCrunch – Sam Altman proposes a new federal agency (23.12.2026)",
+     "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+     "n": "SiliconANGLE – Sam Altman wants the US government to create a federal agency to regulate AI systems (23.12.2026)",
+     "u": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/"
+    },
+    {
+     "n": "Benzinga via Yahoo News – Sam Altman calls for federal agency, Tim Sweeney fears political censorship (24.12.2026)",
+     "u": "https://www.yahoo.com/news/politics/articles/sam-altman-calls-federal-agency-054448962.html"
+    }
+   ],
+   "de": {
+    "t": "Altman fordert US-Aufsicht für die stärksten KI-Systeme – mit Grenzen für ihre Intelligenz",
+    "d": "Der OpenAI-Chef will eine Bundesbehörde, die nur die wenigen gefährlichsten Modelle überwacht. Langfristig soll sie sogar festlegen, wie klug KI im Vergleich zum Menschen sein darf.",
+    "body": [
+     "OpenAI-Chef Sam Altman hat am 23. Dezember auf der Plattform X eine neue Bundesbehörde in den USA vorgeschlagen, die die leistungsfähigsten KI-Systeme beaufsichtigen soll. „Dies ist ein dringender Moment für die KI“, schrieb er. Modelle seien inzwischen in einigen wichtigen Punkten klüger als Menschen – ein qualitativer Wandel, der die Aufmerksamkeit der Bundesregierung erfordere. Die Behörde soll nach seiner Vorstellung einen doppelten Auftrag haben: Menschen vor schweren Schäden durch KI schützen und zugleich dafür sorgen, dass möglichst alle Zugang zu der Technik und ihrem Nutzen bekommen.",
+     "Erfasst werden sollen ausdrücklich nicht alle Anbieter, sondern nur die fähigsten Labore und dort nur Systeme, die „vernünftigerweise in der Lage sind, katastrophalen Schaden anzurichten“. Für sie sollen gemeinsame Obergrenzen für bestimmte Fähigkeiten gelten. Wer diese überschreiten will, müsste vorher einen Sicherheitsnachweis (Safety Case) erbringen. Am weitesten geht Altmans Ausblick: Auf Dauer werde die Behörde wohl festlegen müssen, wie klug KI im Verhältnis zum Menschen sein darf, damit die Menschen die Kontrolle über die Zukunft behalten. Diese Grenzen könnten mit wachsenden menschlichen Fähigkeiten steigen. Eine bundesweite Regelung hält Altman laut SiliconANGLE für besser als ein Flickwerk von Landesgesetzen; bis dahin wolle OpenAI weiter mit Kalifornien und anderen Bundesstaaten zusammenarbeiten. Zugleich betonte er, OpenAIs Bekenntnis zur Sicherheit hänge nicht davon ab, ob und wie Regierungen regulieren.",
+     "Die Reaktionen fielen gemischt aus. Epic-Games-Chef Tim Sweeney fragte auf X, ob eine solche Behörde nicht sofort parteipolitisch würde, und warnte, angehende Autokraten könnten versuchen, politische Rede – also das, was Modelle sagen dürfen – zu kontrollieren. Der Investor Jason Calacanis wollte wissen, wie viel Rechenleistung und Personal OpenAI derzeit selbst für Cybersicherheit einsetze. Anthropic-Chef Dario Amodei und Elon Musk hatten sich laut SiliconANGLE zunächst nicht geäußert. Benzinga berichtet zudem, das Weiße Haus habe die Bundesbehörden erst am Dienstag, dem 22. Dezember, angewiesen, KI mit bestehenden Gesetzen zu regeln statt mit neuen Vorschriften.",
+     "Einordnung: Neu ist die Idee nicht. Schon im Mai 2023 hatte Altman vor dem US-Senat eine Lizenzbehörde für große KI-Modelle ins Gespräch gebracht, umgesetzt wurde sie nie. Bemerkenswert ist diesmal die Forderung nach Obergrenzen für Fähigkeiten – also eine Bremse, die ein führender Anbieter für sich selbst verlangt. Kritiker solcher Vorschläge warnen häufig vor der Gefahr, dass große Firmen Hürden errichten, die kleinere Konkurrenten schwerer überwinden. In Europa gibt es bereits eine vergleichbare Stelle: Das KI-Büro der EU-Kommission überwacht seit August 2025 die Pflichten der KI-Verordnung für große Allzweckmodelle; Anbieter von Modellen mit systemischem Risiko müssen Risiken bewerten, schwere Vorfälle melden und für Cybersicherheit sorgen. Die Anbieter von ChatGPT, Claude oder Gemini müssen diese EU-Regeln für ihre Kunden in Deutschland und Bulgarien also schon heute einhalten. Eine US-Behörde würde vor allem dort ansetzen, wo die Modelle entwickelt werden – noch bevor sie Europa erreichen."
+    ]
+   },
+   "bg": {
+    "t": "Алтман иска американски надзор над най-мощните ИИ системи – с граници за интелекта им",
+    "d": "Шефът на OpenAI предлага федерална агенция, която да следи само малкото най-опасни модели. В дългосрочен план тя дори да определя колко умен може да бъде ИИ спрямо човека.",
+    "body": [
+     "Изпълнителният директор на OpenAI Сам Алтман предложи на 23 декември в платформата X създаването на нова федерална агенция в САЩ, която да надзирава най-мощните системи с изкуствен интелект. „Това е спешен момент за ИИ“, написа той. По думите му моделите вече са по-умни от хората в някои важни отношения – качествена промяна, която изисква вниманието на федералното правителство. Агенцията трябва да има двоен мандат: да пази хората от сериозни вреди, причинени от ИИ, и същевременно да осигури възможно най-широк достъп до технологията и ползите от нея.",
+     "Изрично не става дума за всички разработчици, а само за най-способните лаборатории и само за системи, „разумно способни да причинят катастрофална вреда“. За тях да важат общи горни граници за определени способности. Който иска да ги надхвърли, ще трябва първо да представи доказателство за безопасност (safety case). Най-далеч отива прогнозата на Алтман: с времето агенцията вероятно ще трябва да определи колко умен може да бъде ИИ в сравнение с хората, за да запазят те контрола над бъдещето. Тези граници биха могли да се повишават с нарастването на човешките способности. Според SiliconANGLE Алтман смята единна национална уредба за по-добра от мозайка от щатски закони; дотогава OpenAI ще продължи да работи с Калифорния и други щати. Той подчерта, че ангажиментът на OpenAI към безопасността не зависи от това дали и как правителствата регулират.",
+     "Реакциите са противоречиви. Шефът на Epic Games Тим Суини попита в X дали такава агенция няма веднага да стане партийно оръжие и предупреди, че амбициозни автократи биха могли да се опитат да контролират политическата реч – т.е. какво могат да казват моделите. Инвеститорът Джейсън Калаканис попита какъв дял от изчислителната мощ и персонала си OpenAI отделя в момента за киберсигурност. Според SiliconANGLE шефът на Anthropic Дарио Амодей и Илон Мъск първоначално не са коментирали. Benzinga съобщава още, че Белият дом е наредил на федералните ведомства едва във вторник, 22 декември, да регулират ИИ чрез съществуващите закони вместо с нови правила.",
+     "Контекст: Идеята не е нова. Още през май 2023 г. Алтман предложи пред американския Сенат лицензионен орган за големите ИИ модели, но той така и не беше създаден. Този път забележителното е искането за горни граници на способностите – спирачка, която водещ разработчик сам иска за себе си. Критиците на подобни предложения често предупреждават за риска големите компании да издигнат бариери, които по-малките конкуренти трудно преодоляват. В Европа подобна институция вече съществува: Службата по ИИ към Европейската комисия следи от август 2025 г. задълженията по Акта за ИИ за големите модели с общо предназначение; доставчиците на модели със системен риск трябва да оценяват рисковете, да докладват сериозни инциденти и да гарантират киберсигурност. Доставчиците на ChatGPT, Claude или Gemini трябва да спазват тези правила на ЕС за клиентите си в България и Германия още днес. Американска агенция би се намесила там, където моделите се разработват – още преди да стигнат до Европа."
+    ]
+   },
+   "en": {
+    "t": "Altman wants US oversight of the strongest AI systems – with caps on their intelligence",
+    "d": "The OpenAI chief wants a federal agency that watches only the few most dangerous models. In the long run, it would even set how smart AI may become relative to people.",
+    "body": [
+     "OpenAI chief executive Sam Altman proposed a new US federal agency on December 23 to oversee the most capable AI systems. \"This is an urgent moment for AI,\" he wrote on X. Models, he argued, are now smarter than people in some important ways – a qualitative shift that requires the attention of the federal government. In his view, the agency would carry a dual mandate: protecting people from serious harms that AI could cause, while making sure that people everywhere get abundant access to the technology and its benefits.",
+     "The proposal is explicitly not aimed at every developer. It would cover only the most capable labs, and only \"systems reasonably capable of causing catastrophic harm.\" Those systems would be bound by common capability limits, and anyone wanting to go beyond them would first have to meet safety case requirements. Altman's outlook goes furthest at the end: eventually, he wrote, the agency will have to limit how smart AI can be relative to people so that humans stay in control of the future, with those limits rising as human capability grows. According to SiliconANGLE, Altman prefers a national framework to a patchwork of state rules and says OpenAI will keep working with California and other states in the meantime. He also stressed that OpenAI's commitment to safety does not depend on whether or how governments regulate.",
+     "Reactions were mixed. Epic Games chief Tim Sweeney asked on X whether such a body would not instantly become partisan and warned that aspiring authoritarians could try to control political speech – that is, what models are allowed to say. Investor Jason Calacanis asked what share of its compute and staff OpenAI currently devotes to cybersecurity. SiliconANGLE reported that Anthropic's Dario Amodei and Elon Musk had not commented at first. Benzinga added that the White House had directed federal agencies only on Tuesday, December 22, to regulate AI under existing laws rather than through new rules.",
+     "Context: The idea is not new. In May 2023, Altman floated a licensing agency for large AI models before the US Senate; it never materialised. What stands out this time is the call for capability caps – a brake that a leading developer is asking to have applied to itself. Critics of such proposals often warn that large firms may be building hurdles that smaller rivals find harder to clear. Europe already has a comparable body: since August 2025, the European Commission's AI Office has supervised the AI Act's obligations for large general-purpose models, and providers of models with systemic risk must assess risks, report serious incidents and ensure cybersecurity. The providers of ChatGPT, Claude and Gemini must therefore already comply with these EU rules for their customers in Germany and Bulgaria. A US agency would step in where the models are built – before they ever reach Europe."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-25/altman-ki-bundesbehoerde-2026-12-25.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Jernej Furman from Slovenia",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg",
+    "alt": {
+     "de": "Symbolbild: OpenAI-Logo unter der Lupe",
+     "bg": "Символна снимка: логото на OpenAI под лупа",
+     "en": "Symbolic image: the OpenAI logo under a magnifying glass"
+    }
+   }
+  },
+  {
+   "id": "europa-humanoide-roboter-fabrik-2026-12-25",
+   "s": "ai",
+   "time": "12:52",
+   "mn": true,
+   "kl": {
+    "de": "Roboter",
+    "bg": "Роботи",
+    "en": "Robots"
+   },
+   "src": [
+    {
+     "n": "Gemeinsame Forschungsstelle der EU (JRC) – Physical AI manufacturing: EU has world-class know-how, but risks falling behind (21.12.2026)",
+     "u": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/physical-ai-manufacturing-eu-has-world-class-know-how-risks-falling-behind-2026-12-21_en"
+    },
+    {
+     "n": "Reuters via Yahoo Finance – Europe bets on factory know-how in AI robot race against US, China (23.12.2026)",
+     "u": "https://finance.yahoo.com/technology/ai/articles/europe-bets-factory-know-ai-050250027.html"
+    },
+    {
+     "n": "EU-Kommission – AI Office presents expert findings on Frontier Robotics (23.12.2026)",
+     "u": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics"
+    }
+   ],
+   "de": {
+    "t": "Nur 8 Prozent der Humanoid-Firmen sitzen in der EU – Europa setzt auf seine Fabriken",
+    "d": "Eine EU-Studie zählt 207 Hersteller humanoider Roboter, mehr als die Hälfte in China. Europas Chance liegt laut Reuters im Fabrikwissen – Schaeffler testet ab Januar.",
+    "body": [
+     "Europa droht im Rennen um KI-gesteuerte Roboter zurückzufallen, obwohl es über Wissen von Weltrang verfügt. Zu diesem Schluss kommt die Gemeinsame Forschungsstelle der EU (JRC) in einer am 21. Dezember veröffentlichten Auswertung. Sie hat weltweit mehr als 36.000 Unternehmen erfasst, die moderne Fertigung mit KI und Robotik verbinden; 73 Prozent davon sitzen in China, den USA oder der EU. Noch deutlicher ist das Bild bei humanoiden Robotern: Von 207 Herstellern stammen 56 Prozent aus China, 13 Prozent aus den USA und nur 8 Prozent aus der EU. Auf China entfallen zudem 59 Prozent aller neu installierten Industrieroboter.",
+     "Als größte Schwäche nennt die JRC das Geld. Ein Drittel der größten Wagniskapitalgeber für die moderne Fertigung sitzt in den USA, nur 9 Prozent in der EU; große Investoren schlossen fast viermal so viele Geschäfte mit US-Firmen wie mit europäischen. Laut einer von Reuters zitierten McKinsey-Auswertung flossen in den ersten acht Monaten 2026 rund 3 Milliarden Dollar in europäische Allzweck-Robotik, 7 Milliarden in die USA und 11 Milliarden nach China. Einzelne europäische Firmen haben dennoch große Summen eingesammelt: Neura Robotics im Juni 1,4 Milliarden Dollar, die Münchner Agile Robots im November 500 Millionen Dollar bei einer Bewertung von 8,5 Milliarden.",
+     "Europas Trumpf sind nach Darstellung von Reuters seine stark automatisierten Fabriken, ihre Daten und dichte Zuliefernetze. Das Londoner Unternehmen Humanoid, dessen Roboter auf Rädern statt Beinen fahren, will im Januar an zwei deutschen Standorten von Schaeffler starten; bis 2032 sollen in Schaeffler-Werken 1.000 bis 2.000 seiner Roboter arbeiten. „Die meisten Kunden haben uns gesagt, dass sie eigentlich keine Beine brauchen“, sagte Produktchef Sotirios Stasinopoulos. Bosch fertigt für Humanoid im Auftrag, Schaeffler liefert Antriebe. Neura plant für das Frühjahr ein Trainingszentrum auf einem Bosch-Gelände bei Stuttgart, in dem Firmen Robotern Aufgaben beibringen und die Fähigkeiten an andere lizenzieren können. Agile-Robots-Chef Zhaopeng Chen sieht den Wendepunkt in der Verbindung von KI-Modellen mit Allzweckrobotern.",
+     "Einordnung: Brüssel sammelt Empfehlungen. Das KI-Büro der Kommission stellte am 23. Dezember sechs Prioritäten von Fachleuten des mit 40 Millionen Euro geförderten Projekts GRAIL vor – darunter ein europäisches Frontier-Programm für physische KI, eine vernetzte europäische Robotik-Infrastruktur mit eigener Datenstrategie sowie mehr Kapazitäten für Prüfung, Sicherheit und Zertifizierung. Die Kommission betont, die Positionen der Fachleute seien nicht automatisch ihre eigenen. Für Deutschland geht es um den Kern seiner Industrie: Die Autoindustrie ist laut Reuters der wichtigste Partner der europäischen Roboterfirmen, drosselt aber unter dem Druck chinesischer Konkurrenz ihre Investitionen. Zugleich rücken chinesische Anbieter näher an Ost- und Südosteuropa heran: Estun hat ein Werk für Industrieroboter in Polen eröffnet, AgiBot und Minth bauen seit August in Serbien humanoide Roboter zusammen. Für Länder wie Bulgarien mit vielen Zulieferwerken stellt sich damit die Frage, wessen Roboter künftig in ihren Hallen stehen."
+    ]
+   },
+   "bg": {
+    "t": "Само 8% от фирмите за хуманоиди са в ЕС – Европа залага на своите заводи",
+    "d": "Изследване на ЕС брои 207 производители на хуманоидни роботи, над половината в Китай. Според Reuters шансът на Европа е в заводското ноу-хау – Schaeffler тества от януари.",
+    "body": [
+     "Европа рискува да изостане в надпреварата за управлявани от ИИ роботи, въпреки че разполага със знания от световна класа. До този извод стига Съвместният изследователски център на ЕС (JRC) в анализ, публикуван на 21 декември. Той е проследил над 36 000 компании по света, които съчетават модерно производство с ИИ и роботика; 73% от тях са в Китай, САЩ или ЕС. Още по-ясна е картината при хуманоидните роботи: от 207 производители 56% са от Китай, 13% от САЩ и само 8% от ЕС. На Китай се падат и 59% от всички новоинсталирани промишлени роботи.",
+     "Като най-голяма слабост JRC посочва парите. Една трета от най-големите фондове за рисков капитал в модерното производство са в САЩ, а в ЕС – само 9%; големите инвеститори са сключили почти четири пъти повече сделки с американски, отколкото с европейски фирми. Според анализ на McKinsey, цитиран от Reuters, през първите осем месеца на 2026 г. в европейската роботика с общо предназначение са влезли около 3 млрд. долара, в американската – 7 млрд., а в китайската – 11 млрд. Някои европейски компании все пак са набрали големи суми: Neura Robotics – 1,4 млрд. долара през юни, мюнхенската Agile Robots – 500 млн. долара през ноември при оценка от 8,5 млрд.",
+     "Козът на Европа според Reuters са силно автоматизираните ѝ заводи, техните данни и гъстите мрежи от доставчици. Лондонската компания Humanoid, чиито роботи се движат на колела вместо на крака, ще започне през януари в два германски обекта на Schaeffler; до 2032 г. в заводите на Schaeffler трябва да работят между 1000 и 2000 нейни робота. „Повечето клиенти ни казаха, че всъщност нямат нужда от крака“, каза продуктовият директор Сотириос Стасинопулос. Bosch произвежда по поръчка за Humanoid, а Schaeffler доставя задвижванията. Neura планира за пролетта тренировъчен център в обект на Bosch край Щутгарт, където фирмите да учат роботите на задачи и да лицензират уменията на други. Шефът на Agile Robots Чжаопън Чън вижда повратната точка в съчетаването на ИИ модели с роботи с общо предназначение.",
+     "Контекст: Брюксел събира препоръки. Службата по ИИ към Комисията представи на 23 декември шест приоритета на експерти от проекта GRAIL, финансиран с 40 млн. евро – сред тях европейска програма за физически ИИ, свързана европейска инфраструктура за роботика със собствена стратегия за данни и повече капацитет за изпитване, безопасност и сертифициране. Комисията подчертава, че позициите на експертите не са непременно нейни. За Германия става дума за сърцето на индустрията ѝ: според Reuters автомобилната индустрия е най-важният партньор на европейските роботостроители, но под натиска на китайската конкуренция тя ограничава инвестициите си. Същевременно китайски компании се приближават до Източна и Югоизточна Европа: Estun откри завод за промишлени роботи в Полша, а AgiBot и Minth сглобяват хуманоидни роботи в Сърбия от август. За страни като България с много заводи на автомобилни доставчици това поставя въпроса чии роботи ще работят в техните цехове."
+    ]
+   },
+   "en": {
+    "t": "Only 8 percent of humanoid robot firms are in the EU – Europe bets on its factories",
+    "d": "An EU study counts 207 makers of humanoid robots, more than half of them in China. Reuters sees Europe's chance in factory know-how – Schaeffler starts tests in January.",
+    "body": [
+     "Europe risks falling behind in the race for AI-driven robots despite world-class know-how. That is the conclusion of the EU's Joint Research Centre (JRC) in an analysis published on December 21. It mapped more than 36,000 companies worldwide that combine advanced manufacturing with AI and robotics; 73 percent of them are based in China, the US or the EU. The picture is starker for humanoid robots: of 207 makers, 56 percent are Chinese, 13 percent American and just 8 percent European. China also accounts for 59 percent of all newly installed industrial robots.",
+     "The JRC names money as the biggest weakness. A third of the largest venture investors in advanced manufacturing are in the US, against 9 percent in the EU, and large investors closed almost four times as many deals with US firms as with European ones. A McKinsey analysis cited by Reuters puts investment in general-purpose robotics in the first eight months of 2026 at about $3 billion in Europe, $7 billion in the US and $11 billion in China. Some European companies have still raised large sums: Neura Robotics took in $1.4 billion in June, and Munich-based Agile Robots $500 million in November at an $8.5 billion valuation.",
+     "Europe's trump card, Reuters reports, is its highly automated factories, their data and dense supplier networks. London-based Humanoid, whose robots roll on wheels rather than walk, is due to start in January at two German Schaeffler sites, with 1,000 to 2,000 of its robots planned across Schaeffler's operations by 2032. \"Most customers have told us they don't really need legs,\" said chief product officer Sotirios Stasinopoulos. Bosch handles contract manufacturing for Humanoid, while Schaeffler supplies actuators. Neura plans a training centre next spring on a Bosch site near Stuttgart, where companies can teach robots tasks and license the skills to others. Agile Robots chief executive Zhaopeng Chen sees the tipping point in combining AI models with general-purpose robots.",
+     "Context: Brussels is gathering recommendations. On December 23, the Commission's AI Office presented six priorities drawn up by experts from GRAIL, a project funded with €40 million – among them a European frontier programme for physical AI, a federated European robotics infrastructure with its own data strategy, and more capacity for evaluation, safety and certification. The Commission stresses that the experts' positions are not necessarily its own. For Germany, the core of its industry is at stake: Reuters calls the car industry the key partner of European robot makers, yet under pressure from Chinese rivals it is curbing investment. At the same time, Chinese firms are moving into eastern and south-eastern Europe: Estun has opened an industrial robot plant in Poland, and AgiBot and Minth have been assembling humanoid robots in Serbia since August. For countries such as Bulgaria, home to many automotive supplier plants, the question is whose robots will one day stand on their shop floors."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-25/europa-humanoide-roboter-fabrik-2026-12-25.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Schaeffler KG",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Schaeffler_stammsitz_herzogenaurach.jpg",
+    "alt": {
+     "de": "Archivbild: Firmensitz von Schaeffler in Herzogenaurach",
+     "bg": "Архивна снимка: централата на Schaeffler в Херцогенаурах",
+     "en": "Archive photo: Schaeffler headquarters in Herzogenaurach"
+    }
+   }
+  }
+ ]
+}
