@@ -56,6 +56,12 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
         run: python3 tools/shorts_fp24.py
+      - name: TWN – englische Artikel auf Bluesky (Nedy 25.12.2026)
+        if: ${{ inputs.id == '' || inputs.id == null }}
+        continue-on-error: true
+        env:
+          UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
+        run: python3 tools/bsky_twn.py
       - name: Planet Earth Films – englische Film-Videos (Nedy 24.12.2026)
         if: ${{ inputs.id == '' || inputs.id == null }}
         continue-on-error: true
@@ -67,6 +73,6 @@ jobs:
         if: ${{ always() && (inputs.id == '' || inputs.id == null) }}
         run: |
           git config user.name "TWN Shorts"; git config user.email "actions@users.noreply.github.com"
-          git add shorts/posted.json shorts/fp24.json shorts/pef.json 2>/dev/null; git add shorts/posted.json 2>/dev/null || exit 0
+          git add shorts/*.json 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
           git commit -qm "Shorts: Merkliste [CF-Pages-Skip]" && for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
