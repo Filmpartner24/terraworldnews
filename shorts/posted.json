@@ -783,7 +783,44 @@
    "day": "2026-12-25",
    "ok": true,
    "at": "2026-12-25T11:59+00:00",
-   "request_id": "38ee66171de743abaeb5e15e78cfa3f8"
+   "request_id": "38ee66171de743abaeb5e15e78cfa3f8",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-25T12:00:27.052Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-25 13:08 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
+      "error_signature": "4ffc089ea77257fb",
+      "error_code": "account_restricted",
+      "failure_stage": "precheck",
+      "media_size_bytes": 4347219,
+      "post_title": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge",
+      "post_caption": "Germany’s child benefit increase misses Jan. 1 start; Greens demand back pay pledge\n\nFamily benefit offices will keep paying 259 euros per child in January instead of 267. The Greens want the governing coalition to promise a retroactive increase before New Year’s.\n\nFull story: https://terraworldnews.com/en/news/2026/12/24/kindergeld-erhoehung-verspaetet-2026-12-24-b1530\n📷 Chaddy / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "38ee66171de743abaeb5e15e78cfa3f8",
+      "request_id_logs": "38ee66171de743abaeb5e15e78cfa3f8",
+      "request_total_platforms": 1,
+      "precheck_repeat": true
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/24/ext-vestavik-freeride-2026-12-24": {
    "tries": 11,
