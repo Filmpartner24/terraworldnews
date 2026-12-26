@@ -1,9 +1,2 @@
-https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=42735207,40560504,42767813 eu_pm.xml
-https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=60&query=%28TITLE%3A%22resistance%20training%22%20OR%20TITLE%3A%22strength%20training%22%20OR%20TITLE%3A%22exercise%20training%22%20OR%20TITLE%3A%22physical%20activity%22%20OR%20TITLE%3A%22walking%22%20OR%20TITLE%3A%22stretching%22%20OR%20TITLE%3A%22protein%22%29%20AND%20%28PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20OR%20PUB_TYPE%3A%22Meta-Analysis%22%29%20AND%20FIRST_PDATE%3A%5B2026-11-20%20TO%202026-12-26%5D epmc_recent.json
-https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=60&query=%28TITLE%3A%22exercise%20variation%22%20OR%20TITLE%3A%22exercise%20variety%22%20OR%20TITLE%3A%22varying%20resistance%20exercises%22%20OR%20TITLE%3A%22exercise%20rotation%22%29%20AND%20%28TITLE%3A%22hypertrophy%22%20OR%20TITLE%3A%22muscle%22%29 epmc_variation.json
-https://noembed.com/embed?url=https://www.youtube.com/watch?v=8XwHIP5l-Mg noembed_8XwHIP5l-Mg.json
-https://www.youtube.com/watch?v=8XwHIP5l-Mg&hl=en w_8XwHIP5l-Mg.html
-https://noembed.com/embed?url=https://www.youtube.com/watch?v=WpbC16uZ8y8 noembed_WpbC16uZ8y8.json
-https://www.youtube.com/watch?v=WpbC16uZ8y8&hl=en w_WpbC16uZ8y8.html
-https://noembed.com/embed?url=https://www.youtube.com/watch?v=DzjWEn2BS_k noembed_DzjWEn2BS_k.json
-https://www.youtube.com/watch?v=DzjWEn2BS_k&hl=en w_DzjWEn2BS_k.html
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13816000/fullTextXML pmc_backpain.xml
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=35438660,39388663,31881066,43106617 eu_var.xml
