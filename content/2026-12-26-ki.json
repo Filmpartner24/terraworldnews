@@ -1,0 +1,383 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "ubtech-thinker-rsi-selbstverbesserung-2026-12-26",
+   "s": "ai",
+   "time": "13:35",
+   "yt": {
+    "id": "7oNxN-yDM30",
+    "ch": "UBTECH Robotics",
+    "kind": "video"
+   },
+   "kl": {
+    "de": "Roboter",
+    "bg": "Роботи",
+    "en": "Robots"
+   },
+   "src": [
+    {
+     "n": "Pandaily – UBTECH Thinker-RSI self-improving humanoid robot framework (21.12.2026)",
+     "u": "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework"
+    },
+    {
+     "n": "ifeng Tech – 优必选发布Thinker-RSI人形机器人自进化框架 (20.12.2026)",
+     "u": "https://tech.ifeng.com/c/8z0wBdHUEaj"
+    },
+    {
+     "n": "alphaXiv – Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot (arXiv 2612.18668, 12/2026)",
+     "u": "https://www.alphaxiv.org/abs/2612.18668"
+    },
+    {
+     "n": "TechRadar – UBTECH Walker S3 robot stars in cave rescue mission (12/2026)",
+     "u": "https://techradar.com/science/robotics/ubtech-walker-s3-robot-stars-in-cave-rescue-mission-1-7m-tall-humanoid-shown-carrying-stretchers-and-giving-miners-leg-ups-to-safety"
+    },
+    {
+     "n": "Lifeboat – China's UBTECH is bringing a form of recursive self-improvement to humanoid robots (12/2026)",
+     "u": "https://lifeboat.com/blog/2026/12/chinas-ubtech-is-bringing-a-form-of-recursive-self-improvement-to-humanoid-robots-with-its-thinker-rsi-framework"
+    }
+   ],
+   "de": {
+    "t": "Roboter, der aus Fehlern lernt: UBTECH steigert Greiferfolg von 6 auf 44 Prozent",
+    "d": "Der chinesische Hersteller UBTECH stellt Thinker-RSI vor: Ein Humanoide sagt vor jeder Bewegung voraus, was passieren wird, prüft das Ergebnis und verbessert sich selbst. Das Video zeigt den Ablauf.",
+    "body": [
+     "Der chinesische Roboterhersteller UBTECH hat am 20. Dezember Thinker-RSI vorgestellt, ein Rahmenwerk, mit dem sich humanoide Roboter während der Arbeit selbst verbessern sollen. Die Abkürzung RSI steht für „rekursive Selbstverbesserung“. Der Grundgedanke: Bevor der Roboter handelt, sagt ein sogenanntes Weltmodell voraus, wie sich die Umgebung durch die geplante Bewegung verändern wird; nach der Ausführung vergleicht das System das tatsächliche Ergebnis mit der Vorhersage und korrigiert sich. Die zugehörige Forschungsarbeit trägt den Titel „Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot“.",
+     "Aufgebaut ist das System in drei Ebenen. Die oberste plant, merkt sich Erfahrungen und kontrolliert Zwischenergebnisse; darunter liegt eine Bibliothek von Fähigkeiten, darunter ein Modell, das Bild, Sprache und Bewegung verknüpft, sowie das Weltmodell; ganz unten steuert eine dritte Ebene die Motoren. Verbessert wird auf zwei Wegen: Die Planungsebene passt ihre Prüfregeln und Rettungsstrategien an, und die Bewegungsmodelle werden mit erfolgreich überprüften Teilschritten nachtrainiert. Beim Greifen und Ablegen von Gegenständen stieg die Erfolgsquote des Roboters Walker C1 nach Angaben von UBTECH von 6 auf 44 Prozent, nachdem die Planungsebene Abläufe steuerte und Fehler während der Ausführung korrigierte. In einer Simulation mit zwei Aufgaben – Schüsseln stapeln und Kugeln in eine Vase füllen – kam das Bewegungsmodell allein auf 25 Prozent, mit Vorhersageprüfung auf 60 und mit beiden Lernschleifen auf 90 Prozent; zugleich sank der Tokenverbrauch der Planungsebene laut Studie um 58,6 Prozent.",
+     "Die Grenzen nennen die Autoren selbst: Eine längere Aufgabenkette – Gegenstände aufnehmen, sie wegtragen und anschließend den Tisch abwischen – schaffte der echte Roboter nur in zwei von zehn Versuchen, weil sich Ungenauigkeiten beim Laufen aufsummierten. Getestet wurden zudem nur wenige Aufgaben, und unabhängig überprüft sind die Zahlen nicht. Ob Programmcode veröffentlicht wird, geht aus den bisherigen Berichten nicht hervor.",
+     "Einordnung: Roboter, die sich ohne ständiges Nachtrainieren durch Menschen verbessern, gelten in der Branche als Schlüssel für den Einsatz in Fabriken und Haushalten. UBTECH aus Shenzhen gehört zu den bekanntesten chinesischen Humanoid-Herstellern; sein Walker S3 war erst vor wenigen Tagen bei einer Rettungsübung zu sehen. Für Europa, wo Autohersteller und Zulieferer Humanoide in ihren Werken testen, zeigt die Arbeit, wie schnell sich der Wettbewerb von der Hardware auf die Software verlagert."
+    ]
+   },
+   "bg": {
+    "t": "Робот, който се учи от грешките си: UBTECH вдига успеха при хващане от 6 на 44%",
+    "d": "Китайският производител UBTECH представи Thinker-RSI: хуманоид предвижда какво ще се случи преди всяко движение, проверява резултата и сам се подобрява. Видеото показва процеса.",
+    "body": [
+     "Китайският производител на роботи UBTECH представи на 20 декември Thinker-RSI – рамка, с която хуманоидните роботи трябва да се подобряват сами по време на работа. Съкращението RSI означава „рекурсивно самоусъвършенстване“. Идеята е следната: преди роботът да действа, т.нар. модел на света предвижда как средата ще се промени от планираното движение; след изпълнението системата сравнява реалния резултат с прогнозата и се коригира. Научната статия към проекта е озаглавена „Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot“.",
+     "Системата е изградена на три нива. Най-горното планира, запомня опит и проверява междинните резултати; под него е библиотека от умения, сред които модел, свързващ образ, език и движение, както и моделът на света; най-долу трето ниво управлява моторите. Подобрението става по два начина: планиращото ниво адаптира правилата си за проверка и стратегиите за поправка, а моделите за движение се дообучават с успешно проверени подзадачи. При хващане и поставяне на предмети успеваемостта на робота Walker C1 се е повишила от 6 на 44 процента, след като планиращото ниво пое управлението на стъпките и коригира грешки по време на изпълнението, според UBTECH. В симулация с две задачи – подреждане на купи и пълнене на ваза с топчета – моделът за движение сам постига 25 процента, с проверка на прогнозите 60, а с двата цикъла на учене 90 процента; същевременно разходът на токени на планиращото ниво намалява с 58,6 процента, сочи изследването.",
+     "Авторите сами посочват ограниченията: по-дълга верига от задачи – вдигане на предмети, пренасянето им и избърсване на масата – истинският робот изпълнява само в два от десет опита, защото неточностите при ходенето се натрупват. Тествани са и малко задачи, а числата не са проверени независимо. Дали програмният код ще бъде публикуван, от досегашните публикации не става ясно.",
+     "Контекст: Роботите, които се подобряват без постоянно дообучаване от хора, се смятат в бранша за ключ към използването им във фабрики и домакинства. UBTECH от Шънджън е сред най-известните китайски производители на хуманоиди; моделът му Walker S3 беше показан преди дни на учение по спасяване. За Европа, където автомобилни производители и доставчици тестват хуманоиди в заводите си, работата показва колко бързо конкуренцията се мести от хардуера към софтуера."
+    ]
+   },
+   "en": {
+    "t": "A robot that learns from its mistakes: UBTECH lifts grasp success from 6 to 44 percent",
+    "d": "Chinese maker UBTECH has unveiled Thinker-RSI: a humanoid predicts what will happen before each move, checks the outcome and improves itself. The video shows how it works.",
+    "body": [
+     "Chinese robot maker UBTECH on 20 December unveiled Thinker-RSI, a framework designed to let humanoid robots improve themselves while they work. RSI stands for \"recursive self-improvement\". The idea: before the robot acts, a so-called world model predicts how the planned movement will change its surroundings; after execution, the system compares the actual result with the prediction and corrects itself. The accompanying research paper is titled \"Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot\".",
+     "The system has three layers. The top layer plans, stores experience and checks intermediate results; below it sits a library of skills, including a model that links vision, language and action, as well as the world model; at the bottom, a third layer controls the motors. Improvement happens in two ways: the planning layer adapts its checking rules and recovery strategies, and the motion models are retrained on sub-steps that have been verified as successful. For picking up and placing objects, UBTECH says the success rate of its Walker C1 robot rose from 6 to 44 percent once the planning layer scheduled the steps and corrected errors during execution. In a simulation with two tasks – stacking bowls and pouring balls into a vase – the motion model alone reached 25 percent, 60 percent with prediction checks and 90 percent with both learning loops, while the planning layer's token use fell by 58.6 percent, according to the paper.",
+     "The authors spell out the limits themselves: a longer chain of tasks – picking up objects, carrying them away and then wiping the table – was completed by the real robot in only two of ten attempts, because small errors while walking added up. Only a few tasks were tested, and the figures have not been independently verified. Reports so far do not say whether the code will be released.",
+     "Analysis: Robots that get better without constant retraining by humans are seen in the industry as key to deploying them in factories and homes. Shenzhen-based UBTECH is one of China's best-known humanoid makers; its Walker S3 was shown in a rescue drill only days ago. For Europe, where carmakers and suppliers are testing humanoids in their plants, the work shows how quickly competition is shifting from hardware to software."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-26/ubtech-thinker-rsi-selbstverbesserung-2026-12-26.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Runawaymo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cruzr_S2_of_UBTech_at_2026_Web_Summit.jpg",
+    "alt": {
+     "de": "Archivbild: UBTECH-Roboter Cruzr S2 am Stand des Unternehmens beim Web Summit 2026 in Lissabon",
+     "bg": "Архивна снимка: роботът Cruzr S2 на щанда на UBTECH на Web Summit 2026 в Лисабон",
+     "en": "Archive image: UBTECH robot Cruzr S2 at the company's stand at Web Summit 2026 in Lisbon"
+    }
+   }
+  },
+  {
+   "id": "us-chip-exportgesetz-trump-2026-12-26",
+   "s": "ai",
+   "time": "13:34",
+   "yt": {
+    "id": "MjfxvXNzsLc",
+    "ch": "CNBC Television",
+    "kind": "video"
+   },
+   "kl": {
+    "de": "Chips",
+    "bg": "Чипове",
+    "en": "Chips"
+   },
+   "src": [
+    {
+     "n": "ABC News – Trump says he'll sign chip export control bill that Congress passed unanimously (24.12.2026)",
+     "u": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    },
+    {
+     "n": "Al Jazeera – Trump set to sign bill seeking AI chip curbs on China: What we know (25.12.2026)",
+     "u": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    },
+    {
+     "n": "Axios – Trump says he will sign bill cracking down on chip exports (24.12.2026)",
+     "u": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+     "n": "Gizmodo – Trump says he'll sign chip export bill, China warns of countermeasures (12/2026)",
+     "u": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708"
+    }
+   ],
+   "de": {
+    "t": "Keine Blackwell-Chips für China: Trump will scharfes Exportgesetz unterschreiben",
+    "d": "Der US-Kongress hat einstimmig strengere Regeln für KI-Chips beschlossen, inklusive Standortprüfung. Trump sieht „viele Probleme“, will aber unterschreiben. Peking droht mit Gegenmaßnahmen, auch Europa ist betroffen.",
+    "body": [
+     "US-Präsident Donald Trump will ein Gesetz unterzeichnen, das den Export moderner KI-Chips nach China deutlich erschwert. „Ich denke, es ist ein Gesetz, das viele Probleme verursachen kann, aber ich werde es unterschreiben“, sagte er am 24. Dezember dem Sender NBC, wie Al Jazeera und Axios berichten. Zwei Tage zuvor hatte er noch offengelassen, ob er zustimmt, und dem „Wall Street Journal“ gesagt, die Regeln könnten Chipaktien „sehr stark“ fallen lassen. Der Senat hatte den Export Controls Modernization Act am Sonntag, dem 20. Dezember, einstimmig gebilligt, das Repräsentantenhaus folgte am Montag ebenfalls einstimmig. Laut Al Jazeera muss Trump bis zum 1. Januar unterschreiben oder sein Veto einlegen.",
+     "Das Gesetz teilt KI-Chips laut ABC News in zwei Klassen ein. Für „beschränkte“ Chips wie Nvidias Blackwell-Generation darf das Handelsministerium Firmen in China keine Ausfuhrgenehmigung mehr erteilen. Ältere „erfasste“ Chips wie Nvidias H200 dürfen weiter genehmigt werden, wenn der Kongress 15 Tage vorher informiert wird. Hersteller müssen in die modernsten Chips eine Ortungsfunktion einbauen; Exporteure müssen Standorte melden und Umleitungen anzeigen. Die Höchststrafen steigen laut Al Jazeera von 300.000 auf 1,2 Millionen Dollar. Außerdem soll verhindert werden, dass chinesische Firmen US-Chips über Cloud-Anbieter mieten. Trump betonte zugleich: „Viele Details liegen beim Präsidenten.“",
+     "Peking reagierte scharf. Das chinesische Handelsministerium kündigte entschlossene Gegenmaßnahmen an. Außenamtssprecher Guo Jiakun forderte die USA auf, aufzuhören, Wirtschafts-, Handels- und Technologiefragen zu politisieren und als Waffe einzusetzen. Dabei hatten beide Seiten erst am 23. Dezember ihren Handelsfrieden um sechs Monate verlängert. Kritik kommt auch von Verbündeten: Ein Teil des Pakets soll Hersteller von Anlagen zur Chipproduktion außerhalb der USA zur Einhaltung verpflichten. Der niederländische Handelsminister Sjoerd Sjoerdsma nannte diesen Teil laut Al Jazeera „unnötig und unüberlegt“; betroffen wären etwa ASML aus den Niederlanden und Tokyo Electron aus Japan.",
+     "Einordnung: Für Deutschland ist das Gesetz mehr als ein amerikanisch-chinesischer Streit. ASML ist der wichtigste Hersteller von Belichtungsmaschinen für die Chipproduktion, und deren Optik kommt von Zeiss aus Oberkochen in Baden-Württemberg. Neue US-Vorgaben für Ausrüster könnten deshalb auch europäische Lieferketten treffen. Für Nvidia bedeutet das Gesetz, dass das China-Geschäft mit den neuesten Chips gesetzlich verschlossen bliebe – eine Entscheidung, die bisher allein bei der Regierung lag."
+    ]
+   },
+   "bg": {
+    "t": "Без чипове Blackwell за Китай: Тръмп ще подпише строг закон за износа",
+    "d": "Конгресът на САЩ единодушно прие по-строги правила за ИИ чиповете, включително проверка на местоположението. Тръмп вижда „много проблеми“, но ще подпише. Пекин заплашва с мерки, засегната е и Европа.",
+    "body": [
+     "Президентът на САЩ Доналд Тръмп ще подпише закон, който значително затруднява износа на модерни ИИ чипове за Китай. „Мисля, че това е закон, който може да създаде много проблеми, но ще го подпиша“, каза той на 24 декември пред NBC, съобщават Al Jazeera и Axios. Два дни по-рано той все още не беше казал дали ще го одобри и заяви пред „Wall Street Journal“, че правилата могат да свалят акциите на чиповите компании „много сериозно“. Сенатът прие единодушно Export Controls Modernization Act в неделя, 20 декември, а Камарата на представителите го одобри също единодушно в понеделник. Според Al Jazeera Тръмп трябва да подпише или да наложи вето до 1 януари.",
+     "Според ABC News законът разделя ИИ чиповете на два класа. За „ограничените“ чипове, като поколението Blackwell на Nvidia, търговското министерство вече няма да може да издава разрешения за износ на фирми в Китай. По-старите „обхванати“ чипове, като H200 на Nvidia, могат да продължат да се разрешават, ако Конгресът бъде уведомен 15 дни предварително. Производителите трябва да вграждат функция за локализиране в най-модерните чипове, а износителите – да съобщават местоположения и да докладват за отклонения. Максималните глоби се увеличават от 300 000 на 1,2 милиона долара, пише Al Jazeera. Освен това трябва да се попречи на китайски фирми да наемат американски чипове чрез облачни доставчици. Тръмп подчерта същевременно: „Много от детайлите зависят от президента.“",
+     "Пекин реагира остро. Китайското министерство на търговията обяви решителни контрамерки. Говорителят на външното министерство Гуо Цзякун призова САЩ да спрат да политизират и да използват като оръжие икономически, търговски и технологични въпроси. А двете страни удължиха търговското си примирие с шест месеца едва на 23 декември. Критики идват и от съюзници: част от пакета задължава и производители на машини за производство на чипове извън САЩ да спазват правилата. Нидерландският министър на търговията Сюрд Сюрдсма определи тази част като „ненужна и неразумна“, съобщава Al Jazeera; засегнати биха били например ASML от Нидерландия и Tokyo Electron от Япония.",
+     "Контекст: За Германия законът е повече от американско-китайски спор. ASML е най-важният производител на литографски машини за производството на чипове, а оптиката им идва от германската Zeiss в Оберкохен. Новите изисквания на САЩ към доставчиците на оборудване могат да засегнат и европейските вериги за доставки. За Nvidia законът означава, че бизнесът в Китай с най-новите чипове ще бъде затворен по закон – решение, което досега беше само в ръцете на правителството."
+    ]
+   },
+   "en": {
+    "t": "No Blackwell chips for China: Trump says he will sign tough export bill",
+    "d": "The US Congress has unanimously passed stricter rules for AI chips, including location checks. Trump sees 'lots of problems' but will sign. Beijing threatens countermeasures, and Europe is affected too.",
+    "body": [
+     "US President Donald Trump says he will sign a law that makes it much harder to export advanced AI chips to China. \"I think it's a bill that can cause lots of problems, but I'm going to sign it,\" he told NBC on 24 December, according to Al Jazeera and Axios. Two days earlier he had left his decision open and told the Wall Street Journal the rules could drive chip stocks down \"very substantially\". The Senate passed the Export Controls Modernization Act unanimously on Sunday, 20 December, and the House of Representatives followed, also unanimously, on Monday. According to Al Jazeera, Trump has until 1 January to sign or veto it.",
+     "ABC News reports that the bill sorts AI chips into two tiers. For \"restricted\" chips such as Nvidia's Blackwell generation, the Commerce Department would be barred from licensing exports to companies in China. Older \"covered\" chips such as Nvidia's H200 could still be licensed with 15 days' notice to Congress. Producers must build a location-tracking mechanism into the most advanced chips, and exporters must report locations and diversions. Maximum penalties rise from $300,000 to $1.2 million, Al Jazeera says. The bill also aims to stop Chinese firms from renting US chips through cloud providers. Trump added: \"But a lot of the details are up to the president.\"",
+     "Beijing responded sharply. China's Commerce Ministry said it would resolutely take countermeasures, while foreign ministry spokesman Guo Jiakun urged the US to \"stop politicising and weaponising economic, trade and technological issues\". The two sides had extended their trade truce by six months only on 23 December. Allies are critical too: part of the package would require chipmaking equipment manufacturers outside the US to comply. Dutch Trade Minister Sjoerd Sjoerdsma called that portion \"unnecessary and ill-advised\", according to Al Jazeera; companies such as ASML of the Netherlands and Tokyo Electron of Japan would be affected.",
+     "Analysis: For Germany, the bill is more than a US-China dispute. ASML is the leading maker of lithography machines for chip production, and their optics come from Zeiss in Oberkochen in Baden-Württemberg. New US requirements for equipment suppliers could therefore reach European supply chains. For Nvidia, the law would mean its China business in the newest chips stays closed by statute – a decision that until now rested with the administration alone."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-26/us-chip-exportgesetz-trump-2026-12-26.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Martin Falbisoner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+    "alt": {
+     "de": "Archivbild: Westseite des US-Kapitols in Washington, Sitz des Kongresses",
+     "bg": "Архивна снимка: западната страна на Капитолия във Вашингтон, седалището на Конгреса",
+     "en": "Archive photo: west side of the US Capitol in Washington, seat of Congress"
+    }
+   }
+  },
+  {
+   "id": "openai-skydive-mac-agent-2026-12-26",
+   "s": "ai",
+   "time": "13:33",
+   "yt": {
+    "id": "OA4coY6IbQ4",
+    "ch": "OpenAI",
+    "kind": "video"
+   },
+   "kl": {
+    "de": "KI-Agent",
+    "bg": "ИИ агент",
+    "en": "AI agent"
+   },
+   "src": [
+    {
+     "n": "Tech Jacks Solutions – OpenAI Skydive: real-time desktop control in ChatGPT for Mac (12/2026)",
+     "u": "https://techjacksolutions.com/ai-brief/openai-skydive-real-time-desktop-control-chatgpt-mac/"
+    },
+    {
+     "n": "Crypto Briefing – OpenAI's Ari Weinstein and Frontier Interfaces team launch Skydive (12/2026)",
+     "u": "https://cryptobriefing.com/openai-skydive-ari-weinstein-computer-interface/"
+    },
+    {
+     "n": "AI Weekly – OpenAI launches Skydive, a voice agent that drives your Mac (16.12.2026)",
+     "u": "https://aiweekly.co/alerts/openai-launches-skydive-a-voice-agent-that-drives-your-mac"
+    },
+    {
+     "n": "StartupHub.ai – Skydive is now OpenAI's music video tool (12/2026)",
+     "u": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/skydive-is-now-openai-s-music-video-tool"
+    }
+   ],
+   "de": {
+    "t": "Mac per Zuruf: OpenAIs Skydive klickt und tippt selbst – Pro-Kunden in der EU außen vor",
+    "d": "Mit Skydive sieht ChatGPT den Bildschirm live und steuert Programme auf Sprachbefehl. OpenAI verspricht zehnfaches Tempo; Pro-Kunden in der EU, Großbritannien und der Schweiz bleiben vorerst außen vor.",
+    "body": [
+     "OpenAI hat mit Skydive eine neue Art vorgestellt, den Computer zu bedienen: Nutzer sagen oder tippen in der ChatGPT-App für macOS, was erledigt werden soll, und die KI beobachtet den Bildschirm in Echtzeit, klickt, tippt und wechselt zwischen Programmen. Statt wie bisherige Agenten Bildschirmfotos nacheinander auszuwerten, verarbeitet Skydive nach Angaben von Tech Jacks Solutions einen fortlaufenden Videostrom und gesprochene Sprache direkt. Entwickelt hat die Funktion das Team „Frontier Interfaces“ um Ari Weinstein, der einst die App Workflow mitgründete, aus der nach der Übernahme durch Apple die Kurzbefehle wurden. Die Funktion startete am 14. Dezember; inzwischen zeigt OpenAI sie in mehreren Videos, zuletzt beim Erstellen von Musikvideos.",
+     "Das Tempo ist das zentrale Versprechen: Aufgaben im Testverfahren OSWorld 2.1 dauerten im Schnitt rund zwei statt elf Minuten, einzelne Aktionen kämen im Standardmodus 17-mal, in der schnellsten Stufe des teuersten Pro-Tarifs bis zu 26-mal schneller, so OpenAI. Unabhängig geprüft sind diese Werte nicht. Nutzer können jederzeit eingreifen, indem sie die Maus bewegen; gestoppt wird per Knopf auf dem Bildschirm oder zweimaliges Drücken der Escape-Taste. Vor heiklen Schritten wie dem Versenden einer Nachricht oder dem endgültigen Löschen von Dateien hält Skydive an und fragt nach. Bildschirminhalte und Mikrofonton werden laut OpenAI grundsätzlich nicht gespeichert; schlagen Sicherheitsprüfungen an, können Protokolle aufbewahrt werden. Der Journalist Casey Newton sprach dennoch von den „ernsthaftesten Datenschutz-Abwägungen, die man sich vorstellen kann“.",
+     "Verfügbar ist Skydive zunächst nur auf dem Mac, eine Windows-Version ist angekündigt. Nutzer des Pro-Tarifs bekommen die Funktion ausdrücklich nicht im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz; Kunden des Firmentarifs Business Premium dagegen weltweit. Die Nutzung wird auf die bestehenden ChatGPT- und Codex-Kontingente angerechnet.",
+     "Einordnung: Dass Privatkunden in Deutschland und Bulgarien vorerst leer ausgehen, passt zu einem Muster: Auch andere US-Konzerne starten Funktionen, die viele persönliche Daten verarbeiten, in Europa verspätet, mit Verweis auf Datenschutz-Grundverordnung und Digitalgesetze der EU. Für Nutzer heißt das: weniger Zugriff auf neue Werkzeuge, aber auch mehr Zeit, bis Fragen des Datenschutzes geklärt sind. OpenAI-Chef Sam Altman nannte Skydive „eines der coolsten Dinge, die OpenAI je gestartet hat“."
+    ]
+   },
+   "bg": {
+    "t": "Mac с глас: Skydive на OpenAI сам кликва и пише – Pro клиентите в ЕС остават без него",
+    "d": "Със Skydive ChatGPT вижда екрана на живо и управлява програми по гласова команда. OpenAI обещава десетократна скорост; Pro клиентите в ЕС, Великобритания и Швейцария засега остават без него.",
+    "body": [
+     "OpenAI представи със Skydive нов начин за работа с компютъра: потребителите казват или пишат в приложението ChatGPT за macOS какво трябва да се свърши, а ИИ наблюдава екрана в реално време, кликва, пише и превключва между програмите. Вместо като досегашните агенти да анализира последователно екранни снимки, Skydive обработва непрекъснат видеопоток и директно говоримата реч, според Tech Jacks Solutions. Функцията е разработена от екипа „Frontier Interfaces“ на Ари Уайнстийн, съосновател на приложението Workflow, което след придобиването от Apple стана „Бързи команди“. Функцията стартира на 14 декември; оттогава OpenAI я показва в няколко видеа, последно при създаване на музикални клипове.",
+     "Скоростта е основното обещание: задачите в теста OSWorld 2.1 отнемали средно около две вместо единадесет минути, а отделните действия били 17 пъти по-бързи в стандартния режим и до 26 пъти в най-бързото ниво на най-скъпия Pro план, твърди OpenAI. Тези стойности не са проверени независимо. Потребителите могат да се намесят по всяко време, като преместят мишката; спирането става с бутон на екрана или с двукратно натискане на Escape. Преди деликатни стъпки като изпращане на съобщение или окончателно изтриване на файлове Skydive спира и пита. Според OpenAI съдържанието на екрана и звукът от микрофона по принцип не се съхраняват; при сигнал от проверките за сигурност може да се пазят записи. Журналистът Кейси Нютън все пак говори за „най-сериозните компромиси с личните данни, които можете да си представите“.",
+     "Засега Skydive е достъпен само на Mac, обявена е версия за Windows. Потребителите на плана Pro изрично няма да получат функцията в Европейското икономическо пространство, Великобритания и Швейцария; клиентите на фирмения план Business Premium – да, в целия свят. Използването се отчита в съществуващите лимити на ChatGPT и Codex.",
+     "Контекст: Това, че частните клиенти в България и Германия засега остават без функцията, следва модел: и други американски компании пускат в Европа със закъснение функции, които обработват много лични данни, като се позовават на Общия регламент за защита на данните и цифровите закони на ЕС. За потребителите това означава по-малко достъп до нови инструменти, но и повече време, докато въпросите за защитата на данните се изяснят. Изпълнителният директор на OpenAI Сам Алтман нарече Skydive „едно от най-готините неща, които OpenAI някога е пускала“."
+    ]
+   },
+   "en": {
+    "t": "Mac by voice: OpenAI's Skydive clicks and types for you – EU Pro users left out",
+    "d": "With Skydive, ChatGPT watches the screen live and operates apps by voice. OpenAI promises tenfold speed; Pro customers in the EU, UK and Switzerland are left out for now.",
+    "body": [
+     "OpenAI has introduced Skydive, a new way to use a computer: users say or type what they want done in the ChatGPT app for macOS, and the AI watches the screen in real time, clicking, typing and switching between apps. Rather than analysing a series of screenshots like earlier agents, Skydive processes a continuous video stream and spoken audio directly, according to Tech Jacks Solutions. The feature was built by the Frontier Interfaces team led by Ari Weinstein, who co-founded the Workflow app that became Shortcuts after Apple acquired it. Skydive launched on 14 December; OpenAI has since shown it off in several videos, most recently creating music videos.",
+     "Speed is the headline promise: tasks in the OSWorld 2.1 benchmark took around two minutes on average instead of eleven, and individual actions were 17 times faster in the default mode and up to 26 times faster in the fastest tier of the priciest Pro plan, OpenAI says. These figures have not been independently verified. Users can take over at any time by moving the mouse; sessions stop via an on-screen button or by pressing Escape twice. Before sensitive steps such as sending a message or permanently deleting files, Skydive pauses for review. OpenAI says screen content and microphone audio are generally not stored, though records may be kept if safety checks flag a concern. Journalist Casey Newton nonetheless described \"the most serious privacy trade-offs imaginable\".",
+     "For now Skydive runs only on the Mac, with a Windows version announced. Pro plan users are explicitly excluded in the European Economic Area, the UK and Switzerland, while Business Premium customers get it worldwide. Usage counts against existing ChatGPT and Codex limits.",
+     "Analysis: Private users in Germany and Bulgaria missing out fits a pattern: other US companies have also delayed features that process large amounts of personal data in Europe, citing the GDPR and the EU's digital laws. For users that means less access to new tools, but also more time for privacy questions to be settled. OpenAI chief executive Sam Altman called Skydive \"one of the coolest things OpenAI has ever launched\"."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-26/openai-skydive-mac-agent-2026-12-26.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Focal Foto",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OpenAI_OpenAI_on_a_phone.jpg",
+    "alt": {
+     "de": "Symbolbild: Smartphone mit OpenAI-Logo auf einem geöffneten Laptop",
+     "bg": "Символна снимка: смартфон с логото на OpenAI върху отворен лаптоп",
+     "en": "Symbolic image: smartphone showing the OpenAI logo on an opened laptop"
+    }
+   }
+  },
+  {
+   "id": "google-ki-suche-weniger-klicks-2026-12-26",
+   "s": "ai",
+   "time": "13:32",
+   "mn": true,
+   "kl": {
+    "de": "Suche & Medien",
+    "bg": "Търсене и медии",
+    "en": "Search & media"
+   },
+   "src": [
+    {
+     "n": "The Next Web – Google deletes post saying AI search sends 'far fewer people' to websites (22.12.2026)",
+     "u": "https://thenextweb.com/news/google-deleted-post-ai-search-far-fewer-clicks-editorial-lapse"
+    },
+    {
+     "n": "Android Authority – Google deletes blog post admitting AI search is driving fewer clicks to websites (23.12.2026)",
+     "u": "https://www.androidauthority.com/google-ai-search-website-traffic-deleted-blog-post-3749537/"
+    },
+    {
+     "n": "Android Headlines – Google admits AI search means far fewer clicks to websites, then deletes the post (22.12.2026)",
+     "u": "https://www.androidheadlines.com/2026/12/google-admits-ai-search-fewer-clicks-deletes-post.html"
+    }
+   ],
+   "de": {
+    "t": "„Viel weniger Menschen klicken“: Google löscht Beitrag über KI-Suche und Besucherschwund",
+    "d": "Zwei Google-Cloud-Mitarbeiter schrieben, KI-Antworten in der Suche schickten deutlich weniger Leser auf Websites. Google nahm den Text zurück und entschuldigte sich für einen „redaktionellen Fehler“.",
+    "body": [
+     "Google hat einen eigenen Blogbeitrag gelöscht, der eine für Verlage und Website-Betreiber heikle Aussage enthielt: Seit Suchmaschinen Antworten mit künstlicher Intelligenz direkt anzeigen, klickten „viel weniger Menschen“ noch auf die Quelle. Der Text war am 15. Dezember im Blog von Google Cloud erschienen, verfasst von Vinod Muralidhar, Gruppen-Produktmanager für das Auslieferungsnetz Cloud CDN, und dem Kundeningenieur Mike Hansen. Nach Angaben von Android Authority, das sich auf das Fachportal Search Engine Land beruft, verschwand er am 21. Dezember wieder; die Adresse führt inzwischen auf eine Fehlerseite. Entdeckt hatte den Beitrag zuerst Barry Schwartz vom Branchendienst Search Engine Roundtable.",
+     "Der Artikel trug laut Android Headlines den Titel „Is your website AI-crawler ready?“ und sollte Firmen erklären, wie sie ihre Seiten für die Programme aufbereiten, mit denen KI-Dienste das Netz auslesen. Dabei wurden die Autoren deutlich. „Dieser Vertrag zerbricht“, schrieben sie laut The Next Web über das bisherige Geschäft zwischen Suchmaschine und Websites: Inhalte gegen Besucher. Wer von KI-Systemen nicht erfasst werde, bekomme das nicht einmal mit: „Es gibt keine Abstrafung im Ranking, die man bemerken würde. Man ist einfach nicht da.“ Als Abhilfe empfahl der Text unter anderem, Seiten zusätzlich als schlanke Markdown-Dateien und eine Datei namens llms.txt bereitzustellen – eine Produktseite von 150 Kilobyte schrumpfe so für Bots auf rund zwei Kilobyte. Android Headlines weist darauf hin, dass Googles eigene Dokumentation für Website-Betreiber festhält, die Google-Suche selbst nutze solche Dateien nicht.",
+     "Gegenüber dem US-Portal TechCrunch erklärte ein Google-Sprecher, der Beitrag stamme vom Cloud-Networking-Team und richte sich an Kunden mit besonderen Anforderungen beim Zugriff von KI-Agenten. Er sei jedoch „zu allgemein formuliert“ gewesen und habe nicht den Empfehlungen der Google-Suche entsprochen. „Die Suche bringt Millionen Websites erheblichen Verkehr“, so der Sprecher. Man habe den Beitrag entfernt, um Verwirrung zu vermeiden, und entschuldige sich für den redaktionellen Fehler. Google betont seit Langem, seine KI-Funktionen schickten jede Woche Milliarden Klicks ins Netz; Daten dazu zeigt das Unternehmen Website-Betreibern inzwischen auch in seinem Werkzeug Search Console.",
+     "Einordnung: Brisant ist der Vorgang, weil Google öffentlich bislang anders argumentiert. Suchchefin Liz Reid hatte im August 2025 geschrieben, die Zahl der organischen Klicks sei im Jahresvergleich „relativ stabil“. Viele Verlage berichten das Gegenteil: Der britische Medienkonzern Reach, zu dem der „Daily Mirror“ gehört, verlor laut The Next Web binnen eines Jahres 46 Prozent seiner Besucher aus der Google-Suche und strich zugleich 220 Stellen in den Redaktionen. Vor Gericht kamen Verlage bisher nicht weit: Ein US-Bundesrichter wies Ende September Kartellklagen des Medienhauses Penske Media und des Lerndienstes Chegg wegen der KI-Übersichten ab; Penske hat Berufung eingelegt. Google zahlt inzwischen in einem Pilotprojekt rund 100 Verlagen Geld für Inhalte, die in KI-Antworten einfließen.",
+     "Für Leser in Deutschland und Bulgarien betrifft die Debatte unmittelbar die Frage, wie unabhängiger Journalismus sich künftig finanziert. Wenn Suchmaschinen Fragen selbst beantworten, statt auf Artikel zu verweisen, fehlen Redaktionen Besucher und damit Werbe- und Abo-Einnahmen – gerade kleinen und regionalen Medien, die stark von Suchverkehr leben. Der gelöschte Beitrag beweist dabei keinen bestimmten Rückgang; er enthielt keine Zahlen, sondern eine Einschätzung von Mitarbeitern einer anderen Google-Sparte. Er zeigt aber, dass auch im Konzern selbst über die Folgen der KI-Suche offener gesprochen wird, als es die offiziellen Stellungnahmen nahelegen."
+    ]
+   },
+   "bg": {
+    "t": "„Много по-малко хора кликват“: Google изтри публикация за ИИ търсенето и спада на трафика",
+    "d": "Двама служители на Google Cloud написаха, че ИИ отговорите в търсачката пращат много по-малко читатели към сайтовете. Google оттегли текста и се извини за „редакционен пропуск“.",
+    "body": [
+     "Google изтри собствена публикация в блога си, съдържаща неудобно за издателите и собствениците на сайтове твърдение: откакто търсачките показват директно отговори, генерирани от изкуствен интелект, „много по-малко хора“ кликват към източника. Текстът се появи на 15 декември в блога на Google Cloud. Автори бяха Винод Мурлидхар, групов продуктов мениджър за мрежата за доставка на съдържание Cloud CDN, и инженерът по работа с клиенти Майк Хансен. Според Android Authority, което се позовава на специализирания сайт Search Engine Land, публикацията изчезна на 21 декември, а адресът ѝ вече води до страница за грешка. Първи я забеляза Бари Шварц от отрасловия сайт Search Engine Roundtable.",
+     "Според Android Headlines статията беше озаглавена „Is your website AI-crawler ready?“ и трябваше да обясни на фирмите как да подготвят страниците си за програмите, с които ИИ услугите обхождат мрежата. Авторите бяха пределно ясни. „Този договор се разпада“, пишат те според The Next Web за досегашната сделка между търсачката и сайтовете: съдържание срещу посетители. Който не бъде обхванат от ИИ системите, дори няма да разбере: „Няма наказание в класирането, което да забележите. Просто ви няма.“ Като решение текстът препоръчваше страниците да се предлагат и като олекотени Markdown файлове, както и файл llms.txt – така продуктова страница от 150 килобайта се свивала за ботовете до около два килобайта. Android Headlines отбелязва, че в собствената документация на Google за собственици на сайтове е записано, че търсачката не използва такива файлове.",
+     "Говорител на Google заяви пред американския сайт TechCrunch, че публикацията е написана от екипа за облачни мрежи и е предназначена за клиенти със специфични нужди при достъпа на ИИ агенти. Тя обаче била „формулирана твърде широко“ и не отразявала препоръките на Google Търсене. „Търсенето носи значителен трафик на милиони сайтове“, посочи говорителят. Публикацията е премахната, за да се избегне объркване, а компанията се извинява за редакционния пропуск. Google отдавна твърди, че ИИ функциите ѝ пращат всяка седмица милиарди кликове към мрежата; данни за това компанията вече показва на собствениците на сайтове и в инструмента си Search Console.",
+     "Контекст: Случаят е чувствителен, защото досега Google публично твърди друго. Шефката на търсенето Лиз Рийд написа през август 2025 г., че броят на органичните кликове е „относително стабилен“ спрямо предходната година. Много издатели съобщават обратното: британската медийна група Reach, собственик на „Daily Mirror“, е загубила за една година 46 процента от посетителите си от Google, сочи The Next Web, като в същото време съкрати 220 редакционни работни места. В съда издателите засега не постигат успех: американски федерален съдия отхвърли в края на септември антитръстовите искове на медийната група Penske Media и образователната услуга Chegg заради ИИ обзорите; Penske обжалва. Google вече плаща в пилотен проект на около 100 издатели за съдържание, което се използва в ИИ отговорите.",
+     "За читателите в България и Германия дебатът засяга пряко въпроса как ще се финансира независимата журналистика. Когато търсачките сами отговарят на въпросите, вместо да насочват към статии, редакциите губят посетители, а с това и приходи от реклама и абонаменти – особено малките и регионалните медии, които силно зависят от трафика от търсачките. Изтритата публикация не доказва конкретен спад – в нея няма числа, а само оценка на служители от друго звено на Google. Тя обаче показва, че и в самата компания за последиците от ИИ търсенето се говори по-открито, отколкото подсказват официалните позиции."
+    ]
+   },
+   "en": {
+    "t": "'Far fewer people click through': Google deletes post on AI search and lost traffic",
+    "d": "Two Google Cloud staff wrote that AI answers in search send far fewer readers to websites. Google withdrew the text and apologised for an 'editorial lapse'.",
+    "body": [
+     "Google has deleted one of its own blog posts after it made an awkward admission for publishers and website owners: since search engines began showing AI-generated answers directly, \"far fewer people click through to see the source.\" The piece appeared on the Google Cloud blog on 15 December, written by Vinod Muralidhar, a group product manager for the Cloud CDN content delivery network, and enterprise customer engineer Mike Hansen. According to Android Authority, citing the trade site Search Engine Land, it was taken down on 21 December; its address now returns an error page. Barry Schwartz of Search Engine Roundtable was the first to spot it.",
+     "Android Headlines reports that the post was titled \"Is your website AI-crawler ready?\" and was meant to show companies how to prepare their pages for the programs AI services use to read the web. The authors did not mince words. \"That contract is breaking,\" they wrote, according to The Next Web, describing the long-standing bargain between search engines and websites: content in exchange for visitors. Sites that AI systems fail to pick up would not even notice: \"There's no ranking penalty to notice. You're just absent.\" As a remedy, the post suggested offering pages as lean Markdown files and publishing an llms.txt file, claiming a 150-kilobyte product page could shrink to about two kilobytes for bots. Android Headlines notes that Google's own guidance for site owners says Google Search itself does not use such files.",
+     "A Google spokesperson told TechCrunch the post was written by the company's Cloud Networking team for customers with specific AI-agent crawling needs, \"but it was framed too broadly and didn't reflect Google Search's guidance.\" The spokesperson added: \"Search drives significant traffic to millions of websites.\" Google said it removed the post to avoid confusion: \"we're sorry for the editorial lapse.\" The company has long maintained that its AI features send billions of clicks to the web every week and now shows site owners related data in its Search Console tool.",
+     "Analysis: The episode matters because Google's public line has been different. Search chief Liz Reid wrote in August 2025 that total organic clicks were \"relatively stable\" year on year. Many publishers report the opposite. British media group Reach, owner of the Daily Mirror, lost 46 per cent of its Google traffic in a year, according to The Next Web, while cutting 220 editorial jobs. Publishers have made little headway in court: at the end of September a US federal judge dismissed antitrust suits by Penske Media and the education company Chegg over AI Overviews; Penske is appealing. Google now pays around 100 publishers in a pilot scheme for content used in AI answers.",
+     "For readers in Germany and Bulgaria, the debate goes to the heart of how independent journalism will be funded. When search engines answer questions themselves instead of pointing to articles, newsrooms lose visitors and with them advertising and subscription revenue – especially small and regional outlets that depend heavily on search traffic. The deleted post does not prove any particular decline; it contained no figures, only the view of staff in a different part of Google. It does show, however, that people inside the company speak more openly about the consequences of AI search than its official statements suggest."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-26/google-ki-suche-weniger-klicks-2026-12-26.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Dietmar Rabich",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+    "alt": {
+     "de": "Archivbild: Google-Schild an der Charleston Road in Mountain View, Kalifornien",
+     "bg": "Архивна снимка: табела на Google на Charleston Road в Маунтин Вю, Калифорния",
+     "en": "Archive photo: Google sign on Charleston Road in Mountain View, California"
+    }
+   }
+  },
+  {
+   "id": "chatgpt-codex-geraeusche-musik-2026-12-26",
+   "s": "ai",
+   "time": "13:31",
+   "mn": true,
+   "kl": {
+    "de": "Neue Funktion",
+    "bg": "Нова функция",
+    "en": "New feature"
+   },
+   "src": [
+    {
+     "n": "OpenAI Help Center – Generating sound in ChatGPT and Codex (12/2026)",
+     "u": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+    },
+    {
+     "n": "Neowin – OpenAI brings sound generation to ChatGPT and Codex for all paid users (24.12.2026)",
+     "u": "https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users"
+    },
+    {
+     "n": "Android Headlines – ChatGPT and Codex sound generation for paid plans (24.12.2026)",
+     "u": "https://www.androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html"
+    },
+    {
+     "n": "Digital Trends – ChatGPT can now give your homemade games and videos proper sound effects (24.12.2026)",
+     "u": "https://digitaltrends.com/computing/chatgpt-can-now-give-your-homemade-games-and-videos-proper-sound-effects"
+    }
+   ],
+   "de": {
+    "t": "Regen, Donner, Hintergrundmusik: ChatGPT und Codex erzeugen jetzt Geräusche aus Text",
+    "d": "OpenAI lässt zahlende Nutzer Soundeffekte, Atmosphäre, Instrumentalmusik und Sprache in Stereo erzeugen. Gesang, Künstler-Stile und Stimmklone sind ausgeschlossen, jede Datei trägt ein Wasserzeichen.",
+    "body": [
+     "OpenAI hat seinem Chatbot ChatGPT und dem Programmierwerkzeug Codex eine Tonfunktion gegeben: Nutzer können per Texteingabe Soundeffekte, Hintergrundatmosphäre, Instrumentalmusik und gesprochene Sprache in hoher Qualität und in Stereo erzeugen und übereinanderlegen. Gedacht ist das vor allem für eigene Videos, Animationen und Spiele. OpenAI kündigte die Funktion in den ChatGPT-Versionshinweisen vom 23. Dezember an; einen Tag später warb das Entwicklerkonto des Unternehmens auf der Plattform X dafür. Sie steht weltweit in allen kostenpflichtigen ChatGPT-Tarifen im Browser und in der Desktop-App zur Verfügung und ist für berechtigte Nutzer automatisch eingeschaltet.",
+     "Die Bedienung funktioniert über einfache Beschreibungen, die auch den Zeitpunkt festlegen. Als Beispiel nennt OpenAI in seiner Hilfe die Anweisung, leisen Regen über die ganze Szene zu legen und einen Donnerschlag, sobald der Himmel aufleuchtet. Anschließend lässt sich nachsteuern, etwa mit „den Regen leiser machen und den Donner um zwei Sekunden verzögern“. Laut Android Headlines ersetzt jede Überarbeitung die vorherige Fassung. In ChatGPT funktioniert die Funktion nur im Arbeitsmodus mit erweitertem Nachdenken, nicht in der schnellen Variante „Instant“. Am besten arbeite sie mit dem Modell GPT-6.3 Astra zusammen, das Geräusche an Ereignisse im Bild anpassen könne, berichtet Digital Trends.",
+     "Die Grenzen sind eng gezogen. Eigenständige Songs, Liedtexte und Gesang sind ebenso ausgeschlossen wie Musik im Stil eines bestimmten Künstlers. Stimmen bekannter oder realer Personen lassen sich nicht nachbilden; erlaubt sind nur synthetische Stimmen für Dialoge und Erzähltexte. Eigene Aufnahmen kann man nicht hochladen – die KI kann also weder vorhandene Tonspuren bearbeiten noch Rauschen entfernen oder sich an einem Beispiel orientieren. Über eine Programmierschnittstelle für Entwickler ist die Funktion nicht erhältlich, und für die Nutzung gelten Obergrenzen, die OpenAI nicht beziffert. Auch maximale Länge und Dateiformate nennt das Unternehmen nicht. Laut Android Headlines und Digital Trends trägt jede erzeugte Datei ein unhörbares Wasserzeichen nach dem Verfahren SynthID von Google DeepMind; Eingaben und Ergebnisse werden zudem automatisch auf verbotene Inhalte geprüft.",
+     "Einordnung: Mit dem Schritt rückt OpenAI in einen Markt vor, in dem sich bisher spezialisierte Anbieter wie ElevenLabs sowie Googles Musikmodelle bewegen. Für Hobbyfilmer, kleine Spielestudios oder Lehrkräfte, die Lernvideos vertonen, kann die Funktion Zeit und Lizenzkosten für Geräuscharchive sparen. Zugleich wirft sie bekannte Fragen auf: Mit welchen Aufnahmen das Tonmodell trainiert wurde, legt OpenAI nicht offen, und Musikverbände in Europa streiten seit Langem mit KI-Firmen über die Nutzung geschützter Werke. Dass Gesang und Künstler-Stile ausgeschlossen sind, dürfte auch eine Reaktion auf diesen Streit sein. Das Wasserzeichen kann helfen, KI-Ton später zu erkennen, ist aber laut Android Headlines in sehr kurzen oder gemischten Clips schwerer nachzuweisen.",
+     "Für Nutzer in Deutschland und Bulgarien gilt die Funktion ebenso wie anderswo: Wer ein Bezahlabo von ChatGPT hat, kann sie im Browser oder in der Desktop-App ausprobieren; in den Smartphone-Apps ist sie bislang nicht angekündigt. Wer erzeugte Töne veröffentlicht, sollte beachten, dass die EU-KI-Verordnung Transparenzpflichten für künstlich erzeugte Inhalte vorsieht – etwa für sogenannte Deepfakes, also täuschend echte Ton- oder Bildaufnahmen."
+    ]
+   },
+   "bg": {
+    "t": "Дъжд, гръмотевици, фонова музика: ChatGPT и Codex вече създават звуци от текст",
+    "d": "OpenAI позволява на платените потребители да създават звукови ефекти, атмосфера, инструментална музика и реч в стерео. Песни, стилове на артисти и клониране на гласове са изключени, всеки файл има воден знак.",
+    "body": [
+     "OpenAI добави звукова функция към чатбота ChatGPT и инструмента за програмиране Codex: потребителите могат с текстова заявка да създават и наслагват звукови ефекти, фонова атмосфера, инструментална музика и говорима реч във високо качество и в стерео. Функцията е предназначена най-вече за собствени видеа, анимации и игри. OpenAI я обяви в бележките към версиите на ChatGPT от 23 декември, а ден по-късно профилът на компанията за разработчици я популяризира в платформата X. Тя е достъпна в целия свят във всички платени планове на ChatGPT в браузъра и в настолното приложение и е включена автоматично за потребителите, които имат право на нея.",
+     "Управлението става чрез прости описания, които задават и момента на звука. Като пример в помощната си страница OpenAI посочва указанието върху цялата сцена да има тих дъжд, а когато небето проблесне – гръмотевица. След това резултатът може да се коригира, например с „направи дъжда по-тих и забави гръмотевицата с две секунди“. Според Android Headlines всяка корекция заменя предишната версия. В ChatGPT функцията работи само в работния режим с разширено мислене, не и в бързия вариант „Instant“. Най-добре тя работела заедно с модела GPT-6.3 Astra, който може да синхронизира звуците със събития в кадъра, съобщава Digital Trends.",
+     "Ограниченията са строги. Самостоятелни песни, текстове и пеене са изключени, както и музика в стила на конкретен артист. Гласове на известни или реални хора не могат да се възпроизвеждат; позволени са само синтетични гласове за диалози и разказ. Собствени записи не могат да се качват – ИИ не може да редактира съществуващи звукови пътечки, да премахва шум или да се ориентира по пример. Функцията не е достъпна чрез програмен интерфейс за разработчици, а за използването ѝ важат лимити, които OpenAI не уточнява. Компанията не посочва и максимална продължителност и файлови формати. Според Android Headlines и Digital Trends всеки създаден файл носи нечуваем воден знак по метода SynthID на Google DeepMind; заявките и резултатите освен това се проверяват автоматично за забранено съдържание.",
+     "Контекст: С тази стъпка OpenAI навлиза на пазар, на който досега присъстват специализирани компании като ElevenLabs, както и музикалните модели на Google. За любители видеографи, малки студиа за игри или учители, които озвучават учебни видеа, функцията може да спести време и разходи за лицензи за звукови архиви. Същевременно тя повдига познати въпроси: OpenAI не разкрива с какви записи е обучен звуковият модел, а музикалните организации в Европа отдавна спорят с ИИ компаниите за използването на защитени произведения. Изключването на пеенето и стиловете на артисти вероятно е и отговор на този спор. Водният знак може да помогне ИИ звукът да бъде разпознат по-късно, но според Android Headlines при много кратки или смесени клипове той се доказва по-трудно.",
+     "За потребителите в България и Германия функцията важи както навсякъде другаде: който има платен абонамент за ChatGPT, може да я изпробва в браузъра или в настолното приложение; за мобилните приложения засега не е обявена. Който публикува създадени звуци, трябва да има предвид, че Регламентът на ЕС за изкуствения интелект предвижда задължения за прозрачност при изкуствено генерирано съдържание – например за т.нар. дийпфейкове, тоест заблуждаващо реалистични звукови или видеозаписи."
+    ]
+   },
+   "en": {
+    "t": "Rain, thunder, background music: ChatGPT and Codex can now generate sound from text",
+    "d": "OpenAI lets paying users create sound effects, ambience, instrumental music and speech in stereo. Singing, artist styles and voice cloning are off limits, and every file carries a watermark.",
+    "body": [
+     "OpenAI has given its chatbot ChatGPT and its coding tool Codex the ability to make sound: users can type a prompt to generate and layer sound effects, ambience, instrumental music and speech in \"high-fidelity stereo\". The feature is aimed mainly at people's own videos, animations and games. OpenAI announced it in ChatGPT's release notes on 23 December, and the company's developer account promoted it on X the following day. It is available worldwide on all paid ChatGPT plans on the web and in the desktop app, and is switched on by default for eligible users.",
+     "It works through plain descriptions that also set the timing. OpenAI's help page gives the example of adding quiet rain throughout a scene and a clap of thunder when the sky lights up. Users can then refine the result, for instance: \"Make the rain quieter and delay the thunder by two seconds.\" According to Android Headlines, each revision replaces the previous version. In ChatGPT the feature only runs in Work mode with higher reasoning, not in the faster Instant option. Digital Trends reports that it works best with the GPT-6.3 Astra model, which can sync sounds to visual cues.",
+     "The limits are tight. Standalone songs, lyrics and singing are excluded, as is music in the style of a specific artist. Voice cloning is not supported; only synthetic voices for dialogue and narration are allowed. There is no audio input – the AI cannot edit existing tracks, remove background noise or work from a reference clip. The feature is not available through the developer API, and usage limits apply that OpenAI has not quantified. Nor has the company stated a maximum clip length or file formats. Android Headlines and Digital Trends report that every clip carries an inaudible watermark using Google DeepMind's SynthID technology, and prompts and outputs are automatically screened for prohibited content.",
+     "Analysis: The move takes OpenAI into a market so far occupied by specialists such as ElevenLabs and by Google's music models. For hobby filmmakers, small game studios or teachers narrating learning videos, the tool could save time and the cost of licensing sound libraries. It also raises familiar questions: OpenAI has not disclosed what recordings the audio model was trained on, and music industry bodies in Europe have long been at odds with AI companies over the use of copyrighted works. Excluding singing and artist styles is likely in part a response to that dispute. The watermark may help identify AI audio later, but Android Headlines notes it is harder to detect in very short or mixed clips.",
+     "For users in Germany and Bulgaria the feature works as it does elsewhere: anyone with a paid ChatGPT subscription can try it in the browser or the desktop app; no date has been given for the mobile apps. Anyone publishing generated audio should bear in mind that the EU AI Act sets transparency obligations for artificially generated content – for example for so-called deepfakes, realistic-seeming audio or video that could mislead."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-26/chatgpt-codex-geraeusche-musik-2026-12-26.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Iconicarecordings",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iconica_Vegas_Recording_Studio,_Control_Room.jpg",
+    "alt": {
+     "de": "Symbolbild: Regieraum eines Tonstudios mit Mischpult",
+     "bg": "Символна снимка: режисьорска стая на звукозаписно студио с миксерен пулт",
+     "en": "Symbolic image: control room of a recording studio with a mixing desk"
+    }
+   }
+  }
+ ]
+}
