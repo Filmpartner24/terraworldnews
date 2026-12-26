@@ -1219,7 +1219,218 @@
    "day": "2026-12-26",
    "ok": true,
    "at": "2026-12-26T01:58+00:00",
-   "request_id": "3693d1969592449b9a785d1d7616ad51"
+   "request_id": "3693d1969592449b9a785d1d7616ad51",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T01:59:44.162Z"
+      },
+      "success": true,
+      "platform_post_id": "1867524767871697",
+      "post_url": "https://www.facebook.com/reel/1867524767871697",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2783385,
+      "post_title": "German church leaders set love of neighbor against war and hatred in Christmas sermons",
+      "post_caption": "German church leaders set love of neighbor against war and hatred in Christmas sermons\n\nProtestant leader Kirsten Fehrs called neighborly love a \"subversive force against despair.\" Cardinal Reinhard Marx warned that Christmas must not be used to justify war, violence or hatred.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/weihnachtspredigten-bischoefe-fehrs-marx-2026-12-25-b0800\n📷 Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.65,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "3693d1969592449b9a785d1d7616ad51",
+      "request_id_logs": "3693d1969592449b9a785d1d7616ad51",
+      "job_id": "9486be545fca4f40b7743fc480c0ca2a",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "bluesky",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T01:59:46.307Z"
+      },
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5jz7r4ut42l",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5jz7r4ut42l",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2783385,
+      "post_title": "German church leaders set love of neighbor against war and hatred in Christmas sermons https://terraworldnews.com/en/news/2026/12/25/weihnachtspredigten-bischoefe-fehrs-marx-2026-12-25-b0800 #news",
+      "post_caption": "German church leaders set love of neighbor against war and hatred in Christmas sermons https://terraworldnews.com/en/news/2026/12/25/weihnachtspredigten-bischoefe-fehrs-marx-2026-12-25-b0800 #news",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.65,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "3693d1969592449b9a785d1d7616ad51",
+      "request_id_logs": "3693d1969592449b9a785d1d7616ad51",
+      "job_id": "9486be545fca4f40b7743fc480c0ca2a",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T01:59:50.686Z"
+      },
+      "success": true,
+      "platform_post_id": "2136643116283109714",
+      "post_url": "https://x.com/terraworldnews_/status/2136643116283109714",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2783385,
+      "post_title": "German church leaders set love of neighbor against war and hatred in Christmas sermons https://terraworldnews.com/en/news/2026/12/25/weihnachtspredigten-bischoefe-fehrs-marx-2026-12-25-b0800",
+      "post_caption": "German church leaders set love of neighbor against war and hatred in Christmas sermons\n\nProtestant leader Kirsten Fehrs called neighborly love a \"subversive force against despair.\" Cardinal Reinhard Marx warned that Christmas must not be used to justify war, violence or hatred.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/weihnachtspredigten-bischoefe-fehrs-marx-2026-12-25-b0800\n📷 Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.65,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "3693d1969592449b9a785d1d7616ad51",
+      "request_id_logs": "3693d1969592449b9a785d1d7616ad51",
+      "job_id": "9486be545fca4f40b7743fc480c0ca2a",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:00:19.192Z"
+      },
+      "success": true,
+      "platform_post_id": "17922216711265818",
+      "post_url": "https://www.instagram.com/reel/DhZOpEMBOm4/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2783385,
+      "post_title": "German church leaders set love of neighbor against war and hatred in Christmas sermons\n\nProtestant leader Kirsten Fehrs called neighborly love a \"subversive force against despair.\" Cardinal Reinhard Marx warned that Christmas must not be used to justify war, violence or hatred.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/weihnachtspredigten-bischoefe-fehrs-marx-2026-12-25-b0800\n📷 Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "German church leaders set love of neighbor against war and hatred in Christmas sermons\n\nProtestant leader Kirsten Fehrs called neighborly love a \"subversive force against despair.\" Cardinal Reinhard Marx warned that Christmas must not be used to justify war, violence or hatred.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/weihnachtspredigten-bischoefe-fehrs-marx-2026-12-25-b0800\n📷 Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.65,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "3693d1969592449b9a785d1d7616ad51",
+      "request_id_logs": "3693d1969592449b9a785d1d7616ad51",
+      "job_id": "9486be545fca4f40b7743fc480c0ca2a",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:00:27.363Z"
+      },
+      "success": true,
+      "platform_post_id": "7723426493723905319",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7723426493723905319",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2783385,
+      "post_title": "German church leaders set love of neighbor against war and hatred in Christmas sermons\n\nProtestant leader Kirsten Fehrs called neighborly love a \"subversive force against despair.\" Cardinal Reinhard Marx warned that Christmas must not be used to justify war, violence or hatred.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/weihnachtspredigten-bischoefe-fehrs-marx-2026-12-25-b0800\n📷 Thomas Wolf, www.foto-tw.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.65,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7723425717974992935",
+      "request_id": "3693d1969592449b9a785d1d7616ad51",
+      "request_id_logs": "3693d1969592449b9a785d1d7616ad51",
+      "job_id": "9486be545fca4f40b7743fc480c0ca2a",
+      "request_total_platforms": 5
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100": {
    "tries": 1,
@@ -1230,7 +1441,218 @@
    "day": "2026-12-26",
    "ok": true,
    "at": "2026-12-26T01:58+00:00",
-   "request_id": "615f0a2d7fff4865825339587bc76506"
+   "request_id": "615f0a2d7fff4865825339587bc76506",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "facebook",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:00:22.120Z"
+      },
+      "success": true,
+      "platform_post_id": "2349678909186203",
+      "post_url": "https://www.facebook.com/reel/2349678909186203",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3256167,
+      "post_title": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany",
+      "post_caption": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany\n\nH5N1 avian influenza has broken out at the largest poultry farm in Germany's Mecklenburg Lake District. Hundreds of keepers in two districts must house their birds.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100\n📷 MichaelaRo / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.42,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "facebook_media_type": "REELS",
+      "facebook_page_id": "1591019324091195",
+      "request_id": "615f0a2d7fff4865825339587bc76506",
+      "request_id_logs": "615f0a2d7fff4865825339587bc76506",
+      "job_id": "256d1f2b7a6c4cf4a2f581b32d2d29a2",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:00:27.027Z"
+      },
+      "success": true,
+      "platform_post_id": "2136643268666376306",
+      "post_url": "https://x.com/terraworldnews_/status/2136643268666376306",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3256167,
+      "post_title": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100",
+      "post_caption": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany\n\nH5N1 avian influenza has broken out at the largest poultry farm in Germany's Mecklenburg Lake District. Hundreds of keepers in two districts must house their birds.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100\n📷 MichaelaRo / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.42,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "615f0a2d7fff4865825339587bc76506",
+      "request_id_logs": "615f0a2d7fff4865825339587bc76506",
+      "job_id": "256d1f2b7a6c4cf4a2f581b32d2d29a2",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "bluesky",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:00:32.313Z"
+      },
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5jzb4s5o22h",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5jzb4s5o22h",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3256167,
+      "post_title": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100 #news",
+      "post_caption": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100 #news",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.42,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "615f0a2d7fff4865825339587bc76506",
+      "request_id_logs": "615f0a2d7fff4865825339587bc76506",
+      "job_id": "256d1f2b7a6c4cf4a2f581b32d2d29a2",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:01:02.725Z"
+      },
+      "success": true,
+      "platform_post_id": "7723426612682804519",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7723426612682804519",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3256167,
+      "post_title": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany\n\nH5N1 avian influenza has broken out at the largest poultry farm in Germany's Mecklenburg Lake District. Hundreds of keepers in two districts must house their birds.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100\n📷 MichaelaRo / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.42,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7723426409850488871",
+      "request_id": "615f0a2d7fff4865825339587bc76506",
+      "request_id_logs": "615f0a2d7fff4865825339587bc76506",
+      "job_id": "256d1f2b7a6c4cf4a2f581b32d2d29a2",
+      "request_total_platforms": 5
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:01:14.086Z"
+      },
+      "success": true,
+      "platform_post_id": "18123319267810737",
+      "post_url": "https://www.instagram.com/reel/DhZOv7LJeYh/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3256167,
+      "post_title": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany\n\nH5N1 avian influenza has broken out at the largest poultry farm in Germany's Mecklenburg Lake District. Hundreds of keepers in two districts must house their birds.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100\n📷 MichaelaRo / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Bird flu over Christmas: 250,000 broiler chickens culled in northeast Germany\n\nH5N1 avian influenza has broken out at the largest poultry farm in Germany's Mecklenburg Lake District. Hundreds of keepers in two districts must house their birds.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/gefluegelpest-gross-miltzow-250000-masthaehnchen-2026-12-25-b1100\n📷 MichaelaRo / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.42,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "615f0a2d7fff4865825339587bc76506",
+      "request_id_logs": "615f0a2d7fff4865825339587bc76506",
+      "job_id": "256d1f2b7a6c4cf4a2f581b32d2d29a2",
+      "request_total_platforms": 5
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/25/klinikbraende-87-feuer-2026-patientenschutz-2026-12-25-b1530": {
    "tries": 1,
@@ -1240,7 +1662,176 @@
    "day": "2026-12-26",
    "ok": true,
    "at": "2026-12-26T01:58+00:00",
-   "request_id": "690a19d5021e49038656ddbec6f70ce5"
+   "request_id": "690a19d5021e49038656ddbec6f70ce5",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:01:00.968Z"
+      },
+      "success": true,
+      "platform_post_id": "2136643411079729505",
+      "post_url": "https://x.com/terraworldnews_/status/2136643411079729505",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3259840,
+      "post_title": "German hospitals record at least 87 fires in 2026; patient advocates demand sprinklers https://terraworldnews.com/en/news/2026/12/25/klinikbraende-87-feuer-2026-patientenschutz-2026-12-25-b1530",
+      "post_caption": "German hospitals record at least 87 fires in 2026; patient advocates demand sprinklers\n\nFive people died and 195 were injured in at least 87 hospital fires in Germany this year, a fire-protection association says. A patient-rights foundation wants sprinklers in patient rooms.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/klinikbraende-87-feuer-2026-patientenschutz-2026-12-25-b1530\n📷 Reise Reise / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 27.9,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "690a19d5021e49038656ddbec6f70ce5",
+      "request_id_logs": "690a19d5021e49038656ddbec6f70ce5",
+      "job_id": "dce9dd63284e41b38ca8b8acdf2b6eef",
+      "request_total_platforms": 4
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "bluesky",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:01:04.228Z"
+      },
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5jzc3bkkh2a",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5jzc3bkkh2a",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3259840,
+      "post_title": "German hospitals record at least 87 fires in 2026; patient advocates demand sprinklers https://terraworldnews.com/en/news/2026/12/25/klinikbraende-87-feuer-2026-patientenschutz-2026-12-25-b1530 #news",
+      "post_caption": "German hospitals record at least 87 fires in 2026; patient advocates demand sprinklers https://terraworldnews.com/en/news/2026/12/25/klinikbraende-87-feuer-2026-patientenschutz-2026-12-25-b1530 #news",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 27.9,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "690a19d5021e49038656ddbec6f70ce5",
+      "request_id_logs": "690a19d5021e49038656ddbec6f70ce5",
+      "job_id": "dce9dd63284e41b38ca8b8acdf2b6eef",
+      "request_total_platforms": 4
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:01:27.080Z"
+      },
+      "success": true,
+      "platform_post_id": "18194993083411700",
+      "post_url": "https://www.instagram.com/reel/DhZOxU-uJbO/",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3259840,
+      "post_title": "German hospitals record at least 87 fires in 2026; patient advocates demand sprinklers\n\nFive people died and 195 were injured in at least 87 hospital fires in Germany this year, a fire-protection association says. A patient-rights foundation wants sprinklers in patient rooms.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/klinikbraende-87-feuer-2026-patientenschutz-2026-12-25-b1530\n📷 Reise Reise / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "German hospitals record at least 87 fires in 2026; patient advocates demand sprinklers\n\nFive people died and 195 were injured in at least 87 hospital fires in Germany this year, a fire-protection association says. A patient-rights foundation wants sprinklers in patient rooms.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/klinikbraende-87-feuer-2026-patientenschutz-2026-12-25-b1530\n📷 Reise Reise / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 27.9,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "690a19d5021e49038656ddbec6f70ce5",
+      "request_id_logs": "690a19d5021e49038656ddbec6f70ce5",
+      "job_id": "dce9dd63284e41b38ca8b8acdf2b6eef",
+      "request_total_platforms": 4
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:01:35.912Z"
+      },
+      "success": true,
+      "platform_post_id": "7723426801267117351",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7723426801267117351",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3259840,
+      "post_title": "German hospitals record at least 87 fires in 2026; patient advocates demand sprinklers\n\nFive people died and 195 were injured in at least 87 hospital fires in Germany this year, a fire-protection association says. A patient-rights foundation wants sprinklers in patient rooms.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/klinikbraende-87-feuer-2026-patientenschutz-2026-12-25-b1530\n📷 Reise Reise / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 27.9,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7723426727501793319",
+      "request_id": "690a19d5021e49038656ddbec6f70ce5",
+      "request_id_logs": "690a19d5021e49038656ddbec6f70ce5",
+      "job_id": "dce9dd63284e41b38ca8b8acdf2b6eef",
+      "request_total_platforms": 4
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/25/james-brown-boston-garden-1968-2026-12-25": {
    "tries": 1,
@@ -1249,7 +1840,160 @@
    "day": "2026-12-26",
    "ok": true,
    "at": "2026-12-26T01:58+00:00",
-   "request_id": "94579c2fe7d242259474bffd3682740f"
+   "request_id": "94579c2fe7d242259474bffd3682740f",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "bluesky",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:01:34.242Z"
+      },
+      "success": true,
+      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5jzcyatmm2g",
+      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5jzcyatmm2g",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2845000,
+      "post_title": "James Brown at the Boston Garden 1968: the show after King’s death – 20 years on https://terraworldnews.com/en/news/2026/12/25/james-brown-boston-garden-1968-2026-12-25 #news",
+      "post_caption": "James Brown at the Boston Garden 1968: the show after King’s death – 20 years on https://terraworldnews.com/en/news/2026/12/25/james-brown-boston-garden-1968-2026-12-25 #news",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 28.09,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "94579c2fe7d242259474bffd3682740f",
+      "request_id_logs": "94579c2fe7d242259474bffd3682740f",
+      "job_id": "2ab52a0879894849b02754cc984ad996",
+      "request_total_platforms": 3
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:01:38.616Z"
+      },
+      "success": true,
+      "platform_post_id": "2136643568890503557",
+      "post_url": "https://x.com/terraworldnews_/status/2136643568890503557",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2845000,
+      "post_title": "James Brown at the Boston Garden 1968: the show after King’s death – 20 years on https://terraworldnews.com/en/news/2026/12/25/james-brown-boston-garden-1968-2026-12-25",
+      "post_caption": "James Brown at the Boston Garden 1968: the show after King’s death – 20 years on\n\nOn April 5, 1968, the day after Martin Luther King was assassinated, James Brown played Boston live on television. The “Godfather of Soul” died 20 years ago today.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/james-brown-boston-garden-1968-2026-12-25\n📷 Heinrich Klaffs / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 28.09,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "94579c2fe7d242259474bffd3682740f",
+      "request_id_logs": "94579c2fe7d242259474bffd3682740f",
+      "job_id": "2ab52a0879894849b02754cc984ad996",
+      "request_total_platforms": 3
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "tiktok",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T02:02:14.301Z"
+      },
+      "success": true,
+      "platform_post_id": "7723426966510112039",
+      "post_url": "https://www.tiktok.com/@terraworldnews/video/7723426966510112039",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2845000,
+      "post_title": "James Brown at the Boston Garden 1968: the show after King’s death – 20 years on\n\nOn April 5, 1968, the day after Martin Luther King was assassinated, James Brown played Boston live on television. The “Godfather of Soul” died 20 years ago today.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/james-brown-boston-garden-1968-2026-12-25\n📷 Heinrich Klaffs / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 28.09,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "original_publish_id": "v_pub_url~v2.7723426868237666337",
+      "request_id": "94579c2fe7d242259474bffd3682740f",
+      "request_id_logs": "94579c2fe7d242259474bffd3682740f",
+      "job_id": "2ab52a0879894849b02754cc984ad996",
+      "request_total_platforms": 3
+     }
+    ]
+   }
+  },
+  "https://terraworldnews.com/en/news/2026/12/25/george-michael-mtv-unplugged-london-1996-2026-12-25": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "x"
+   ],
+   "day": "2026-12-26",
+   "ok": true,
+   "at": "2026-12-26T02:29+00:00",
+   "request_id": "62b26c2b093043c3aa23e019c28dce52"
+  },
+  "https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032": {
+   "tries": 1,
+   "yt_wait": true,
+   "retries": 1,
+   "later": [
+    "x"
+   ],
+   "day": "2026-12-26",
+   "ok": true,
+   "at": "2026-12-26T02:29+00:00",
+   "request_id": "422fe324ba7f497081ffc8bb136a7725"
   }
  },
  "photos": {
@@ -1282,7 +2026,7 @@
   "https://terraworldnews.com/en/news/2026/12/24/film-cliff-booth-netflix-dicaprio-2026-12-24": "2026-12-24T14:18+00:00"
  },
  "capped": {
-  "x": "2026-12-25T11:14:33.786981+00:00",
+  "x": "2026-12-26T08:29:51.630722+00:00",
   "tiktok": "2026-12-25T05:07:02.376524+00:00"
  }
 }
