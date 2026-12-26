@@ -1529,60 +1529,13 @@
    }
   },
   "https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032": {
-   "tries": 2,
-   "retries": 2,
-   "later": [
-    "x"
-   ],
+   "tries": 3,
+   "retries": 3,
+   "later": [],
    "day": "2026-12-26",
    "ok": true,
-   "at": "2026-12-26T08:52+00:00",
-   "request_id": "ee2ae185ae7d4219bba1230ad5386f84",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "youtube",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-26T08:54:26.644Z"
-      },
-      "success": true,
-      "platform_post_id": "P3Bgj8q3414",
-      "post_url": "https://www.youtube.com/watch?v=P3Bgj8q3414",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 1959930,
-      "post_title": "Rock in Rio names Corona its official beer from 2028 through 2032",
-      "post_caption": "Rock in Rio names Corona its official beer from 2028 through 2032\n\nOrganizer Rock World and AB InBev's Corona agreed to a five-year global partnership, unveiled after a sunset acoustic show by Katy Perry in Rio de Janeiro.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032\n📷 Camillia Kazem / Wikimedia Commons, CC BY 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 23.12,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "request_id": "ee2ae185ae7d4219bba1230ad5386f84",
-      "request_id_logs": "ee2ae185ae7d4219bba1230ad5386f84",
-      "job_id": "63fbff44ed5d4e49bbb9a8c12a1b9e23",
-      "request_total_platforms": 1
-     }
-    ]
-   }
+   "at": "2026-12-26T15:03+00:00",
+   "request_id": "b9ac1bdc806d47e39bc8747ca8854267"
   }
  },
  "photos": {
