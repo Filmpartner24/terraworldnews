@@ -1535,7 +1535,54 @@
    "day": "2026-12-26",
    "ok": true,
    "at": "2026-12-26T15:03+00:00",
-   "request_id": "b9ac1bdc806d47e39bc8747ca8854267"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T15:03:59.226Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Tweet creation failed (403): Your account is not permitted to access this feature. Please check your X configuration in your profile settings and ensure you've selected the correct page/account.. Learn more: https://docs.upload-post.com/resources/common-errors#configuration-permissions.",
+      "error_signature": "22728013cb97502d",
+      "error_code": "config_target_missing",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 1973016,
+      "post_title": "Rock in Rio names Corona its official beer from 2028 through 2032 https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032",
+      "post_caption": "Rock in Rio names Corona its official beer from 2028 through 2032\n\nOrganizer Rock World and AB InBev's Corona agreed to a five-year global partnership, unveiled after a sunset acoustic show by Katy Perry in Rio de Janeiro.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032\n📷 Camillia Kazem / Wikimedia Commons, CC BY 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 23.08,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "b9ac1bdc806d47e39bc8747ca8854267",
+      "request_id_logs": "b9ac1bdc806d47e39bc8747ca8854267",
+      "job_id": "d405bc68f6754e4ca23ab4bb49c40b93",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "x"
+   ]
   }
  },
  "photos": {
