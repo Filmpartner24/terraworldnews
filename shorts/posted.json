@@ -1438,7 +1438,95 @@
    "day": "2026-12-26",
    "ok": true,
    "at": "2026-12-26T08:52+00:00",
-   "request_id": "1e77fcdfb43d4d5fb57eef5be752b6c0"
+   "request_id": "1e77fcdfb43d4d5fb57eef5be752b6c0",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T08:53:42.345Z"
+      },
+      "success": true,
+      "platform_post_id": "FrPxlPIhMUE",
+      "post_url": "https://www.youtube.com/watch?v=FrPxlPIhMUE",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3440358,
+      "post_title": "George Michael on MTV Unplugged 1996: “I Can’t Make You Love Me” – 10 years since he died",
+      "post_caption": "George Michael on MTV Unplugged 1996: “I Can’t Make You Love Me” – 10 years since he died\n\nIn October 1996 George Michael recorded his MTV Unplugged in London, with a hushed Bonnie Raitt ballad as its high point. The singer died on Christmas Day 2016, aged just 53.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/george-michael-mtv-unplugged-london-1996-2026-12-25\n📷 Insasse / Wikimedia Commons, CC BY-SA 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 29.21,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "1e77fcdfb43d4d5fb57eef5be752b6c0",
+      "request_id_logs": "1e77fcdfb43d4d5fb57eef5be752b6c0",
+      "job_id": "cf94f0a5c34740889a719d16e0fc271e",
+      "request_total_platforms": 2
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T08:53:56.793Z"
+      },
+      "success": true,
+      "platform_post_id": "2136747328417517790",
+      "post_url": "https://x.com/terraworldnews_/status/2136747328417517790",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3440358,
+      "post_title": "George Michael on MTV Unplugged 1996: “I Can’t Make You Love Me” – 10 years since he died https://terraworldnews.com/en/news/2026/12/25/george-michael-mtv-unplugged-london-1996-2026-12-25",
+      "post_caption": "George Michael on MTV Unplugged 1996: “I Can’t Make You Love Me” – 10 years since he died\n\nIn October 1996 George Michael recorded his MTV Unplugged in London, with a hushed Bonnie Raitt ballad as its high point. The singer died on Christmas Day 2016, aged just 53.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/george-michael-mtv-unplugged-london-1996-2026-12-25\n📷 Insasse / Wikimedia Commons, CC BY-SA 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 29.21,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "1e77fcdfb43d4d5fb57eef5be752b6c0",
+      "request_id_logs": "1e77fcdfb43d4d5fb57eef5be752b6c0",
+      "job_id": "cf94f0a5c34740889a719d16e0fc271e",
+      "request_total_platforms": 2
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032": {
    "tries": 2,
@@ -1449,7 +1537,52 @@
    "day": "2026-12-26",
    "ok": true,
    "at": "2026-12-26T08:52+00:00",
-   "request_id": "ee2ae185ae7d4219bba1230ad5386f84"
+   "request_id": "ee2ae185ae7d4219bba1230ad5386f84",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T08:54:26.644Z"
+      },
+      "success": true,
+      "platform_post_id": "P3Bgj8q3414",
+      "post_url": "https://www.youtube.com/watch?v=P3Bgj8q3414",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1959930,
+      "post_title": "Rock in Rio names Corona its official beer from 2028 through 2032",
+      "post_caption": "Rock in Rio names Corona its official beer from 2028 through 2032\n\nOrganizer Rock World and AB InBev's Corona agreed to a five-year global partnership, unveiled after a sunset acoustic show by Katy Perry in Rio de Janeiro.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032\n📷 Camillia Kazem / Wikimedia Commons, CC BY 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 23.12,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "ee2ae185ae7d4219bba1230ad5386f84",
+      "request_id_logs": "ee2ae185ae7d4219bba1230ad5386f84",
+      "job_id": "63fbff44ed5d4e49bbb9a8c12a1b9e23",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   }
  },
  "photos": {
