@@ -1535,7 +1535,55 @@
    "day": "2026-12-26",
    "ok": true,
    "at": "2026-12-26T16:05+00:00",
-   "request_id": "1f8745f9f12b4755b4c5e2bdb4f0994d"
+   "request_id": "1f8745f9f12b4755b4c5e2bdb4f0994d",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-26T16:05:44.816Z"
+      },
+      "success": true,
+      "platform_post_id": "2136855994512638071",
+      "post_url": "https://x.com/terraworldnews_/status/2136855994512638071",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 1911070,
+      "post_title": "Rock in Rio names Corona its official beer from 2028 through 2032 https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032",
+      "post_caption": "Rock in Rio names Corona its official beer from 2028 through 2032\n\nOrganizer Rock World and AB InBev's Corona agreed to a five-year global partnership, unveiled after a sunset acoustic show by Katy Perry in Rio de Janeiro.\n\nFull story: https://terraworldnews.com/en/news/2026/12/25/rock-in-rio-corona-2028-2032\n📷 Camillia Kazem / Wikimedia Commons, CC BY 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.01,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "1f8745f9f12b4755b4c5e2bdb4f0994d",
+      "request_id_logs": "1f8745f9f12b4755b4c5e2bdb4f0994d",
+      "job_id": "991dc4c1ebe64ad5a9de0ca0bea0e8bc",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   }
  },
  "photos": {
