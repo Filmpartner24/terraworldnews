@@ -1592,7 +1592,105 @@
    "day": "2026-12-27",
    "ok": true,
    "at": "2026-12-27T08:31+00:00",
-   "request_id": "2b58434112ed4937ab7ee9e8df7cc5d7"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T08:31:55.877Z"
+      },
+      "success": true,
+      "platform_post_id": "xNZr93MnV6A",
+      "post_url": "https://www.youtube.com/watch?v=xNZr93MnV6A",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2586094,
+      "post_title": "Bracket creep: Lower Saxony premier Lies backs Söder in principle, demands funding",
+      "post_caption": "Bracket creep: Lower Saxony premier Lies backs Söder in principle, demands funding\n\nSocial Democrat Olaf Lies says offsetting bracket creep in Germany's income tax is right but must be properly funded. Fully offsetting it in 2027 would cost about 4.2 billion euros.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/lies-soeder-kalte-progression-finanzierung-2026-12-26-b0800\n📷 Bernd Schwabe in Hannover / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 28.51,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "2b58434112ed4937ab7ee9e8df7cc5d7",
+      "request_id_logs": "2b58434112ed4937ab7ee9e8df7cc5d7",
+      "job_id": "3b6fa928988b45e89929e763190426e0",
+      "request_total_platforms": 2
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T08:43:01.541Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 2586094,
+      "post_title": "Bracket creep: Lower Saxony premier Lies backs Söder in principle, demands funding\n\nSocial Democrat Olaf Lies says offsetting bracket creep in Germany's income tax is right but must be properly funded. Fully offsetting it in 2027 would cost about 4.2 billion euros.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/lies-soeder-kalte-progression-finanzierung-2026-12-26-b0800\n📷 Bernd Schwabe in Hannover / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Bracket creep: Lower Saxony premier Lies backs Söder in principle, demands funding\n\nSocial Democrat Olaf Lies says offsetting bracket creep in Germany's income tax is right but must be properly funded. Fully offsetting it in 2027 would cost about 4.2 billion euros.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/lies-soeder-kalte-progression-finanzierung-2026-12-26-b0800\n📷 Bernd Schwabe in Hannover / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 28.51,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "Au0olo22mMcx4UikQPcuPsw",
+       "container_id": "18041420972703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "2b58434112ed4937ab7ee9e8df7cc5d7",
+      "request_id_logs": "2b58434112ed4937ab7ee9e8df7cc5d7",
+      "job_id": "3b6fa928988b45e89929e763190426e0",
+      "request_total_platforms": 2
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/26/verbraucherzentralen-2027-teures-jahr-heizkosten-2026-12-26-b1100": {
    "tries": 5,
@@ -1601,7 +1699,105 @@
    "day": "2026-12-27",
    "ok": true,
    "at": "2026-12-27T08:31+00:00",
-   "request_id": "9d607516d5274ab28a322a91e10e2282"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T08:32:30.193Z"
+      },
+      "success": true,
+      "platform_post_id": "SCDuTSvOWHY",
+      "post_url": "https://www.youtube.com/watch?v=SCDuTSvOWHY",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2145702,
+      "post_title": "German consumer groups: 2027 will be costly too – tell tenants of heating hikes sooner",
+      "post_caption": "German consumer groups: 2027 will be costly too – tell tenants of heating hikes sooner\n\nThe head of Germany's federation of consumer organisations, Ramona Pop, sees no end to high prices. She wants landlords obliged to pass energy suppliers' price increases on to tenants at once.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/verbraucherzentralen-2027-teures-jahr-heizkosten-2026-12-26-b1100\n📷 Jeuwre / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.38,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "9d607516d5274ab28a322a91e10e2282",
+      "request_id_logs": "9d607516d5274ab28a322a91e10e2282",
+      "job_id": "72e536e45d374e638d18b3cc5c8524fe",
+      "request_total_platforms": 2
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T08:43:48.158Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 2145702,
+      "post_title": "German consumer groups: 2027 will be costly too – tell tenants of heating hikes sooner\n\nThe head of Germany's federation of consumer organisations, Ramona Pop, sees no end to high prices. She wants landlords obliged to pass energy suppliers' price increases on to tenants at once.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/verbraucherzentralen-2027-teures-jahr-heizkosten-2026-12-26-b1100\n📷 Jeuwre / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "German consumer groups: 2027 will be costly too – tell tenants of heating hikes sooner\n\nThe head of Germany's federation of consumer organisations, Ramona Pop, sees no end to high prices. She wants landlords obliged to pass energy suppliers' price increases on to tenants at once.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/verbraucherzentralen-2027-teures-jahr-heizkosten-2026-12-26-b1100\n📷 Jeuwre / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.38,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "Aw8TcXvWCp_Ef7M2WEoXyun",
+       "container_id": "18041420996703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "9d607516d5274ab28a322a91e10e2282",
+      "request_id_logs": "9d607516d5274ab28a322a91e10e2282",
+      "job_id": "72e536e45d374e638d18b3cc5c8524fe",
+      "request_total_platforms": 2
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/26/dgb-fahimi-china-dumping-investitionsoffensive-2026-12-26-b1530": {
    "tries": 5,
@@ -1610,7 +1806,105 @@
    "day": "2026-12-27",
    "ok": true,
    "at": "2026-12-27T08:31+00:00",
-   "request_id": "7a3024a313734402a442ff0a6a1850a0"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T08:33:04.730Z"
+      },
+      "success": true,
+      "platform_post_id": "5HINaB0jp9k",
+      "post_url": "https://www.youtube.com/watch?v=5HINaB0jp9k",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4334361,
+      "post_title": "German union chief Fahimi warns of Chinese dumping, calls for investment drive",
+      "post_caption": "German union chief Fahimi warns of Chinese dumping, calls for investment drive\n\nThe head of the DGB accused Berlin of lacking a plan to protect the EU single market. She wants investment instead of welfare cuts and joint-venture obligations for large foreign investors.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/dgb-fahimi-china-dumping-investitionsoffensive-2026-12-26-b1530\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 23.96,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "7a3024a313734402a442ff0a6a1850a0",
+      "request_id_logs": "7a3024a313734402a442ff0a6a1850a0",
+      "job_id": "bc1d9d1d4d174932848ea59b5818c01b",
+      "request_total_platforms": 2
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T08:44:16.265Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 4334361,
+      "post_title": "German union chief Fahimi warns of Chinese dumping, calls for investment drive\n\nThe head of the DGB accused Berlin of lacking a plan to protect the EU single market. She wants investment instead of welfare cuts and joint-venture obligations for large foreign investors.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/dgb-fahimi-china-dumping-investitionsoffensive-2026-12-26-b1530\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "German union chief Fahimi warns of Chinese dumping, calls for investment drive\n\nThe head of the DGB accused Berlin of lacking a plan to protect the EU single market. She wants investment instead of welfare cuts and joint-venture obligations for large foreign investors.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/dgb-fahimi-china-dumping-investitionsoffensive-2026-12-26-b1530\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 23.96,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "AUYqx5DECbPUI_gxnKkpsRa",
+       "container_id": "18041421044703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "7a3024a313734402a442ff0a6a1850a0",
+      "request_id_logs": "7a3024a313734402a442ff0a6a1850a0",
+      "job_id": "bc1d9d1d4d174932848ea59b5818c01b",
+      "request_total_platforms": 2
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/26/bad-saarow-therme-schuesse-mordkommission-2026-12-26-b1830": {
    "tries": 3,
@@ -1619,121 +1913,70 @@
    "ok": true,
    "at": "2026-12-27T08:31+00:00",
    "request_id": "d55e253dc12f4fca8b78672f0b2ee279",
-   "later": []
+   "later": [],
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T08:33:42.963Z"
+      },
+      "success": true,
+      "platform_post_id": "aRe8IumknaY",
+      "post_url": "https://www.youtube.com/watch?v=aRe8IumknaY",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 4661965,
+      "post_title": "Shots fired at Bad Saarow spa: police hunt men who fled in bathrobes",
+      "post_caption": "Shots fired at Bad Saarow spa: police hunt men who fled in bathrobes\n\nA 25-year-old Berlin man was shot and seriously wounded at a thermal spa in Brandenburg late on Christmas Day and underwent emergency surgery. Several unknown men fled. Police are appealing for witnesses.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/bad-saarow-therme-schuesse-mordkommission-2026-12-26-b1830\n📷 Don-kun / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 25.21,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "d55e253dc12f4fca8b78672f0b2ee279",
+      "request_id_logs": "d55e253dc12f4fca8b78672f0b2ee279",
+      "job_id": "f6dceea96b9c4788877b167f11717c15",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/26/curtis-mayfield-midnight-special-superfly-1973-2026-12-26": {
-   "tries": 2,
-   "yt_wait": true,
-   "retries": 2,
+   "tries": 3,
+   "retries": 3,
    "day": "2026-12-27",
    "ok": true,
-   "at": "2026-12-27T06:15+00:00",
-   "request_id": "30f72fdb89ca4e6b8d38b54b0ec115c3",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "x",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-27T06:16:27.078Z"
-      },
-      "success": true,
-      "platform_post_id": "2137070081272103146",
-      "post_url": "https://x.com/terraworldnews_/status/2137070081272103146",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 1517830,
-      "post_title": "Curtis Mayfield on The Midnight Special, 1973: “Superfly” – 27 years since his death https://terraworldnews.com/en/news/2026/12/26/curtis-mayfield-midnight-special-superfly-1973-2026-12-26",
-      "post_caption": "Curtis Mayfield on The Midnight Special, 1973: “Superfly” – 27 years since his death\n\nFalsetto, wah-wah guitar and a story from Chicago’s streets: Curtis Mayfield sings “Superfly” on US television. The soul innovator died 27 years ago today in Georgia.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/curtis-mayfield-midnight-special-superfly-1973-2026-12-26\n📷 Unbekannt (gemeinfrei) / Wikimedia Commons, Public domain\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 26.05,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "warnings": [
-       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
-      ],
-      "request_id": "30f72fdb89ca4e6b8d38b54b0ec115c3",
-      "request_id_logs": "30f72fdb89ca4e6b8d38b54b0ec115c3",
-      "job_id": "798896eb82604e418b2f7dc17505336f",
-      "request_total_platforms": 1
-     }
-    ]
-   }
+   "at": "2026-12-27T09:53+00:00",
+   "request_id": "08914a07d46f457a87ca73691c3e91d8",
+   "later": []
   },
   "https://terraworldnews.com/en/news/2026/12/26/four-tops-ed-sullivan-reach-out-1966-2026-12-26": {
-   "tries": 2,
-   "yt_wait": true,
-   "retries": 2,
+   "tries": 3,
+   "retries": 3,
    "day": "2026-12-27",
    "ok": true,
-   "at": "2026-12-27T06:15+00:00",
-   "request_id": "ba9b1c11536d418499a27d11d268ad5f",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "x",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-27T06:17:01.552Z"
-      },
-      "success": true,
-      "platform_post_id": "2137070225900057079",
-      "post_url": "https://x.com/terraworldnews_/status/2137070225900057079",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 3645007,
-      "post_title": "Four Tops on Ed Sullivan, 1966: “Reach Out I’ll Be There” – Duke Fakir would be 91 https://terraworldnews.com/en/news/2026/12/26/four-tops-ed-sullivan-reach-out-1966-2026-12-26",
-      "post_caption": "Four Tops on Ed Sullivan, 1966: “Reach Out I’ll Be There” – Duke Fakir would be 91\n\nIn October 1966 the Four Tops sang their biggest hit on The Ed Sullivan Show. Today Abdul “Duke” Fakir, the last founding member of the Motown legends, would have turned 91.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/four-tops-ed-sullivan-reach-out-1966-2026-12-26\n📷 Ron Kroon / Anefo (Nationaal Archief) / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 28.83,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "warnings": [
-       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
-      ],
-      "request_id": "ba9b1c11536d418499a27d11d268ad5f",
-      "request_id_logs": "ba9b1c11536d418499a27d11d268ad5f",
-      "job_id": "f0d45dbb7011467f8c5e8ba689959d49",
-      "request_total_platforms": 1
-     }
-    ]
-   }
+   "at": "2026-12-27T09:53+00:00",
+   "request_id": "45555fde11bc493490709e10b9d9e6c5",
+   "later": []
   }
  },
  "photos": {
