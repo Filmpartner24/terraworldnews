@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "tables": [
   {
    "name": {
@@ -26,23 +26,23 @@
      "l": 8
     },
     {
-     "team": "Miami Heat",
+     "team": "Philadelphia 76ers",
      "w": 20,
      "l": 11
     },
     {
-     "team": "Philadelphia 76ers",
+     "team": "Miami Heat",
      "w": 20,
      "l": 11
     },
     {
      "team": "Atlanta Hawks",
      "w": 18,
-     "l": 11
+     "l": 12
     },
     {
      "team": "Detroit Pistons",
-     "w": 17,
+     "w": 18,
      "l": 13
     },
     {
@@ -61,14 +61,14 @@
      "l": 17
     },
     {
-     "team": "Chicago Bulls",
-     "w": 13,
+     "team": "Indiana Pacers",
+     "w": 14,
      "l": 17
     },
     {
-     "team": "Indiana Pacers",
+     "team": "Chicago Bulls",
      "w": 13,
-     "l": 17
+     "l": 18
     },
     {
      "team": "Toronto Raptors",
@@ -77,18 +77,18 @@
     },
     {
      "team": "Charlotte Hornets",
-     "w": 11,
+     "w": 12,
      "l": 18
+    },
+    {
+     "team": "Washington Wizards",
+     "w": 12,
+     "l": 20
     },
     {
      "team": "Brooklyn Nets",
      "w": 11,
      "l": 19
-    },
-    {
-     "team": "Washington Wizards",
-     "w": 11,
-     "l": 20
     },
     {
      "team": "Milwaukee Bucks",
@@ -134,7 +134,7 @@
     },
     {
      "team": "Dallas Mavericks",
-     "w": 18,
+     "w": 19,
      "l": 11
     },
     {
@@ -145,7 +145,7 @@
     {
      "team": "Portland Trail Blazers",
      "w": 17,
-     "l": 13
+     "l": 14
     },
     {
      "team": "Oklahoma City Thunder",
@@ -155,7 +155,7 @@
     {
      "team": "Phoenix Suns",
      "w": 15,
-     "l": 15
+     "l": 16
     },
     {
      "team": "Golden State Warriors",
@@ -163,12 +163,12 @@
      "l": 16
     },
     {
-     "team": "Utah Jazz",
+     "team": "New Orleans Pelicans",
      "w": 8,
-     "l": 23
+     "l": 24
     },
     {
-     "team": "New Orleans Pelicans",
+     "team": "Utah Jazz",
      "w": 8,
      "l": 24
     },
@@ -186,51 +186,6 @@
   }
  ],
  "matches": [
-  {
-   "t1": "New Orleans Pelicans",
-   "t2": "Oklahoma City Thunder",
-   "date": "2026-12-23",
-   "ft": [
-    98,
-    108
-   ]
-  },
-  {
-   "t1": "Phoenix Suns",
-   "t2": "Indiana Pacers",
-   "date": "2026-12-23",
-   "ft": [
-    82,
-    111
-   ]
-  },
-  {
-   "t1": "Los Angeles Lakers",
-   "t2": "Denver Nuggets",
-   "date": "2026-12-23",
-   "ft": [
-    110,
-    132
-   ]
-  },
-  {
-   "t1": "Sacramento Kings",
-   "t2": "Dallas Mavericks",
-   "date": "2026-12-23",
-   "ft": [
-    111,
-    117
-   ]
-  },
-  {
-   "t1": "LA Clippers",
-   "t2": "Golden State Warriors",
-   "date": "2026-12-23",
-   "ft": [
-    114,
-    109
-   ]
-  },
   {
    "t1": "New York Knicks",
    "t2": "San Antonio Spurs",
@@ -280,79 +235,68 @@
    "t1": "Washington Wizards",
    "t2": "Portland Trail Blazers",
    "date": "2026-12-26",
-   "time": "19:00"
+   "ft": [
+    123,
+    113
+   ]
   },
   {
    "t1": "Atlanta Hawks",
    "t2": "Charlotte Hornets",
    "date": "2026-12-26",
-   "time": "21:30"
+   "ft": [
+    107,
+    111
+   ]
   },
   {
    "t1": "Utah Jazz",
    "t2": "Indiana Pacers",
    "date": "2026-12-26",
-   "time": "23:00"
-  },
-  {
-   "t1": "Brooklyn Nets",
-   "t2": "New Orleans Pelicans",
-   "date": "2026-12-27",
-   "time": "00:00"
-  },
-  {
-   "t1": "Orlando Magic",
-   "t2": "Toronto Raptors",
-   "date": "2026-12-27",
-   "time": "01:00"
+   "ft": [
+    114,
+    118
+   ]
   },
   {
    "t1": "Dallas Mavericks",
    "t2": "Phoenix Suns",
    "date": "2026-12-27",
-   "time": "02:00"
+   "ft": [
+    117,
+    109
+   ]
   },
   {
    "t1": "Chicago Bulls",
    "t2": "Detroit Pistons",
    "date": "2026-12-27",
-   "time": "02:00"
-  },
-  {
-   "t1": "LA Clippers",
-   "t2": "Memphis Grizzlies",
-   "date": "2026-12-27",
-   "time": "04:30"
+   "ft": [
+    106,
+    115
+   ]
   }
  ],
  "src": [
   {
-   "n": "NBA.com – NBA Christmas Day 2026: Recaps, scores and highlights (25.12.2026)",
-   "u": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
-  },
-  {
-   "n": "ESPN – NBA Christmas games: Reasons for hope, concern for 10 contenders (Bilanzen nach dem 25.12.2026)",
-   "u": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
-  },
-  {
-   "n": "StatMuse – Thunder 114-107 Timberwolves (25.12.2026)",
-   "u": "https://www.statmuse.com/nba/game/12-25-2026-okc-at-min-78574"
-  },
-  {
-   "n": "Field Level Media/KMJ – NBA roundup, Ergebnisse vom 23.12.2026",
-   "u": "https://www.kmjnow.com/2026/12/23/nba-roundup-celtics-rally-past-blazers-in-ot-for-10th-win-in-row/"
-  },
-  {
-   "n": "ESPN – NBA Standings (Stand 22.12.2026, fortgeschrieben mit den Ergebnissen vom 23. und 25.12.2026)",
+   "n": "ESPN – NBA Standings (Stand 27.12.2026 früh, ergänzt um die Endergebnisse Mavericks–Suns und Bulls–Pistons)",
    "u": "https://www.espn.com/nba/standings"
   },
   {
-   "n": "EntitledSports – NBA Schedule 26.12.2026 (Zeiten ET, umgerechnet MEZ)",
-   "u": "https://entitledsports.com/schedule/nba/2026-12-26/"
+   "n": "ESPN/AP – Wizards 123-113 Trail Blazers (26.12.2026)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910187"
   },
   {
-   "n": "Sport News Africa – NBA-Spielplan Samstag 26.12.2026",
-   "u": "https://sportnewsafrica.com/en/news/todays-fixtures-football-and-nba-schedule-for-saturday-26-december-2026/"
+   "n": "StatMuse – Hornets 111-107 Hawks (26.12.2026)",
+   "u": "https://www.statmuse.com/nba/game/12-26-2026-cha-at-atl-79000"
+  },
+  {
+   "n": "CBS Texas/AP – Mavericks 117-109 Suns (26.12.2026)",
+   "u": "https://www.cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026/"
+  },
+  {
+   "n": "NBA.com – Game Recap: Pistons 115, Bulls 106 (26.12.2026)",
+   "u": "https://www.nba.com/watch/video/game-recap-pistons-115-bulls-106-dec-26?plsrc=nba&collection=2026-27-game-recaps"
   }
  ],
  "img": {
