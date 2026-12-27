@@ -1592,7 +1592,65 @@
    "day": "2026-12-27",
    "ok": true,
    "at": "2026-12-27T14:15+00:00",
-   "request_id": "c005ee3eda344ca788250871088eb5c4"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T14:26:57.362Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 2338727,
+      "post_title": "Bracket creep: Lower Saxony premier Lies backs Söder in principle, demands funding\n\nSocial Democrat Olaf Lies says offsetting bracket creep in Germany's income tax is right but must be properly funded. Fully offsetting it in 2027 would cost about 4.2 billion euros.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/lies-soeder-kalte-progression-finanzierung-2026-12-26-b0800\n📷 Bernd Schwabe in Hannover / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Bracket creep: Lower Saxony premier Lies backs Söder in principle, demands funding\n\nSocial Democrat Olaf Lies says offsetting bracket creep in Germany's income tax is right but must be properly funded. Fully offsetting it in 2027 would cost about 4.2 billion euros.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/lies-soeder-kalte-progression-finanzierung-2026-12-26-b0800\n📷 Bernd Schwabe in Hannover / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 26.79,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "ApzWQaLrfhJeSmSA6tDdBte",
+       "container_id": "18041485181703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "c005ee3eda344ca788250871088eb5c4",
+      "request_id_logs": "c005ee3eda344ca788250871088eb5c4",
+      "job_id": "68e2073ec0ce4069af34db549e18bbb6",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/26/verbraucherzentralen-2027-teures-jahr-heizkosten-2026-12-26-b1100": {
    "tries": 11,
@@ -1601,7 +1659,65 @@
    "day": "2026-12-27",
    "ok": true,
    "at": "2026-12-27T14:15+00:00",
-   "request_id": "f4ed7c11fc10423db3e4b9a0bb49d1ab"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T14:27:28.887Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 2133612,
+      "post_title": "German consumer groups: 2027 will be costly too – tell tenants of heating hikes sooner\n\nThe head of Germany's federation of consumer organisations, Ramona Pop, sees no end to high prices. She wants landlords obliged to pass energy suppliers' price increases on to tenants at once.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/verbraucherzentralen-2027-teures-jahr-heizkosten-2026-12-26-b1100\n📷 Jeuwre / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "German consumer groups: 2027 will be costly too – tell tenants of heating hikes sooner\n\nThe head of Germany's federation of consumer organisations, Ramona Pop, sees no end to high prices. She wants landlords obliged to pass energy suppliers' price increases on to tenants at once.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/verbraucherzentralen-2027-teures-jahr-heizkosten-2026-12-26-b1100\n📷 Jeuwre / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.19,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "AUvoxvQtN_wU48g6gWk0MgJ",
+       "container_id": "18041485310703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "f4ed7c11fc10423db3e4b9a0bb49d1ab",
+      "request_id_logs": "f4ed7c11fc10423db3e4b9a0bb49d1ab",
+      "job_id": "1776b2471efd4b4ca8d32581cb4d807f",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/26/dgb-fahimi-china-dumping-investitionsoffensive-2026-12-26-b1530": {
    "tries": 11,
@@ -1610,7 +1726,65 @@
    "day": "2026-12-27",
    "ok": true,
    "at": "2026-12-27T14:15+00:00",
-   "request_id": "ede5407649464b22af6dd4d537f92a09"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-27T14:28:03.292Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 4204779,
+      "post_title": "German union chief Fahimi warns of Chinese dumping, calls for investment drive\n\nThe head of the DGB accused Berlin of lacking a plan to protect the EU single market. She wants investment instead of welfare cuts and joint-venture obligations for large foreign investors.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/dgb-fahimi-china-dumping-investitionsoffensive-2026-12-26-b1530\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "German union chief Fahimi warns of Chinese dumping, calls for investment drive\n\nThe head of the DGB accused Berlin of lacking a plan to protect the EU single market. She wants investment instead of welfare cuts and joint-venture obligations for large foreign investors.\n\nFull story: https://terraworldnews.com/en/news/2026/12/26/dgb-fahimi-china-dumping-investitionsoffensive-2026-12-26-b1530\n📷 Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.98,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "A8M2GAO49sb_BQ-UCn7Vd9t",
+       "container_id": "18041485427703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "ede5407649464b22af6dd4d537f92a09",
+      "request_id_logs": "ede5407649464b22af6dd4d537f92a09",
+      "job_id": "d935b89d178b4ebb82e06407b3224af3",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/26/bad-saarow-therme-schuesse-mordkommission-2026-12-26-b1830": {
    "tries": 3,
