@@ -210,6 +210,274 @@
      "en": "Beirut with Mount Lebanon in the background (archive image)"
     }
    }
+  },
+  {
+   "pos": 1,
+   "id": "afd-cleverreach-datenleck-mailverteiler-2026-12-27-b1100",
+   "s": "deutschland",
+   "hk": "bund",
+   "time": "11:00",
+   "src": [
+    {
+     "n": "Tagesspiegel/dpa (26.12.2026)",
+     "u": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-sicherheitslucke-bei-einem-versanddienstleister-afd-mailverteiler-moglicherweise-von-datenleck-betroffen-16453681.html"
+    },
+    {
+     "n": "Volksstimme/dpa (26.12.2026)",
+     "u": "https://www.volksstimme.de/panorama/afd-mailverteiler-moglicherweise-von-datenleck-betroffen-4379931"
+    },
+    {
+     "n": "dts/FinanzNachrichten (24.12.2026)",
+     "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70467537-hacker-angriff-bei-mail-versender-cleverreach-sorgt-fuer-unruhe-003.htm"
+    },
+    {
+     "n": "Retail-News (24.12.2026)",
+     "u": "https://retail-news.de/cleverreach-cyberangriff-kundendaten-betroffen/"
+    }
+   ],
+   "de": {
+    "t": "Datenleck bei Newsletter-Dienst CleverReach: AfD-Fraktion warnt vor Betrugsmails",
+    "d": "Nach einem Angriff auf den Versanddienst CleverReach könnten Unbekannte die Empfängerlisten der AfD-Bundestagsfraktion kennen. Auch andere Absender warnen vor gefälschten E-Mails.",
+    "body": [
+     "Der Hackerangriff auf den niedersächsischen E-Mail-Versanddienst CleverReach zieht weitere Kreise. Die AfD-Bundestagsfraktion hat Journalisten und andere Empfänger ihrer Pressemitteilungen und Newsletter informiert, dass deren E-Mail-Adressen möglicherweise in fremde Hände geraten sind. Nach Angaben der Fraktion könnten die Angreifer nun wissen, welche Adressen auf ihren Verteilern stehen. Sie warnte vor mehr Spam und gefälschten Nachrichten: „Seien Sie deshalb vorsichtig bei E-Mails, die nach Passwörtern, Bankdaten oder Geld fragen.“",
+     "CleverReach mit Sitz in Rastede bei Oldenburg spricht auf seiner Internetseite von einem Sicherheitsvorfall in der Nacht zum Dienstag, dem 22. Dezember. Unbefugte hätten eine bis dahin unbekannte Sicherheitslücke ausgenutzt und kurzzeitig Zugriff auf Teile der Systeme erhalten. Die Lücke sei geschlossen, teilte das Unternehmen mit. Es hat den Vorfall der Landesdatenschutzbehörde Niedersachsen gemeldet und beim Landeskriminalamt Niedersachsen Anzeige erstattet.",
+     "Betroffen sind nach Firmenangaben vor allem Daten der Kundenkonten: Benutzernamen, E-Mail- und Postadressen, Telefonnummern sowie Passwörter in Form nicht umkehrbarer Hashwerte, dazu technische Schlüssel für die Absenderprüfung (DKIM) und Verbindungen zu Shops und anderen Programmen. Bei einem Teil der Kunden könnten auch die Adressen der Newsletter-Empfänger betroffen sein. Kreditkarten-, PayPal- und SEPA-Daten seien nicht betroffen. Wie viele der nach eigenen Angaben rund 400.000 Kunden weltweit betroffen sind, hat CleverReach nicht mitgeteilt. Bereits an Heiligabend hatte etwa die Grünen-Fraktion im Landtag von Nordrhein-Westfalen ihre Leser gewarnt: „Wir empfehlen Ihnen daher, in nächster Zeit besonders aufmerksam mit E-Mails umzugehen.“",
+     "Das Unternehmen hat vorsorglich alle Zugangsschlüssel für angebundene Programme gelöscht. Kunden sollen ihr Passwort ändern, die Zwei-Faktor-Anmeldung einschalten, ihre Kontoeinstellungen prüfen und die DKIM-Schlüssel ihrer Absenderadressen erneuern. Der Versand war für einige Konten vorübergehend gestoppt und läuft inzwischen wieder.",
+     "Einordnung: CleverReach verschickt nach eigenen Angaben mehr als 300 Millionen E-Mails im Monat. Der Fall zeigt, wie ein einzelner Dienstleister zum Einfallstor für Betrüger werden kann: Wer weiß, welchen Newsletter jemand bezieht, kann täuschend echte Nachrichten im Namen dieses Absenders formulieren. Rechtlich bleiben die Absender verantwortlich; nach der Datenschutz-Grundverordnung müssen sie Datenpannen in der Regel binnen 72 Stunden der Aufsicht melden. Das gilt in Deutschland ebenso wie in Bulgarien. Für Leser in beiden Ländern heißt das: Bei Mails, die zu Zahlungen, Passwortänderungen oder dringenden Klicks auffordern, auch bei vertrauten Absendern die Adresse genau prüfen und im Zweifel direkt beim Absender nachfragen."
+    ]
+   },
+   "bg": {
+    "t": "Изтичане на данни при CleverReach: парламентарната група на АзГ (AfD) предупреждава",
+    "d": "След атака срещу германската платформа за имейл бюлетини CleverReach непознати може да знаят адресите от списъците на групата на АзГ (AfD) в Бундестага. Предупреждават и други податели.",
+    "body": [
+     "Хакерската атака срещу германската платформа за масово изпращане на имейли CleverReach засяга все повече организации. Парламентарната група на АзГ (AfD) в Бундестага уведоми журналисти и други получатели на своите прессъобщения и бюлетини, че имейл адресите им може да са попаднали в чужди ръце. Според групата нападателите вероятно вече знаят кои адреси фигурират в нейните списъци. Тя предупреди за повече спам и фалшиви съобщения и призова получателите да бъдат внимателни към писма, в които се искат пароли, банкови данни или пари.",
+     "CleverReach, със седалище в Растеде край Олденбург, съобщава на сайта си за инцидент със сигурността в нощта срещу вторник, 22 декември. Неупълномощени лица са използвали неизвестна дотогава уязвимост и за кратко са получили достъп до части от системите. Пробивът е затворен, заявява компанията. Тя е уведомила органа за защита на данните на провинция Долна Саксония и е подала сигнал до тамошната криминална полиция.",
+     "По данни на фирмата засегнати са най-вече данни от клиентските профили: потребителски имена, имейл и пощенски адреси, телефонни номера, пароли под формата на необратими хеш стойности, както и технически ключове за удостоверяване на подателя (DKIM) и връзки с онлайн магазини и други програми. При част от клиентите може да са засегнати и адресите на абонатите на бюлетините. Данни от кредитни карти, PayPal и SEPA не са изтекли. Колко от около 400 000 клиенти по света са засегнати, CleverReach не съобщава. Още на Бъдни вечер групата на Зелените в провинциалния парламент на Северен Рейн-Вестфалия предупреди своите читатели да бъдат особено внимателни с имейлите в следващите седмици.",
+     "Компанията е изтрила като предпазна мярка всички ключове за достъп на свързаните приложения. Клиентите трябва да сменят паролата си, да включат двуфакторното удостоверяване, да проверят настройките на профила си и да подновят DKIM ключовете на адресите си. Изпращането за някои профили беше временно спряно, но вече е възстановено.",
+     "Контекст: Според собствените си данни CleverReach изпраща над 300 милиона имейла месечно. Случаят показва как един-единствен доставчик може да се превърне във вратичка за измамници: който знае какви бюлетини получава даден човек, може да напише убедително писмо от името на съответния подател. Отговорността остава у подателите – според Общия регламент за защита на данните те по правило трябва да съобщят за пробив на надзорния орган в рамките на 72 часа. Това важи както в Германия, така и в България, където компетентна е Комисията за защита на личните данни. За читателите в двете страни съветът е ясен: при писма, които настояват за плащане, смяна на парола или спешно кликване, адресът на подателя трябва да се проверява внимателно дори при познати имена, а при съмнение – да се търси пряк контакт."
+    ]
+   },
+   "en": {
+    "t": "CleverReach data breach: AfD parliamentary group warns recipients of scam emails",
+    "d": "After an attack on German newsletter service CleverReach, unknown actors may know the mailing lists of the AfD's Bundestag group. Other senders are also warning of fake emails.",
+    "body": [
+     "The fallout from a cyberattack on German bulk email provider CleverReach is spreading. The AfD's parliamentary group in the Bundestag has told journalists and other recipients of its press releases and newsletters that their email addresses may have fallen into the wrong hands. According to the group, the attackers could now know which addresses are on its distribution lists. It warned of more spam and fake messages: \"So be careful with emails that ask for passwords, bank details or money.\"",
+     "CleverReach, based in Rastede near Oldenburg in Lower Saxony, says on its website that a security incident occurred in the night to Tuesday, Dec. 22. Unauthorized parties exploited a previously unknown vulnerability and briefly gained access to parts of its systems. The company said the gap has been closed. It reported the incident to Lower Saxony's data protection authority and filed a complaint with the state criminal police office.",
+     "According to the company, the data affected mainly relates to customer accounts: usernames, email and postal addresses, phone numbers and hashed passwords, as well as technical keys used to authenticate senders (DKIM) and links to online shops and other software. For some customers, newsletter recipients' addresses may also be affected. Credit card, PayPal and SEPA data were not affected. CleverReach has not said how many of its roughly 400,000 customers worldwide were hit. On Christmas Eve, the Greens' group in the North Rhine-Westphalia state parliament had already warned its readers: \"We therefore recommend that you be particularly careful with emails in the coming period.\"",
+     "As a precaution, the company deleted all access tokens for connected applications. Customers are being told to change their passwords, enable two-factor authentication, check their account settings and renew the DKIM keys for their sender addresses. Sending was paused for some accounts and has since resumed.",
+     "Context: CleverReach says it sends more than 300 million emails a month. The case shows how a single service provider can become a gateway for fraudsters: anyone who knows which newsletters a person subscribes to can craft convincing messages in that sender's name. Legal responsibility stays with the senders; under the EU's General Data Protection Regulation they generally have to report breaches to the regulator within 72 hours. That applies in Germany as much as in Bulgaria. For readers in both countries, the advice is to check the sender's address carefully on any email that urges a payment, a password change or an urgent click, even from familiar names, and to contact the sender directly if in doubt."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-27/afd-cleverreach-datenleck-mailverteiler-2026-12-27-b1100-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "bg": "Титулна графика TERRA WORLD NEWS",
+     "de": "Titelgrafik TERRA WORLD NEWS",
+     "en": "TERRA WORLD NEWS title graphic"
+    }
+   }
+  },
+  {
+   "pos": 2,
+   "id": "bulgarien-bogdanov-abkuehlung-wirtschaft-2027-2026-12-27-b1100",
+   "s": "bulgarien",
+   "hk": "wirtschaft",
+   "time": "11:00",
+   "src": [
+    {
+     "n": "Dir.bg Business (27.12.2026)",
+     "u": "https://business.dir.bg/ikonomika/lachezar-bogdanov-ohlazhdane-e-ochakvaneto-za-balgarskata-ikonomika-dogodina"
+    },
+    {
+     "n": "Novini247 (27.12.2026)",
+     "u": "https://novini247.com/novini/lachezar-bogdanov-ohlajdane-i-zabavyane-na-potreblenieto-ochakvat-balgarskata-ikonomika-dogodina_11501122.html"
+    }
+   ],
+   "de": {
+    "t": "Ökonom Bogdanow: Bulgariens Wirtschaft steht 2027 vor einer „Abkühlung“",
+    "d": "Nach einem Jahr mit EU-Spitzenwerten bei Konsum und Lohnwachstum erwartet der Chefökonom des Instituts für Marktwirtschaft eine Wende. Größtes Risiko für Haushalte sei der Arbeitsmarkt.",
+    "body": [
+     "Bulgariens Wirtschaft dürfte 2027 deutlich an Schwung verlieren. Das erwartet Latschezar Bogdanow, Chefökonom des Instituts für Marktwirtschaft (IME) in Sofia. „Wenn ich die Erwartungen für das kommende Jahr mit einem Wort beschreiben soll, dann lautet es ‚Abkühlung‘“, sagte er in einem am Sonntag veröffentlichten Interview mit dem Portal Dir.bg. Eine Krise sagt er ausdrücklich nicht voraus: „Wir sind nicht in einer Krise, aber das ist ein weiteres Beispiel dafür, dass sich der Trend umkehrt.“",
+     "Bogdanow verweist auf ein Jahr der Extreme. Bulgarien habe 2026 den höchsten realen Anstieg des Konsums in der EU verzeichnet und liege beim Wachstum der Durchschnittslöhne erneut auf Platz eins. Die Wirtschaft sei – wenn sich die Schätzungen bestätigen – um 2,5 bis 3 Prozent gewachsen. Zugleich dürfte das Haushaltsdefizit das höchste seit 30 Jahren sein. Beim Lohnwachstum sieht er bereits eine Wende: „Dieser Trend ändert sich jedoch.“ Die IT- und Outsourcing-Branche, die rund 20 Jahre ununterbrochen gewachsen sei, stagniere inzwischen.",
+     "Für 2027 rechnet der Ökonom mit einem deutlich strafferen Staatshaushalt und mit Banken, die die Kreditvergabe bremsen. Das werde den Immobilienmarkt und den Konsum beruhigen; der Zuwachs beim Verbrauch werde „viel geringer“ ausfallen. Eine Rezession schließt Bogdanow nicht aus, auch wenn niemand wisse, wie tief ein Rückgang ausfallen könnte. „Ich sage nicht, dass es unbedingt eine Krise geben wird – das wissen wir noch nicht. Aber die Richtung wird sich mit Sicherheit ändern.“ Als größtes Risiko für die Haushalte nennt er erste Signale einer Abkühlung auf dem Arbeitsmarkt.",
+     "Sinkt das Wachstum, sinken auch die Steuereinnahmen und das Defizit wächst. Daraus ergebe sich die politische Gefahr, „dass die Regierenden zu Steuererhöhungen greifen“, weil das einfacher erscheine als effizientere Ausgaben. Strukturell verweist Bogdanow darauf, dass die Bevölkerung im erwerbsfähigen Alter in rund 15 Jahren um etwa eine Million Menschen oder 20 Prozent geschrumpft sei, der öffentliche Sektor aber nicht. Als äußere Risiken nennt er die Lage am Golf und um die Straße von Hormus sowie den andauernden russischen Krieg gegen die Ukraine.",
+     "Einordnung: Bulgarien hat zum 1. Januar 2026 den Euro eingeführt; das erste Jahr in der Eurozone war von starkem Konsum und kräftigen Lohnzuwächsen geprägt, aber auch von hohen Staatsausgaben. Das IME gilt als marktliberaler Thinktank und mahnt seit Langem Reformen im öffentlichen Sektor an. Für Leser in Deutschland ist die Prognose aus zwei Gründen wichtig: Viele deutsche Unternehmen lassen in Bulgarien IT- und Serviceleistungen erbringen – stagniert diese Branche, betrifft das auch ihre Partner. Und für die zahlreichen Bulgaren in Deutschland, die über eine Rückkehr nachdenken, war der Lohnboom ein Argument, das nun schwächer werden könnte."
+    ]
+   },
+   "bg": {
+    "t": "Лъчезар Богданов: „Охлаждане“ очаква българската икономика през 2027 г.",
+    "d": "След година с рекорди в ЕС по потребление и ръст на заплатите главният икономист на ИПИ очаква обрат. Най-големият риск за домакинствата според него е пазарът на труда.",
+    "body": [
+     "Българската икономика вероятно ще загуби значително от инерцията си през 2027 г. Това очаква Лъчезар Богданов, главен икономист на Института за пазарна икономика (ИПИ). Ако трябва да опише очакванията за догодина с една дума, тя е „охлаждане“, каза той в интервю за Dir.bg, публикувано в неделя. Криза той изрично не прогнозира: „Не сме в криза, но това е още един пример за обръщане на тенденцията.“",
+     "Богданов припомня, че 2026 г. е година на крайности. България е отчела най-високия реален ръст на потреблението в ЕС и отново е първа по ръст на средната заплата. Икономиката е нараснала – ако оценките се потвърдят – с между 2,5 и 3 процента. В същото време бюджетният дефицит вероятно ще бъде най-високият за последните 30 години. При заплатите той вече вижда обрат: „Тази тенденция обаче се променя.“ Секторът на ИТ и аутсорсинга, който е растял около 20 години без прекъсване, вече стагнира.",
+     "За 2027 г. икономистът очаква доста по-стегнат бюджет и банки, които забавят кредитирането. Това ще охлади пазара на имоти и потреблението, чийто ръст ще бъде „много по-малък“. Рецесия Богданов не изключва, макар че никой не знае колко дълбоко би било евентуалното свиване. „Не казвам, че непременно ще има криза – това все още не знаем. Но посоката със сигурност ще се промени.“ Като най-голям риск за домакинствата той посочва първите сигнали за охлаждане на пазара на труда.",
+     "Ако растежът се забави, ще намалеят и приходите, а дефицитът ще се увеличи. Тогава според него съществува политически риск управляващите да посегнат към увеличаване на данъците, защото това изглежда по-лесно от по-ефективни разходи. Структурно Богданов обръща внимание, че населението в трудоспособна възраст е намаляло за около 15 години с около 1 милион души, или с 20 процента, докато публичният сектор не се е свил. Като външни рискове той посочва обстановката в Персийския залив и около Ормузкия проток, както и продължаващата война на Русия срещу Украйна.",
+     "Контекст: България въведе еврото от 1 януари 2026 г.; първата година в еврозоната премина под знака на силно потребление и бърз ръст на заплатите, но и на високи държавни разходи. ИПИ е пазарно ориентиран мозъчен тръст и от години настоява за реформи в публичния сектор. За читателите в Германия прогнозата е важна по две причини: много германски фирми възлагат ИТ и обслужващи услуги в България – ако секторът стагнира, това засяга и техните партньори. А за многото българи в Германия, които обмислят завръщане, бумът на заплатите беше аргумент, който сега може да отслабне."
+    ]
+   },
+   "en": {
+    "t": "Economist Bogdanov: Bulgaria's economy faces a \"cooling\" in 2027",
+    "d": "After a year of EU-leading consumption and wage growth, the chief economist of Sofia's Institute for Market Economics expects a turn. The labour market is the biggest risk for households, he says.",
+    "body": [
+     "Bulgaria's economy is likely to lose considerable momentum in 2027, according to Lachezar Bogdanov, chief economist at the Institute for Market Economics (IME) in Sofia. \"If I had to define expectations for next year in one word, it is 'cooling',\" he said in an interview with news portal Dir.bg published on Sunday. He stopped short of forecasting a crisis: \"We are not in a crisis, but this is one more example of the trend reversing.\"",
+     "Bogdanov described 2026 as a year of extremes. Bulgaria recorded the highest real growth in consumption in the EU and again ranked first for growth in average wages. The economy expanded by between 2.5% and 3%, if estimates are confirmed. At the same time, the budget deficit is likely to be the highest in 30 years. On wages, he already sees a shift: \"This trend, however, is changing.\" The IT and outsourcing sector, which grew without interruption for about 20 years, is now stagnating.",
+     "For 2027, the economist expects a considerably tighter state budget and banks slowing lending. That should calm the property market and consumption, whose growth will be \"much smaller.\" Bogdanov did not rule out a recession, though no one knows how deep any contraction might be. \"I'm not saying there will necessarily be a crisis; we don't know that yet. But the direction will certainly change.\" He named early signs of a cooling labour market as the biggest risk for households.",
+     "If growth slows, tax revenue falls and the deficit widens. That creates a political risk that the government reaches for tax increases, he said, because that looks easier than making spending more efficient. Structurally, Bogdanov noted that the working-age population has shrunk by about 1 million people, or 20%, over roughly 15 years, while the public sector has not. As external risks he cited the situation in the Gulf and around the Strait of Hormuz, as well as Russia's continuing war against Ukraine.",
+     "Context: Bulgaria adopted the euro on Jan. 1, 2026. Its first year in the eurozone was marked by strong consumption and rapid wage gains, but also by high public spending. The IME is a free-market think tank that has long called for public-sector reform. For readers in Germany the forecast matters for two reasons: many German companies source IT and business services from Bulgaria, so stagnation there affects their partners too. And for the many Bulgarians in Germany considering a return home, the wage boom was an argument that may now weaken."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-27/bulgarien-bogdanov-abkuehlung-wirtschaft-2027-2026-12-27-b1100-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "bg": "Титулна графика TERRA WORLD NEWS",
+     "de": "Titelgrafik TERRA WORLD NEWS",
+     "en": "TERRA WORLD NEWS title graphic"
+    }
+   }
+  },
+  {
+   "pos": 3,
+   "id": "tel-aviv-proteste-netanjahu-eisenkot-ayalon-2026-12-27-b1100",
+   "s": "welt",
+   "hk": "nahost",
+   "time": "11:00",
+   "src": [
+    {
+     "n": "Al Jazeera (26./27.12.2026)",
+     "u": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv"
+    },
+    {
+     "n": "ZDFheute/dpa (26.12.2026)",
+     "u": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html"
+    },
+    {
+     "n": "Times of Israel (26.12.2026)",
+     "u": "https://www.timesofisrael.com/liveblog-december-26-2026/"
+    },
+    {
+     "n": "3News (27.12.2026)",
+     "u": "https://3news.com/news/world/tel-aviv-protest-police-injured-ayalon-highway"
+    },
+    {
+     "n": "World Israel News (27.12.2026)",
+     "u": "https://worldisraelnews.com/123-injured-100-arrested-as-anti-eisenkot-protesters-shut-down-tel-aviv-highway/"
+    }
+   ],
+   "de": {
+    "t": "Tel Aviv: Ausschreitungen bei Protest gegen Regierung Eisenkot – 31 Polizisten verletzt",
+    "d": "Tausende folgten einem Aufruf von Oppositionsführer Netanjahu. Demonstranten blockierten stundenlang die Ayalon-Stadtautobahn. Die Polizei meldet 31 verletzte Beamte und 29 Festnahmen.",
+    "body": [
+     "Eine Kundgebung gegen die neue israelische Regierung von Ministerpräsident Gadi Eisenkot ist in der Nacht zum Sonntag in Tel Aviv in Gewalt umgeschlagen. Nach Polizeiangaben wurden 31 Beamte verletzt und 29 Verdächtige festgenommen. Tausende Menschen waren am Samstagabend einem Aufruf des früheren Regierungschefs und heutigen Oppositionsführers Benjamin Netanjahu gefolgt. Ein Teil der Demonstranten durchbrach Absperrungen und blockierte die Ayalon-Stadtautobahn, die wichtigste Verkehrsader der Stadt.",
+     "Nach Angaben des Portals World Israel News entzündeten Demonstranten Feuer auf der Fahrbahn und setzten ein Fahrzeug der Grenzpolizei in Brand; die Autobahn sei rund sieben Stunden gesperrt gewesen und erst kurz vor vier Uhr morgens wieder freigegeben worden. Das Portal nennt unter Berufung auf Rettungsdienste insgesamt 123 Verletzte, darunter 37 Polizisten, und spricht von rund 100 Festnahmen – deutlich mehr als die Polizei in ihrer Bilanz. Die Polizei war mit rund 2.000 Kräften im Einsatz. Berichtet wurde auch von anti-arabischen Sprechchören.",
+     "Netanjahu wandte sich per Video an die Menge. „Wir werden weiterkämpfen“, sagte er nach Angaben von Al Jazeera und forderte zugleich: „Erhebt gegen niemanden die Hand. Ruft nicht ‚Tod den Arabern‘.“ Auch die rechten Politiker Bezalel Smotrich und Itamar Ben-Gvir nahmen teil. Polizeichef Danny Levy rief die Öffentlichkeit zu Verantwortung und Zurückhaltung auf. Die Polizei erklärte, sie unterscheide klar zwischen friedlichen Demonstranten und Gesetzesbrechern. Eisenkot verteidigte nach dpa-Angaben das Demonstrationsrecht, sagte aber, die Regierung müsse legitimen Protest von „gefährlicher, falscher Hetze“ trennen.",
+     "Bereits eine Woche zuvor war es bei einer ähnlichen Kundgebung zu Zusammenstößen gekommen; damals wurden nach Polizeiangaben 43 Beamte verletzt und 45 Menschen festgenommen. Netanjahus Lager kündigte an, die Proteste fortzusetzen, bis die Regierung abgelöst sei.",
+     "Einordnung: Eisenkot, früherer Generalstabschef der Armee, ist seit dem 10. Dezember im Amt. Die Knesset billigte seine Regierung mit 58 zu 50 Stimmen; sie stützt sich auch auf arabische Parteien im Parlament – für Netanjahus Anhänger ein Hauptgrund der Ablehnung. Die Spaltung des Landes fällt in eine heikle Phase: Die Waffenruhe im Gazastreifen ist brüchig, im Libanon hat die Hisbollah gerade den Tod ihres Militärchefs bei einem israelischen Angriff bestätigt. Für Deutschland, einen der engsten Partner Israels, und für die EU – Bulgarien eingeschlossen – hängt viel davon ab, ob die neue Regierung innenpolitisch handlungsfähig bleibt – etwa bei der Absicherung der Waffenruhe in Gaza."
+    ]
+   },
+   "bg": {
+    "t": "Тел Авив: Безредици на протест срещу правителството на Айзенкот – 31 ранени полицаи",
+    "d": "Хиляди откликнаха на призив на опозиционния лидер Нетаняху. Протестиращи блокираха за часове магистрала „Аялон“. Полицията съобщава за 31 ранени служители и 29 задържани.",
+    "body": [
+     "Митинг срещу новото израелско правителство на премиера Гади Айзенкот прерасна в насилие в нощта срещу неделя в Тел Авив. По данни на полицията 31 служители са ранени, а 29 заподозрени са задържани. Хиляди души откликнаха в събота вечерта на призива на бившия премиер и настоящ опозиционен лидер Бенямин Нетаняху. Част от протестиращите пробиха заграждения и блокираха градската магистрала „Аялон“ – главната транспортна артерия на града.",
+     "Според портала World Israel News демонстранти са палили огньове на пътното платно и са подпалили автомобил на граничната полиция; магистралата е била затворена около седем часа и е отворена отново малко преди четири часа сутринта. Порталът цитира спешните служби, според които пострадалите са общо 123, сред тях 37 полицаи, и пише за около 100 задържани – значително повече от официалния полицейски баланс. Полицията е мобилизирала около 2000 служители. Съобщава се и за антиарабски скандирания.",
+     "Нетаняху се обърна към множеството чрез видео. „Ще продължим да се борим“, каза той според Al Jazeera, като в същото време призова: „Не вдигайте ръка срещу никого. Не скандирайте ‚Смърт за арабите‘.“ В протеста участваха и десните политици Бецалел Смотрич и Итамар Бен-Гвир. Шефът на полицията Дани Леви призова обществото към отговорност и сдържаност. Полицията заяви, че ясно разграничава мирните протестиращи от нарушителите на закона. Айзенкот защити правото на протест, но заяви, че правителството трябва да разграничава легитимния протест от „опасното, лъжливо подстрекателство“, съобщава dpa.",
+     "Още седмица по-рано подобен митинг завърши със сблъсъци; тогава по данни на полицията ранените служители бяха 43, а задържаните – 45. Лагерът на Нетаняху обяви, че протестите ще продължат, докато правителството не бъде сменено.",
+     "Контекст: Айзенкот, бивш началник на генералния щаб на армията, е на поста от 10 декември. Кнесетът одобри кабинета му с 58 на 50 гласа; той разчита и на арабски партии в парламента – за привържениците на Нетаняху това е основна причина за отхвърлянето му. Разделението в страната идва в деликатен момент: примирието в Ивицата Газа е крехко, а в Ливан „Хизбула“ току-що потвърди смъртта на военния си ръководител при израелски удар. За Германия, един от най-близките партньори на Израел, и за ЕС, включително България, от голямо значение е дали новото правителство ще запази способността си да действа, например при запазването на примирието в Газа."
+    ]
+   },
+   "en": {
+    "t": "Tel Aviv: Riots at protest against Eisenkot government leave 31 police officers hurt",
+    "d": "Thousands answered a call by opposition leader Netanyahu. Protesters blocked the Ayalon highway for hours. Police report 31 officers injured and 29 arrests.",
+    "body": [
+     "A rally against Israel's new government under Prime Minister Gadi Eisenkot turned violent in Tel Aviv overnight into Sunday. Police said 31 officers were injured and 29 suspects arrested. Thousands of people had answered a call on Saturday evening by former prime minister and current opposition leader Benjamin Netanyahu. Some protesters broke through barriers and blocked the Ayalon highway, the city's main traffic artery.",
+     "According to World Israel News, protesters lit fires on the road and set a Border Police vehicle alight; the highway was closed for about seven hours and reopened shortly before 4 a.m. Citing emergency services, the outlet put the total number of injured at 123, including 37 police officers, and reported around 100 arrests, far more than in the police tally. About 2,000 officers were deployed. Anti-Arab chants were also reported.",
+     "Netanyahu addressed the crowd by video. \"We will keep fighting,\" he said, according to Al Jazeera, while urging: \"Do not raise a hand against anyone. Do not chant 'Death to Arabs.'\" Far-right politicians Bezalel Smotrich and Itamar Ben-Gvir also took part. Police Commissioner Danny Levy called on the public to show responsibility and restraint. Police said they distinguish clearly between lawful protesters and lawbreakers. Eisenkot defended the right to protest but said the government must separate legitimate protest from \"dangerous, false incitement,\" dpa reported.",
+     "A similar rally a week earlier also ended in clashes, with 43 officers injured and 45 people arrested, according to police. Netanyahu's camp said the protests would continue until the government is gone.",
+     "Context: Eisenkot, a former military chief of staff, took office on Dec. 10. The Knesset approved his government by 58 votes to 50; it also relies on the support of Arab parties in parliament, a key reason for the opposition of Netanyahu's supporters. The country's divisions come at a delicate moment: the Gaza ceasefire is fragile, and in Lebanon Hezbollah has just confirmed that its military chief was killed in an Israeli strike. For Germany, one of Israel's closest partners, and for the EU, Bulgaria included, much depends on whether the new government can still act at home, for example in upholding the Gaza ceasefire."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-27/tel-aviv-proteste-netanjahu-eisenkot-ayalon-2026-12-27-b1100-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "bg": "Титулна графика TERRA WORLD NEWS",
+     "de": "Titelgrafik TERRA WORLD NEWS",
+     "en": "TERRA WORLD NEWS title graphic"
+    }
+   }
+  },
+  {
+   "pos": 4,
+   "id": "bulgarien-nimh-2026-kuehlstes-nassestes-jahr-2026-12-27-b1100",
+   "s": "bulgarien",
+   "hk": "regionen",
+   "time": "11:00",
+   "src": [
+    {
+     "n": "Sega (27.12.2026)",
+     "u": "https://www.segabg.com/hot/category-bulgaria/2026-e-nay-hladnata-i-duzhdovna-za-poslednite-5-godini"
+    },
+    {
+     "n": "Mediapool (27.12.2026)",
+     "u": "https://www.mediapool.bg/bulgaria/2026-e-nai-valezhna-ot-pet-godini-nasam/"
+    },
+    {
+     "n": "Petel.bg (23.12.2026)",
+     "u": "https://petel.bg/2026-godina-e-nay-dazhdovnata-ot-pet-godini-nasam--no-i-s-nay-tezhkite-sushi__683899"
+    }
+   ],
+   "de": {
+    "t": "Wetterbilanz: 2026 war Bulgariens kühlstes und nassestes Jahr seit fünf Jahren",
+    "d": "Das Wetterinstitut NIMH zieht Bilanz: knapp über dem Klimamittel, 1,5 Grad kühler als das Rekordjahr 2024 – mit Sturzfluten im Mai und August und einem sehr trockenen Sommer.",
+    "body": [
+     "Für Bulgarien geht das kühlste und zugleich niederschlagsreichste Jahr seit 2022 zu Ende. Das geht aus vorläufigen Daten des Nationalen Instituts für Meteorologie und Hydrologie (NIMH) hervor, über die bulgarische Medien am Sonntag berichteten. Ausgewertet sind die Messungen bis zum 20. Dezember. Kalt im eigentlichen Sinn war 2026 dennoch nicht: Die landesweite Durchschnittstemperatur lag rund 0,4 Grad über dem langjährigen Klimamittel – aber etwa 1,5 Grad unter dem Rekordjahr 2024.",
+     "Die Extremwerte des Jahres liegen fast 60 Grad auseinander. Am kältesten war es am 2. Dezember in Knescha mit minus 18,9 Grad, am heißesten am 21. August in Nowatschene im Bezirk Plewen mit plus 40,5 Grad. Winter, Sommer und Herbst fielen nach NIMH-Angaben etwa normal oder wärmer aus, der Frühling eher kühler. Spätfröste im Mai schädigten im Westen des Landes Kirschen, Pflaumen und Äpfel.",
+     "Beim Niederschlag lag das Jahr rund fünf Prozent über dem Mittel, am nassesten waren Januar, Februar und November. Der Sommer dagegen war mit einem Defizit von fast 30 Prozent deutlich zu trocken; zwei Flüsse, die Fakijska bei Sidarowo und die Retschiza bei Waksewo, fielen zeitweise trocken. Heftige Gewitter lösten mehrere Sturzfluten aus. Im Mai traf es vor allem Gabrowo, Weliko Tarnowo, Sewliewo und Apriltsi; dort wurde der Katastrophenfall ausgerufen, bei Sewliewo kam ein Mensch ums Leben. Am 24. August folgten Sturzfluten in Strumjani, Batak und Peschtera. Das Portal Petel.bg zählt für 2026 insgesamt 49 Hochwasser, nach 31 im Jahr 2025 und 16 im Jahr 2024. Wald- und Flächenbrände gab es dagegen deutlich weniger als im Vorjahr.",
+     "Die endgültigen Zahlen will das NIMH wie üblich in seinem hydrometeorologischen Jahresbulletin vorlegen, das traditionell Ende März erscheint.",
+     "Einordnung: Ein im Fünfjahresvergleich kühleres Jahr ist keine Entwarnung. Auch 2026 lag über dem Klimamittel, und die Bilanz zeigt ein deutliches Muster: lange Trockenphasen im Sommer, unterbrochen von kurzen, sehr heftigen Regenfällen, die kleine Flüsse in Gebirgsregionen binnen Stunden anschwellen lassen. Für Landwirte bedeutete das Frostschäden im Frühjahr und eine verspätete Herbstaussaat. Für Reisende aus Deutschland, die Bulgarien im Sommer besuchen, sind Hitze über 40 Grad und örtliche Unwetter längst Teil der Saison; Warnungen des NIMH und der Behörden sollten ernst genommen werden."
+    ]
+   },
+   "bg": {
+    "t": "НИМХ: 2026 г. е най-хладната и най-валежната година в България от пет години",
+    "d": "Метеоролозите правят равносметка: малко над климатичната норма, с 1,5 градуса по-хладно от рекордната 2024 г. – с поройни наводнения през май и август и много сухо лято.",
+    "body": [
+     "За България изтича най-хладната и същевременно най-валежната година от 2022 г. насам. Това показват предварителните данни на Националния институт по метеорология и хидрология (НИМХ), съобщени от българските медии в неделя. Обработени са измерванията до 20 декември. Студена в истинския смисъл на думата 2026 г. все пак не беше: средната температура за страната е с около 0,4 градуса над климатичната норма, но с приблизително 1,5 градуса по-ниска от рекордната 2024 г.",
+     "Крайните стойности за годината се разминават с почти 60 градуса. Най-студено е било на 2 декември в Кнежа – минус 18,9 градуса, а най-горещо на 21 август в Новачене, Плевенско – плюс 40,5 градуса. Зимата, лятото и есента по данни на НИМХ са били около и над нормата, пролетта – по-скоро по-хладна. Късните слани през май са нанесли щети на черешите, сливите и ябълките в Западна България.",
+     "Валежите за годината са с около пет процента над нормата, като най-валежни са били януари, февруари и ноември. Лятото обаче е било осезаемо сухо – с дефицит от близо 30 процента; две реки, Факийска край Зидарово и Речица край Ваксево, временно са пресъхнали. Силни гръмотевични бури предизвикаха няколко поройни наводнения. През май най-засегнати бяха Габрово, Велико Търново, Севлиево и Априлци, където беше обявено бедствено положение, а край Севлиево загина човек. На 24 август последваха наводнения в Струмяни, Батак и Пещера. Порталът Petel.bg отчита общо 49 наводнения през 2026 г. при 31 през 2025 г. и 16 през 2024 г. Горските и полските пожари пък са били значително по-малко от миналата година.",
+     "Окончателните данни НИМХ ще представи, както обикновено, в своя годишен хидрометеорологичен бюлетин, който традиционно излиза в края на март.",
+     "Контекст: По-хладна година в петгодишно сравнение не означава отбой. И 2026 г. е над климатичната норма, а равносметката показва ясен модел: дълги сухи периоди през лятото, прекъсвани от кратки, но много силни валежи, които за часове надуват малките реки в планинските райони. За земеделците това означаваше щети от слани през пролетта и закъсняла есенна сеитба. За туристите от Германия, които посещават България през лятото, жеги над 40 градуса и местни бури отдавна са част от сезона – предупрежденията на НИМХ и институциите трябва да се приемат сериозно."
+    ]
+   },
+   "en": {
+    "t": "Weather review: 2026 was Bulgaria's coolest and wettest year in five years",
+    "d": "The NIMH weather institute takes stock: slightly above the climate norm, 1.5 degrees cooler than record 2024, with flash floods in May and August and a very dry summer.",
+    "body": [
+     "Bulgaria is ending its coolest and at the same time wettest year since 2022, according to preliminary data from the National Institute of Meteorology and Hydrology (NIMH) reported by Bulgarian media on Sunday. The figures cover measurements up to Dec. 20. Even so, 2026 was not cold in any real sense: the national average temperature was about 0.4 degrees Celsius above the long-term climate norm, but roughly 1.5 degrees below record-warm 2024.",
+     "The year's extremes lie almost 60 degrees apart. The coldest reading was minus 18.9 degrees in Knezha on Dec. 2, the hottest plus 40.5 degrees in Novachene in the Pleven region on Aug. 21. Winter, summer and autumn were around or above normal, according to NIMH, while spring was on the cool side. Late frosts in May damaged cherries, plums and apples in western Bulgaria.",
+     "Precipitation came in about 5% above average, with January, February and November the wettest months. Summer, by contrast, was markedly dry, with a deficit of nearly 30%; two rivers, the Fakiyska near Zidarovo and the Rechitsa near Vaksevo, temporarily ran dry. Violent thunderstorms triggered several flash floods. In May the worst-hit areas were Gabrovo, Veliko Tarnovo, Sevlievo and Apriltsi, where a state of disaster was declared and one person died near Sevlievo. On Aug. 24, flash floods followed in Strumyani, Batak and Peshtera. News site Petel.bg counts 49 floods in 2026, up from 31 in 2025 and 16 in 2024. Forest and field fires, however, were significantly fewer than last year.",
+     "NIMH will present final figures, as usual, in its annual hydrometeorological bulletin, traditionally published at the end of March.",
+     "Context: A cooler year by five-year standards is no all-clear. 2026 was still above the climate norm, and the review shows a clear pattern: long dry spells in summer, interrupted by short but very heavy downpours that can swell small mountain rivers within hours. For farmers, that meant frost damage in spring and delayed autumn sowing. For German travellers visiting Bulgaria in summer, heat above 40 degrees and local storms have long been part of the season, and warnings from NIMH and the authorities should be taken seriously."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-27/bulgarien-nimh-2026-kuehlstes-nassestes-jahr-2026-12-27-b1100-tg.webp",
+    "w": 1200,
+    "h": 675,
+    "own": true,
+    "alt": {
+     "bg": "Титулна графика TERRA WORLD NEWS",
+     "de": "Titelgrafik TERRA WORLD NEWS",
+     "en": "TERRA WORLD NEWS title graphic"
+    }
+   }
   }
  ]
 }
