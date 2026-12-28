@@ -1949,149 +1949,100 @@
    "day": "2026-12-28",
    "ok": true,
    "at": "2026-12-28T10:55+00:00",
-   "request_id": "efed03bb680f4d6c8bb6c52dc1f3841e"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-28T11:06:48.654Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 3642079,
+      "post_title": "Greens move to put cross-party motion on AfD ban review before German parliament\n\nGermany's Greens will start preparing a cross-party motion in January that would let the Bundestag vote on reviewing a ban of the far-right AfD. Parliamentary leader Dröge calls it a matter of conscience.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/gruene-afd-verbot-gruppenantrag-2026-12-27-b0800\n📷 Rainer Lück 1RL.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Greens move to put cross-party motion on AfD ban review before German parliament\n\nGermany's Greens will start preparing a cross-party motion in January that would let the Bundestag vote on reviewing a ban of the far-right AfD. Parliamentary leader Dröge calls it a matter of conscience.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/gruene-afd-verbot-gruppenantrag-2026-12-27-b0800\n📷 Rainer Lück 1RL.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.61,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "AOW37dPKU_MhxlRdtqbBByE",
+       "container_id": "18041677805703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "efed03bb680f4d6c8bb6c52dc1f3841e",
+      "request_id_logs": "efed03bb680f4d6c8bb6c52dc1f3841e",
+      "job_id": "45dd8518660849e1881de1cf4c3d24cf",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/27/afd-cleverreach-datenleck-mailverteiler-2026-12-27-b1100": {
-   "tries": 7,
-   "retries": 7,
+   "tries": 8,
+   "retries": 8,
    "ig_day": "2026-12-28",
    "day": "2026-12-28",
    "ok": true,
-   "at": "2026-12-28T10:37+00:00",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T10:48:28.716Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
-      "error_signature": "def25aa1aff8f305",
-      "error_code": "platform_unavailable",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 4907633,
-      "post_title": "CleverReach data breach: AfD parliamentary group warns recipients of scam emails\n\nAfter an attack on German newsletter service CleverReach, unknown actors may know the mailing lists of the AfD's Bundestag group. Other senders are also warning of fake emails.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/afd-cleverreach-datenleck-mailverteiler-2026-12-27-b1100\n📷 Christian David / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "CleverReach data breach: AfD parliamentary group warns recipients of scam emails\n\nAfter an attack on German newsletter service CleverReach, unknown actors may know the mailing lists of the AfD's Bundestag group. Other senders are also warning of fake emails.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/afd-cleverreach-datenleck-mailverteiler-2026-12-27-b1100\n📷 Christian David / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 24.19,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "platform_error": {
-       "http_status": 400,
-       "code": -1,
-       "subcode": 2207085,
-       "step": "media_publish",
-       "type": "OAuthException",
-       "fbtrace_id": "AHK1S5alKdsju3qZAuVLv6z",
-       "container_id": "18041674310703777",
-       "message": "Fatal",
-       "is_transient": false
-      },
-      "request_id": "6bc1e48ab6104488b10233113de64f90",
-      "request_id_logs": "6bc1e48ab6104488b10233113de64f90",
-      "job_id": "28c70a5913c54384aa98ed68445ef054",
-      "request_total_platforms": 1
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "at": "2026-12-28T11:14+00:00",
+   "request_id": "346377d5f86749ff946cc468d0b51fc5"
   },
   "https://terraworldnews.com/en/news/2026/12/27/spritpreise-tankrabatt-ende-jahreswechsel-2026-12-27-b1530": {
-   "tries": 7,
-   "retries": 7,
+   "tries": 8,
+   "retries": 8,
    "ig_day": "2026-12-28",
    "day": "2026-12-28",
    "ok": true,
-   "at": "2026-12-28T10:37+00:00",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T10:49:02.849Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
-      "error_signature": "def25aa1aff8f305",
-      "error_code": "platform_unavailable",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 2017426,
-      "post_title": "Germany's fuel tax rebate ends: ADAC advises filling up by Wednesday\n\nThe relief of almost 17 cents a litre expires at New Year. Top economist Monika Schnitzer expects prices to rise “sharply”, while a new state price cap only takes effect on January 6.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/spritpreise-tankrabatt-ende-jahreswechsel-2026-12-27-b1530\n📷 PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "Germany's fuel tax rebate ends: ADAC advises filling up by Wednesday\n\nThe relief of almost 17 cents a litre expires at New Year. Top economist Monika Schnitzer expects prices to rise “sharply”, while a new state price cap only takes effect on January 6.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/spritpreise-tankrabatt-ende-jahreswechsel-2026-12-27-b1530\n📷 PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 25.91,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "platform_error": {
-       "http_status": 400,
-       "code": -1,
-       "subcode": 2207085,
-       "step": "media_publish",
-       "type": "OAuthException",
-       "fbtrace_id": "AeXETuFEwYwB3IH4UCZ3NMu",
-       "container_id": "18041674538703777",
-       "message": "Fatal",
-       "is_transient": false
-      },
-      "request_id": "af936e60789746a4b898e8ec0bb11a6d",
-      "request_id_logs": "af936e60789746a4b898e8ec0bb11a6d",
-      "job_id": "e6d32f862ee64f6b8beaae5077121a63",
-      "request_total_platforms": 1
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "at": "2026-12-28T11:14+00:00",
+   "request_id": "8cc977e94c61419492c7c7face189719"
   },
   "https://terraworldnews.com/en/news/2026/12/27/ext-fakie-skipiste-2026-12-27": {
+   "tries": 8,
+   "retries": 8,
+   "ig_day": "2026-12-28",
+   "day": "2026-12-28",
+   "ok": true,
+   "at": "2026-12-28T11:14+00:00",
+   "request_id": "ac53a1dacb824812b5fbb80e724f509c"
+  },
+  "https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27": {
    "tries": 7,
    "retries": 7,
    "ig_day": "2026-12-28",
    "day": "2026-12-28",
    "ok": true,
-   "at": "2026-12-28T10:37+00:00",
+   "at": "2026-12-28T10:55+00:00",
    "result": {
     "status": "completed",
     "results": [
@@ -2101,7 +2052,7 @@
       "platform": "instagram",
       "media_type": "video",
       "upload_timestamp": {
-       "$date": "2026-12-28T10:49:22.993Z"
+       "$date": "2026-12-28T11:07:09.095Z"
       },
       "success": false,
       "platform_post_id": null,
@@ -2110,9 +2061,9 @@
       "error_signature": "def25aa1aff8f305",
       "error_code": "platform_unavailable",
       "failure_stage": "platform_api",
-      "media_size_bytes": 1749649,
-      "post_title": "World record: riding fakie down a ski slope\n\nRed Bull shows a fakie world record: a trials rider rolls backwards all the way down a ski slope.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-fakie-skipiste-2026-12-27\n📷 Tam Tam from Shizuoka, JAPAN / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "World record: riding fakie down a ski slope\n\nRed Bull shows a fakie world record: a trials rider rolls backwards all the way down a ski slope.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-fakie-skipiste-2026-12-27\n📷 Tam Tam from Shizuoka, JAPAN / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "media_size_bytes": 2107315,
+      "post_title": "Santa Claus is skiing to town\n\nA festive GoPro Awards clip: Santa Claus makes his way into town on skis.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27\n📷 Norbert Aepli, Switzerland (noebu), color and contrast edit by Lucas / Wikimedia Commons, CC BY-SA 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Santa Claus is skiing to town\n\nA festive GoPro Awards clip: Santa Claus makes his way into town on skis.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27\n📷 Norbert Aepli, Switzerland (noebu), color and contrast edit by Lucas / Wikimedia Commons, CC BY-SA 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
       "is_async": true,
       "dashboard": false,
       "source": "api",
@@ -2136,14 +2087,14 @@
        "subcode": 2207085,
        "step": "media_publish",
        "type": "OAuthException",
-       "fbtrace_id": "AFi2FUBF3aTAqxuro5i6E23",
-       "container_id": "18041674775703777",
+       "fbtrace_id": "AIJMvY_kwH4JB8WWoFrmRdQ",
+       "container_id": "18041677829703777",
        "message": "Fatal",
        "is_transient": false
       },
-      "request_id": "3cb65af323b0419981b37caeabfd90ed",
-      "request_id_logs": "3cb65af323b0419981b37caeabfd90ed",
-      "job_id": "80eb2eb38f164f1aba3af0cfde9bec81",
+      "request_id": "aa018e3f071c41f8842c53ade65863ce",
+      "request_id_logs": "aa018e3f071c41f8842c53ade65863ce",
+      "job_id": "7da5595146f7482c8ad3d5a6bb58d88d",
       "request_total_platforms": 1
      }
     ]
@@ -2152,15 +2103,6 @@
     "instagram"
    ]
   },
-  "https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27": {
-   "tries": 7,
-   "retries": 7,
-   "ig_day": "2026-12-28",
-   "day": "2026-12-28",
-   "ok": true,
-   "at": "2026-12-28T10:55+00:00",
-   "request_id": "aa018e3f071c41f8842c53ade65863ce"
-  },
   "https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27": {
    "tries": 7,
    "retries": 7,
@@ -2168,7 +2110,65 @@
    "day": "2026-12-28",
    "ok": true,
    "at": "2026-12-28T10:55+00:00",
-   "request_id": "2d3ae16230154a0f98d07455e1e44d00"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-28T11:07:38.756Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 2778585,
+      "post_title": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon\n\nFamous overnight at 14, buying back her contract at 16: ARTE profiles Sophie Marceau, who shaped French cinema from teen comedy to Bond and her own films as director.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27\n📷 Back ache / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon\n\nFamous overnight at 14, buying back her contract at 16: ARTE profiles Sophie Marceau, who shaped French cinema from teen comedy to Bond and her own films as director.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27\n📷 Back ache / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 23.91,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "A0gOK9uKpVw3KRKB-9JLvhn",
+       "container_id": "18041677985703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "2d3ae16230154a0f98d07455e1e44d00",
+      "request_id_logs": "2d3ae16230154a0f98d07455e1e44d00",
+      "job_id": "c78395f130a545a783db999a34ef86f3",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   }
  },
  "photos": {
