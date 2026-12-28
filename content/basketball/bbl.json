@@ -8,7 +8,7 @@
   "tr": "easyCredit BBL (Almanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "tables": [
   {
    "name": {},
@@ -22,18 +22,18 @@
      "pa": 931
     },
     {
-     "team": "ROSTOCK SEAWOLVES",
-     "w": 9,
-     "l": 4,
-     "pf": 1178,
-     "pa": 1070
-    },
-    {
      "team": "MHP RIESEN Ludwigsburg",
      "w": 9,
      "l": 4,
      "pf": 1127,
      "pa": 1085
+    },
+    {
+     "team": "ROSTOCK SEAWOLVES",
+     "w": 9,
+     "l": 4,
+     "pf": 1178,
+     "pa": 1070
     },
     {
      "team": "VET-CONCEPT Gladiators Trier",
@@ -52,16 +52,9 @@
     {
      "team": "ALBA BERLIN",
      "w": 8,
-     "l": 5,
-     "pf": 1148,
-     "pa": 1116
-    },
-    {
-     "team": "BMA365 Bamberg Baskets",
-     "w": 7,
-     "l": 5,
-     "pf": 1051,
-     "pa": 1014
+     "l": 6,
+     "pf": 1239,
+     "pa": 1211
     },
     {
      "team": "SKYLINERS",
@@ -78,18 +71,11 @@
      "pa": 1089
     },
     {
-     "team": "NINERS Chemnitz",
-     "w": 6,
-     "l": 7,
-     "pf": 1167,
-     "pa": 1114
-    },
-    {
-     "team": "ratiopharm ulm",
-     "w": 6,
-     "l": 7,
-     "pf": 1083,
-     "pa": 1112
+     "team": "BMA365 Bamberg Baskets",
+     "w": 7,
+     "l": 6,
+     "pf": 1132,
+     "pa": 1110
     },
     {
      "team": "RASTA Vechta",
@@ -99,25 +85,32 @@
      "pa": 1185
     },
     {
-     "team": "Fitness First Würzburg Baskets",
-     "w": 4,
-     "l": 8,
-     "pf": 1005,
-     "pa": 1039
+     "team": "ratiopharm ulm",
+     "w": 6,
+     "l": 7,
+     "pf": 1083,
+     "pa": 1112
+    },
+    {
+     "team": "NINERS Chemnitz",
+     "w": 6,
+     "l": 7,
+     "pf": 1167,
+     "pa": 1114
     },
     {
      "team": "Veolia Towers Hamburg",
-     "w": 4,
+     "w": 5,
      "l": 8,
-     "pf": 1021,
-     "pa": 1108
+     "pf": 1116,
+     "pa": 1199
     },
     {
-     "team": "EWE Baskets Oldenburg",
-     "w": 4,
+     "team": "Fitness First Würzburg Baskets",
+     "w": 5,
      "l": 8,
-     "pf": 896,
-     "pa": 1030
+     "pf": 1101,
+     "pa": 1120
     },
     {
      "team": "Phoenix Hagen",
@@ -125,6 +118,13 @@
      "l": 9,
      "pf": 1098,
      "pa": 1188
+    },
+    {
+     "team": "EWE Baskets Oldenburg",
+     "w": 4,
+     "l": 9,
+     "pf": 979,
+     "pa": 1119
     },
     {
      "team": "Basketball Löwen Braunschweig",
@@ -135,51 +135,15 @@
     },
     {
      "team": "Science City Jena",
-     "w": 2,
+     "w": 3,
      "l": 10,
-     "pf": 907,
-     "pa": 1065
+     "pf": 996,
+     "pa": 1148
     }
    ]
   }
  ],
  "matches": [
-  {
-   "t1": "Telekom Baskets Bonn",
-   "t2": "SKYLINERS",
-   "date": "2026-12-20",
-   "ft": [
-    90,
-    86
-   ]
-  },
-  {
-   "t1": "Science City Jena",
-   "t2": "FC Bayern München Basketball",
-   "date": "2026-12-20",
-   "ft": [
-    65,
-    97
-   ]
-  },
-  {
-   "t1": "ALBA BERLIN",
-   "t2": "RASTA Vechta",
-   "date": "2026-12-20",
-   "ft": [
-    102,
-    88
-   ]
-  },
-  {
-   "t1": "Basketball Löwen Braunschweig",
-   "t2": "ratiopharm ulm",
-   "date": "2026-12-20",
-   "ft": [
-    64,
-    80
-   ]
-  },
   {
    "t1": "Phoenix Hagen",
    "t2": "FC Bayern München Basketball",
@@ -238,19 +202,28 @@
    "t1": "Veolia Towers Hamburg",
    "t2": "ALBA BERLIN",
    "date": "2026-12-27",
-   "time": "15:00"
+   "ft": [
+    95,
+    91
+   ]
   },
   {
    "t1": "Science City Jena",
    "t2": "EWE Baskets Oldenburg",
    "date": "2026-12-27",
-   "time": "16:30"
+   "ft": [
+    89,
+    83
+   ]
   },
   {
    "t1": "BMA365 Bamberg Baskets",
    "t2": "Fitness First Würzburg Baskets",
    "date": "2026-12-27",
-   "time": "18:00"
+   "ft": [
+    81,
+    96
+   ]
   },
   {
    "t1": "FC Bayern München Basketball",
@@ -293,20 +266,32 @@
    "t2": "ROSTOCK SEAWOLVES",
    "date": "2026-12-31",
    "time": "14:00"
+  },
+  {
+   "t1": "Veolia Towers Hamburg",
+   "t2": "BMA365 Bamberg Baskets",
+   "date": "2027-01-02",
+   "time": "18:30"
+  },
+  {
+   "t1": "Fitness First Würzburg Baskets",
+   "t2": "VET-CONCEPT Gladiators Trier",
+   "date": "2027-01-02",
+   "time": "18:30"
   }
  ],
  "src": [
   {
-   "n": "kicker – easyCredit BBL, 13. Spieltag 2026/27: Ergebnisse vom 26.12.2026 und Tabelle (abgerufen 27.12.2026)",
-   "u": "https://www.kicker.de/bbl/spieltag/2026-27/13"
+   "n": "Sportschau – BBL-Tabelle, 13. Spieltag 2026/27 (abgerufen 28.12.2026)",
+   "u": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-bbl/tabelle"
   },
   {
-   "n": "easyCredit BBL – Phoenix Hagen schlägt die Bayern 93:91 (26.12.2026)",
-   "u": "https://easycredit-bbl.de/de/n/news/2026/dezember/verspaetete-bescherung-am-zweiten-weihnachtstag-hagen-schlaegt-die-bayern-9391"
+   "n": "easyCredit BBL – Spielplan und Ergebnisse (Science City Jena vs EWE Baskets Oldenburg, 27.12.2026)",
+   "u": "https://www.easycredit-bbl.de/spiele/2006818"
   },
   {
-   "n": "Sportschau – BBL Spiele und Ergebnisse (Ansetzungen 27.12.2026)",
-   "u": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/spiele-und-ergebnisse"
+   "n": "basketball-world.news – Hamburg Towers gegen ALBA Berlin 95:91 (27.12.2026)",
+   "u": "https://www.basketball-world.news/spiel/hamburg-towers-gegen-alba-berlin-5254092/bericht"
   }
  ],
  "img": {

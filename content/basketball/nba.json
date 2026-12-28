@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "tables": [
   {
    "name": {
@@ -27,43 +27,43 @@
     },
     {
      "team": "Philadelphia 76ers",
-     "w": 20,
+     "w": 21,
      "l": 11
     },
     {
      "team": "Miami Heat",
      "w": 20,
-     "l": 11
-    },
-    {
-     "team": "Atlanta Hawks",
-     "w": 18,
      "l": 12
     },
     {
      "team": "Detroit Pistons",
+     "w": 19,
+     "l": 13
+    },
+    {
+     "team": "Atlanta Hawks",
      "w": 18,
      "l": 13
     },
     {
      "team": "Orlando Magic",
-     "w": 15,
+     "w": 17,
      "l": 14
     },
     {
      "team": "New York Knicks",
-     "w": 15,
+     "w": 16,
      "l": 16
     },
     {
      "team": "Cleveland Cavaliers",
-     "w": 14,
+     "w": 15,
      "l": 17
     },
     {
      "team": "Indiana Pacers",
      "w": 14,
-     "l": 17
+     "l": 18
     },
     {
      "team": "Chicago Bulls",
@@ -71,29 +71,29 @@
      "l": 18
     },
     {
+     "team": "Charlotte Hornets",
+     "w": 13,
+     "l": 18
+    },
+    {
      "team": "Toronto Raptors",
      "w": 12,
-     "l": 18
+     "l": 19
     },
     {
-     "team": "Charlotte Hornets",
-     "w": 12,
-     "l": 18
-    },
-    {
-     "team": "Washington Wizards",
+     "team": "Brooklyn Nets",
      "w": 12,
      "l": 20
     },
     {
-     "team": "Brooklyn Nets",
-     "w": 11,
-     "l": 19
+     "team": "Washington Wizards",
+     "w": 12,
+     "l": 21
     },
     {
      "team": "Milwaukee Bucks",
      "w": 5,
-     "l": 27
+     "l": 28
     }
    ]
   },
@@ -109,28 +109,28 @@
    "rows": [
     {
      "team": "San Antonio Spurs",
-     "w": 27,
+     "w": 28,
      "l": 6
     },
     {
      "team": "Los Angeles Lakers",
-     "w": 23,
+     "w": 24,
      "l": 8
     },
     {
      "team": "Houston Rockets",
      "w": 22,
-     "l": 8
+     "l": 9
+    },
+    {
+     "team": "Memphis Grizzlies",
+     "w": 22,
+     "l": 12
     },
     {
      "team": "Minnesota Timberwolves",
      "w": 21,
-     "l": 11
-    },
-    {
-     "team": "Memphis Grizzlies",
-     "w": 21,
-     "l": 11
+     "l": 12
     },
     {
      "team": "Dallas Mavericks",
@@ -139,18 +139,23 @@
     },
     {
      "team": "Denver Nuggets",
-     "w": 17,
+     "w": 18,
      "l": 12
+    },
+    {
+     "team": "Oklahoma City Thunder",
+     "w": 18,
+     "l": 14
     },
     {
      "team": "Portland Trail Blazers",
      "w": 17,
-     "l": 14
+     "l": 15
     },
     {
-     "team": "Oklahoma City Thunder",
-     "w": 17,
-     "l": 14
+     "team": "Golden State Warriors",
+     "w": 16,
+     "l": 16
     },
     {
      "team": "Phoenix Suns",
@@ -158,106 +163,29 @@
      "l": 16
     },
     {
-     "team": "Golden State Warriors",
-     "w": 15,
-     "l": 16
+     "team": "Utah Jazz",
+     "w": 9,
+     "l": 24
     },
     {
      "team": "New Orleans Pelicans",
      "w": 8,
-     "l": 24
-    },
-    {
-     "team": "Utah Jazz",
-     "w": 8,
-     "l": 24
+     "l": 25
     },
     {
      "team": "LA Clippers",
      "w": 6,
-     "l": 23
+     "l": 25
     },
     {
      "team": "Sacramento Kings",
      "w": 4,
-     "l": 25
+     "l": 26
     }
    ]
   }
  ],
  "matches": [
-  {
-   "t1": "New York Knicks",
-   "t2": "San Antonio Spurs",
-   "date": "2026-12-25",
-   "ft": [
-    91,
-    93
-   ]
-  },
-  {
-   "t1": "Boston Celtics",
-   "t2": "Miami Heat",
-   "date": "2026-12-25",
-   "ft": [
-    131,
-    85
-   ]
-  },
-  {
-   "t1": "Los Angeles Lakers",
-   "t2": "Philadelphia 76ers",
-   "date": "2026-12-25",
-   "ft": [
-    104,
-    126
-   ]
-  },
-  {
-   "t1": "Minnesota Timberwolves",
-   "t2": "Oklahoma City Thunder",
-   "date": "2026-12-25",
-   "ft": [
-    107,
-    114
-   ]
-  },
-  {
-   "t1": "Golden State Warriors",
-   "t2": "Denver Nuggets",
-   "date": "2026-12-25",
-   "ft": [
-    108,
-    116
-   ]
-  },
-  {
-   "t1": "Washington Wizards",
-   "t2": "Portland Trail Blazers",
-   "date": "2026-12-26",
-   "ft": [
-    123,
-    113
-   ]
-  },
-  {
-   "t1": "Atlanta Hawks",
-   "t2": "Charlotte Hornets",
-   "date": "2026-12-26",
-   "ft": [
-    107,
-    111
-   ]
-  },
-  {
-   "t1": "Utah Jazz",
-   "t2": "Indiana Pacers",
-   "date": "2026-12-26",
-   "ft": [
-    114,
-    118
-   ]
-  },
   {
    "t1": "Dallas Mavericks",
    "t2": "Phoenix Suns",
@@ -275,28 +203,116 @@
     106,
     115
    ]
+  },
+  {
+   "t1": "Houston Rockets",
+   "t2": "Oklahoma City Thunder",
+   "date": "2026-12-27",
+   "ft": [
+    102,
+    119
+   ]
+  },
+  {
+   "t1": "Miami Heat",
+   "t2": "Charlotte Hornets",
+   "date": "2026-12-27",
+   "ft": [
+    123,
+    129
+   ]
+  },
+  {
+   "t1": "New York Knicks",
+   "t2": "Brooklyn Nets",
+   "date": "2026-12-27",
+   "ft": [
+    115,
+    106
+   ]
+  },
+  {
+   "t1": "San Antonio Spurs",
+   "t2": "Atlanta Hawks",
+   "date": "2026-12-27",
+   "ft": [
+    132,
+    96
+   ]
+  },
+  {
+   "t1": "Detroit Pistons",
+   "t2": "Portland Trail Blazers",
+   "date": "2026-12-27",
+   "ft": [
+    104,
+    97
+   ]
+  },
+  {
+   "t1": "Cleveland Cavaliers",
+   "t2": "Washington Wizards",
+   "date": "2026-12-27",
+   "ft": [
+    123,
+    104
+   ]
+  },
+  {
+   "t1": "Denver Nuggets",
+   "t2": "Indiana Pacers",
+   "date": "2026-12-27",
+   "ft": [
+    125,
+    102
+   ]
+  },
+  {
+   "t1": "Golden State Warriors",
+   "t2": "Minnesota Timberwolves",
+   "date": "2026-12-27",
+   "ft": [
+    105,
+    104
+   ]
   }
  ],
  "src": [
   {
-   "n": "ESPN – NBA Standings (Stand 27.12.2026 früh, ergänzt um die Endergebnisse Mavericks–Suns und Bulls–Pistons)",
-   "u": "https://www.espn.com/nba/standings"
+   "n": "ESPN – NBA Standings (Stand 28.12.2026, 06:06 Uhr)",
+   "u": "https://www.espn.com/nba/table"
   },
   {
-   "n": "ESPN/AP – Wizards 123-113 Trail Blazers (26.12.2026)",
-   "u": "https://www.espn.com/nba/recap?gameId=401910187"
+   "n": "RealGM – NBA Scores 27.12.2026 (Thunder–Rockets)",
+   "u": "https://basketball.realgm.com/nba/scores"
   },
   {
-   "n": "StatMuse – Hornets 111-107 Hawks (26.12.2026)",
-   "u": "https://www.statmuse.com/nba/game/12-26-2026-cha-at-atl-79000"
+   "n": "Hoops Nightly – Hornets 129, Heat 123 (27.12.2026)",
+   "u": "https://hoopsnightly.com/video/2026-12-27-cha-at-mia"
   },
   {
-   "n": "CBS Texas/AP – Mavericks 117-109 Suns (26.12.2026)",
-   "u": "https://www.cbsnews.com/texas/news/cooper-flagg-dallas-mavericks-phoenix-suns-comeback-win-december-2026/"
+   "n": "Hoops Nightly – Nets 106, Knicks 115 (27.12.2026)",
+   "u": "https://hoopsnightly.com/video/2026-12-27-bkn-at-nyk"
   },
   {
-   "n": "NBA.com – Game Recap: Pistons 115, Bulls 106 (26.12.2026)",
-   "u": "https://www.nba.com/watch/video/game-recap-pistons-115-bulls-106-dec-26?plsrc=nba&collection=2026-27-game-recaps"
+   "n": "Hoops Nightly – Hawks 96, Spurs 132 (27.12.2026)",
+   "u": "https://hoopsnightly.com/video/2026-12-27-atl-at-sas"
+  },
+  {
+   "n": "Hoops Nightly – Trail Blazers 97, Pistons 104 (27.12.2026)",
+   "u": "https://hoopsnightly.com/video/2026-12-27-por-at-det"
+  },
+  {
+   "n": "Hoops Nightly – Wizards 104, Cavaliers 123 (27.12.2026)",
+   "u": "https://hoopsnightly.com/video/2026-12-27-was-at-cle"
+  },
+  {
+   "n": "Hoops Nightly – Pacers 102, Nuggets 125 (27.12.2026)",
+   "u": "https://hoopsnightly.com/video/2026-12-27-ind-at-den"
+  },
+  {
+   "n": "Legion Report – Warriors 105, Timberwolves 104 (27.12.2026)",
+   "u": "https://legionreport.com/timberwolves-vs-warriors-recap-december-27-2026/"
   }
  ],
  "img": {
