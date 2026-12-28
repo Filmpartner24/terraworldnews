@@ -1950,7 +1950,65 @@
    "day": "2026-12-28",
    "ok": true,
    "at": "2026-12-28T05:04+00:00",
-   "request_id": "982471588a534f559ed0a4c4861cc857"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-28T05:16:02.716Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 3607970,
+      "post_title": "Greens move to put cross-party motion on AfD ban review before German parliament\n\nGermany's Greens will start preparing a cross-party motion in January that would let the Bundestag vote on reviewing a ban of the far-right AfD. Parliamentary leader Dröge calls it a matter of conscience.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/gruene-afd-verbot-gruppenantrag-2026-12-27-b0800\n📷 Rainer Lück 1RL.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Greens move to put cross-party motion on AfD ban review before German parliament\n\nGermany's Greens will start preparing a cross-party motion in January that would let the Bundestag vote on reviewing a ban of the far-right AfD. Parliamentary leader Dröge calls it a matter of conscience.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/gruene-afd-verbot-gruppenantrag-2026-12-27-b0800\n📷 Rainer Lück 1RL.de / Wikimedia Commons, CC BY-SA 3.0 de\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.05,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "Ao9iO5M-SN2FK54YVDyhTmY",
+       "container_id": "18041619944703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "982471588a534f559ed0a4c4861cc857",
+      "request_id_logs": "982471588a534f559ed0a4c4861cc857",
+      "job_id": "76336aba6d2e43d4b04c6442c9cfc7ce",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/27/afd-cleverreach-datenleck-mailverteiler-2026-12-27-b1100": {
    "tries": 2,
@@ -1960,7 +2018,65 @@
    "day": "2026-12-28",
    "ok": true,
    "at": "2026-12-28T05:04+00:00",
-   "request_id": "e37060ee6c4c4f1cb8e87524fc279506"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-28T05:15:39.376Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 4718123,
+      "post_title": "CleverReach data breach: AfD parliamentary group warns recipients of scam emails\n\nAfter an attack on German newsletter service CleverReach, unknown actors may know the mailing lists of the AfD's Bundestag group. Other senders are also warning of fake emails.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/afd-cleverreach-datenleck-mailverteiler-2026-12-27-b1100\n📷 Christian David / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "CleverReach data breach: AfD parliamentary group warns recipients of scam emails\n\nAfter an attack on German newsletter service CleverReach, unknown actors may know the mailing lists of the AfD's Bundestag group. Other senders are also warning of fake emails.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/afd-cleverreach-datenleck-mailverteiler-2026-12-27-b1100\n📷 Christian David / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.01,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "AlRRmEbHrbdaQSzVr4q7fqA",
+       "container_id": "18041620001703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "e37060ee6c4c4f1cb8e87524fc279506",
+      "request_id_logs": "e37060ee6c4c4f1cb8e87524fc279506",
+      "job_id": "227db2e8a3704e28bd21a5d53ccee0e2",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/27/spritpreise-tankrabatt-ende-jahreswechsel-2026-12-27-b1530": {
    "tries": 2,
@@ -1970,7 +2086,65 @@
    "day": "2026-12-28",
    "ok": true,
    "at": "2026-12-28T05:04+00:00",
-   "request_id": "dc1458e502ed48929f394d1f2cb490f3"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-28T05:16:20.841Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 1890224,
+      "post_title": "Germany's fuel tax rebate ends: ADAC advises filling up by Wednesday\n\nThe relief of almost 17 cents a litre expires at New Year. Top economist Monika Schnitzer expects prices to rise “sharply”, while a new state price cap only takes effect on January 6.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/spritpreise-tankrabatt-ende-jahreswechsel-2026-12-27-b1530\n📷 PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "Germany's fuel tax rebate ends: ADAC advises filling up by Wednesday\n\nThe relief of almost 17 cents a litre expires at New Year. Top economist Monika Schnitzer expects prices to rise “sharply”, while a new state price cap only takes effect on January 6.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/spritpreise-tankrabatt-ende-jahreswechsel-2026-12-27-b1530\n📷 PantheraLeo1359531 / Wikimedia Commons, CC BY 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 22.75,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "AnE_o3OWdZtsqpM4_hJ5OLL",
+       "container_id": "18041620004703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "dc1458e502ed48929f394d1f2cb490f3",
+      "request_id_logs": "dc1458e502ed48929f394d1f2cb490f3",
+      "job_id": "7d9c682bd01b4d7387507aea6a1a32dd",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/27/ext-fakie-skipiste-2026-12-27": {
    "tries": 2,
@@ -1980,391 +2154,85 @@
    "day": "2026-12-28",
    "ok": true,
    "at": "2026-12-28T05:04+00:00",
-   "request_id": "124736fe1cf0417cb4b8b67a8770a329"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "instagram",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-28T05:16:25.008Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
+      "error_signature": "def25aa1aff8f305",
+      "error_code": "platform_unavailable",
+      "failure_stage": "platform_api",
+      "media_size_bytes": 1742633,
+      "post_title": "World record: riding fakie down a ski slope\n\nRed Bull shows a fakie world record: a trials rider rolls backwards all the way down a ski slope.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-fakie-skipiste-2026-12-27\n📷 Tam Tam from Shizuoka, JAPAN / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "post_caption": "World record: riding fakie down a ski slope\n\nRed Bull shows a fakie world record: a trials rider rolls backwards all the way down a ski slope.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-fakie-skipiste-2026-12-27\n📷 Tam Tam from Shizuoka, JAPAN / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "platform_error": {
+       "http_status": 400,
+       "code": -1,
+       "subcode": 2207085,
+       "step": "media_publish",
+       "type": "OAuthException",
+       "fbtrace_id": "A--uNMQuA4X681Zmi5F1Ukm",
+       "container_id": "18041620016703777",
+       "message": "Fatal",
+       "is_transient": false
+      },
+      "request_id": "124736fe1cf0417cb4b8b67a8770a329",
+      "request_id_logs": "124736fe1cf0417cb4b8b67a8770a329",
+      "job_id": "39596e53036344dd9fd8f7e4b9585411",
+      "request_total_platforms": 1
+     }
+    ]
+   },
+   "retry": [
+    "instagram"
+   ]
   },
   "https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27": {
-   "tries": 1,
+   "tries": 2,
    "yt_wait": true,
-   "retries": 1,
+   "retries": 2,
    "ig_day": "2026-12-28",
    "day": "2026-12-28",
    "ok": true,
-   "at": "2026-12-28T04:37+00:00",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "bluesky",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T04:38:22.687Z"
-      },
-      "success": true,
-      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5pcz7mrma2q",
-      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5pcz7mrma2q",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 2112608,
-      "post_title": "Santa Claus is skiing to town https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27 #news",
-      "post_caption": "Santa Claus is skiing to town https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27 #news",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 16.0,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "request_id": "4e166bc289d046ee9707f344c7dfb58c",
-      "request_id_logs": "4e166bc289d046ee9707f344c7dfb58c",
-      "job_id": "8b6fb83c30eb4d1a86e7f44938809da5",
-      "request_total_platforms": 4
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "x",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T04:38:30.040Z"
-      },
-      "success": true,
-      "platform_post_id": "2137407819062063302",
-      "post_url": "https://x.com/terraworldnews_/status/2137407819062063302",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 2112608,
-      "post_title": "Santa Claus is skiing to town https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27",
-      "post_caption": "Santa Claus is skiing to town\n\nA festive GoPro Awards clip: Santa Claus makes his way into town on skis.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27\n📷 Norbert Aepli, Switzerland (noebu), color and contrast edit by Lucas / Wikimedia Commons, CC BY-SA 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 16.0,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "warnings": [
-       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
-      ],
-      "request_id": "4e166bc289d046ee9707f344c7dfb58c",
-      "request_id_logs": "4e166bc289d046ee9707f344c7dfb58c",
-      "job_id": "8b6fb83c30eb4d1a86e7f44938809da5",
-      "request_total_platforms": 4
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "tiktok",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T04:39:05.405Z"
-      },
-      "success": true,
-      "platform_post_id": "7724209494439234855",
-      "post_url": "https://www.tiktok.com/@terraworldnews/video/7724209494439234855",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 2112608,
-      "post_title": "Santa Claus is skiing to town\n\nA festive GoPro Awards clip: Santa Claus makes his way into town on skis.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27\n📷 Norbert Aepli, Switzerland (noebu), color and contrast edit by Lucas / Wikimedia Commons, CC BY-SA 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 16.0,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "original_publish_id": "v_pub_url~v2.7724207989305083937",
-      "request_id": "4e166bc289d046ee9707f344c7dfb58c",
-      "request_id_logs": "4e166bc289d046ee9707f344c7dfb58c",
-      "job_id": "8b6fb83c30eb4d1a86e7f44938809da5",
-      "request_total_platforms": 4
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T04:49:23.881Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
-      "error_signature": "def25aa1aff8f305",
-      "error_code": "platform_unavailable",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 2112608,
-      "post_title": "Santa Claus is skiing to town\n\nA festive GoPro Awards clip: Santa Claus makes his way into town on skis.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27\n📷 Norbert Aepli, Switzerland (noebu), color and contrast edit by Lucas / Wikimedia Commons, CC BY-SA 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "Santa Claus is skiing to town\n\nA festive GoPro Awards clip: Santa Claus makes his way into town on skis.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/ext-santa-ski-2026-12-27\n📷 Norbert Aepli, Switzerland (noebu), color and contrast edit by Lucas / Wikimedia Commons, CC BY-SA 2.5\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 16.0,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "platform_error": {
-       "http_status": 400,
-       "code": -1,
-       "subcode": 2207085,
-       "step": "media_publish",
-       "type": "OAuthException",
-       "fbtrace_id": "A7lLIryfj9bzT2spss8zbT8",
-       "container_id": "18041615156703777",
-       "message": "Fatal",
-       "is_transient": false
-      },
-      "request_id": "4e166bc289d046ee9707f344c7dfb58c",
-      "request_id_logs": "4e166bc289d046ee9707f344c7dfb58c",
-      "job_id": "8b6fb83c30eb4d1a86e7f44938809da5",
-      "request_total_platforms": 4
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "at": "2026-12-28T06:44+00:00",
+   "request_id": "82a40f1db68f4ad9a3918e55bf5d7161"
   },
   "https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27": {
-   "tries": 1,
+   "tries": 2,
    "yt_wait": true,
-   "retries": 1,
+   "retries": 2,
    "ig_day": "2026-12-28",
    "day": "2026-12-28",
    "ok": true,
-   "at": "2026-12-28T04:37+00:00",
-   "result": {
-    "status": "completed",
-    "results": [
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "bluesky",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T04:38:54.947Z"
-      },
-      "success": true,
-      "platform_post_id": "at://did:plc:w3sohz7gakqjsikerutuza5f/app.bsky.feed.post/3n5pd26dmir2s",
-      "post_url": "https://bsky.app/profile/terraworldnews.bsky.social/post/3n5pd26dmir2s",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 2788278,
-      "post_title": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27 #news",
-      "post_caption": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27 #news",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 24.0,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "request_id": "77831f8f3cbb4890b2ba3ec44f32ba09",
-      "request_id_logs": "77831f8f3cbb4890b2ba3ec44f32ba09",
-      "job_id": "0b1f389517784747b84d1a1e6df94b6f",
-      "request_total_platforms": 4
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "x",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T04:38:58.175Z"
-      },
-      "success": true,
-      "platform_post_id": "2137407937068847417",
-      "post_url": "https://x.com/terraworldnews_/status/2137407937068847417",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 2788278,
-      "post_title": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27",
-      "post_caption": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon\n\nFamous overnight at 14, buying back her contract at 16: ARTE profiles Sophie Marceau, who shaped French cinema from teen comedy to Bond and her own films as director.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27\n📷 Back ache / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 24.0,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "warnings": [
-       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
-      ],
-      "request_id": "77831f8f3cbb4890b2ba3ec44f32ba09",
-      "request_id_logs": "77831f8f3cbb4890b2ba3ec44f32ba09",
-      "job_id": "0b1f389517784747b84d1a1e6df94b6f",
-      "request_total_platforms": 4
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "tiktok",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T04:39:33.093Z"
-      },
-      "success": true,
-      "platform_post_id": "7724209637670522145",
-      "post_url": "https://www.tiktok.com/@terraworldnews/video/7724209637670522145",
-      "error_message": null,
-      "error_signature": null,
-      "error_code": null,
-      "failure_stage": null,
-      "media_size_bytes": 2788278,
-      "post_title": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon\n\nFamous overnight at 14, buying back her contract at 16: ARTE profiles Sophie Marceau, who shaped French cinema from teen comedy to Bond and her own films as director.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27\n📷 Back ache / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 24.0,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "original_publish_id": "v_pub_url~v2.7724208411839121441",
-      "request_id": "77831f8f3cbb4890b2ba3ec44f32ba09",
-      "request_id_logs": "77831f8f3cbb4890b2ba3ec44f32ba09",
-      "job_id": "0b1f389517784747b84d1a1e6df94b6f",
-      "request_total_platforms": 4
-     },
-     {
-      "user_email": "media@terraworldnews.com",
-      "profile_username": "default",
-      "platform": "instagram",
-      "media_type": "video",
-      "upload_timestamp": {
-       "$date": "2026-12-28T04:49:23.998Z"
-      },
-      "success": false,
-      "platform_post_id": null,
-      "post_url": null,
-      "error_message": "Instagram had a temporary issue. We retried 5 times but it still failed. Please try again later. Last error: Instagram had an internal error on its side while processing or publishing the post (Meta subcode 2207085). Please wait and try again later.. Learn more: https://docs.upload-post.com/resources/common-errors#rate-limits.",
-      "error_signature": "def25aa1aff8f305",
-      "error_code": "platform_unavailable",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 2788278,
-      "post_title": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon\n\nFamous overnight at 14, buying back her contract at 16: ARTE profiles Sophie Marceau, who shaped French cinema from teen comedy to Bond and her own films as director.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27\n📷 Back ache / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "post_caption": "Documentary Night: Sophie Marceau – from “La Boum” teenager to independent film icon\n\nFamous overnight at 14, buying back her contract at 16: ARTE profiles Sophie Marceau, who shaped French cinema from teen comedy to Bond and her own films as director.\n\nFull story: https://terraworldnews.com/en/news/2026/12/27/film-doku-sophie-marceau-arte-2026-12-27\n📷 Back ache / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
-      "is_async": true,
-      "dashboard": false,
-      "source": "api",
-      "client": "sdk_python",
-      "client_version": null,
-      "video_was_transcoded": false,
-      "changes": [],
-      "prevalidation_metadata": {
-       "width": 1080,
-       "height": 1920,
-       "fps": 30.0,
-       "duration": 24.0,
-       "container": "mov,mp4,m4a,3gp,3g2,mj2",
-       "video_codec": "h264",
-       "audio_codec": "aac"
-      },
-      "target_linkedin_page_id": null,
-      "platform_error": {
-       "http_status": 400,
-       "code": -1,
-       "subcode": 2207085,
-       "step": "media_publish",
-       "type": "OAuthException",
-       "fbtrace_id": "AC_gPmbnFcWeUemYsbcZY3f",
-       "container_id": "18041615180703777",
-       "message": "Fatal",
-       "is_transient": false
-      },
-      "request_id": "77831f8f3cbb4890b2ba3ec44f32ba09",
-      "request_id_logs": "77831f8f3cbb4890b2ba3ec44f32ba09",
-      "job_id": "0b1f389517784747b84d1a1e6df94b6f",
-      "request_total_platforms": 4
-     }
-    ]
-   },
-   "retry": [
-    "instagram"
-   ]
+   "at": "2026-12-28T06:44+00:00",
+   "request_id": "3037f4d7ffa84abab0601cafbb2b39a6"
   }
  },
  "photos": {
