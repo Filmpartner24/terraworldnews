@@ -1857,7 +1857,10 @@
    "time": "14:00",
    "t1": "Coventry City FC",
    "t2": "Chelsea FC",
-   "ft": null
+   "ft": [
+    1,
+    3
+   ]
   },
   {
    "r": 17,
@@ -1865,7 +1868,10 @@
    "time": "16:30",
    "t1": "Manchester United FC",
    "t2": "Nottingham Forest FC",
-   "ft": null
+   "ft": [
+    2,
+    0
+   ]
   },
   {
    "r": 17,
@@ -1873,7 +1879,10 @@
    "time": "19:00",
    "t1": "Crystal Palace FC",
    "t2": "Arsenal FC",
-   "ft": null
+   "ft": [
+    1,
+    1
+   ]
   },
   {
    "r": 18,
@@ -4317,6 +4326,14 @@
   {
    "n": "Sky Sports: Arsenal 3-2 Man Utd (20.12.2026)",
    "u": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
+  },
+  {
+   "n": "Sky Sports: Crystal Palace 1-1 Arsenal (27.12.2026)",
+   "u": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606"
+  },
+  {
+   "n": "AP/KSAT: Man United 2-0 Forest, Coventry 1-3 Chelsea (27.12.2026)",
+   "u": "https://www.ksat.com/sports/2026/12/27/premier-league-man-united-off-the-bottom-after-beating-forest-joao-pedro-scores-3-in-chelsea-win/"
   }
  ]
 }
