@@ -8,7 +8,7 @@
   "tr": "easyCredit BBL (Almanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "tables": [
   {
    "name": {},
@@ -16,17 +16,10 @@
    "rows": [
     {
      "team": "FC Bayern München Basketball",
-     "w": 11,
+     "w": 12,
      "l": 2,
-     "pf": 1215,
-     "pa": 931
-    },
-    {
-     "team": "MHP RIESEN Ludwigsburg",
-     "w": 9,
-     "l": 4,
-     "pf": 1127,
-     "pa": 1085
+     "pf": 1311,
+     "pa": 1021
     },
     {
      "team": "ROSTOCK SEAWOLVES",
@@ -34,6 +27,13 @@
      "l": 4,
      "pf": 1178,
      "pa": 1070
+    },
+    {
+     "team": "MHP RIESEN Ludwigsburg",
+     "w": 9,
+     "l": 5,
+     "pf": 1217,
+     "pa": 1181
     },
     {
      "team": "VET-CONCEPT Gladiators Trier",
@@ -229,7 +229,10 @@
    "t1": "FC Bayern München Basketball",
    "t2": "MHP RIESEN Ludwigsburg",
    "date": "2026-12-28",
-   "time": "20:00"
+   "ft": [
+    96,
+    90
+   ]
   },
   {
    "t1": "VET-CONCEPT Gladiators Trier",
@@ -282,8 +285,12 @@
  ],
  "src": [
   {
-   "n": "Sportschau – BBL-Tabelle, 13. Spieltag 2026/27 (abgerufen 28.12.2026)",
-   "u": "https://www.sportschau.de/live-und-ergebnisse/die-finals/deutschland-bbl/tabelle"
+   "n": "easyCredit BBL – Tabelle (Stand 28.12.2026, 22:08 Uhr)",
+   "u": "https://www.easycredit-bbl.de/saison/tabelle"
+  },
+  {
+   "n": "FC Bayern Basketball – Spielbericht gegen MHP RIESEN Ludwigsburg, 96:90 (28.12.2026)",
+   "u": "https://fcbayern.com/basketball/de/news/spielberichte/2026-27/12/fc-bayern-basketball---mhp-riesen-ludwigsburg"
   },
   {
    "n": "easyCredit BBL – Spielplan und Ergebnisse (Science City Jena vs EWE Baskets Oldenburg, 27.12.2026)",
