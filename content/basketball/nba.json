@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "tables": [
   {
    "name": {
@@ -27,13 +27,18 @@
     },
     {
      "team": "Philadelphia 76ers",
-     "w": 21,
+     "w": 22,
      "l": 11
     },
     {
      "team": "Miami Heat",
      "w": 20,
-     "l": 12
+     "l": 13
+    },
+    {
+     "team": "Atlanta Hawks",
+     "w": 19,
+     "l": 13
     },
     {
      "team": "Detroit Pistons",
@@ -41,14 +46,9 @@
      "l": 13
     },
     {
-     "team": "Atlanta Hawks",
-     "w": 18,
-     "l": 13
-    },
-    {
      "team": "Orlando Magic",
      "w": 17,
-     "l": 14
+     "l": 15
     },
     {
      "team": "New York Knicks",
@@ -62,17 +62,12 @@
     },
     {
      "team": "Indiana Pacers",
-     "w": 14,
-     "l": 18
-    },
-    {
-     "team": "Chicago Bulls",
-     "w": 13,
+     "w": 15,
      "l": 18
     },
     {
      "team": "Charlotte Hornets",
-     "w": 13,
+     "w": 14,
      "l": 18
     },
     {
@@ -81,9 +76,14 @@
      "l": 19
     },
     {
+     "team": "Chicago Bulls",
+     "w": 13,
+     "l": 19
+    },
+    {
      "team": "Brooklyn Nets",
      "w": 12,
-     "l": 20
+     "l": 21
     },
     {
      "team": "Washington Wizards",
@@ -93,7 +93,7 @@
     {
      "team": "Milwaukee Bucks",
      "w": 5,
-     "l": 28
+     "l": 29
     }
    ]
   },
@@ -109,18 +109,18 @@
    "rows": [
     {
      "team": "San Antonio Spurs",
-     "w": 28,
+     "w": 29,
      "l": 6
     },
     {
      "team": "Los Angeles Lakers",
-     "w": 24,
+     "w": 25,
      "l": 8
     },
     {
      "team": "Houston Rockets",
      "w": 22,
-     "l": 9
+     "l": 10
     },
     {
      "team": "Minnesota Timberwolves",
@@ -128,14 +128,14 @@
      "l": 12
     },
     {
-     "team": "Memphis Grizzlies",
-     "w": 22,
-     "l": 12
+     "team": "Dallas Mavericks",
+     "w": 20,
+     "l": 11
     },
     {
-     "team": "Dallas Mavericks",
-     "w": 19,
-     "l": 11
+     "team": "Memphis Grizzlies",
+     "w": 22,
+     "l": 13
     },
     {
      "team": "Denver Nuggets",
@@ -144,12 +144,12 @@
     },
     {
      "team": "Oklahoma City Thunder",
-     "w": 18,
+     "w": 19,
      "l": 14
     },
     {
      "team": "Portland Trail Blazers",
-     "w": 17,
+     "w": 18,
      "l": 15
     },
     {
@@ -175,17 +175,35 @@
     {
      "team": "LA Clippers",
      "w": 6,
-     "l": 25
+     "l": 26
     },
     {
      "team": "Sacramento Kings",
      "w": 4,
-     "l": 26
+     "l": 27
     }
    ]
   }
  ],
  "matches": [
+  {
+   "t1": "Charlotte Hornets",
+   "t2": "Orlando Magic",
+   "date": "2026-12-29",
+   "ft": [
+    102,
+    79
+   ]
+  },
+  {
+   "t1": "Los Angeles Lakers",
+   "t2": "Houston Rockets",
+   "date": "2026-12-29",
+   "ft": [
+    131,
+    113
+   ]
+  },
   {
    "t1": "Toronto Raptors",
    "t2": "New Orleans Pelicans",
@@ -259,78 +277,6 @@
    ]
   },
   {
-   "t1": "New York Knicks",
-   "t2": "Brooklyn Nets",
-   "date": "2026-12-27",
-   "ft": [
-    115,
-    106
-   ]
-  },
-  {
-   "t1": "San Antonio Spurs",
-   "t2": "Atlanta Hawks",
-   "date": "2026-12-27",
-   "ft": [
-    132,
-    96
-   ]
-  },
-  {
-   "t1": "Atlanta Hawks",
-   "t2": "Chicago Bulls",
-   "date": "2026-12-30",
-   "time": "01:00"
-  },
-  {
-   "t1": "Charlotte Hornets",
-   "t2": "Orlando Magic",
-   "date": "2026-12-30",
-   "time": "01:00"
-  },
-  {
-   "t1": "Indiana Pacers",
-   "t2": "LA Clippers",
-   "date": "2026-12-30",
-   "time": "01:00"
-  },
-  {
-   "t1": "Dallas Mavericks",
-   "t2": "Miami Heat",
-   "date": "2026-12-30",
-   "time": "02:00"
-  },
-  {
-   "t1": "Memphis Grizzlies",
-   "t2": "San Antonio Spurs",
-   "date": "2026-12-30",
-   "time": "02:00"
-  },
-  {
-   "t1": "Oklahoma City Thunder",
-   "t2": "Milwaukee Bucks",
-   "date": "2026-12-30",
-   "time": "02:00"
-  },
-  {
-   "t1": "Portland Trail Blazers",
-   "t2": "Brooklyn Nets",
-   "date": "2026-12-30",
-   "time": "04:00"
-  },
-  {
-   "t1": "Sacramento Kings",
-   "t2": "Philadelphia 76ers",
-   "date": "2026-12-30",
-   "time": "04:00"
-  },
-  {
-   "t1": "Los Angeles Lakers",
-   "t2": "Houston Rockets",
-   "date": "2026-12-30",
-   "time": "04:30"
-  },
-  {
    "t1": "Detroit Pistons",
    "t2": "New Orleans Pelicans",
    "date": "2026-12-31",
@@ -339,12 +285,16 @@
  ],
  "src": [
   {
-   "n": "ESPN – NBA Standings (Stand 29.12.2026)",
-   "u": "https://www.espn.com/nba/standings"
+   "n": "ESPN – NBA Standings 2026-27 (Stand 30.12.2026)",
+   "u": "https://www.espn.com/nba/table"
   },
   {
-   "n": "ESPN – NBA Scoreboard 28.12.2026",
-   "u": "https://www.espn.com/nba/scoreboard/_/date/20261228"
+   "n": "TalkBasket – Naz Reid leads Hornets past Magic for fifth straight win (30.12.2026)",
+   "u": "https://www.talkbasket.net/237183-naz-reid-leads-hornets-past-magic-for-fifth-straight-win"
+  },
+  {
+   "n": "Yahoo Sports/LA Times – Luka Doncic scores 40 for 11th time this season in Lakers' victory over Rockets (30.12.2026)",
+   "u": "https://sports.yahoo.com/nba/articles/luka-doncic-scores-40-11th-062648835.html"
   },
   {
    "n": "ESPN – NBA Schedule 29./30.12.2026",

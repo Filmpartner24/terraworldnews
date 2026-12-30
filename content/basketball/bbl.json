@@ -8,7 +8,7 @@
   "tr": "easyCredit BBL (Almanya)"
  },
  "season": "2026/27",
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "tables": [
   {
    "name": {},
@@ -29,18 +29,18 @@
      "pa": 1070
     },
     {
+     "team": "VET-CONCEPT Gladiators Trier",
+     "w": 9,
+     "l": 4,
+     "pf": 1233,
+     "pa": 1126
+    },
+    {
      "team": "MHP RIESEN Ludwigsburg",
      "w": 9,
      "l": 5,
      "pf": 1217,
      "pa": 1181
-    },
-    {
-     "team": "VET-CONCEPT Gladiators Trier",
-     "w": 8,
-     "l": 4,
-     "pf": 1127,
-     "pa": 1042
     },
     {
      "team": "Telekom Baskets Bonn",
@@ -64,18 +64,18 @@
      "pa": 1015
     },
     {
-     "team": "SYNTAINICS MBC",
-     "w": 7,
-     "l": 6,
-     "pf": 1084,
-     "pa": 1089
-    },
-    {
      "team": "BMA365 Bamberg Baskets",
      "w": 7,
      "l": 6,
      "pf": 1132,
      "pa": 1110
+    },
+    {
+     "team": "SYNTAINICS MBC",
+     "w": 7,
+     "l": 7,
+     "pf": 1168,
+     "pa": 1195
     },
     {
      "team": "RASTA Vechta",
@@ -108,9 +108,9 @@
     {
      "team": "Fitness First Würzburg Baskets",
      "w": 5,
-     "l": 8,
-     "pf": 1101,
-     "pa": 1120
+     "l": 9,
+     "pf": 1184,
+     "pa": 1205
     },
     {
      "team": "Phoenix Hagen",
@@ -127,18 +127,18 @@
      "pa": 1119
     },
     {
+     "team": "Science City Jena",
+     "w": 4,
+     "l": 10,
+     "pf": 1081,
+     "pa": 1231
+    },
+    {
      "team": "Basketball Löwen Braunschweig",
      "w": 4,
      "l": 10,
      "pf": 1190,
      "pa": 1354
-    },
-    {
-     "team": "Science City Jena",
-     "w": 3,
-     "l": 10,
-     "pf": 996,
-     "pa": 1148
     }
    ]
   }
@@ -238,13 +238,19 @@
    "t1": "VET-CONCEPT Gladiators Trier",
    "t2": "SYNTAINICS MBC",
    "date": "2026-12-29",
-   "time": "18:30"
+   "ft": [
+    106,
+    84
+   ]
   },
   {
    "t1": "Fitness First Würzburg Baskets",
    "t2": "Science City Jena",
    "date": "2026-12-29",
-   "time": "20:00"
+   "ft": [
+    83,
+    85
+   ]
   },
   {
    "t1": "Basketball Löwen Braunschweig",
@@ -271,6 +277,12 @@
    "time": "14:00"
   },
   {
+   "t1": "FC Bayern München Basketball",
+   "t2": "ratiopharm ulm",
+   "date": "2027-01-02",
+   "time": "15:00"
+  },
+  {
    "t1": "Veolia Towers Hamburg",
    "t2": "BMA365 Bamberg Baskets",
    "date": "2027-01-02",
@@ -285,20 +297,24 @@
  ],
  "src": [
   {
-   "n": "easyCredit BBL – Tabelle (Stand 28.12.2026, 22:08 Uhr)",
+   "n": "easyCredit BBL – Tabelle (Stand 28.12.2026, 22:08 Uhr) und Spielplan (abgerufen 30.12.2026)",
    "u": "https://www.easycredit-bbl.de/saison/tabelle"
   },
   {
-   "n": "FC Bayern Basketball – Spielbericht gegen MHP RIESEN Ludwigsburg, 96:90 (28.12.2026)",
-   "u": "https://fcbayern.com/basketball/de/news/spielberichte/2026-27/12/fc-bayern-basketball---mhp-riesen-ludwigsburg"
+   "n": "easyCredit BBL – Aktuelle Spiele (abgerufen 30.12.2026)",
+   "u": "https://www.easycredit-bbl.de/saison/aktuelle-spiele"
   },
   {
-   "n": "easyCredit BBL – Spielplan und Ergebnisse (Science City Jena vs EWE Baskets Oldenburg, 27.12.2026)",
-   "u": "https://www.easycredit-bbl.de/spiele/2006818"
+   "n": "news.de – Gladiators Trier gegen SYNTAINICS MBC, Spielbericht 29.12.2026",
+   "u": "https://www.news.de/sport/860304070/vet-concept-gladiators-trier-syntainics-mbc-bbl-ergebnisse-2026-punkte-und-tabelle-spielbericht-zur-basketball-bundesliga-am-29-12-2026-in-trier/1/"
   },
   {
-   "n": "basketball-world.news – Hamburg Towers gegen ALBA Berlin 95:91 (27.12.2026)",
-   "u": "https://www.basketball-world.news/spiel/hamburg-towers-gegen-alba-berlin-5254092/bericht"
+   "n": "sport.de – Liveticker Gladiators Trier – SYNTAINICS MBC 106:84 (29.12.2026)",
+   "u": "https://www.sport.de/basketball/deutschland-bbl/ma12416011/vet-concept-gladiators-trier_syntainics-mbc/liveticker/"
+  },
+  {
+   "n": "basketball-world.news – Würzburg gegen Jena 83:85 (29.12.2026)",
+   "u": "https://www.basketball-world.news/spiel/wuerzburg-gegen-jena-2026-bbl-5254097/bericht"
   }
  ],
  "img": {
