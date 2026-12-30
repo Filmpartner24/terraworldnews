@@ -74,3 +74,4 @@ Themen mit aktuellem Anlass bevorzugen (neue Gesetze, Fristen, Preise, Saison). 
 - 2026-12-25 – Neues Tablet unterm Baum? BSI warnt vor Schadsoftware ab Werk – was in DE und BG hilft – Entwurf
 - 2026-12-28 – Frühstartrente ab Januar: 10 Euro im Monat – auch für bulgarische Kinder in Deutschland – Entwurf
 - 2026-12-29 – Heizungstausch: Ab Februar weniger Zuschuss in DE – Bulgariens Städte tauschen Öfen gratis – Entwurf
+- 2026-12-30 – Überstunden 2027: Steuerfrei wird nichts – was in Deutschland und Bulgarien gilt – Entwurf
