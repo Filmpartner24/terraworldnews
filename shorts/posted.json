@@ -2941,33 +2941,144 @@
   },
   "https://terraworldnews.com/en/news/2026/12/29/deutschland-leverkusen-ermittlungen-2026-12-29-b1830": {
    "tries": 3,
-   "retries": 4,
+   "retries": 5,
    "ig_day": "2026-12-30",
    "day": "2026-12-30",
    "ok": true,
    "at": "2026-12-30T09:41+00:00",
    "later": [],
-   "request_id": "a2725b8ee6d84b4f8941118fc1e90f37"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-30T09:42:12.263Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-30 10:17 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
+      "error_signature": "4ffc089ea77257fb",
+      "error_code": "account_restricted",
+      "failure_stage": "precheck",
+      "media_size_bytes": 2683769,
+      "post_title": "Leverkusen building collapse: Prosecutors investigate resident as third body recovered",
+      "post_caption": "Leverkusen building collapse: Prosecutors investigate resident as third body recovered\n\nProsecutors and police in Cologne are investigating a 56-year-old resident after an apartment building collapsed in Leverkusen. He is presumed innocent. Rescuers recovered a third body on Tuesday evening.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/deutschland-leverkusen-ermittlungen-2026-12-29-b1830\n📷 A.Savin / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "a2725b8ee6d84b4f8941118fc1e90f37",
+      "request_id_logs": "a2725b8ee6d84b4f8941118fc1e90f37",
+      "request_total_platforms": 1,
+      "precheck_repeat": true
+     }
+    ]
+   },
+   "yt_wait": true
   },
   "https://terraworldnews.com/en/news/2026/12/29/rory-gallagher-rockpalast-koeln-1976-2026-12-29": {
    "tries": 3,
-   "retries": 4,
+   "retries": 5,
    "ig_day": "2026-12-30",
    "later": [],
    "day": "2026-12-30",
    "ok": true,
    "at": "2026-12-30T09:41+00:00",
-   "request_id": "59de7e19d64b4d34946d533dbbff709e"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-30T09:43:01.135Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-30 10:17 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
+      "error_signature": "4ffc089ea77257fb",
+      "error_code": "account_restricted",
+      "failure_stage": "precheck",
+      "media_size_bytes": 5262412,
+      "post_title": "Rory Gallagher at Rockpalast 1976: the Irishman's first show in Cologne's Studio L",
+      "post_caption": "Rory Gallagher at Rockpalast 1976: the Irishman's first show in Cologne's Studio L\n\nOn 6 October 1976 Rory Gallagher played Rockpalast for the first time – first alone on acoustic guitar, then with his band. WDR has the full concert online.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/rory-gallagher-rockpalast-koeln-1976-2026-12-29\n📷 Heinrich Klaffs / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "59de7e19d64b4d34946d533dbbff709e",
+      "request_id_logs": "59de7e19d64b4d34946d533dbbff709e",
+      "request_total_platforms": 1,
+      "precheck_repeat": true
+     }
+    ]
+   },
+   "yt_wait": true
   },
   "https://terraworldnews.com/en/news/2026/12/29/moody-blues-legend-of-a-mind-ina-ray-thomas-2026-12-29": {
    "tries": 3,
-   "retries": 4,
+   "retries": 5,
    "later": [],
    "ig_day": "2026-12-30",
    "day": "2026-12-30",
    "ok": true,
    "at": "2026-12-30T09:41+00:00",
-   "request_id": "86b05f590852471d89dc575bc892d749"
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-30T09:43:33.199Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-30 10:17 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
+      "error_signature": "4ffc089ea77257fb",
+      "error_code": "account_restricted",
+      "failure_stage": "precheck",
+      "media_size_bytes": 2489980,
+      "post_title": "Ray Thomas would be 85: the Moody Blues' \"Legend of a Mind\" live on French TV",
+      "post_caption": "Ray Thomas would be 85: the Moody Blues' \"Legend of a Mind\" live on French TV\n\nThe Moody Blues' flautist was born 85 years ago today. The INA archive shows the band playing his song about Timothy Leary – long flute solo included.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/moody-blues-legend-of-a-mind-ina-ray-thomas-2026-12-29\n📷 Anefo / Nationaal Archief / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "86b05f590852471d89dc575bc892d749",
+      "request_id_logs": "86b05f590852471d89dc575bc892d749",
+      "request_total_platforms": 1,
+      "precheck_repeat": true
+     }
+    ]
+   },
+   "yt_wait": true
   }
  },
  "photos": {
