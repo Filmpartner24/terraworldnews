@@ -3213,6 +3213,24 @@ STATIC_DAYS = 5      # (Nedy 08.11.2026: 10 → 5, damit ES/TR unter die Cloudfl
 ARCH_BUCKETS = 8
 STATIC_ARTS = []     # (datum, sprache, slug, datei) aller als Einzeldatei geschriebenen Artikel – für trim_static()
 STATIC_FROM = '0000-00-00'
+def arch_spool_dir(): return OUT.rstrip('/\\') + '-archspool'   # Zwischenablage auf der Platte, wird nicht veröffentlicht
+def arch_put(key, slug, html):
+    """Speicher sparen (Nedy 30.12.2026): Der Bau hielt alle Archiv-Artikel als fertiges HTML im Arbeitsspeicher (über 15 GB),
+    der GitHub-Runner wurde deshalb abgeschossen. Jetzt wird jeder Archiv-Artikel sofort als JSON-Zeile auf die Platte geschrieben
+    und erst am Ende Bündel für Bündel zusammengesetzt – Ergebnis identisch."""
+    fp = ARCH.get(key)
+    if fp is None:
+        fp = os.path.join(arch_spool_dir(), f'{len(ARCH)}.jsonl')
+        ARCH[key] = fp
+    with open(fp, 'a', encoding='utf-8') as fh:
+        fh.write(json.dumps([slug, html], ensure_ascii=False) + '\n')
+def arch_pages(fp):
+    pages = {}
+    with open(fp, encoding='utf-8') as fh:
+        for line in fh:
+            slug, html = json.loads(line)
+            pages[slug] = html
+    return pages
 def arch_bucket(slug):
     h = 2166136261
     for b in slug.encode('utf-8'):
@@ -3285,6 +3303,8 @@ def build():
     STATIC_FROM = (_dt.date.fromisoformat(latest['date']) - _dt.timedelta(days=STATIC_DAYS - 1)).isoformat()
     STATIC_FROM_X = (_dt.date.fromisoformat(latest['date']) - _dt.timedelta(days=lang_extra.static_days(STATIC_DAYS) - 1)).isoformat()   # Türkisch/Spanisch: kürzer statisch (Dateigrenze Cloudflare)
     ARCH.clear()
+    shutil.rmtree(arch_spool_dir(), ignore_errors=True)
+    os.makedirs(arch_spool_dir(), exist_ok=True)
     STATIC_ARTS.clear()
     urls = []  # (url, alternates, lastmod)
     def write(path, content):
@@ -3782,7 +3802,7 @@ def build():
             if _thin: extra += '<meta name="robots" content="noindex, follow">'
             _html = page(l, act, f'{T["t"]} | TWN', T['d'], art_url(it, l), body, aalts, ld, og_type='article', issue=latest.get('issue', 1), date=it['date'], extra_head=extra, og_img=(it['img']['f'] if it.get('img') else None))
             if it['date'] >= (STATIC_FROM_X if l in lang_extra.EXTRA else STATIC_FROM): STATIC_ARTS.append((it['date'], l, it['id'], write(art_url(it, l), _html)))
-            else: ARCH.setdefault((l, it['date'], arch_bucket(it['id'])), {})[it['id']] = _html
+            else: arch_put((l, it['date'], arch_bucket(it['id'])), it['id'], _html)
             if not _thin: urls.append((art_url(it, l), aalts, it['date']))
         # ---- legal
         for k in ('about', 'imprint', 'privacy', 'principles'):
@@ -3892,10 +3912,13 @@ def build():
         f'<link rel="canonical" href="{SITE}/en/">{_root_alts}<meta http-equiv="refresh" content="0; url=/en/"></head>'
         '<body><p><a href="/en/">English</a> · <a href="/de/">Deutsch</a> · <a href="/bg/">Български</a> · <a href="/es/">Español</a> · <a href="/tr/">Türkçe</a></p></body></html>')
     # ---- archive bundles for older articles
-    for (al, ad, ab), pages in ARCH.items():
+    for (al, ad, ab), spool in ARCH.items():
+        pages = arch_pages(spool)
         fp = os.path.join(OUT, '_arch', al, ad, f'{ab}.json')
         os.makedirs(os.path.dirname(fp), exist_ok=True)
         open(fp, 'w', encoding='utf-8').write(json.dumps(pages, ensure_ascii=False, separators=(',', ':')))
+        del pages
+    shutil.rmtree(arch_spool_dir(), ignore_errors=True)
     # ---- sitemaps
     # Sitemap in Teilen (06.11.2026): eine einzige sitemap.xml überschritt die Cloudflare-Grenze von 25 MiB pro Datei
     # und ließ alle Veröffentlichungen scheitern. Jetzt sitemap.xml = Sitemap-Index + sitemap-1.xml, sitemap-2.xml … (je 4.000 URLs).
