@@ -2845,13 +2845,33 @@
    }
   },
   "https://terraworldnews.com/en/news/2026/12/29/deutschland-gkv-sparpaket-termine-2026-12-29-b1100": {
-   "tries": 2,
-   "retries": 3,
+   "tries": 3,
+   "retries": 4,
    "ig_day": "2026-12-30",
    "fb_day": "2026-12-30",
    "day": "2026-12-30",
    "ok": true,
-   "at": "2026-12-30T08:15+00:00",
+   "at": "2026-12-30T09:17+00:00",
+   "later": [],
+   "request_id": "64db4e54a2b944368f5ac47aece5282a"
+  },
+  "https://terraworldnews.com/en/news/2026/12/29/deutschland-bsw-kujat-bundespraesident-2026-12-29-b1530": {
+   "tries": 3,
+   "retries": 4,
+   "ig_day": "2026-12-30",
+   "day": "2026-12-30",
+   "ok": true,
+   "at": "2026-12-30T09:17+00:00",
+   "later": [],
+   "request_id": "3d0b522f81bf40338104b448ae281b21"
+  },
+  "https://terraworldnews.com/en/news/2026/12/29/deutschland-leverkusen-ermittlungen-2026-12-29-b1830": {
+   "tries": 2,
+   "retries": 3,
+   "ig_day": "2026-12-30",
+   "day": "2026-12-30",
+   "ok": true,
+   "at": "2026-12-30T08:47+00:00",
    "later": [],
    "result": {
     "status": "completed",
@@ -2862,18 +2882,97 @@
       "platform": "youtube",
       "media_type": "video",
       "upload_timestamp": {
-       "$date": "2026-12-30T08:17:43.199Z"
+       "$date": "2026-12-30T08:47:49.176Z"
       },
       "success": false,
       "platform_post_id": null,
       "post_url": null,
-      "error_message": "This YouTube channel has reached the number of videos it may upload. The limit is set by YouTube per channel and counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time. This post is not retried automatically. Reduce how many posts you schedule to this channel per day. If this issue persists, please contact support at info@upload-post.com. Learn more: https://docs.upload-post.com/resources/common-errors.",
-      "error_signature": "ae45284bccfc5e2e",
-      "error_code": "youtube_channel_daily_limit",
-      "failure_stage": "platform_api",
-      "media_size_bytes": 3767406,
-      "post_title": "German doctors expect fewer appointments from January as savings package bites",
-      "post_caption": "German doctors expect fewer appointments from January as savings package bites\n\nFee curbs from Germany's health insurance savings package take effect in January. KBV chief Andreas Gassen expects fewer appointments at some practices; the ministry says it is limiting increases, not cutting.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/deutschland-gkv-sparpaket-termine-2026-12-29-b1100\n📷 Kurt Kaiser / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-30 10:17 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
+      "error_signature": "4ffc089ea77257fb",
+      "error_code": "account_restricted",
+      "failure_stage": "precheck",
+      "media_size_bytes": 2601612,
+      "post_title": "Leverkusen building collapse: Prosecutors investigate resident as third body recovered",
+      "post_caption": "Leverkusen building collapse: Prosecutors investigate resident as third body recovered\n\nProsecutors and police in Cologne are investigating a 56-year-old resident after an apartment building collapsed in Leverkusen. He is presumed innocent. Rescuers recovered a third body on Tuesday evening.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/deutschland-leverkusen-ermittlungen-2026-12-29-b1830\n📷 A.Savin / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "5cfb26ed0da94a53837aacafac5648d5",
+      "request_id_logs": "5cfb26ed0da94a53837aacafac5648d5",
+      "request_total_platforms": 1,
+      "precheck_repeat": true
+     }
+    ]
+   },
+   "yt_wait": true
+  },
+  "https://terraworldnews.com/en/news/2026/12/29/rory-gallagher-rockpalast-koeln-1976-2026-12-29": {
+   "tries": 2,
+   "retries": 3,
+   "ig_day": "2026-12-30",
+   "later": [],
+   "day": "2026-12-30",
+   "ok": true,
+   "at": "2026-12-30T08:47+00:00",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-30T08:48:16.872Z"
+      },
+      "success": false,
+      "platform_post_id": null,
+      "post_url": null,
+      "error_message": "YouTube reports that @terraworldnews has reached the number of videos it may upload (a per-channel limit set by YouTube that counts roughly the last 24 hours: it frees up as older uploads leave that window, not at a fixed time). Upload-Post is not sending videos to this channel until 2026-12-30 10:17 UTC. That is when this pause ends, not when YouTube lifts its limit, and this post is not retried automatically: send or reschedule it again. Nothing is wrong with the connection.",
+      "error_signature": "4ffc089ea77257fb",
+      "error_code": "account_restricted",
+      "failure_stage": "precheck",
+      "media_size_bytes": 5205453,
+      "post_title": "Rory Gallagher at Rockpalast 1976: the Irishman's first show in Cologne's Studio L",
+      "post_caption": "Rory Gallagher at Rockpalast 1976: the Irishman's first show in Cologne's Studio L\n\nOn 6 October 1976 Rory Gallagher played Rockpalast for the first time – first alone on acoustic guitar, then with his band. WDR has the full concert online.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/rory-gallagher-rockpalast-koeln-1976-2026-12-29\n📷 Heinrich Klaffs / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": null,
+      "changes": null,
+      "prevalidation_metadata": null,
+      "target_linkedin_page_id": null,
+      "request_id": "8f7098a73d8d48fd958608c6b9676340",
+      "request_id_logs": "8f7098a73d8d48fd958608c6b9676340",
+      "request_total_platforms": 2,
+      "precheck_repeat": true
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-30T08:48:34.706Z"
+      },
+      "success": true,
+      "platform_post_id": "2138195528953307484",
+      "post_url": "https://x.com/terraworldnews_/status/2138195528953307484",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 5205453,
+      "post_title": "Rory Gallagher at Rockpalast 1976: the Irishman's first show in Cologne's Studio L https://terraworldnews.com/en/news/2026/12/29/rory-gallagher-rockpalast-koeln-1976-2026-12-29",
+      "post_caption": "Rory Gallagher at Rockpalast 1976: the Irishman's first show in Cologne's Studio L\n\nOn 6 October 1976 Rory Gallagher played Rockpalast for the first time – first alone on acoustic guitar, then with his band. WDR has the full concert online.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/rory-gallagher-rockpalast-koeln-1976-2026-12-29\n📷 Heinrich Klaffs / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
       "is_async": true,
       "dashboard": false,
       "source": "api",
@@ -2885,29 +2984,32 @@
        "width": 1080,
        "height": 1920,
        "fps": 30.0,
-       "duration": 25.3,
+       "duration": 27.77,
        "container": "mov,mp4,m4a,3gp,3g2,mj2",
        "video_codec": "h264",
        "audio_codec": "aac"
       },
       "target_linkedin_page_id": null,
-      "request_id": "607786897bfe4cfe8f19dc7cd1ae0a21",
-      "request_id_logs": "607786897bfe4cfe8f19dc7cd1ae0a21",
-      "job_id": "02bfad7453a94572abe051fa9501bfdd",
-      "request_total_platforms": 1
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "8f7098a73d8d48fd958608c6b9676340",
+      "request_id_logs": "8f7098a73d8d48fd958608c6b9676340",
+      "job_id": "f7c5c650eaee4ee9bc44dabe534243e7",
+      "request_total_platforms": 2
      }
     ]
    },
    "yt_wait": true
   },
-  "https://terraworldnews.com/en/news/2026/12/29/deutschland-bsw-kujat-bundespraesident-2026-12-29-b1530": {
+  "https://terraworldnews.com/en/news/2026/12/29/moody-blues-legend-of-a-mind-ina-ray-thomas-2026-12-29": {
    "tries": 2,
    "retries": 3,
+   "later": [],
    "ig_day": "2026-12-30",
    "day": "2026-12-30",
    "ok": true,
-   "at": "2026-12-30T08:15+00:00",
-   "later": [],
+   "at": "2026-12-30T08:47+00:00",
    "result": {
     "status": "completed",
     "results": [
@@ -2917,7 +3019,7 @@
       "platform": "youtube",
       "media_type": "video",
       "upload_timestamp": {
-       "$date": "2026-12-30T08:18:29.650Z"
+       "$date": "2026-12-30T08:48:37.235Z"
       },
       "success": false,
       "platform_post_id": null,
@@ -2926,9 +3028,9 @@
       "error_signature": "4ffc089ea77257fb",
       "error_code": "account_restricted",
       "failure_stage": "precheck",
-      "media_size_bytes": 5216945,
-      "post_title": "German presidential race: BSW nominates former armed forces chief Harald Kujat",
-      "post_caption": "German presidential race: BSW nominates former armed forces chief Harald Kujat\n\nThe BSW party has nominated Harald Kujat, a former chief of staff of Germany's armed forces, for federal president. Sahra Wagenknecht calls him a \"peace president\", but his chances in the Federal Convention are slim.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/deutschland-bsw-kujat-bundespraesident-2026-12-29-b1530\n📷 Michael.F.H.Barth / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "media_size_bytes": 2470498,
+      "post_title": "Ray Thomas would be 85: the Moody Blues' \"Legend of a Mind\" live on French TV",
+      "post_caption": "Ray Thomas would be 85: the Moody Blues' \"Legend of a Mind\" live on French TV\n\nThe Moody Blues' flautist was born 85 years ago today. The INA archive shows the band playing his song about Timothy Leary – long flute solo included.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/moody-blues-legend-of-a-mind-ina-ray-thomas-2026-12-29\n📷 Anefo / Nationaal Archief / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
       "is_async": true,
       "dashboard": false,
       "source": "api",
@@ -2938,43 +3040,57 @@
       "changes": null,
       "prevalidation_metadata": null,
       "target_linkedin_page_id": null,
-      "request_id": "ee8106ce8d1949149044ba77b2642cd2",
-      "request_id_logs": "ee8106ce8d1949149044ba77b2642cd2",
-      "request_total_platforms": 1
+      "request_id": "25b707b2e7094775bedc12a3f327f854",
+      "request_id_logs": "25b707b2e7094775bedc12a3f327f854",
+      "request_total_platforms": 2,
+      "precheck_repeat": true
+     },
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-30T08:48:54.303Z"
+      },
+      "success": true,
+      "platform_post_id": "2138195610142470345",
+      "post_url": "https://x.com/terraworldnews_/status/2138195610142470345",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2470498,
+      "post_title": "Ray Thomas would be 85: the Moody Blues' \"Legend of a Mind\" live on French TV https://terraworldnews.com/en/news/2026/12/29/moody-blues-legend-of-a-mind-ina-ray-thomas-2026-12-29",
+      "post_caption": "Ray Thomas would be 85: the Moody Blues' \"Legend of a Mind\" live on French TV\n\nThe Moody Blues' flautist was born 85 years ago today. The INA archive shows the band playing his song about Timothy Leary – long flute solo included.\n\nFull story: https://terraworldnews.com/en/news/2026/12/29/moody-blues-legend-of-a-mind-ina-ray-thomas-2026-12-29\n📷 Anefo / Nationaal Archief / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 21.12,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "25b707b2e7094775bedc12a3f327f854",
+      "request_id_logs": "25b707b2e7094775bedc12a3f327f854",
+      "job_id": "bc4f9381c5c54b3aa5b46f93c2ca23ed",
+      "request_total_platforms": 2
      }
     ]
    },
    "yt_wait": true
-  },
-  "https://terraworldnews.com/en/news/2026/12/29/deutschland-leverkusen-ermittlungen-2026-12-29-b1830": {
-   "tries": 2,
-   "retries": 2,
-   "ig_day": "2026-12-30",
-   "day": "2026-12-30",
-   "ok": true,
-   "at": "2026-12-30T08:47+00:00",
-   "request_id": "5cfb26ed0da94a53837aacafac5648d5",
-   "later": []
-  },
-  "https://terraworldnews.com/en/news/2026/12/29/rory-gallagher-rockpalast-koeln-1976-2026-12-29": {
-   "tries": 2,
-   "retries": 2,
-   "ig_day": "2026-12-30",
-   "later": [],
-   "day": "2026-12-30",
-   "ok": true,
-   "at": "2026-12-30T08:47+00:00",
-   "request_id": "8f7098a73d8d48fd958608c6b9676340"
-  },
-  "https://terraworldnews.com/en/news/2026/12/29/moody-blues-legend-of-a-mind-ina-ray-thomas-2026-12-29": {
-   "tries": 2,
-   "retries": 2,
-   "later": [],
-   "ig_day": "2026-12-30",
-   "day": "2026-12-30",
-   "ok": true,
-   "at": "2026-12-30T08:47+00:00",
-   "request_id": "25b707b2e7094775bedc12a3f327f854"
   }
  },
  "photos": {
