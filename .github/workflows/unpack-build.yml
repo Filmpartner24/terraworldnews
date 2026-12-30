@@ -52,12 +52,35 @@ jobs:
           else
             echo "build=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Mehr Arbeitsspeicher (Swap) für den Bau
+        # Seit 30.12.2026 brach der Bau mit "runner has received a shutdown signal" ab (Speicher voll, Nedy 30.12.2026)
+        if: ${{ steps.need.outputs.build == 'true' }}
+        continue-on-error: true
+        run: |
+          free -m; df -h / | tail -1
+          sudo swapoff -a || true
+          sudo rm -f /mnt/swapfile /swapfile || true
+          for d in /mnt /; do
+            f="${d%/}/twn-swap"
+            if sudo fallocate -l 10G "$f" 2>/dev/null && sudo chmod 600 "$f" && sudo mkswap "$f" >/dev/null && sudo swapon "$f"; then echo "Swap: $f"; break; fi
+            sudo rm -f "$f" || true
+          done
+          free -m
       - name: Build site
         id: build
         if: ${{ steps.need.outputs.build == 'true' }}
         env:
           TWN_IMAGES_EXTERNAL: ${{ secrets.R2_ACCESS_KEY_ID != '' && '1' || '0' }}   # Fotos kommen aus R2 → zählen nicht zur Dateigrenze
-        run: PYTHONHASHSEED=1 python3 build.py
+        run: |
+          ( while sleep 60; do echo "[mem] $(free -m | awk '/Mem:/{print "RAM benutzt " $3 " MB von " $2}; /Swap:/{print "Swap " $3 " MB"}' | tr '\n' ' ') $(df -h / | tail -1 | awk '{print "Platte frei " $4}')"; done ) &
+          mon=$!
+          set +e
+          if [ -x /usr/bin/time ]; then /usr/bin/time -v -o /tmp/build-time.txt env PYTHONHASHSEED=1 python3 build.py; else PYTHONHASHSEED=1 python3 build.py; fi
+          rc=$?
+          set -e
+          kill $mon 2>/dev/null || true
+          grep -E "Maximum resident|Elapsed" /tmp/build-time.txt 2>/dev/null || true
+          exit $rc
       - name: JPEG-Bilder für Instagram-Feed (social.xml)
         if: ${{ steps.build.outcome == 'success' }}
         continue-on-error: true
