@@ -11,7 +11,7 @@
   "de": "OKTAGON MMA",
   "en": "OKTAGON MMA"
  },
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "champions": [
   {
    "div": {
@@ -33,9 +33,9 @@
    "name": "Makhmud Muradov",
    "country": "Usbekistan",
    "note": {
-    "bg": "Също временен шампион в средна категория",
-    "de": "auch Interims-Champion im Mittelgewicht",
-    "en": "Also interim middleweight champion"
+    "bg": "Също шампион в средна категория",
+    "de": "auch Champion im Mittelgewicht",
+    "en": "Also middleweight champion"
    }
   },
   {
@@ -45,12 +45,12 @@
     "en": "Middleweight"
    },
    "limit": "bis 83,9 kg (185 lb)",
-   "name": "Krzysztof Jotko",
-   "country": "Polen",
+   "name": "Makhmud Muradov",
+   "country": "Usbekistan",
    "note": {
-    "bg": "Временен шампион: Махмуд Мурадов",
-    "de": "Interims-Champion: Makhmud Muradov",
-    "en": "Interim champion: Makhmud Muradov"
+    "bg": "Обедини титлата на 29.12.2026 (OKTAGON 100) срещу Кшищоф Йотко; също шампион в полутежка категория",
+    "de": "vereinte den Titel am 29.12.2026 (OKTAGON 100) gegen Krzysztof Jotko; auch Champion im Halbschwergewicht",
+    "en": "Unified the title on 29 Dec 2026 (OKTAGON 100) against Krzysztof Jotko; also light heavyweight champion"
    }
   },
   {
@@ -76,7 +76,12 @@
    },
    "limit": "bis 70,3 kg (155 lb)",
    "name": "Mateusz Legierski",
-   "country": "Polen"
+   "country": "Polen",
+   "note": {
+    "bg": "Временен шампион: Иван Бухингер (от 29.12.2026, OKTAGON 100)",
+    "de": "Interims-Champion: Ivan Buchinger (seit 29.12.2026, OKTAGON 100)",
+    "en": "Interim champion: Ivan Buchinger (since 29 Dec 2026, OKTAGON 100)"
+   }
   },
   {
    "div": {
@@ -150,55 +155,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-29",
-   "place": "O2 Arena, Prag, Tschechien",
-   "f1": "Krzysztof Jotko",
-   "f2": "Makhmud Muradov",
-   "div": {
-    "bg": "Средна категория",
-    "de": "Mittelgewicht",
-    "en": "Middleweight"
-   },
-   "title": {
-    "bg": "OKTAGON 100 – обединителен мач за титлата",
-    "de": "OKTAGON 100 – Titelvereinigung",
-    "en": "OKTAGON 100 – title unification"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "place": "O2 Arena, Prag, Tschechien",
-   "f1": "Ivan Buchinger",
-   "f2": "Gökhan Aksu",
-   "div": {
-    "bg": "Лека категория",
-    "de": "Leichtgewicht",
-    "en": "Lightweight"
-   },
-   "title": {
-    "bg": "OKTAGON 100 – мач за временната титла",
-    "de": "OKTAGON 100 – Kampf um den Interimstitel",
-    "en": "OKTAGON 100 – interim title fight"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "place": "O2 Arena, Prag, Tschechien",
-   "f1": "Josef Hála",
-   "f2": "Vladimír Lengál",
-   "div": {
-    "de": "Weltergewicht",
-    "bg": "Полусредна категория",
-    "en": "Welterweight"
-   },
-   "title": {
-    "de": "OKTAGON 100 – Kampf um den ersten „Stand & Bang“-Titel",
-    "bg": "OKTAGON 100 – мач за първата титла „Stand & Bang“",
-    "en": "OKTAGON 100 – first “Stand & Bang” title fight"
-   },
-   "note": "Fünf Runden zu je drei Minuten, ohne Tritte und Takedowns"
-  },
   {
    "date": "2027-01-16",
    "place": "Hanns-Martin-Schleyer-Halle, Stuttgart, Deutschland",
@@ -283,6 +239,90 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-29",
+   "place": "O2 Arena, Prag, Tschechien",
+   "f1": "Makhmud Muradov",
+   "f2": "Krzysztof Jotko",
+   "res": {
+    "bg": "единодушно съдийско решение след 5 рунда (49:46 ×3)",
+    "de": "einstimmige Punktentscheidung nach 5 Runden (3× 49:46)",
+    "en": "unanimous decision after 5 rounds (49-46 ×3)"
+   },
+   "div": {
+    "bg": "Средна категория",
+    "de": "Mittelgewicht",
+    "en": "Middleweight"
+   },
+   "title": {
+    "bg": "OKTAGON 100 – главен мач, обединяване на титлата",
+    "de": "OKTAGON 100 – Hauptkampf, Titelvereinigung",
+    "en": "OKTAGON 100 – main event, title unification"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "place": "O2 Arena, Prag, Tschechien",
+   "f1": "Tomasz Narkun",
+   "f2": "Karlos Vémola",
+   "res": {
+    "bg": "TKO, 1-ви рунд (2:50)",
+    "de": "TKO, 1. Runde (2:50)",
+    "en": "TKO, Round 1 (2:50)"
+   },
+   "div": {
+    "bg": "Полутежка категория",
+    "de": "Halbschwergewicht",
+    "en": "Light Heavyweight"
+   },
+   "title": {
+    "bg": "OKTAGON 100 – съглавен мач",
+    "de": "OKTAGON 100 – Co-Hauptkampf",
+    "en": "OKTAGON 100 – co-main event"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "place": "O2 Arena, Prag, Tschechien",
+   "f1": "Vladimír Lengál",
+   "f2": "Josef Hála",
+   "res": {
+    "bg": "KO (завъртян лакът), 3-ти рунд (2:19)",
+    "de": "KO (gedrehter Ellbogen), 3. Runde (2:19)",
+    "en": "KO (spinning elbow), Round 3 (2:19)"
+   },
+   "div": {
+    "bg": "Полусредна категория",
+    "de": "Weltergewicht",
+    "en": "Welterweight"
+   },
+   "title": {
+    "bg": "OKTAGON 100 – първа титла „Stand & Bang“",
+    "de": "OKTAGON 100 – erster „Stand & Bang“-Titel",
+    "en": "OKTAGON 100 – first “Stand & Bang” title"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "place": "O2 Arena, Prag, Tschechien",
+   "f1": "Ivan Buchinger",
+   "f2": "Gökhan Aksu",
+   "res": {
+    "bg": "Събмишън (задушаване отзад), 2-ри рунд (4:06)",
+    "de": "Submission (Rear-Naked Choke), 2. Runde (4:06)",
+    "en": "Submission (rear-naked choke), Round 2 (4:06)"
+   },
+   "div": {
+    "bg": "Лека категория",
+    "de": "Leichtgewicht",
+    "en": "Lightweight"
+   },
+   "title": {
+    "bg": "OKTAGON 100 – временна титла",
+    "de": "OKTAGON 100 – Interimstitel",
+    "en": "OKTAGON 100 – interim title"
+   }
+  },
   {
    "date": "2026-12-05",
    "place": "Westfalenhalle, Dortmund, Deutschland",
@@ -390,6 +430,18 @@
   }
  ],
  "src": [
+  {
+   "n": "FIGHT.TV – OKTAGON 100 Results (30.12.2026)",
+   "u": "https://www.fight.tv/post/oktagon-100-results-muradov-vs-jotko"
+  },
+  {
+   "n": "MiddleEasy – Muradov unifies middleweight title at OKTAGON 100 (29.12.2026)",
+   "u": "https://middleeasy.com/mma-news/makhmud-muradov-krzysztof-jotko-oktagon100-title-highlights/"
+  },
+  {
+   "n": "UFCalendar – OKTAGON 100 results (29.12.2026)",
+   "u": "https://www.ufcalendar.com/events/oktagon-100-2026-12-29/results"
+  },
   {
    "n": "OKTAGON MMA – OKTAGON 100: Jotko vs. Muradov (abgerufen 21.12.2026)",
    "u": "https://oktagonmma.com/de/events/oktagon-100-prague/"
