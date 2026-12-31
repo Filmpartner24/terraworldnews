@@ -3891,7 +3891,55 @@
    "day": "2026-12-31",
    "ok": true,
    "at": "2026-12-31T07:00+00:00",
-   "request_id": "398244fcde1d4ad38d3450ac27ef5246"
+   "request_id": "398244fcde1d4ad38d3450ac27ef5246",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-31T07:01:06.488Z"
+      },
+      "success": true,
+      "platform_post_id": "2138530871019819487",
+      "post_url": "https://x.com/terraworldnews_/status/2138530871019819487",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2164403,
+      "post_title": "ELO live at Wembley 1978: Jeff Lynne's spaceship show – he turns 79 today https://terraworldnews.com/en/news/2026/12/30/elo-wembley-1978-2026-12-30",
+      "post_caption": "ELO live at Wembley 1978: Jeff Lynne's spaceship show – he turns 79 today\n\nIn June 1978 the Electric Light Orchestra landed its spaceship stage at Wembley Arena for eight sold-out nights. The concert for Jeff Lynne's 79th birthday.\n\nFull story: https://terraworldnews.com/en/news/2026/12/30/elo-wembley-1978-2026-12-30\n📷 Helge Øverås / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 26.09,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "398244fcde1d4ad38d3450ac27ef5246",
+      "request_id_logs": "398244fcde1d4ad38d3450ac27ef5246",
+      "job_id": "f63b57a04a9347c6ba858ede9773ad39",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/30/patti-smith-rock-hall-of-fame-2007-2026-12-30": {
    "tries": 2,
@@ -3902,7 +3950,55 @@
    "day": "2026-12-31",
    "ok": true,
    "at": "2026-12-31T07:00+00:00",
-   "request_id": "c5e6b5d38497455eaa7fc60b782d32d4"
+   "request_id": "c5e6b5d38497455eaa7fc60b782d32d4",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "x",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-31T07:01:38.655Z"
+      },
+      "success": true,
+      "platform_post_id": "2138531005816299746",
+      "post_url": "https://x.com/terraworldnews_/status/2138531005816299746",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2795504,
+      "post_title": "Patti Smith turns 80: \"Because the Night\" at her 2007 Rock Hall induction https://terraworldnews.com/en/news/2026/12/30/patti-smith-rock-hall-of-fame-2007-2026-12-30",
+      "post_caption": "Patti Smith turns 80: \"Because the Night\" at her 2007 Rock Hall induction\n\nOn 12 March 2007 Patti Smith was inducted into the Rock and Roll Hall of Fame in New York – and sang \"Because the Night\". Today the \"Godmother of Punk\" turns 80.\n\nFull story: https://terraworldnews.com/en/news/2026/12/30/patti-smith-rock-hall-of-fame-2007-2026-12-30\n📷 Bodow / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 23.82,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "warnings": [
+       "Links were removed from title, caption on X: X bills posts with a URL at a much higher rate, so links are only kept when the X Links add-on is active on your account (https://docs.upload-post.com/guides/x-links-addon). The post was published without them."
+      ],
+      "request_id": "c5e6b5d38497455eaa7fc60b782d32d4",
+      "request_id_logs": "c5e6b5d38497455eaa7fc60b782d32d4",
+      "job_id": "6b5a9a7313d54ba28ab47043b6172a8a",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   }
  },
  "photos": {
