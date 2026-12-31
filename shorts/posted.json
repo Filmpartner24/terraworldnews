@@ -3389,7 +3389,52 @@
    "day": "2026-12-31",
    "ok": true,
    "at": "2026-12-31T08:57+00:00",
-   "request_id": "10c3a0ed6f0a44dc897371bcd8bdb10a"
+   "request_id": "10c3a0ed6f0a44dc897371bcd8bdb10a",
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2026-12-31T08:58:29.834Z"
+      },
+      "success": true,
+      "platform_post_id": "QPLnyhVZe2U",
+      "post_url": "https://www.youtube.com/watch?v=QPLnyhVZe2U",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2822260,
+      "post_title": "Patti Smith turns 80: \"Because the Night\" at her 2007 Rock Hall induction",
+      "post_caption": "Patti Smith turns 80: \"Because the Night\" at her 2007 Rock Hall induction\n\nOn 12 March 2007 Patti Smith was inducted into the Rock and Roll Hall of Fame in New York – and sang \"Because the Night\". Today the \"Godmother of Punk\" turns 80.\n\nFull story: https://terraworldnews.com/en/news/2026/12/30/patti-smith-rock-hall-of-fame-2007-2026-12-30\n📷 Bodow / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 24.19,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "10c3a0ed6f0a44dc897371bcd8bdb10a",
+      "request_id_logs": "10c3a0ed6f0a44dc897371bcd8bdb10a",
+      "job_id": "722762a90f2844ccbe8d60f134696c96",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   }
  },
  "photos": {
