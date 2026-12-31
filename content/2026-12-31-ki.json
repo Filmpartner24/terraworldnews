@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "gemini-4-code-diebstahl-2026-12-31",
+   "s": "ai",
+   "time": "13:04",
+   "kl": {
+    "de": "Sicherheit",
+    "bg": "Сигурност",
+    "en": "Security"
+   },
+   "src": [
+    {
+     "n": "Alphabet Inc. – Form 8-K, Item 1.05 (SEC, 29.12.2026)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+    },
+    {
+     "n": "CyberScoop – Hackers made off with Google's AI code, company says in SEC disclosure (29.12.2026)",
+     "u": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+    },
+    {
+     "n": "Gizmodo – Google's Most Powerful AI Models Were Stolen Over Christmas (29.12.2026)",
+     "u": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369"
+    },
+    {
+     "n": "Bloomberg/Yahoo Finance – Hacker Steals Google Gemini AI Code (Video, 29.12.2026)",
+     "u": "https://finance.yahoo.com/video/hacker-steals-google-gemini-ai-213320239.html"
+    },
+    {
+     "n": "YouTube/Associated Press – Google says a hacker stole the Gemini 4 AI code in Christmas intrusion (30.12.2026)",
+     "u": "https://www.youtube.com/watch?v=FuklJl8ErAI"
+    }
+   ],
+   "de": {
+    "t": "Weihnachtseinbruch bei Google: Angreifer kopiert Code von zwei Gemini-4-Modellen",
+    "d": "Über eine Schwachstelle mit Mitarbeiter-Zugangsdaten gelangte ein Unbekannter am 24. und 25. Dezember in eine Testumgebung. Ob auch Modellgewichte abflossen, sagt Google nicht.",
+    "body": [
+     "Google ist über die Weihnachtstage Opfer eines Cyberangriffs auf zwei seiner leistungsstärksten KI-Modelle geworden. Ein unbekannter Angreifer hat am 24. und 25. Dezember Kopien von Code aus Versionen der beiden Modelle Gemini 4 Hydrogen und Gemini 4 Carbon erbeutet. Das geht aus einer Pflichtmitteilung hervor, die der Mutterkonzern Alphabet am 29. Dezember bei der US-Börsenaufsicht SEC eingereicht hat. Der Angreifer nutzte demnach eine Schwachstelle im Zusammenhang mit den Zugangsdaten eines Mitarbeiters und verschaffte sich so Zugang zu einer Cloud-Testumgebung, in der Gemini-Modelle liefen. Googles Sicherheitsteams haben den Zugang inzwischen gesperrt.",
+     "Laut der Mitteilung gibt es „keine Anzeichen für Manipulationen an den Modellen, eine Beteiligung von Innentätern oder unbefugten Zugriff auf Kunden-, Nutzer- oder Trainingsdaten“. Auf andere Modelle, auch nicht auf unveröffentlichte, habe der Angreifer nach bisherigem Stand nicht zugegriffen; Produkte und Betrieb liefen normal. Google arbeite mit den Strafverfolgungsbehörden zusammen, um den Täter zu ermitteln. Offen bleibt laut CyberScoop, ob unter dem kopierten Material auch die Modellgewichte waren – also die trainierten Parameter, die den eigentlichen Wert eines KI-Modells ausmachen. Beide Modelle hatte Google im November im Abstand weniger Tage veröffentlicht; Carbon beschrieb das Unternehmen als sein stärkstes Modell mit Spitzenleistung bei Cybersicherheit.",
+     "Tom Giles, leitender Technologie-Redakteur bei Bloomberg, sagte in einem Video des Senders, Google kooperiere mit dem FBI; es sei möglich, dass die Täter KI eingesetzt hätten, um ihre Fähigkeiten zu verstärken. Belege dafür nennt weder die SEC-Mitteilung noch Google. Fergal Glynn vom Sicherheitsunternehmen Mindgard warnte gegenüber CyberScoop: „Eine Kopie gibt Angreifern einen Ort zum Üben, ohne gesehen zu werden.“ Die Alphabet-Aktie gab am Tag der Mitteilung rund ein Prozent nach.",
+     "Einordnung: Der Fall zeigt, dass KI-Modelle selbst zum begehrten Angriffsziel geworden sind. Die Google-Sicherheitsverantwortlichen Heather Adkins und Chris Betz schrieben am selben Tag in einem Blogbeitrag von zahlreichen Versuchen, Code von KI-Modellen bei Google und anderen KI-Firmen abzugreifen, zu destillieren oder auszuleiten. Der Einbruch wurde zudem wenige Tage bekannt, nachdem der französische Anbieter Mistral einen Einbruch in Arbeitsumgebungen seines KI-Agenten Vibe gemeldet hatte, wie TWN am 28. Dezember berichtete. Für Nutzer in Deutschland und Bulgarien ändert sich nach Googles Angaben unmittelbar nichts, persönliche Daten sind demnach nicht betroffen. Gefährlicher wäre eine Kopie der Gewichte: Mit ihr ließen sich Schutzmechanismen in Ruhe testen und umgehen. Unternehmen in der EU, die unter die NIS-2-Richtlinie fallen, müssen auch Risiken bei Dienstleistern wie Google bewerten – und dürften dort nun genauer nachfragen."
+    ]
+   },
+   "bg": {
+    "t": "Коледен пробив в Google: нападател копира кода на два модела Gemini 4",
+    "d": "Чрез уязвимост, свързана с данни за достъп на служител, неизвестен извършител прониква на 24 и 25 декември в тестова среда. Дали са изтекли и теглата на моделите, Google не казва.",
+    "body": [
+     "По време на коледните празници Google стана жертва на кибератака срещу два от най-мощните си ИИ модели. Неизвестен нападател е откраднал на 24 и 25 декември копия на код от версии на двата модела Gemini 4 Hydrogen и Gemini 4 Carbon. Това става ясно от задължително уведомление, подадено от компанията майка Alphabet на 29 декември до американската Комисия по ценните книжа (SEC). Според него нападателят е използвал уязвимост, свързана с данните за достъп на служител, и така е проникнал в облачна тестова среда, в която работят модели Gemini. Екипите по сигурност на Google вече са блокирали достъпа му.",
+     "Според уведомлението „няма признаци за манипулиране на моделите, участие на вътрешни лица или неоторизиран достъп до данни на клиенти, потребители или данни за обучение“. По сегашни данни нападателят не е достигнал до други модели, включително непубликувани; продуктите и дейността работят нормално. Google си сътрудничи с правоохранителните органи, за да установи извършителя. Според CyberScoop остава неясно дали сред копирания материал са и теглата на моделите – обучените параметри, които съставляват реалната стойност на един ИИ модел. Google пусна двата модела през ноември с разлика от няколко дни; Carbon компанията описа като най-силния си модел с върхови възможности в киберсигурността.",
+     "Том Джайлс, изпълнителен редактор по технологиите в Bloomberg, заяви във видео на медията, че Google си сътрудничи с ФБР; възможно е извършителите да са използвали ИИ, за да засилят възможностите си. Доказателства за това нито уведомлението до SEC, нито Google посочват. Фъргъл Глин от компанията за сигурност Mindgard предупреди пред CyberScoop: „Едно копие дава на нападателите място да тренират, без да бъдат забелязани.“ В деня на уведомлението акцията на Alphabet поевтиня с около един процент.",
+     "Анализ: Случаят показва, че самите ИИ модели са се превърнали в желана цел за атаки. Отговорниците за сигурността в Google Хедър Адкинс и Крис Бец писаха същия ден в блог за многобройни опити кодът на ИИ модели в Google и други ИИ компании да бъде достъпен, дестилиран или изнесен. Пробивът стана известен и само няколко дни след като френската Mistral съобщи за пробив в работните среди на своя ИИ агент Vibe, както TWN писа на 28 декември. За потребителите в България и Германия според Google нищо не се променя пряко, личните данни не са засегнати. По-опасно би било копие на теглата: с него защитните механизми могат спокойно да се тестват и заобикалят. Фирмите в ЕС, които попадат под директивата NIS 2, трябва да оценяват и рисковете при доставчици като Google – и вероятно сега ще задават повече въпроси."
+    ]
+   },
+   "en": {
+    "t": "Christmas breach at Google: attacker copies code from two Gemini 4 models",
+    "d": "Exploiting a vulnerability involving an employee credential, an unknown intruder entered a test environment on December 24 and 25. Google will not say whether model weights were taken.",
+    "body": [
+     "Google was hit over the Christmas holiday by a cyberattack on two of its most powerful AI models. An unknown attacker took copies of code from versions of two models, Gemini 4 Hydrogen and Gemini 4 Carbon, on December 24 and 25, according to a mandatory filing that parent company Alphabet submitted to the US Securities and Exchange Commission on December 29. The attacker exploited a vulnerability involving an employee credential to get into a cloud testing environment hosting Gemini models. Google's security teams have since blocked the access.",
+     "The filing says there are \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.\" So far there is no sign the attacker reached other models, including unreleased ones, and products and operations continue normally. Google is working with law enforcement to identify the attacker. According to CyberScoop, it remains unclear whether the stolen material included the model weights – the trained parameters that make up the real value of an AI model. Google released both models within days of each other in November, describing Carbon as its strongest model with frontier performance in cybersecurity.",
+     "Bloomberg executive editor for technology Tom Giles said in a video from the outlet that Google is cooperating with the FBI and that the attackers may have used AI to enhance their capabilities. Neither the SEC filing nor Google offers evidence of that. Fergal Glynn of security firm Mindgard told CyberScoop: \"A copy gives attackers somewhere to practice without being seen.\" Alphabet shares fell about one percent on the day of the filing.",
+     "Analysis: The case shows that AI models themselves have become a prized target. Google security leaders Heather Adkins and Chris Betz wrote in a blog post the same day about numerous attempts to access, distill or exfiltrate AI model code at Google and other AI companies. The breach also came to light only days after French provider Mistral reported a breach of work environments for its AI agent Vibe, as TWN reported on December 28. For users in Germany and Bulgaria nothing changes directly, according to Google, and personal data is not affected. A copy of the weights would be more dangerous: it would allow safeguards to be tested and bypassed at leisure. EU companies covered by the NIS2 directive must also assess risks at service providers such as Google – and are likely to ask tougher questions now."
+    ]
+   },
+   "yt": {
+    "id": "FuklJl8ErAI",
+    "ch": "Associated Press",
+    "kind": "video"
+   },
+   "img": {
+    "f": "/assets/news/2026-12-31/gemini-4-code-diebstahl-2026-12-31.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Dietmar Rabich",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg",
+    "alt": {
+     "de": "Archivbild: Google-Schild an der Charleston Road in Mountain View, Kalifornien (2022)",
+     "bg": "Архивна снимка: табела на Google на Charleston Road в Маунтин Вю, Калифорния (2022)",
+     "en": "Archive image: Google sign on Charleston Road in Mountain View, California (2022)"
+    }
+   }
+  },
+  {
+   "id": "moore-threads-s6000-c256-2026-12-31",
+   "s": "ai",
+   "time": "13:02",
+   "mn": true,
+   "kl": {
+    "de": "Chips",
+    "bg": "Чипове",
+    "en": "Chips"
+   },
+   "src": [
+    {
+     "n": "South China Morning Post – Moore Threads targets US-China computing gap with new 256-chip AI system (29.12.2026)",
+     "u": "https://scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system"
+    },
+    {
+     "n": "TrendForce – Moore Threads Unveils S6000, Eyes 100K GPU Clusters as CEO Highlights 7x U.S.-China AI Compute Gap (29.12.2026)",
+     "u": "https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap"
+    },
+    {
+     "n": "Yicai Global – China's Moore Threads Unveils New-Generation GPU Products (29.12.2026)",
+     "u": "https://www.yicaiglobal.com/news/chinas-moore-threads-unveils-new-generation-gpu-products"
+    },
+    {
+     "n": "Wccftech – Moore Threads MTT C256 Super Node & MTT S6000 GPU (29.12.2026)",
+     "u": "https://wccftech.com/moore-threads-mtt-c256-super-node-mtt-s6000-gpu-faster-vs-nvidia-blackwell-kimi-k3/"
+    },
+    {
+     "n": "TechNode – Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster (29.12.2026)",
+     "u": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/"
+    }
+   ],
+   "de": {
+    "t": "256 Chips in einem Knoten: Moore Threads will Chinas KI-Rückstand verkürzen",
+    "d": "Der Pekinger Chipentwickler stellt den Grafikprozessor MTT S6000 und ein Cluster-Design für 100.000 GPUs vor. Firmenchef Zhang Jianzhong sieht die USA bei der KI-Rechenleistung siebenfach vorn.",
+    "body": [
+     "Der chinesische Chipentwickler Moore Threads hat am Dienstag, 29. Dezember, auf seiner Entwicklerkonferenz MDC 2026 in Peking eine neue Generation von KI-Hardware vorgestellt. Im Mittelpunkt stehen der Grafikprozessor MTT S6000 für das Training großer Sprachmodelle und der flüssigkeitsgekühlte Rechenknoten MTT C256, der 256 dieser Chips zu einer Einheit zusammenschaltet. Dazu kommen der Inferenzchip MTT T1000, ein Knoten mit 32 dieser Chips und die Cluster-Architektur KUAE 3.0, die auf bis zu 100.000 Grafikprozessoren ausgelegt ist. Damit sollen sich nach Firmenangaben Modelle mit rund zehn Billionen Parametern trainieren lassen.",
+     "Laut Moore Threads liefert der S6000 die dreifache KI-Rechenleistung seines Vorgängers S5000; das Fachportal Wccftech nennt 144 Gigabyte Speicher vom Typ HBM3e. Für den C256 zieht das Unternehmen einen Vergleich mit einem nicht namentlich genannten Konkurrenzsystem gleicher Größenordnung: Beim Training des chinesischen Sprachmodells Kimi K3.1 Pro sei der Knoten sechs Prozent schneller gewesen. Wccftech deutet das Vergleichssystem als Nvidias Blackwell NVL72. Unabhängige Messungen gibt es nicht, Angaben zu den Testbedingungen fehlen. Die Zeitung Securities Times berichtet unter Berufung auf eine Börsenmitteilung, dass das Design für 100.000 GPUs noch nicht kommerziell erprobt ist.",
+     "Firmengründer und Vorstandschef Zhang Jianzhong schätzt, dass die USA derzeit über siebenmal so viel KI-Rechenleistung verfügen wie China, berichten die South China Morning Post und TrendForce. Wie er diesen Wert ermittelt hat, ist nicht bekannt. Laut TrendForce erwartet Zhang, dass konkurrenzfähige Sprachmodelle 2027 mindestens fünf Billionen Parameter brauchen; Chancen auf die weltweiten Top drei hätten nur Modelle ab zehn Billionen. Die Aktie des seit gut einem Jahr an der Shanghaier Technologiebörse STAR Market notierten Unternehmens schloss am Konferenztag 0,2 Prozent höher bei 320,82 Yuan, hat sich im Jahresverlauf aber fast halbiert.",
+     "Einordnung: Wegen der US-Exportkontrollen kommen chinesische Firmen weder an Nvidias stärkste Prozessoren noch ungehindert an moderne Fertigungstechnik und Hochleistungsspeicher. Nach Einschätzung von TrendForce setzen Anbieter wie Moore Threads deshalb auf große Verbundknoten, die schwächere Einzelchips durch Masse und schnelle Verbindungen ausgleichen sollen – denselben Weg geht etwa der Hersteller Hygon. So entsteht ein zweites, von US-Technik weitgehend unabhängiges KI-Ökosystem. Dessen Hardware wird in Europa kaum verkauft, die darauf trainierten Modelle wie Kimi oder DeepSeek nutzen aber auch Entwickler in Deutschland und Bulgarien. Europas eigene Supercomputer, etwa im EuroHPC-Verbund, arbeiten bislang fast ausschließlich mit Chips amerikanischer Hersteller.",
+     "Ob Moore Threads seine Versprechen einlöst, wird sich erst im Betrieb zeigen. Anfang Dezember hatte das Unternehmen nach einem Bericht der National Business Daily erstmals 20.000 Chips des Vorgängers S5000 für einen einzigen Rechencluster ausgeliefert. Umsätze mit den neuen Produkten gibt es laut Yicai noch nicht, das Unternehmen befinde sich in Gesprächen mit Kunden."
+    ]
+   },
+   "bg": {
+    "t": "256 чипа в един възел: Moore Threads иска да намали изоставането на Китай в ИИ",
+    "d": "Пекинският разработчик на чипове представя графичния процесор MTT S6000 и проект за клъстер от 100 000 GPU. Шефът Джан Дзиенджун смята, че САЩ имат седем пъти повече изчислителна мощ за ИИ.",
+    "body": [
+     "Китайският разработчик на чипове Moore Threads представи във вторник, 29 декември, на своята конференция за разработчици MDC 2026 в Пекин ново поколение хардуер за изкуствен интелект. В центъра са графичният процесор MTT S6000 за обучение на големи езикови модели и течно охлажданият изчислителен възел MTT C256, който свързва 256 такива чипа в едно цяло. Към тях се добавят чипът за изпълнение на модели MTT T1000, възел с 32 от тези чипа и клъстерната архитектура KUAE 3.0, проектирана за до 100 000 графични процесора. Според компанията с нея могат да се обучават модели с около десет трилиона параметъра.",
+     "По данни на Moore Threads S6000 осигурява три пъти по-голяма изчислителна мощ за ИИ от предшественика си S5000; специализираният сайт Wccftech посочва 144 гигабайта памет тип HBM3e. За C256 компанията прави сравнение с неназована конкурентна система от същия мащаб: при обучението на китайския езиков модел Kimi K3.1 Pro възелът бил с шест процента по-бърз. Wccftech тълкува сравняваната система като Blackwell NVL72 на Nvidia. Независими измервания няма, а условията на теста не са оповестени. Вестник Securities Times, позовавайки се на борсово съобщение, пише, че проектът за 100 000 GPU все още не е изпитан в търговска среда.",
+     "Основателят и главен изпълнителен директор Джан Дзиенджун оценява, че в момента САЩ разполагат със седем пъти повече изчислителна мощ за ИИ от Китай, съобщават South China Morning Post и TrendForce. Как е изчислил тази стойност, не е известно. Според TrendForce Джан очаква конкурентоспособните езикови модели през 2027 г. да изискват поне пет трилиона параметъра; шанс за световната тройка имали само модели от десет трилиона нагоре. Акцията на компанията, листвана от малко над година на шанхайската технологична борса STAR Market, приключи деня на конференцията с ръст от 0,2% при 320,82 юана, но от началото на годината е поевтиняла почти наполовина.",
+     "Анализ: Заради американския експортен контрол китайските компании нямат достъп до най-мощните процесори на Nvidia, нито свободен достъп до модерни производствени технологии и високопроизводителна памет. Според TrendForce затова доставчици като Moore Threads залагат на големи свързани възли, които да компенсират по-слабите отделни чипове с количество и бързи връзки – същия път следва например производителят Hygon. Така възниква втора ИИ екосистема, до голяма степен независима от американските технологии. Хардуерът ѝ почти не се продава в Европа, но обучените на него модели като Kimi или DeepSeek се използват и от разработчици в България и Германия. Собствените суперкомпютри на Европа, например в мрежата EuroHPC, засега работят почти изцяло с чипове на американски производители.",
+     "Дали Moore Threads ще изпълни обещанията си, ще стане ясно едва при реалната работа. В началото на декември компанията за първи път е доставила 20 000 чипа от предишния модел S5000 за един-единствен изчислителен клъстер, съобщава National Business Daily. Според Yicai приходи от новите продукти все още няма, а компанията води разговори с клиенти."
+    ]
+   },
+   "en": {
+    "t": "256 chips in one node: Moore Threads aims to narrow China's AI computing gap",
+    "d": "The Beijing chip designer unveils the MTT S6000 GPU and a cluster design for 100,000 GPUs. Chief executive Zhang Jianzhong says the US has seven times China's AI computing power.",
+    "body": [
+     "Chinese chip designer Moore Threads unveiled a new generation of AI hardware on Tuesday, December 29, at its MDC 2026 developer conference in Beijing. At its centre are the MTT S6000 graphics processor for training large language models and the liquid-cooled MTT C256 node, which links 256 of those chips into a single unit. The line-up also includes the MTT T1000 inference chip, a node built from 32 of them, and the KUAE 3.0 cluster architecture, designed for up to 100,000 GPUs. The company says it can train models with around ten trillion parameters.",
+     "According to Moore Threads, the S6000 delivers three times the AI computing power of its predecessor, the S5000; trade site Wccftech lists 144 gigabytes of HBM3e memory. For the C256, the company offered a comparison with an unnamed rival system of equivalent scale: training the Chinese language model Kimi K3.1 Pro, it said, ran six percent faster. Wccftech reads the rival system as Nvidia's Blackwell NVL72. There are no independent measurements, and test conditions were not disclosed. The newspaper Securities Times, citing a stock-exchange filing, reports that the 100,000-GPU design has not yet been commercially validated.",
+     "Founder and chief executive Zhang Jianzhong estimates that the United States currently has seven times as much AI computing power as China, the South China Morning Post and TrendForce report. How he arrived at the figure is not known. According to TrendForce, Zhang expects competitive language models to need at least five trillion parameters in 2027, with only models of ten trillion or more likely to make the global top three. Shares in the company, listed on Shanghai's STAR Market technology board for just over a year, closed 0.2 percent higher at 320.82 yuan on the day of the conference but have nearly halved this year.",
+     "Analysis: US export controls keep Chinese firms from Nvidia's most powerful processors and restrict their access to advanced manufacturing and high-bandwidth memory. TrendForce says suppliers such as Moore Threads are therefore betting on large interconnected nodes that make up for weaker individual chips through sheer numbers and fast links – the same approach taken by manufacturer Hygon, for example. The result is a second AI ecosystem largely independent of US technology. Its hardware is barely sold in Europe, but models trained on it, such as Kimi or DeepSeek, are used by developers in Germany and Bulgaria too. Europe's own supercomputers, including those in the EuroHPC network, still run almost entirely on chips from American manufacturers.",
+     "Whether Moore Threads delivers on its promises will only become clear once the systems are in use. In early December the company shipped 20,000 chips of the previous S5000 generation for a single computing cluster for the first time, according to the National Business Daily. Yicai says the new products have not yet generated revenue and that the company is in talks with customers."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-31/moore-threads-s6000-c256-2026-12-31.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Ludger Heide",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zhongguancun_(29666870574).jpg",
+    "alt": {
+     "de": "Symbolbild: Bürotürme im Pekinger Technologieviertel Zhongguancun",
+     "bg": "Символна снимка: офис сгради в пекинския технологичен квартал Джунгуанцун",
+     "en": "Symbol image: office towers in Beijing's Zhongguancun technology district"
+    }
+   }
+  },
+  {
+   "id": "robbyant-finanzierung-2026-12-31",
+   "s": "ai",
+   "time": "13:00",
+   "mn": true,
+   "kl": {
+    "de": "Finanzierung",
+    "bg": "Финансиране",
+    "en": "Funding"
+   },
+   "src": [
+    {
+     "n": "South China Morning Post – Ant Group's embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round (29.12.2026)",
+     "u": "https://scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
+    },
+    {
+     "n": "The Next Web – Ant Group's Robbyant raises 6B yuan to build one AI brain for robots (29.12.2026)",
+     "u": "https://thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai"
+    },
+    {
+     "n": "Humanoids Daily – Ant Group's Robbyant raises RMB 6 billion Series A (29.12.2026)",
+     "u": "https://www.humanoidsdaily.com/news/robbyant-rmb-6-billion-series-a"
+    },
+    {
+     "n": "TechNode – Ant Group's robotics startup Robbyant raises nearly $900 million in Series A funding (29.12.2026)",
+     "u": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/"
+    },
+    {
+     "n": "Verdict – Robbyant raises $898m (29.12.2026)",
+     "u": "https://www.verdict.co.uk/robbyant-raises-898m/"
+    }
+   ],
+   "de": {
+    "t": "6 Milliarden Yuan für Roboter-Gehirne: Ant-Group-Tochter Robbyant holt sich Großinvestoren",
+    "d": "Die erst 2024 gegründete Robotiksparte des Alipay-Betreibers schließt ihre erste Finanzierungsrunde mit mehr als 20 Investoren ab. Das Geld fließt vor allem in KI-Modelle, die Roboter steuern.",
+    "body": [
+     "Robbyant, die Robotiksparte des chinesischen Finanzkonzerns Ant Group, hat in ihrer ersten externen Finanzierungsrunde 6 Milliarden Yuan eingesammelt. Je nach Umrechnungskurs entspricht das 840 bis knapp 900 Millionen US-Dollar. Den Abschluss der Serie-A-Runde gab das Unternehmen am 29. Dezember bekannt. Beteiligt sind nach eigenen Angaben mehr als 20 strategische und Finanzinvestoren, die Robbyant nicht einzeln nennt. Laut South China Morning Post und Reuters gehören ein KI-Fonds von China Telecom, der Elektronikzulieferer Lens Technology, der Beijing Robotics Fund sowie die Beteiligungsgesellschaften Legend Capital, Primavera Capital und Cathay Capital dazu. Auch Ant Group selbst hat erneut Geld gegeben.",
+     "Robbyant, offiziell Shanghai Ant Lingbo Technology, wurde im Dezember 2024 gegründet. Das Unternehmen entwickelt sogenannte verkörperte Basismodelle – KI-Systeme, die Wahrnehmung, Planung und Bewegung von Robotern steuern und auf möglichst vielen Robotertypen laufen sollen. Zur Modellfamilie LingBot gehören unter anderem LingBot-Map 2.0 und LingBot-Navi für räumliche Wahrnehmung und Navigation, die im November als Open Source erschienen sind. Im September 2025 hatte Robbyant zudem den eigenen Humanoiden R1 vorgestellt. Zu den Partnern zählen die Roboterhersteller Ti5 und Leju Robotics; eingesetzt werden die Systeme laut Verdict und Humanoids Daily beim Be- und Entladen von Maschinen, beim Sortieren von Kabelbäumen und von Paketen.",
+     "Eine Bewertung hat Robbyant nicht veröffentlicht. Zwei mit der Sache vertraute Personen bezifferten sie gegenüber Reuters auf mehr als 20 Milliarden Yuan, rund 3 Milliarden Dollar. Im August hatte das Portal LatePost noch berichtet, Robbyant strebe 1,5 Milliarden Yuan an – die nun erreichte Summe ist viermal so hoch. In einem Brief an die Belegschaft, aus dem The Next Web zitiert, schrieb Vorstandschef Zhu Xing, der eigentliche Langstreckenlauf habe gerade erst begonnen. Kurzfristige Umsatzziele sollten die Forschung nicht verdrängen, gibt Humanoids Daily den Brief unter Berufung auf The Paper wieder. Verkaufszahlen oder die Zahl eingesetzter Roboter nannte er nicht.",
+     "Einordnung: Die Runde ist ungewöhnlich groß – größer etwa als die 500 Millionen Dollar, die Genesis AI im November einsammelte – und zeigt, wie stark chinesische Konzerne auf KI für Maschinen setzen. Zugleich ist der Markt hart umkämpft: Laut Financial Times haben in China binnen zwei Jahren fast 30 Roboterfirmen aufgegeben oder Insolvenz angemeldet. In den USA soll Physical Intelligence in diesem Monat 1,5 Milliarden Dollar bei einer Bewertung von 20,6 Milliarden Dollar erhalten haben. Europa ist in diesem Rennen schwach vertreten – nur etwa acht Prozent der Humanoid-Firmen sitzen in der EU, wie TWN am 25. Dezember berichtete. Für Deutschland und Bulgarien ist vor allem der Einsatzbereich interessant: Das Sortieren von Kabelbäumen ist bislang Handarbeit, wie sie auch in Zulieferwerken der Autoindustrie in Bulgarien verbreitet ist.",
+     "Das neue Kapital will Robbyant nach eigenen Angaben vor allem in die Weiterentwicklung seiner Modelle und in den schnelleren kommerziellen Einsatz stecken. Laut The Next Web ist außerdem ein Beteiligungsprogramm für Mitarbeiter geplant."
+    ]
+   },
+   "bg": {
+    "t": "6 млрд. юана за „мозъци“ на роботи: Robbyant на Ant Group привлича големи инвеститори",
+    "d": "Роботизираното звено на оператора на Alipay, основано едва през 2024 г., приключва първия си кръг с над 20 инвеститори. Парите отиват основно в ИИ модели, които управляват роботи.",
+    "body": [
+     "Robbyant, звеното за роботика на китайската финансова група Ant Group, набра 6 млрд. юана в първия си външен кръг на финансиране. В зависимост от курса това се равнява на между 840 и близо 900 млн. долара. Компанията обяви приключването на кръга от серия A на 29 декември. Според нея в него участват над 20 стратегически и финансови инвеститори, които Robbyant не назовава поименно. Според South China Morning Post и Reuters сред тях са ИИ фонд на China Telecom, доставчикът на електроника Lens Technology, Beijing Robotics Fund, както и инвестиционните дружества Legend Capital, Primavera Capital и Cathay Capital. Ant Group също е вложила отново средства.",
+     "Robbyant, официално Shanghai Ant Lingbo Technology, е основана през декември 2024 г. Компанията разработва т.нар. въплътени базови модели – ИИ системи, които управляват възприятието, планирането и движението на роботи и трябва да работят на възможно най-много видове машини. Към семейството LingBot спадат например LingBot-Map 2.0 и LingBot-Navi за пространствено възприятие и навигация, публикувани през ноември с отворен код. През септември 2025 г. Robbyant представи и собствения си хуманоид R1. Сред партньорите са производителите на роботи Ti5 и Leju Robotics; според Verdict и Humanoids Daily системите се използват при зареждане и разтоварване на машини, сортиране на кабелни снопове и пратки.",
+     "Robbyant не е оповестила оценка. Двама запознати я определят пред Reuters на над 20 млрд. юана, или около 3 млрд. долара. През август порталът LatePost съобщаваше, че Robbyant се стреми към 1,5 млрд. юана – постигнатата сума е четири пъти по-голяма. В писмо до служителите, цитирано от The Next Web, главният изпълнителен директор Джу Син пише, че истинското бягане на дълги разстояния тепърва започва. Според Humanoids Daily, позоваващ се на The Paper, в писмото се казва още, че краткосрочните цели за приходи не бива да изтласкват изследванията. Данни за продажби или за броя на използваните роботи той не посочва.",
+     "Анализ: Кръгът е необичайно голям – по-голям например от 500-те млн. долара, които Genesis AI набра през ноември – и показва колко силно китайските концерни залагат на ИИ за машини. В същото време пазарът е жестоко конкурентен: според Financial Times за две години почти 30 китайски фирми за роботи са прекратили дейност или са обявили несъстоятелност. В САЩ Physical Intelligence по информация е получила този месец 1,5 млрд. долара при оценка от 20,6 млрд. долара. Европа е слабо представена в тази надпревара – едва около осем процента от компаниите за хуманоиди са в ЕС, както TWN съобщи на 25 декември. За България и Германия най-интересна е областта на приложение: сортирането на кабелни снопове досега е ръчен труд, какъвто е разпространен и в заводите на доставчици на автомобилната индустрия в България.",
+     "Според компанията новият капитал ще отиде преди всичко за развитието на моделите и за по-бързото им търговско внедряване. Според The Next Web е планирана и програма за участие на служителите в капитала."
+    ]
+   },
+   "en": {
+    "t": "6 billion yuan for robot brains: Ant Group's Robbyant lands major investors",
+    "d": "The robotics arm of Alipay's operator, founded only in 2024, closes its first funding round with more than 20 investors. The money goes mainly into AI models that control robots.",
+    "body": [
+     "Robbyant, the robotics arm of Chinese financial group Ant Group, has raised 6 billion yuan in its first external funding round – between 840 million and just under 900 million US dollars, depending on the exchange rate. The company announced the close of the Series A round on December 29. It says more than 20 strategic and financial investors took part, without naming them individually. According to the South China Morning Post and Reuters, they include an AI fund of China Telecom, electronics supplier Lens Technology, the Beijing Robotics Fund and the investment firms Legend Capital, Primavera Capital and Cathay Capital. Ant Group itself also put in more money.",
+     "Robbyant, formally Shanghai Ant Lingbo Technology, was founded in December 2024. It develops so-called embodied foundation models – AI systems that control a robot's perception, planning and movement and are meant to run on as many robot types as possible. Its LingBot family includes LingBot-Map 2.0 and LingBot-Navi for spatial perception and navigation, released as open source in November. In September 2025 Robbyant also unveiled its own humanoid, the R1. Partners include robot makers Ti5 and Leju Robotics; according to Verdict and Humanoids Daily, the systems are used for loading and unloading machines and for sorting wire harnesses and parcels.",
+     "Robbyant has not disclosed a valuation. Two people familiar with the matter put it at more than 20 billion yuan, about 3 billion dollars, according to Reuters. In August the outlet LatePost reported that Robbyant was seeking 1.5 billion yuan – the amount now raised is four times that. In a letter to staff quoted by The Next Web, chief executive Zhu Xing wrote that the real long-distance run has only just begun. According to Humanoids Daily, citing The Paper, the letter also says short-term revenue targets should not crowd out research. He gave no sales figures or numbers of robots in use.",
+     "Analysis: The round is unusually large – bigger, for instance, than the 500 million dollars Genesis AI raised in November – and shows how heavily Chinese groups are betting on AI for machines. At the same time the market is fiercely competitive: according to the Financial Times, almost 30 Chinese robot companies have shut down or filed for insolvency within two years. In the US, Physical Intelligence reportedly received 1.5 billion dollars this month at a valuation of 20.6 billion dollars. Europe is weakly represented in this race – only about eight percent of humanoid companies are based in the EU, as TWN reported on December 25. For Germany and Bulgaria the field of application stands out: sorting wire harnesses is still manual work, of the kind still common at car-industry supplier plants in Bulgaria.",
+     "Robbyant says it will invest the new capital mainly in developing its models and bringing them to market faster. According to The Next Web, an employee share scheme is also planned."
+    ]
+   },
+   "img": {
+    "f": "/assets/news/2026-12-31/robbyant-finanzierung-2026-12-31.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "King of Hearts",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+    "alt": {
+     "de": "Symbolbild: die Skyline des Shanghaier Stadtteils Pudong – Robbyant hat seinen Sitz in Shanghai",
+     "bg": "Символна снимка: силуетът на шанхайския квартал Пудун – Robbyant е със седалище в Шанхай",
+     "en": "Symbol image: the skyline of Shanghai's Pudong district – Robbyant is based in Shanghai"
+    }
+   }
+  }
+ ]
+}
