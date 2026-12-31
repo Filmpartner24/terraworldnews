@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "tables": [
   {
    "name": {
@@ -22,13 +22,13 @@
    "rows": [
     {
      "team": "Boston Celtics",
-     "w": 24,
+     "w": 25,
      "l": 8
     },
     {
      "team": "Philadelphia 76ers",
      "w": 22,
-     "l": 11
+     "l": 12
     },
     {
      "team": "Miami Heat",
@@ -36,12 +36,12 @@
      "l": 13
     },
     {
-     "team": "Atlanta Hawks",
-     "w": 19,
+     "team": "Detroit Pistons",
+     "w": 20,
      "l": 13
     },
     {
-     "team": "Detroit Pistons",
+     "team": "Atlanta Hawks",
      "w": 19,
      "l": 13
     },
@@ -52,7 +52,7 @@
     },
     {
      "team": "New York Knicks",
-     "w": 16,
+     "w": 17,
      "l": 16
     },
     {
@@ -72,13 +72,13 @@
     },
     {
      "team": "Toronto Raptors",
-     "w": 13,
+     "w": 14,
      "l": 19
     },
     {
      "team": "Chicago Bulls",
      "w": 13,
-     "l": 19
+     "l": 20
     },
     {
      "team": "Brooklyn Nets",
@@ -88,7 +88,7 @@
     {
      "team": "Washington Wizards",
      "w": 12,
-     "l": 21
+     "l": 22
     },
     {
      "team": "Milwaukee Bucks",
@@ -120,7 +120,7 @@
     {
      "team": "Houston Rockets",
      "w": 22,
-     "l": 10
+     "l": 11
     },
     {
      "team": "Minnesota Timberwolves",
@@ -154,23 +154,23 @@
     },
     {
      "team": "Phoenix Suns",
-     "w": 16,
+     "w": 17,
      "l": 16
     },
     {
      "team": "Golden State Warriors",
-     "w": 16,
+     "w": 17,
      "l": 17
     },
     {
      "team": "Utah Jazz",
      "w": 9,
-     "l": 24
+     "l": 25
     },
     {
      "team": "New Orleans Pelicans",
      "w": 8,
-     "l": 26
+     "l": 27
     },
     {
      "team": "LA Clippers",
@@ -186,6 +186,60 @@
   }
  ],
  "matches": [
+  {
+   "t1": "Golden State Warriors",
+   "t2": "Houston Rockets",
+   "date": "2026-12-30",
+   "ft": [
+    106,
+    105
+   ]
+  },
+  {
+   "t1": "Utah Jazz",
+   "t2": "New York Knicks",
+   "date": "2026-12-30",
+   "ft": [
+    111,
+    115
+   ]
+  },
+  {
+   "t1": "Phoenix Suns",
+   "t2": "Philadelphia 76ers",
+   "date": "2026-12-30",
+   "ft": [
+    123,
+    117
+   ]
+  },
+  {
+   "t1": "Chicago Bulls",
+   "t2": "Boston Celtics",
+   "date": "2026-12-30",
+   "ft": [
+    100,
+    115
+   ]
+  },
+  {
+   "t1": "Toronto Raptors",
+   "t2": "Washington Wizards",
+   "date": "2026-12-30",
+   "ft": [
+    113,
+    100
+   ]
+  },
+  {
+   "t1": "Detroit Pistons",
+   "t2": "New Orleans Pelicans",
+   "date": "2026-12-30",
+   "ft": [
+    115,
+    97
+   ]
+  },
   {
    "t1": "Charlotte Hornets",
    "t2": "Orlando Magic",
@@ -221,69 +275,21 @@
     134,
     120
    ]
-  },
-  {
-   "t1": "Phoenix Suns",
-   "t2": "Golden State Warriors",
-   "date": "2026-12-28",
-   "ft": [
-    110,
-    107
-   ]
-  },
-  {
-   "t1": "Denver Nuggets",
-   "t2": "Minnesota Timberwolves",
-   "date": "2026-12-28",
-   "ft": [
-    101,
-    113
-   ]
-  },
-  {
-   "t1": "Dallas Mavericks",
-   "t2": "Phoenix Suns",
-   "date": "2026-12-27",
-   "ft": [
-    117,
-    109
-   ]
-  },
-  {
-   "t1": "Chicago Bulls",
-   "t2": "Detroit Pistons",
-   "date": "2026-12-27",
-   "ft": [
-    106,
-    115
-   ]
-  },
-  {
-   "t1": "Houston Rockets",
-   "t2": "Oklahoma City Thunder",
-   "date": "2026-12-27",
-   "ft": [
-    102,
-    119
-   ]
-  },
-  {
-   "t1": "Miami Heat",
-   "t2": "Charlotte Hornets",
-   "date": "2026-12-27",
-   "ft": [
-    123,
-    129
-   ]
-  },
-  {
-   "t1": "Detroit Pistons",
-   "t2": "New Orleans Pelicans",
-   "date": "2026-12-31",
-   "time": "01:00"
   }
  ],
  "src": [
+  {
+   "n": "TheBasketballScores – NBA 30.12.2026 (Ergebnisse)",
+   "u": "https://thebasketballscores.com/en/nba/2026-12-30"
+  },
+  {
+   "n": "uxscoreboard – NBA Scores 30.12.2026",
+   "u": "https://uxscoreboard.com/nba/scores/2026-12-30"
+  },
+  {
+   "n": "Hoops Junkie – NBA-Tabelle vor dem 30.12.2026",
+   "u": "https://hoopsjunkie.io/games/2026-12-30"
+  },
   {
    "n": "ESPN – NBA Standings 2026-27 (Stand 30.12.2026)",
    "u": "https://www.espn.com/nba/table"
