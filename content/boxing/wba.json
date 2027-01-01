@@ -10,7 +10,7 @@
   "de": "World Boxing Association",
   "en": "World Boxing Association"
  },
- "asof": "2026-12-31",
+ "asof": "2027-01-01",
  "champions": [
   {
    "div": {
@@ -222,9 +222,9 @@
    "name": "Sergio Mendoza",
    "country": "Mexiko",
    "note": {
-    "bg": "Държи и титлата на WBC (от 10.10.2026); временен шампион: Абрахам Перес (САЩ)",
-    "de": "Hält auch den WBC-Titel (seit 10.10.2026); Interims-Champion: Abraham Pérez (USA)",
-    "en": "Also holds WBC title (since 10 Oct 2026); interim champion: Abraham Pérez (USA)"
+    "bg": "Държи и титлата на WBC (от 10.10.2026); временен шампион: Абрахам Перес (САЩ); световен шампион (World): Дайя Кира (Япония, от 31.12.2026)",
+    "de": "Hält auch den WBC-Titel (seit 10.10.2026); Interims-Champion: Abraham Pérez (USA); Weltmeister (World): Daiya Kira (Japan, seit 31.12.2026)",
+    "en": "Also holds WBC title (since 10 Oct 2026); interim champion: Abraham Pérez (USA); World champion: Daiya Kira (Japan, since 31 Dec 2026)"
    }
   },
   {
@@ -259,23 +259,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-31",
-   "place": "Tokio, Japan",
-   "f1": "Daiya Kira",
-   "f2": "Jean Carlos Vargas",
-   "div": {
-    "bg": "Муха категория",
-    "de": "Fliegengewicht",
-    "en": "Flyweight"
-   },
-   "title": {
-    "de": "WBA-WM (World, vakant)",
-    "bg": "Редовна световна титла на WBA (вакантна)",
-    "en": "WBA (World) title (vacant)"
-   },
-   "note": "laut Kampfkalender von Dan Rafael (16.12.2026)"
-  },
   {
    "date": "2027-01-09",
    "place": "Coliseo de Puerto Rico, San Juan, Puerto Rico",
@@ -346,6 +329,27 @@
   }
  ],
  "results": [
+  {
+   "date": "2026-12-31",
+   "place": "Ebara Wave Arena Ota, Tokio, Japan",
+   "f1": "Daiya Kira",
+   "f2": "Jean Carlos Vargas",
+   "res": {
+    "bg": "технически нокаут в 9-и рунд (2:23)",
+    "de": "technischer K. o. in der 9. Runde (2:23)",
+    "en": "TKO round 9 (2:23)"
+   },
+   "div": {
+    "bg": "Муха категория",
+    "de": "Fliegengewicht",
+    "en": "Flyweight"
+   },
+   "title": {
+    "bg": "Редовна световна титла на WBA (вакантна)",
+    "de": "WBA-WM (World, vakant)",
+    "en": "WBA (World) title (vacant)"
+   }
+  },
   {
    "date": "2026-12-19",
    "place": "SSE Arena, Belfast, Großbritannien",
@@ -926,6 +930,14 @@
   {
    "n": "BoxingScene (Cacace–Ball), 19.12.2026",
    "u": "https://www.boxingscene.com/articles/anthony-cacace-outpoints-nick-ball-to-set-sights-on-oshaquie-foster"
+  },
+  {
+   "n": "Nippon.com/Jiji, 31.12.2026 (Kira–Vargas)",
+   "u": "https://www.nippon.com/en/articles/-/59703"
+  },
+  {
+   "n": "FightMag, 31.12.2026 (Ergebnisse Tokio)",
+   "u": "https://www.fightmag.com/boxing-kazuto-ioka-vs-reymart-gaballo-live-results/"
   }
  ]
 }
