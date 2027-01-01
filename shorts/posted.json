@@ -3666,7 +3666,52 @@
    "ok": true,
    "at": "2027-01-01T08:39+00:00",
    "request_id": "d55c2dd9c13d4afaaee0057095e7664f",
-   "later": []
+   "later": [],
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2027-01-01T08:39:31.785Z"
+      },
+      "success": true,
+      "platform_post_id": "getDmvJKftU",
+      "post_url": "https://www.youtube.com/watch?v=getDmvJKftU",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 2249717,
+      "post_title": "Speedflying the Alps in 4K",
+      "post_caption": "Speedflying the Alps in 4K\n\nGoPro shows a speedflying run low over Alpine slopes, featured in the GoPro Awards.\n\nFull story: https://terraworldnews.com/en/news/2026/12/31/ext-speedflying-alpen-2026-12-31\n📷 Another one of my pictures:\n\n\n\nThis photograph was taken by Medium69 (William Crochot) and released under the license st / Wikimedia Commons, CC BY-SA 4.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 16.0,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "d55c2dd9c13d4afaaee0057095e7664f",
+      "request_id_logs": "d55c2dd9c13d4afaaee0057095e7664f",
+      "job_id": "b7cd8bb498d1423ea99921689b6a6875",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2026/12/31/ext-red-bull-romaniacs-2026-12-31": {
    "tries": 2,
@@ -3676,7 +3721,52 @@
    "ok": true,
    "at": "2027-01-01T08:39+00:00",
    "request_id": "bc27c3feeca34e37bfcfcf3b4053ca63",
-   "later": []
+   "later": [],
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2027-01-01T08:40:08.157Z"
+      },
+      "success": true,
+      "platform_post_id": "NcKKpGMF_Z0",
+      "post_url": "https://www.youtube.com/watch?v=NcKKpGMF_Z0",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 9427676,
+      "post_title": "Red Bull Romaniacs 2026: the race film",
+      "post_caption": "Red Bull Romaniacs 2026: the race film\n\nThe 52-minute film of the Red Bull Romaniacs 2026 hard enduro rally in Romania, won for a seventh time by Manuel Lettenbichler.\n\nFull story: https://terraworldnews.com/en/news/2026/12/31/ext-red-bull-romaniacs-2026-12-31\n📷 Sandra Canet / Wikimedia Commons, CC0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 20.71,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "bc27c3feeca34e37bfcfcf3b4053ca63",
+      "request_id_logs": "bc27c3feeca34e37bfcfcf3b4053ca63",
+      "job_id": "0b44ed20eff64476b66e5a681c247593",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   }
  },
  "photos": {
