@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2026-12-31",
+ "asof": "2027-01-01",
  "tables": [
   {
    "name": {
@@ -31,7 +31,7 @@
      "l": 12
     },
     {
-     "team": "Miami Heat",
+     "team": "Atlanta Hawks",
      "w": 20,
      "l": 13
     },
@@ -41,34 +41,34 @@
      "l": 13
     },
     {
-     "team": "Atlanta Hawks",
-     "w": 19,
-     "l": 13
+     "team": "Miami Heat",
+     "w": 20,
+     "l": 14
     },
     {
      "team": "Orlando Magic",
-     "w": 17,
+     "w": 18,
      "l": 15
     },
     {
      "team": "New York Knicks",
      "w": 17,
-     "l": 16
+     "l": 17
     },
     {
      "team": "Cleveland Cavaliers",
-     "w": 15,
+     "w": 16,
      "l": 18
     },
     {
      "team": "Indiana Pacers",
      "w": 15,
-     "l": 18
+     "l": 19
     },
     {
      "team": "Charlotte Hornets",
      "w": 14,
-     "l": 18
+     "l": 19
     },
     {
      "team": "Toronto Raptors",
@@ -82,7 +82,7 @@
     },
     {
      "team": "Brooklyn Nets",
-     "w": 12,
+     "w": 13,
      "l": 21
     },
     {
@@ -93,7 +93,7 @@
     {
      "team": "Milwaukee Bucks",
      "w": 5,
-     "l": 29
+     "l": 30
     }
    ]
   },
@@ -109,12 +109,12 @@
    "rows": [
     {
      "team": "San Antonio Spurs",
-     "w": 29,
+     "w": 30,
      "l": 6
     },
     {
      "team": "Los Angeles Lakers",
-     "w": 25,
+     "w": 26,
      "l": 8
     },
     {
@@ -123,14 +123,14 @@
      "l": 11
     },
     {
-     "team": "Minnesota Timberwolves",
-     "w": 22,
-     "l": 12
-    },
-    {
      "team": "Dallas Mavericks",
      "w": 20,
      "l": 11
+    },
+    {
+     "team": "Minnesota Timberwolves",
+     "w": 22,
+     "l": 13
     },
     {
      "team": "Memphis Grizzlies",
@@ -139,12 +139,12 @@
     },
     {
      "team": "Denver Nuggets",
-     "w": 18,
+     "w": 19,
      "l": 13
     },
     {
      "team": "Oklahoma City Thunder",
-     "w": 19,
+     "w": 20,
      "l": 14
     },
     {
@@ -154,7 +154,7 @@
     },
     {
      "team": "Phoenix Suns",
-     "w": 17,
+     "w": 18,
      "l": 16
     },
     {
@@ -170,22 +170,58 @@
     {
      "team": "New Orleans Pelicans",
      "w": 8,
-     "l": 27
+     "l": 28
     },
     {
      "team": "LA Clippers",
      "w": 6,
-     "l": 26
+     "l": 27
     },
     {
      "team": "Sacramento Kings",
      "w": 4,
-     "l": 27
+     "l": 28
     }
    ]
   }
  ],
  "matches": [
+  {
+   "t1": "Charlotte Hornets",
+   "t2": "San Antonio Spurs",
+   "date": "2026-12-31",
+   "ft": [
+    93,
+    115
+   ]
+  },
+  {
+   "t1": "Sacramento Kings",
+   "t2": "Brooklyn Nets",
+   "date": "2026-12-31",
+   "ft": [
+    105,
+    129
+   ]
+  },
+  {
+   "t1": "Phoenix Suns",
+   "t2": "New York Knicks",
+   "date": "2026-12-31",
+   "ft": [
+    121,
+    102
+   ]
+  },
+  {
+   "t1": "Oklahoma City Thunder",
+   "t2": "Miami Heat",
+   "date": "2026-12-31",
+   "ft": [
+    114,
+    109
+   ]
+  },
   {
    "t1": "Golden State Warriors",
    "t2": "Houston Rockets",
@@ -239,45 +275,29 @@
     115,
     97
    ]
-  },
-  {
-   "t1": "Charlotte Hornets",
-   "t2": "Orlando Magic",
-   "date": "2026-12-29",
-   "ft": [
-    102,
-    79
-   ]
-  },
-  {
-   "t1": "Los Angeles Lakers",
-   "t2": "Houston Rockets",
-   "date": "2026-12-29",
-   "ft": [
-    131,
-    113
-   ]
-  },
-  {
-   "t1": "Toronto Raptors",
-   "t2": "New Orleans Pelicans",
-   "date": "2026-12-28",
-   "ft": [
-    108,
-    95
-   ]
-  },
-  {
-   "t1": "Boston Celtics",
-   "t2": "Cleveland Cavaliers",
-   "date": "2026-12-28",
-   "ft": [
-    134,
-    120
-   ]
   }
  ],
  "src": [
+  {
+   "n": "ESPN – NBA Standings 2026-27 (Stand nach dem 31.12.2026)",
+   "u": "https://www.espn.ph/nba/standings"
+  },
+  {
+   "n": "NBA.com – Spurs vs. Hornets, Final 115:93 (31.12.2026)",
+   "u": "https://www.nba.com/hornets/game/0022600477-spurs-vs-hornets-charlotte-nc-12-31-2026"
+  },
+  {
+   "n": "Sports Radio Service – Kings fall to Nets 129-105 on New Year’s Eve (31.12.2026)",
+   "u": "https://sportsradioservice.com/2026/12/31/kings-suffer-another-blowout-loss-fall-to-nets-129-105-on-new-years-eve/"
+  },
+  {
+   "n": "ESPN/AP – Suns 121-102 Knicks (31.12.2026)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910234"
+  },
+  {
+   "n": "ESPN (PH) – NBA Scoreboard mit Ergebnissen vom 30./31.12.2026",
+   "u": "https://www.espn.ph/nba/scoreboard"
+  },
   {
    "n": "TheBasketballScores – NBA 30.12.2026 (Ergebnisse)",
    "u": "https://thebasketballscores.com/en/nba/2026-12-30"
@@ -285,26 +305,6 @@
   {
    "n": "uxscoreboard – NBA Scores 30.12.2026",
    "u": "https://uxscoreboard.com/nba/scores/2026-12-30"
-  },
-  {
-   "n": "Hoops Junkie – NBA-Tabelle vor dem 30.12.2026",
-   "u": "https://hoopsjunkie.io/games/2026-12-30"
-  },
-  {
-   "n": "ESPN – NBA Standings 2026-27 (Stand 30.12.2026)",
-   "u": "https://www.espn.com/nba/table"
-  },
-  {
-   "n": "TalkBasket – Naz Reid leads Hornets past Magic for fifth straight win (30.12.2026)",
-   "u": "https://www.talkbasket.net/237183-naz-reid-leads-hornets-past-magic-for-fifth-straight-win"
-  },
-  {
-   "n": "Yahoo Sports/LA Times – Luka Doncic scores 40 for 11th time this season in Lakers' victory over Rockets (30.12.2026)",
-   "u": "https://sports.yahoo.com/nba/articles/luka-doncic-scores-40-11th-062648835.html"
-  },
-  {
-   "n": "ESPN – NBA Schedule 29./30.12.2026",
-   "u": "https://www.espn.com/nba/schedule/_/date/20261229"
   }
  ],
  "img": {
