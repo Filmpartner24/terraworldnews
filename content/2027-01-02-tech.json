@@ -1,0 +1,364 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "id": "cea-leti-fmcw-3d-kamera-video",
+   "s": "ki",
+   "hk": "forschung",
+   "yt": {
+    "id": "N_7TCXJByLU",
+    "ch": "CEA",
+    "kind": "video"
+   },
+   "src": [
+    {
+     "n": "CEA – Video: How to measure simultaneously depth and speed with only one imaging device? (YouTube, Dezember 2026)",
+     "u": "https://www.youtube.com/watch?v=N_7TCXJByLU"
+    },
+    {
+     "n": "CEA-Leti: Demonstrator FMCW-Flash3D (24.08.2026)",
+     "u": "https://www.leti-cea.com/cea-tech/leti/english/Pages/Industrial-Innovation/Demos/FMCW-Flash3D.aspx"
+    },
+    {
+     "n": "Lidar Magazine: FMCW Lidar Seeks Fortune (12.01.2021)",
+     "u": "https://lidarmag.com/2021/01/12/fmcw-lidar-seeks-fortune/"
+    }
+   ],
+   "de": {
+    "t": "Entfernung und Tempo in einem Bild: CEA-Video zu 3D-Messung mit nur einem Sensor",
+    "d": "Wie misst ein einziges Bildgerät zugleich, wie weit etwas entfernt ist und wie schnell es sich bewegt? Ein Video der französischen Forschungsbehörde CEA widmet sich der Frage.",
+    "body": [
+     "„Wie misst man mit nur einem Bildgerät gleichzeitig Tiefe und Geschwindigkeit?“ – dieser Frage widmet sich ein neues Video der französischen Forschungsbehörde CEA. Ihr Elektronikinstitut CEA-Leti in Grenoble beschreibt auf seiner Website einen Demonstrator, der genau das leisten soll: den 3D-Bildsensor FMCW-Flash3D. Er arbeitet mit einem frequenzmodulierten Dauerstrich-Laser (FMCW). Der Laserstrahl wird in einen Beleuchtungs- und einen Referenzstrahl geteilt; das von der Szene zurückgeworfene Licht wird wieder mit dem Referenzstrahl überlagert, und ein Fotodetektor misst das entstehende Interferenzsignal. Daraus ergeben sich für jeden beleuchteten Punkt Entfernung und Geschwindigkeit – ohne dass ein Strahl die Szene abtasten muss und laut CEA-Leti auch bei hellem Sonnenlicht.",
+     "Nach Angaben des Instituts ist es der erste FMCW-3D-Bildsensor samt Optik, der in ein Gehäuse von etwa einem Zentimeter passt; künftig sollen es fünf bis zehn Millimeter Kantenlänge sein, bei angestrebten 30 Bildern pro Sekunde. Noch steht die Technik am Anfang: Den Bildsensor stuft CEA-Leti auf Reifegrad 2, das optische System auf Reifegrad 3 der neunstufigen TRL-Skala ein. Eine zweite Generation mit stärker integrierter Optik ist in Entwicklung, längerfristig soll die Technik zudem auf kurzwelliges Infrarot für größere Reichweiten erweitert werden.",
+     "Einordnung: Viele heutige Lidar-Systeme in Autos und Robotern messen die Laufzeit von Lichtpulsen und tasten die Umgebung Punkt für Punkt ab. FMCW-Verfahren erfassen über den Dopplereffekt zusätzlich direkt, wie schnell sich ein Objekt nähert oder entfernt, und sind weniger anfällig für Störlicht. Als Anwendungen nennt CEA-Leti Virtual und Augmented Reality, autonomes Fahren, Robotik, Gesichtserkennung, industrielle Bildverarbeitung und den Autofokus von Kameras. Ein so kleiner Sensor ohne Strahlabtastung könnte solche Messtechnik günstiger machen – auch für Zulieferer und Maschinenbauer in Deutschland, die auf robuste Umgebungserfassung angewiesen sind."
+    ]
+   },
+   "bg": {
+    "t": "Разстояние и скорост в един кадър: видео на CEA за 3D измерване с един сензор",
+    "d": "Как едно-единствено устройство за изображения измерва едновременно колко далеч е нещо и колко бързо се движи? На този въпрос е посветено видео на френската изследователска агенция CEA.",
+    "body": [
+     "„Как се измерват едновременно дълбочина и скорост само с едно устройство за изображения?“ – на този въпрос е посветено ново видео на френската изследователска агенция CEA. Нейният институт по електроника CEA-Leti в Гренобъл описва на сайта си демонстратор, който трябва да прави точно това: 3D сензора за изображения FMCW-Flash3D. Той работи с честотно модулиран лазер с непрекъснато излъчване (FMCW). Лазерният лъч се разделя на осветяващ и референтен; отразената от сцената светлина отново се наслагва с референтния лъч, а фотодетектор измерва получения интерференчен сигнал. От него за всяка осветена точка се получават разстояние и скорост – без лъчът да трябва да сканира сцената и според CEA-Leti дори при ярка слънчева светлина.",
+     "По данни на института това е първият FMCW 3D сензор за изображения заедно с оптиката, който се побира в корпус от около един сантиметър; в бъдеще размерът трябва да е от пет до десет милиметра на страна при целеви 30 кадъра в секунда. Технологията е още в началото си: CEA-Leti оценява сензора на ниво на готовност 2, а оптичната система – на ниво 3 по деветстепенната скала TRL. Разработва се второ поколение с по-тясно интегрирана оптика, а в по-дългосрочен план технологията трябва да бъде разширена и към късовълновата инфрачервена област за по-голям обхват.",
+     "Контекст: много от днешните лидарни системи в автомобили и роботи измерват времето за полет на светлинни импулси и сканират околността точка по точка. FMCW методите чрез ефекта на Доплер улавят пряко и колко бързо обектът се приближава или отдалечава и са по-малко чувствителни към смущаваща светлина. Като приложения CEA-Leti посочва виртуална и добавена реалност, автономно шофиране, роботика, лицево разпознаване, промишлено машинно зрение и автофокус на камери. Толкова малък сензор без сканиране с лъч би могъл да поевтини подобна измервателна техника – и за доставчици и машиностроители в Германия и България, които разчитат на надеждно възприемане на околната среда."
+    ]
+   },
+   "en": {
+    "t": "Distance and speed in one image: CEA video on 3D sensing with a single imager",
+    "d": "How can a single imaging device measure both how far away something is and how fast it is moving? A video from France's CEA research agency takes up the question.",
+    "body": [
+     "\"How to measure simultaneously depth and speed with only one imaging device?\" is the question behind a new video from CEA, France's Alternative Energies and Atomic Energy Commission. On its website, CEA's electronics institute CEA-Leti in Grenoble describes a demonstrator designed to do exactly that: the FMCW-Flash3D 3D imager. It uses a frequency-modulated continuous-wave (FMCW) laser. The beam is split into an illumination beam and a reference beam; light returning from the scene is recombined with the reference, and a photodetector measures the resulting interference signal. This yields distance and speed for every illuminated point – without any beam scanning the scene and, according to CEA-Leti, even in bright sunlight.",
+     "The institute says it is the first 3D FMCW imager and optical system to fit into a package about one centimetre across; the goal is five to ten millimetres per side at a target of 30 frames per second. The technology is still early: CEA-Leti rates the image sensor at technology readiness level 2 and the optical system at level 3 on the nine-step TRL scale. A second generation with more tightly integrated optics is under development, and in the longer term the technique is to be extended to short-wave infrared for longer range.",
+     "Context: many of today's lidar systems in cars and robots measure the travel time of light pulses and sweep their surroundings point by point. FMCW methods additionally use the Doppler effect to capture directly how fast an object is approaching or receding, and they are less sensitive to stray light. CEA-Leti lists virtual and augmented reality, autonomous driving, robotics, face recognition, machine vision and camera autofocus as applications. A sensor this small that needs no beam scanning could make such measurement technology cheaper – including for suppliers and machine builders in Germany and Bulgaria that rely on robust environment sensing."
+    ]
+   },
+   "time": "14:06",
+   "img": {
+    "f": "/assets/news/2027-01-02/cea-leti-fmcw-3d-kamera-video.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Milky",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LETI_-_Grenoble.jpg",
+    "alt": {
+     "de": "Symbolbild: Gebäude des Forschungsinstituts CEA-Leti in Grenoble",
+     "bg": "Символна снимка: сградата на изследователския институт CEA-Leti в Гренобъл",
+     "en": "Symbol image: CEA-Leti research institute buildings in Grenoble"
+    }
+   }
+  },
+  {
+   "id": "emft-chip-plagiate-patentstreit",
+   "s": "ki",
+   "mn": true,
+   "hk": "security",
+   "src": [
+    {
+     "n": "ingenieur.de: Patentstreit – Münchner Forscher schleifen Mikrochips ab, um Plagiate aufzuspüren (02.12.2026)",
+     "u": "https://www.ingenieur.de/patentstreit-munchner-forscher-schleifen-mikrochips-ab-um-plagiate-aufzuspuren-ab1aef74-4a21-46c8-99fd-d8004c23f92b/"
+    },
+    {
+     "n": "Fraunhofer EMFT: IC analysis and package reliability testing (Dezember 2026)",
+     "u": "https://emft.fraunhofer.de/en/research-development/test-analysis/systematic-analysis-ip-patent/ic-analysis-package-reliability-testing.html"
+    },
+    {
+     "n": "Wolters Kluwer Patent Blog: Unified Patent Court – 160 cases since June 2023",
+     "u": "https://legalblogs.wolterskluwer.com/patent-blog/unified-patent-court-160-cases-since-june-2023/"
+    }
+   ],
+   "de": {
+    "t": "Schicht für Schicht zum Beweis: Münchner Fraunhofer-Labor entlarvt Chip-Kopien",
+    "d": "Wer einen Patentstreit um Mikrochips gewinnen will, braucht Belege aus dem Inneren des Bauteils. Die Fraunhofer EMFT trägt Chips dafür Lage um Lage ab – bis in den Nanometerbereich.",
+    "body": [
+     "Ob ein Konkurrent eine patentierte Schaltung kopiert hat, lässt sich bei modernen Mikrochips nicht mit bloßem Auge erkennen: Die entscheidenden Strukturen liegen in mehreren übereinander gestapelten Metallebenen und sind nur wenige Nanometer groß. Die Fraunhofer-Einrichtung für Elektronische Mikrosysteme und Festkörper-Technologien EMFT in München bietet deshalb an, Chips systematisch zu zerlegen und ihre Schaltpläne zu rekonstruieren. Das Fachportal ingenieur.de hat die Arbeit der Gruppe Anfang Dezember vorgestellt; das Institut beschreibt das Verfahren auf seiner Website als Dienstleistung für Patent- und Sicherheitsprüfungen.",
+     "Dr. Tobias Zweifel, Gruppenleiter Analyse, Zuverlässigkeit und Test an der EMFT, vergleicht einen Chip mit einem Gebäude: „Der Chip lässt sich mit einem Wohnhaus vergleichen“, sagte er ingenieur.de – je mehr Stockwerke, also Metallebenen, desto komplexer das Design. Um die Etagen einzeln sichtbar zu machen, entfernt das Team zunächst das Gehäuse und trägt die Schichten dann durch Plasmaätzen, Schleifen und Polieren gleichmäßig ab. Jede freigelegte Ebene wird vollflächig mit dem Rasterelektronenmikroskop aufgenommen, ergänzt durch Röntgenmikroskopie. Laut einer Bildunterschrift des Instituts wurde so etwa ein Bauteil aus der 7-Nanometer-Fertigung mit einer Auflösung von 4k × 4k Pixeln gescannt.",
+     "Aus den Aufnahmen entstehen Layout-Daten im Industrieformat GDSII – also im selben Format, in dem Chipentwickler ihre Entwürfe an die Fabrik übergeben. Damit lässt sich die Schaltung eines fremden Chips direkt mit den Ansprüchen eines Patents vergleichen. Dieselben Verfahren eignen sich auch, um Originalität zu prüfen oder nach heimlich eingebauten, manipulierten Schaltungsteilen zu suchen. Nach Angaben des Instituts ist sein Sicherheitslabor nach dem internationalen Prüfstandard Common Criteria (EAL6) zertifiziert; zugrunde liegt eine Standortzertifizierung des Bundesamts für Sicherheit in der Informationstechnik (BSI). Nach Angaben von ingenieur.de hat das Team bereits für einen nicht genannten Patentinhaber den Chip eines Wettbewerbers untersucht; Firmen, Chiptyp und ob ein Gericht beteiligt war, wurden nicht offengelegt.",
+     "Einordnung: Patentstreitigkeiten werden seit Juni 2023 auch vor dem Einheitlichen Patentgericht (EPG) mehrerer EU-Staaten ausgetragen, dessen deutsche Lokalkammern besonders viele Fälle verhandeln. Laut ingenieur.de wies die Düsseldorfer Lokalkammer am 25. November 2026 eine Klage von Papst Licensing gegen Intel ab; Mitte November reichte Navitas eine Klage gegen Renesas wegen sechs mutmaßlich verletzter Patente zu Galliumnitrid-Leistungshalbleitern ein. In solchen Verfahren entscheidet oft, wer belastbare technische Belege vorlegen kann. Für Europa, das mit dem EU-Chipgesetz mehr Halbleiterentwicklung auf den Kontinent holen will, ist eine unabhängige Prüfkompetenz im eigenen Land zudem eine Frage der Sicherheit: Dieselbe Technik, die Kopien entlarvt, kann auch versteckte Hintertüren in importierten Bauteilen aufdecken.",
+     "Grenzen hat das Verfahren ebenfalls: Der untersuchte Chip wird dabei zerstört; bei der Auswertung helfen laut ingenieur.de Spezialisten aus der Chipdesign-Abteilung der EMFT. Zudem bilden die rekonstruierten Layoutdaten nicht zwingend das vollständige Originaldesign ab, und gleiche Schaltungsstrukturen bedeuten nicht automatisch eine Patentverletzung – entscheidend ist der Schutzbereich des Patents. Für kleinere Chipentwickler kann der Aufwand der Beweisführung eine erhebliche Hürde sein. Angaben zu Preisen oder zur Dauer einer Analyse macht das Institut öffentlich nicht."
+    ]
+   },
+   "bg": {
+    "t": "Пласт по пласт: лаборатория на Fraunhofer в Мюнхен разкрива копия на чипове",
+    "d": "Който иска да спечели патентен спор за микрочипове, има нужда от доказателства от вътрешността на компонента. Fraunhofer EMFT сваля чиповете пласт по пласт – до нанометровия мащаб.",
+    "body": [
+     "Дали конкурент е копирал патентована схема, при съвременните микрочипове не може да се види с просто око: решаващите структури лежат в няколко наслоени метални нива и са с размер от само няколко нанометра. Затова звеното на Fraunhofer за електронни микросистеми и твърдотелни технологии EMFT в Мюнхен предлага систематично да разглобява чипове и да възстановява техните схеми. Специализираният портал ingenieur.de представи работата на групата в началото на декември; институтът описва метода на сайта си като услуга за патентни проверки и проверки за сигурност.",
+     "Д-р Тобиас Цвайфел, ръководител на група „Анализ, надеждност и тестване“ в EMFT, сравнява чипа със сграда: „Чипът може да се сравни с жилищна сграда“, казва той пред ingenieur.de – колкото повече етажи, тоест метални нива, толкова по-сложен е дизайнът. За да направи етажите видими един по един, екипът първо премахва корпуса, а после равномерно отнема пластовете чрез плазмено ецване, шлифоване и полиране. Всяко разкрито ниво се заснема изцяло с растерен електронен микроскоп, допълнено с рентгенова микроскопия. Според надпис под снимка на института по този начин например компонент, произведен по 7-нанометров процес, е сканиран с резолюция 4k × 4k пиксела.",
+     "От снимките се получават данни за топологията във формата GDSII, стандартен за индустрията – същия формат, в който разработчиците на чипове предават проектите си на завода. Така схемата на чужд чип може да се сравни директно с претенциите на патента. Същите методи служат и за проверка на оригиналност или за търсене на тайно вградени, манипулирани части от схемата. По данни на института лабораторията му за сигурност е сертифицирана по международния стандарт Common Criteria (EAL6); в основата стои сертифициране на обекта от германската Федерална служба за информационна сигурност (BSI). По данни на ingenieur.de екипът вече е изследвал чип на конкурент за непосочен притежател на патент; фирмите, видът на чипа и дали е участвал съд, не са разкрити.",
+     "Контекст: от юни 2023 г. патентни спорове се водят и пред Единния патентен съд на редица държави от ЕС, чиито германски местни отделения разглеждат особено много дела. Според ingenieur.de местното отделение в Дюселдорф на 25 ноември 2026 г. е отхвърлило иск на Papst Licensing срещу Intel; в средата на ноември Navitas е завела дело срещу Renesas заради шест предполагаемо нарушени патента за силови полупроводници от галиев нитрид. В такива дела често решава кой може да представи надеждни технически доказателства. За Европа, която с Европейския акт за чиповете иска да върне повече разработки на полупроводници на континента, независимият капацитет за проверка е и въпрос на сигурност: същата техника, която разкрива копия, може да открие и скрити „задни врати“ във вносни компоненти.",
+     "Методът има и граници: изследваният чип се унищожава; при анализа според ingenieur.de помагат специалисти от отдела за проектиране на чипове на EMFT. Освен това възстановените данни за топологията не отразяват задължително пълния оригинален дизайн, а еднаквите схемни структури не означават автоматично нарушение на патент – решаващ е обхватът на защита на патента. За по-малките разработчици на чипове усилията за доказване могат да бъдат сериозна пречка. Данни за цени или продължителност на един анализ институтът не публикува."
+    ]
+   },
+   "en": {
+    "t": "Layer by layer to proof: Munich Fraunhofer lab exposes copied chips",
+    "d": "Winning a patent dispute over microchips takes evidence from deep inside the component. Fraunhofer EMFT strips chips down layer by layer – all the way to the nanometre scale.",
+    "body": [
+     "Whether a competitor has copied a patented circuit cannot be seen with the naked eye on modern microchips: the decisive structures sit in several stacked metal layers and measure only a few nanometres. The Fraunhofer Institute for Electronic Microsystems and Solid State Technologies EMFT in Munich therefore offers to take chips apart systematically and reconstruct their circuit layouts. The engineering portal ingenieur.de profiled the group's work in early December, and the institute describes the process on its website as a service for patent and security checks.",
+     "Dr Tobias Zweifel, who heads the Analysis, Reliability and Test group at EMFT, compares a chip to a building: \"Der Chip lässt sich mit einem Wohnhaus vergleichen\" – a chip can be compared to an apartment block, he told ingenieur.de; the more storeys, or metal layers, the more complex the design. To expose the storeys one at a time, the team first removes the package and then evenly strips the layers by plasma etching, grinding and polishing. Each exposed level is imaged in full with a scanning electron microscope, supplemented by X-ray microscopy. According to an institute image caption, a device made on a 7-nanometre process was scanned this way at a resolution of 4k × 4k pixels.",
+     "The images are turned into layout data in the industry-standard GDSII format – the same format chip designers use to hand their designs to the fab. That allows the circuitry of a third-party chip to be compared directly with the claims of a patent. The same methods can verify originality or search for covertly inserted, manipulated circuit elements. According to the institute, its security lab is certified under the international Common Criteria standard (EAL6), based on a site certification by Germany's Federal Office for Information Security (BSI). According to ingenieur.de, the team has already examined a competitor's chip on behalf of an unnamed patent holder; the companies, the chip type and whether a court was involved were not disclosed.",
+     "Context: since June 2023, patent disputes can also be fought before the Unified Patent Court shared by a number of EU states, whose German local divisions hear a particularly large share of cases. According to ingenieur.de, the Düsseldorf local division dismissed a suit by Papst Licensing against Intel on 25 November 2026, and in mid-November Navitas sued Renesas over six allegedly infringed patents on gallium nitride power semiconductors. In such cases, the side that can present solid technical evidence often prevails. For Europe, which wants to bring more chip development back to the continent under the EU Chips Act, independent inspection capability at home is also a security matter: the same technique that exposes copies can uncover hidden backdoors in imported components.",
+     "The method has limits, too. The chip under examination is destroyed in the process; according to ingenieur.de, specialists from EMFT's chip-design department help interpret the images. Moreover, the reconstructed layout data do not necessarily capture the complete original design, and identical circuit structures do not automatically mean a patent has been infringed – what counts is the patent's scope of protection. For smaller chip developers, the effort of proving a case can be a considerable hurdle. The institute does not publish prices or how long an analysis takes."
+    ]
+   },
+   "time": "14:06",
+   "img": {
+    "f": "/assets/news/2027-01-02/emft-chip-plagiate-patentstreit.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "MaxEmanuel",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fraunhofer_EMFT.jpg",
+    "alt": {
+     "de": "Symbolbild: Eingang der Fraunhofer EMFT in München",
+     "bg": "Символна снимка: входът на Fraunhofer EMFT в Мюнхен",
+     "en": "Symbol image: entrance of Fraunhofer EMFT in Munich"
+    }
+   }
+  },
+  {
+   "id": "tu-berlin-kunsttorf-video",
+   "s": "ki",
+   "hk": "forschung",
+   "yt": {
+    "id": "e6X0DIhP9Xk",
+    "ch": "TUBerlinTV",
+    "kind": "video"
+   },
+   "src": [
+    {
+     "n": "TU Berlin (TUBerlinTV) – Video: Kohlenstoff in der Kreislaufwirtschaft. Beitrag von Künstlichem Torf zum Klimaschutz (YouTube, Dezember 2026)",
+     "u": "https://www.youtube.com/watch?v=e6X0DIhP9Xk"
+    },
+    {
+     "n": "ATB Potsdam: Artificial Peat from the Pressure Cooker (25.11.2025)",
+     "u": "https://www.atb-potsdam.de/en/news-and-press/news/news-details/artificial-peat-from-the-pressure-cooker"
+    },
+    {
+     "n": "idw: Pressemitteilung des Leibniz-Instituts für Agrartechnik und Bioökonomie (25.11.2025)",
+     "u": "https://idw-online.de/de/news862228"
+    },
+    {
+     "n": "Umweltbundesamt: Moorböden / Treibhausgasemissionen",
+     "u": "https://www.umweltbundesamt.de/node/102188"
+    },
+    {
+     "n": "UNEP LEAP: Going peat-free – protecting the climate (Deutschland)",
+     "u": "https://leap.unep.org/en/countries/de/national-legislation/going-peat-free-protecting-climate"
+    },
+    {
+     "n": "leinetal24: Garten-Branche – Regierung möglicherweise vor Kursänderung (17.10.2025)",
+     "u": "https://www.leinetal24.de/wirtschaft/wichtige-garten-branche-in-not-merz-regierung-moeglicherweise-vor-kursaenderung-zr-93990821.html"
+    }
+   ],
+   "de": {
+    "t": "Torf ohne Moor: TU-Berlin-Video zum Beitrag von künstlichem Torf zum Klimaschutz",
+    "d": "Für Blumenerde werden Moore abgebaut, die große Mengen Kohlenstoff speichern. Ein Video der TU Berlin beleuchtet künstlichen Torf als Baustein der Kreislaufwirtschaft.",
+    "body": [
+     "„Kohlenstoff in der Kreislaufwirtschaft. Beitrag von Künstlichem Torf zum Klimaschutz“ – so lautet der Titel eines neuen Videos der Technischen Universität Berlin auf ihrem offiziellen YouTube-Kanal. Das Thema verweist auf einen Ansatz, an dem in der Region Berlin-Brandenburg bereits konkret geforscht wird: Am Leibniz-Institut für Agrartechnik und Bioökonomie (ATB) in Potsdam hat ein Team um Nader Marzban, Wissenschaftler für thermochemische Konversion, mit Thomas Hoffmann und Ralf Pecenka zwei Verfahren entwickelt, mit denen sich aus pflanzlichen Reststoffen in rund 30 Minuten ein torfähnliches Material herstellen lässt. Die Idee entstand laut ATB in der Küche – nachdem in Marzbans Schnellkochtopf das Wasser verdampft und das Essen angebrannt war und Marzban sich fragte, ob der schwarzbraune Rückstand huminstoffähnliche Eigenschaften hat.",
+     "Bei einem der beiden Verfahren wird Biomasse bei etwa 70 Grad Celsius unter Druck gegart und anschließend in einem Doppelschneckenextruder zerfasert; das zweite, für weniger faseriges Material, arbeitet in einem Schritt bei etwa 120 Grad. Als Ausgangsstoffe nennt Marzban Holz, Gräser, Laub, landwirtschaftliche Reststoffe und Pflanzen aus der Paludikultur, also der nassen Bewirtschaftung wiedervernässter Moore. Das ATB hat beide Verfahren zum Patent angemeldet; eine wissenschaftliche Veröffentlichung war im November 2025 nach Institutsangaben in Begutachtung. Das Produkt sei keimfrei und lasse sich nach einer Verwendung erneut aufbereiten.",
+     "Einordnung: Torf ist bis heute der wichtigste Grundstoff für Blumenerde und Gärtnereisubstrate, doch sein Abbau zerstört Moore – Landschaften, die über Jahrtausende Kohlenstoff gespeichert haben. Entwässerte Moorböden verursachen nach Angaben des Umweltbundesamts rund 53 Millionen Tonnen CO₂-Äquivalente im Jahr, etwa 7,5 Prozent der deutschen Treibhausgasemissionen. Nach dem Klimaschutzprogramm 2030 soll im Hobbybereich ab 2026 kein Torf mehr verwendet und der Einsatz im Erwerbsgartenbau bis 2030 weitgehend reduziert werden; das Bundeslandwirtschaftsministerium hat angekündigt, diese Torfminderungsstrategie zu überprüfen. Ob künstlicher Torf im großen Maßstab und zu wettbewerbsfähigen Kosten hergestellt werden kann, ist noch offen – für Gartenbau, Baumärkte und Verbraucher wäre ein heimischer Ersatzstoff aus Reststoffen aber eine naheliegende Lösung."
+    ]
+   },
+   "bg": {
+    "t": "Торф без блато: видео на TU Berlin за приноса на изкуствения торф към климата",
+    "d": "За почвени смеси се добиват торфища, които съхраняват огромни количества въглерод. Видео на TU Berlin разглежда изкуствения торф като част от кръговата икономика.",
+    "body": [
+     "„Въглерод в кръговата икономика: приносът на изкуствения торф за опазването на климата“ – така е озаглавено ново видео на Техническия университет в Берлин в официалния му канал в YouTube. Темата насочва към подход, по който в региона Берлин-Бранденбург вече се работи конкретно: в Лайбницовия институт за селскостопанска техника и биоикономика (ATB) в Потсдам екип около Надер Марзбан, учен в областта на термохимичното преобразуване, заедно с Томас Хофман и Ралф Пеценка, е разработил два метода, с които от растителни отпадъци за около 30 минути може да се получи подобен на торф материал. Според ATB идеята се ражда в кухнята – след като водата в тенджерата под налягане на Марзбан се изпарява, храната загаря, а Марзбан се запитва дали черно-кафявият остатък няма свойства, подобни на хуминовите вещества.",
+     "При единия метод биомасата се обработва при около 70 градуса по Целзий под налягане и след това се раздробява в двушнеков екструдер; вторият, за по-малко влакнести материали, протича на една стъпка при около 120 градуса. Като суровини Марзбан посочва дървесина, треви, листа, селскостопански отпадъци и растения от палудикултура – т. е. мокрото стопанисване на повторно заблатени торфища. ATB е заявил и двата метода за патент; по данни на института през ноември 2025 г. научна публикация е била в процес на рецензиране. Продуктът бил без патогени и можело да се преработи отново след употреба.",
+     "Контекст: торфът и досега е основната суровина за почвени смеси и субстрати за разсадници, но добивът му унищожава торфищата – ландшафти, които в продължение на хилядолетия са съхранявали въглерод. Според германската Федерална служба по околна среда отводнените торфени почви причиняват около 53 милиона тона CO₂-еквивалент годишно – около 7,5 процента от парниковите емисии на Германия. Според Програмата за защита на климата 2030 от 2026 г. в любителското градинарство вече не трябва да се използва торф, а в професионалното употребата му трябва до 2030 г. да бъде силно намалена; германското министерство на земеделието обяви, че ще преразгледа тази стратегия. Дали изкуственият торф може да се произвежда в голям мащаб и на конкурентна цена, още не е ясно – но за градинарството, търговията и потребителите местен заместител от отпадъци би бил логично решение."
+    ]
+   },
+   "en": {
+    "t": "Peat without bogs: TU Berlin video on artificial peat and climate protection",
+    "d": "Potting soil is dug from peatlands that store vast amounts of carbon. A TU Berlin video looks at artificial peat as a building block of the circular economy.",
+    "body": [
+     "\"Carbon in the circular economy: the contribution of artificial peat to climate protection\" – that is the (translated) title of a new video from Technische Universität Berlin on its official YouTube channel. The topic points to an approach already being pursued in the Berlin-Brandenburg region: at the Leibniz Institute for Agricultural Engineering and Bioeconomy (ATB) in Potsdam, a team around Nader Marzban, a scientist for thermochemical conversion, together with Thomas Hoffmann and Ralf Pecenka, has developed two processes that turn plant residues into a peat-like material in about 30 minutes. According to ATB, the idea was born in the kitchen – after the water in Marzban's pressure cooker boiled away, the food burned and Marzban wondered whether the dark brown residue had humic-like properties.",
+     "In one of the processes, biomass is cooked under pressure at about 70 degrees Celsius and then broken down in a twin-screw extruder; the second, meant for less fibrous material, works in a single step at about 120 degrees. As feedstocks Marzban names wood, grasses, leaves, agricultural residues and paludiculture plants – crops grown on rewetted peatland. ATB has filed patent applications for both processes; according to the institute, a scientific paper was under review as of November 2025. The product is said to be pathogen-free and can be reprocessed after use.",
+     "Context: peat is still the main ingredient of potting compost and nursery substrates, but extracting it destroys peatlands – landscapes that have stored carbon for millennia. According to Germany's Federal Environment Agency, drained peat soils cause around 53 million tonnes of CO₂ equivalent a year, about 7.5 percent of the country's greenhouse gas emissions. Under the Climate Action Programme 2030, peat is to be phased out of hobby gardening from 2026 and its use in commercial horticulture largely reduced by 2030; the federal agriculture ministry has announced it will review this peat reduction strategy. Whether artificial peat can be made at scale and at competitive cost remains open – but for horticulture, garden centres and consumers, a locally made substitute from residues would be an obvious solution."
+    ]
+   },
+   "time": "14:06",
+   "img": {
+    "f": "/assets/news/2027-01-02/tu-berlin-kunsttorf-video.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "RobbieIanMorrison",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TU_Berlin_chemistry_building_overall.jpg",
+    "alt": {
+     "de": "Symbolbild: Chemiegebäude der Technischen Universität Berlin an der Straße des 17. Juni",
+     "bg": "Символна снимка: сградата по химия на Техническия университет в Берлин",
+     "en": "Symbol image: Technische Universität Berlin chemistry building on Straße des 17. Juni"
+    }
+   }
+  },
+  {
+   "id": "dalian-haut-beschichtung-brandschutz",
+   "s": "ki",
+   "mn": true,
+   "hk": "forschung",
+   "src": [
+    {
+     "n": "Liu et al.: Robust, biomimetic, superhydrophobic coating with flame-retardant properties and excellent self-extinguishing performance, Nano Research 19(5) (2026), 94908394, DOI 10.26599/NR.2026.94908394",
+     "u": "https://www.sciopen.com/local/article_pdf/10.26599/NR.2026.94908394.pdf"
+    },
+    {
+     "n": "ScienceDaily: Human skin inspires an ingenious new coating that fights fire and repels water (27.12.2026)",
+     "u": "https://sciencedaily.com/releases/2026/12/261220235618.htm"
+    },
+    {
+     "n": "EurekAlert / Tsinghua University Press: Pressemitteilung zur Studie (28.07.2026)",
+     "u": "https://www.eurekalert.org/news-releases/1137837"
+    },
+    {
+     "n": "Karmactive: Skin-inspired fire-safe, water-repellent coating (28.12.2026)",
+     "u": "https://www.karmactive.com/skin-inspired-fire-safe-water-repellent-coating/"
+    },
+    {
+     "n": "ECHA: Q&A zur EU-weiten PFAS-Beschränkung (2023)",
+     "u": "https://echa.europa.eu/documents/10162/2156610/230405_upfas_webinar_qa_ds_en.pdf/3f47fdcc-17c5-4b37-b758-720bb7e462f3"
+    },
+    {
+     "n": "Greenberg Traurig: EU-wide PFAS restrictions move forward under REACH (01.12.2026)",
+     "u": "https://www.gtlaw.com/en/insights/2026/11/eu-wide-pfas-restrictions-move-forward-under-reach-potential-implications-for-manufacturers-and-downstream-users"
+    }
+   ],
+   "de": {
+    "t": "Zweischichtig wie die Haut: Beschichtung weist Wasser ab und erstickt Flammen",
+    "d": "Ein chinesisch-deutsches Team hat eine Sprühschicht entwickelt, die Kunststoff wasserabweisend macht und zugleich selbst verlöschen lässt. Noch ist es Laborforschung.",
+    "body": [
+     "Kunststoffe, Dämmschäume und Textilien haben oft zwei Schwächen zugleich: Sie brennen leicht, und Feuchtigkeit setzt ihnen zu. Ein Team der Technischen Universität Dalian in China hat nach dem Vorbild der menschlichen Haut eine Beschichtung entwickelt, die beides angehen soll. Beteiligt war auch Michael Kappl von der Abteilung Physik an Grenzflächen des Max-Planck-Instituts für Polymerforschung in Mainz. Die Arbeit ist in der Fachzeitschrift Nano Research erschienen, bereits im April 2026; Ende Dezember wurde sie über den Wissenschaftsdienst ScienceDaily erneut breit bekannt gemacht. Einer der korrespondierenden Autoren ist Professor Wendong Liu, der das Team leitet.",
+     "Wie die Haut besteht die Schicht aus zwei Lagen, die nacheinander aufgesprüht werden. Die untere, rund 78 Mikrometer dicke „Lederhaut“ enthält das Flammschutzmittel Ammoniumpolyphosphat, eine Silanverbindung und Polydopamin. Darüber liegt eine poröse, etwa 65 Mikrometer dicke „Oberhaut“ aus Silikon-Nanofäden, dem Fluorpolymer PVDF-HFP und einem fluorierten Silan (PFDTS), die Wasser stark abweist. Auf einer Folie aus dem Kunststoff PET erreichten Tropfen einen Kontaktwinkel von 165 Grad; sie perlten schon bei etwa vier Grad Neigung ab. Auch Tee, Milch, Kaffee und Cola blieben nicht haften. Nach 1.000 Biegezyklen zeigte die Oberfläche laut Studie keine wesentliche Veränderung.",
+     "Im Brandtest brannte unbeschichtete PET-Folie innerhalb von drei Sekunden vollständig ab. Die beschichtete Folie verkohlte nach zehn Sekunden Beflammung auf rund zwei Zentimetern und erlosch von selbst, sobald die Flamme entfernt wurde. Der Sauerstoffindex – der Sauerstoffanteil, den ein Material mindestens zum Weiterbrennen braucht – stieg von 21,4 auf 85,3 Prozent, die maximale Wärmefreisetzung sank um 59,4 Prozent. Die Studie zeigt aber auch eine Kehrseite: Die insgesamt freigesetzte Wärme lag nur etwa acht Prozent unter der des unbeschichteten Materials. Die Flammschutzlage allein schnitt hier deutlich besser ab; den Unterschied führen die Autoren auf das Fluorpolymer in der Deckschicht zurück. „Der Vorteil dieser Beschichtung liegt in ihrer Multifunktionalität, Haltbarkeit und Verarbeitbarkeit“, sagte Liu laut der Pressemitteilung; das Team habe sie bereits auf Karton, Stoffe und Schaumstoffe gesprüht.",
+     "Einordnung: Flammschutz und Nässeschutz werden in Bauwesen, Fahrzeugen und Elektronik meist getrennt gelöst, oft mit Zusatzstoffen, die im Material selbst stecken. Eine nachträglich aufsprühbare Doppelschicht wäre für Dämmstoffe, Verpackungen oder Innenverkleidungen interessant – für Hersteller und Verarbeiter in Deutschland ebenso wie in Bulgarien. Allerdings enthält die Deckschicht fluorierte Verbindungen aus der Stoffgruppe der PFAS, über deren weitgehende Beschränkung in der EU seit 2023 beraten wird. Zudem fehlen bislang Tests zu Witterung, Abrieb, Alterung und Kosten; alle Ergebnisse stammen aus dem Labor."
+    ]
+   },
+   "bg": {
+    "t": "Двуслойно като кожата: покритие отблъсква водата и задушава пламъка",
+    "d": "Китайско-германски екип е разработил спрей-покритие, което прави пластмасата водоотблъскваща и същевременно самозагасваща. Засега става дума за лабораторно изследване.",
+    "body": [
+     "Пластмасите, изолационните пяни и текстилът често имат две слабости едновременно: лесно горят и влагата ги уврежда. Екип от Технологичния университет в Далян (Китай) е разработил по образеца на човешката кожа покритие, което трябва да реши и двата проблема. В работата участва и Михаел Капл от отдел „Физика на повърхностите“ в Института за изследване на полимери „Макс Планк“ в Майнц. Изследването е публикувано в научното списание Nano Research още през април 2026 г.; в края на декември то отново получи широка известност чрез научния портал ScienceDaily. Един от авторите за кореспонденция е професор Вендун Лиу, който ръководи екипа.",
+     "Подобно на кожата покритието се състои от два слоя, които се напръскват един след друг. Долният, около 78 микрометра дебел „дермален“ слой съдържа огнезащитното вещество амониев полифосфат, силаново съединение и полидопамин. Над него е порест, около 65 микрометра дебел „епидермален“ слой от силиконови нановлакна, флуорполимера PVDF-HFP и флуориран силан (PFDTS), който силно отблъсква водата. Върху фолио от пластмасата PET капките достигат контактен ъгъл от 165 градуса и се стичат още при наклон от около четири градуса. Чай, мляко, кафе и кола също не полепват. Според изследването след 1000 цикъла на огъване повърхността не показва съществени промени.",
+     "При изпитанието с огън непокритото PET фолио изгаря напълно за три секунди. Покритото фолио след десет секунди под пламък се овъглява на около два сантиметра и угасва от само себе си веднага щом пламъкът бъде отстранен. Кислородният индекс – минималният дял кислород, от който материалът се нуждае, за да продължи да гори – се повишава от 21,4 на 85,3 процента, а максималното отделяне на топлина спада с 59,4 процента. Изследването показва обаче и обратната страна: общо отделената топлина е само с около осем процента по-ниска от тази на непокрития материал. Самият огнезащитен слой се представя тук значително по-добре; авторите обясняват разликата с флуорполимера в горния слой. „Предимството на това покритие е в неговата многофункционалност, издръжливост и лесна обработка“, казва Лиу според съобщението за медиите; екипът вече го е нанасял със спрей върху картон, тъкани и пяна.",
+     "Контекст: защитата от огън и от влага в строителството, превозните средства и електрониката обикновено се решават поотделно, често с добавки в самия материал. Двоен слой, който може да се напръска допълнително, би бил интересен за изолационни материали, опаковки или вътрешни облицовки – за производители и преработватели както в Германия, така и в България. Горният слой обаче съдържа флуорирани съединения от групата на PFAS, чието широко ограничаване в ЕС се обсъжда от 2023 г. Освен това засега липсват тестове за атмосферни влияния, износване, стареене и разходи; всички резултати са от лабораторията."
+    ]
+   },
+   "en": {
+    "t": "Two layers like skin: coating repels water and snuffs out flames",
+    "d": "A Chinese-German team has developed a spray coating that makes plastic water-repellent and self-extinguishing at the same time. So far, it is laboratory research.",
+    "body": [
+     "Plastics, insulating foams and textiles often share two weaknesses: they burn easily and moisture damages them. A team at Dalian University of Technology in China has taken the human skin as a model for a coating meant to tackle both. Michael Kappl of the Department of Physics at Interfaces at the Max Planck Institute for Polymer Research in Mainz also took part. The work appeared in the journal Nano Research back in April 2026 and was widely publicised again at the end of December via the science news service ScienceDaily. One of the corresponding authors is Professor Wendong Liu, who leads the team.",
+     "Like skin, the coating consists of two layers sprayed on one after the other. The lower \"dermis\", about 78 micrometres thick, contains the flame retardant ammonium polyphosphate, a silane compound and polydopamine. On top sits a porous \"epidermis\" about 65 micrometres thick, made of silicone nanofilaments, the fluoropolymer PVDF-HFP and a fluorinated silane (PFDTS), which strongly repels water. On a film of PET plastic, droplets reached a contact angle of 165 degrees and rolled off at a tilt of only about four degrees. Tea, milk, coffee and cola did not stick either. According to the study, the surface showed no significant change after 1,000 bending cycles.",
+     "In a flame test, uncoated PET film burned away completely within three seconds. The coated film charred over about two centimetres after ten seconds of exposure and went out by itself as soon as the flame was removed. The limiting oxygen index – the minimum share of oxygen a material needs to keep burning – rose from 21.4 to 85.3 percent, and peak heat release fell by 59.4 percent. But the study also shows a drawback: total heat released was only about eight percent below that of the uncoated material. The flame-retardant layer on its own did markedly better here; the authors attribute the difference to the fluoropolymer in the top layer. \"The advantage of this coating lies in its multifunctionality, durability, and processability,\" Liu said in the press release, adding that the team has already sprayed it onto cardboard, fabrics and foam.",
+     "Context: fire protection and water protection in construction, vehicles and electronics are usually handled separately, often with additives built into the material itself. A double layer that can be sprayed on afterwards could be of interest for insulation, packaging or interior panelling – for manufacturers and processors in Germany and Bulgaria alike. However, the top layer contains fluorinated compounds from the PFAS group, whose broad restriction has been under discussion in the EU since 2023. Tests on weathering, abrasion, ageing and cost are also still missing; all results come from the laboratory."
+    ]
+   },
+   "time": "14:06",
+   "img": {
+    "f": "/assets/news/2027-01-02/dalian-haut-beschichtung-brandschutz.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "Yoshi Canopus",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dalian_University_of_Technology_-_Science_Park_B_Bldg.jpg",
+    "alt": {
+     "de": "Symbolbild: Gebäude im Wissenschaftspark der Technischen Universität Dalian",
+     "bg": "Символна снимка: сграда в научния парк на Технологичния университет в Далян",
+     "en": "Symbol image: building in the science park of Dalian University of Technology"
+    }
+   }
+  },
+  {
+   "id": "nasa-2027-vorschau-video",
+   "s": "ki",
+   "sub": "raumfahrt",
+   "kl": {
+    "de": "Raumfahrt",
+    "bg": "Космос",
+    "en": "Space"
+   },
+   "yt": {
+    "id": "aZEWgsQIHMI",
+    "ch": "NASA",
+    "kind": "video"
+   },
+   "src": [
+    {
+     "n": "NASA – Video: Coming Up at NASA in 2027 (YouTube, Ende Dezember 2026)",
+     "u": "https://www.youtube.com/watch?v=aZEWgsQIHMI"
+    },
+    {
+     "n": "MIT Technology Review: What's next in space for 2027 (28.12.2026)",
+     "u": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+    },
+    {
+     "n": "Science Times: NASA prepares major 2027 space milestones (30.12.2026)",
+     "u": "https://www.sciencetimes.com/articles/63139/20261230/nasa-prepares-major-2027-space-milestones-starliner-tests-new-lunar-landing-technology.htm"
+    },
+    {
+     "n": "ESA: European Service Modules – hergestellt in Deutschland",
+     "u": "https://www.esa.int/Space_in_Member_States/Germany/European_Service_Modules_hergestellt_in_Deutschland"
+    }
+   ],
+   "de": {
+    "t": "Probelauf für die Mondlandung: NASA-Video blickt auf das Raumfahrtjahr 2027",
+    "d": "Die NASA blickt in einem Video auf 2027. Wichtigstes Vorhaben des Jahres ist Artemis III – ein Testflug in der Erdumlaufbahn, der die Landung am Mond vorbereiten soll.",
+    "body": [
+     "Mit dem Video „Coming Up at NASA in 2027“ gibt die US-Raumfahrtbehörde auf ihrem offiziellen YouTube-Kanal einen Ausblick auf das neue Jahr. Das wichtigste Vorhaben ist Artemis III: Vier Astronautinnen und Astronauten sollen mit der Orion-Kapsel in eine Erdumlaufbahn fliegen und dort das Annähern und Andocken an die Mondlandefähren von SpaceX und Blue Origin üben. Laut dem Fachportal Science Times ist dafür ein 14-tägiger Test in einer niedrigen Erdumlaufbahn geplant; eine Landung ist nicht vorgesehen. Die Landung am Südpol des Mondes ist erst mit Artemis IV für 2028 geplant (MIT Technology Review, Science Times); laut Science Times wäre es die erste bemannte Landung des Artemis-Programms.",
+     "Dazu kommen laut Science Times weitere Meilensteine: Blue Origin will 2027 seine unbemannte Landefähre Blue Moon Mark 1 im Rahmen des kommerziellen NASA-Mondprogramms zum Mond schicken, SpaceX muss für seine Starship-Landefähre unter anderem das Betanken im Orbit vorführen. Boeings Raumschiff Starliner soll frühestens am 19. Januar zu einem unbemannten Testflug starten, der die Reparaturen erproben soll. Und die beiden NASA-Sonden der Mission ESCAPADE, 2025 gestartet, sollen 2027 den Mars erreichen. Rebekah Reed, frühere NASA-Mitarbeiterin und heute am Belfer Center der Harvard-Universität, nennt 2027 gegenüber MIT Technology Review ein Jahr des „proof of concept“, in dem man zeige, „dass wir die Dinge können, die wir brauchen, um unsere längerfristigen Ziele zu erreichen“.",
+     "Einordnung: Artemis ist auch ein europäisches Projekt. Das Europäische Servicemodul, das Orion mit Antrieb, Strom, Wasser, Sauerstoff und Stickstoff versorgt und die Temperatur regelt, montiert Airbus im Auftrag der ESA in Bremen. Jeder Artemis-Flug ist damit zugleich ein Test für europäische Technik, die in Deutschland zusammengebaut wird. Ob der Zeitplan hält, hängt vor allem an den Landefähren – nach Angaben von Science Times hat der NASA-Generalinspekteur bereits vor Verzögerungen bei beiden Herstellern gewarnt."
+    ]
+   },
+   "bg": {
+    "t": "Генерална репетиция за кацане на Луната: видео на НАСА за космическата 2027 г.",
+    "d": "НАСА представя във видео 2027 г. Най-важната мисия е Artemis III – тестов полет в орбита около Земята, който трябва да подготви кацането на Луната.",
+    "body": [
+     "С видеото „Coming Up at NASA in 2027“ американската космическа агенция представя в официалния си канал в YouTube какво предстои през новата година. Най-важната мисия е Artemis III: четирима астронавти трябва да полетят с капсулата „Орион“ в орбита около Земята и там да упражнят приближаване и скачване с лунните модули за кацане на SpaceX и Blue Origin. Според портала Science Times за целта е предвиден 14-дневен тест в ниска околоземна орбита; кацане не е планирано. Кацането на южния полюс на Луната е планирано едва с Artemis IV за 2028 г. (MIT Technology Review, Science Times); според Science Times това ще е първото пилотирано кацане по програмата Artemis.",
+     "Според Science Times предстоят и други етапи: Blue Origin иска през 2027 г. да изпрати към Луната безпилотния си модул Blue Moon Mark 1 по търговската лунна програма на НАСА, а SpaceX трябва да демонстрира за модула си Starship, наред с другото, зареждане с гориво в орбита. Корабът Starliner на Boeing трябва да излети не по-рано от 19 януари за безпилотен тестов полет, който да изпита ремонтите. А двете сонди на НАСА от мисията ESCAPADE, изстреляни през 2025 г., трябва да достигнат Марс през 2027 г. Ребека Рийд, бивша служителка на НАСА, а днес в Belfer Center на Харвардския университет, определя пред MIT Technology Review 2027 г. като година на „доказване на концепцията“, в която „показваме, че можем да правим нещата, от които се нуждаем, за да постигнем дългосрочните си цели“.",
+     "Контекст: Artemis е и европейски проект. Европейският сервизен модул, който осигурява на „Орион“ двигател, ток, вода, кислород и азот и регулира температурата, се сглобява от Airbus по поръчка на ЕКА в Бремен. Така всеки полет по Artemis е и тест за европейска техника, сглобена в Германия. Дали графикът ще бъде спазен, зависи преди всичко от модулите за кацане – според Science Times генералният инспектор на НАСА вече е предупредил за закъснения и при двамата производители."
+    ]
+   },
+   "en": {
+    "t": "Dress rehearsal for a Moon landing: NASA video previews the 2027 space year",
+    "d": "NASA looks ahead to 2027 in a new video. The year's key mission is Artemis III – a test flight in Earth orbit meant to prepare the way for landing on the Moon.",
+    "body": [
+     "With the video \"Coming Up at NASA in 2027\", the US space agency offers a preview of the new year on its official YouTube channel. The headline mission is Artemis III: four astronauts are to fly the Orion capsule into Earth orbit and practise approaching and docking with the lunar landers built by SpaceX and Blue Origin. According to the news site Science Times, a 14-day test in low Earth orbit is planned, with no landing. A landing at the lunar south pole is not planned until Artemis IV in 2028 (MIT Technology Review, Science Times); according to Science Times, it would be the Artemis programme's first crewed landing.",
+     "According to Science Times, other milestones are lined up too: Blue Origin aims to send its uncrewed Blue Moon Mark 1 lander to the Moon in 2027 under NASA's commercial lunar programme, while SpaceX must demonstrate, among other things, in-orbit refuelling for its Starship lander. Boeing's Starliner spacecraft is due to launch no earlier than 19 January on an uncrewed test flight to check its repairs. And NASA's twin ESCAPADE probes, launched in 2025, should reach Mars in 2027. Rebekah Reed, a former NASA official now at Harvard's Belfer Center, told MIT Technology Review that 2027 is a \"proof of concept\" year, \"where we demonstrate that we can do the things that we need to reach our longer-term goals.\"",
+     "Context: Artemis is also a European project. The European Service Module, which supplies Orion with propulsion, power, water, oxygen and nitrogen and regulates its temperature, is assembled by Airbus in Bremen on behalf of ESA, so every Artemis flight is also a test of European technology put together in Germany. Whether the schedule holds depends above all on the landers – according to Science Times, NASA's inspector general has already warned of delays at both companies."
+    ]
+   },
+   "time": "14:06",
+   "img": {
+    "f": "/assets/news/2027-01-02/nasa-2027-vorschau-video.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "NASA HQ PHOTO",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Artemis_II_Launch_(NHQ202604010307).jpg",
+    "alt": {
+     "de": "Archivbild: Start der SLS-Rakete mit dem Raumschiff Orion zur Mission Artemis II am 1. April 2026",
+     "bg": "Архивна снимка: изстрелване на ракетата SLS с кораба „Орион“ за мисията Artemis II на 1 април 2026 г.",
+     "en": "Archive photo: launch of the SLS rocket with the Orion spacecraft on the Artemis II mission, 1 April 2026"
+    }
+   }
+  }
+ ]
+}
