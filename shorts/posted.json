@@ -3998,7 +3998,52 @@
    "ok": true,
    "at": "2027-01-02T08:42+00:00",
    "request_id": "7a2b90ed56c141fcaffe97240a2a91ce",
-   "later": []
+   "later": [],
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2027-01-02T08:43:10.459Z"
+      },
+      "success": true,
+      "platform_post_id": "rjpwJKZdl-c",
+      "post_url": "https://www.youtube.com/watch?v=rjpwJKZdl-c",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3458425,
+      "post_title": "Albert Collins at Rockpalast 1980: the 'Iceman' and the Icebreakers in Dortmund",
+      "post_caption": "Albert Collins at Rockpalast 1980: the 'Iceman' and the Icebreakers in Dortmund\n\nOn 26 November 1980 the Texas blues guitarist played Dortmund's Westfalenhalle 2 with his band – 13 songs from \"Sweet Home Chicago\" to his early hit \"Frosty\".\n\nFull story: https://terraworldnews.com/en/news/2027/01/01/albert-collins-icebreakers-rockpalast-dortmund-1980-2027-01-01\n📷 Masahiro Sumori / Wikimedia Commons, CC BY-SA 3.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 27.53,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "7a2b90ed56c141fcaffe97240a2a91ce",
+      "request_id_logs": "7a2b90ed56c141fcaffe97240a2a91ce",
+      "job_id": "6024187f85074c1ebb9321cffd1361eb",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   },
   "https://terraworldnews.com/en/news/2027/01/01/jorma-kaukonen-vital-parts-rockpalast-dortmund-1980-2027-01-01": {
    "tries": 2,
@@ -4008,7 +4053,52 @@
    "ok": true,
    "at": "2027-01-02T08:42+00:00",
    "request_id": "dda10d7749c24539b8c77c512118cdad",
-   "later": []
+   "later": [],
+   "result": {
+    "status": "completed",
+    "results": [
+     {
+      "user_email": "media@terraworldnews.com",
+      "profile_username": "default",
+      "platform": "youtube",
+      "media_type": "video",
+      "upload_timestamp": {
+       "$date": "2027-01-02T08:43:53.728Z"
+      },
+      "success": true,
+      "platform_post_id": "w_71RDtawvU",
+      "post_url": "https://www.youtube.com/watch?v=w_71RDtawvU",
+      "error_message": null,
+      "error_signature": null,
+      "error_code": null,
+      "failure_stage": null,
+      "media_size_bytes": 3589824,
+      "post_title": "Jorma Kaukonen at Rockpalast 1980: the Jefferson Airplane guitarist plugs in",
+      "post_caption": "Jorma Kaukonen at Rockpalast 1980: the Jefferson Airplane guitarist plugs in\n\nOn 29 November 1980 the Jefferson Airplane and Hot Tuna guitarist played Dortmund's Westfalenhalle with his trio Vital Parts – electric and full of blues and gospel standards.\n\nFull story: https://terraworldnews.com/en/news/2027/01/01/jorma-kaukonen-vital-parts-rockpalast-dortmund-1980-2027-01-01\n📷 Luca Fiaccavento / Wikimedia Commons, CC BY-SA 2.0\n\n#news #worldnews #breakingnews #terraworldnews",
+      "is_async": true,
+      "dashboard": false,
+      "source": "api",
+      "client": "sdk_python",
+      "client_version": null,
+      "video_was_transcoded": false,
+      "changes": [],
+      "prevalidation_metadata": {
+       "width": 1080,
+       "height": 1920,
+       "fps": 30.0,
+       "duration": 27.63,
+       "container": "mov,mp4,m4a,3gp,3g2,mj2",
+       "video_codec": "h264",
+       "audio_codec": "aac"
+      },
+      "target_linkedin_page_id": null,
+      "request_id": "dda10d7749c24539b8c77c512118cdad",
+      "request_id_logs": "dda10d7749c24539b8c77c512118cdad",
+      "job_id": "1f216051a9f9431193b8b607fec771e8",
+      "request_total_platforms": 1
+     }
+    ]
+   }
   }
  },
  "photos": {
