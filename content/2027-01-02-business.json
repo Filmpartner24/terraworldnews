@@ -1,0 +1,182 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "id": "neuralsat-endurosat-rechenzentrum-im-orbit-wuerzburg-sofia-2027-01-02",
+   "s": "business",
+   "bk": "startups",
+   "rk": "rechenzentren",
+   "time": "07:50",
+   "src": [
+    {
+     "n": "EnduroSat – NeuralSat contracts EnduroSat to fly Neuron-0, its first orbital compute node (23.12.2026)",
+     "u": "https://www.endurosat.com/news/neuralsat-contracts-endurosat-to-fly-neuron-0-its-first-orbital-compute-node/"
+    },
+    {
+     "n": "Datacenter Dynamics – NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network (31.12.2026)",
+     "u": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/"
+    },
+    {
+     "n": "EU-Startups – Germany's NeuralSat raises €2.9 million to build a high-speed data network in space (13.11.2026)",
+     "u": "https://www.eu-startups.com/2026/11/germanys-neuralsat-raises-e2-9-million-to-build-a-high-speed-data-network-in-space/"
+    },
+    {
+     "n": "Datacenter Dynamics – NeuralSat raises $3.2m pre-seed on 72-satellite 50Gbps data relay & processing constellation (27.11.2026)",
+     "u": "https://www.datacenterdynamics.com/en/news/neuralsat-raises-32m-pre-seed-on-72-satellite-50gbps-data-relay-processing-constellation/"
+    },
+    {
+     "n": "EnduroSat – DPhi Space selects EnduroSat to launch OmniSat-1, a GPU satellite anyone can program (29.12.2026)",
+     "u": "https://www.endurosat.com/news/dphi-space-selects-endurosat-to-launch-omnisat-1-a-gpu-satellite-anyone-can-program/"
+    },
+    {
+     "n": "Bloomberg TV България – Стартъп екосистемата в България е първа по растеж в Европа (02.11.2026)",
+     "u": "https://www.bloombergtv.bg/a/16-biznes-start/166274-startap-ekosistemata-v-balgariya-e-parva-po-rastezh-v-evropa"
+    },
+    {
+     "n": "Capital – EnduroSat raises 205 million dollars in largest funding round for a Bulgarian company (21.09.2026)",
+     "u": "https://www.capital.bg/en/business/2026/09/21/4956399_endurosat_raises_205_million_euro_in_largest_funding/"
+    }
+   ],
+   "bg": {
+    "t": "Център за данни в орбита: германски стартъп поръча първия си сателит на EnduroSat",
+    "d": "Стартъпът NeuralSat от Вюрцбург иска мрежа от 72 сателита, които обработват данни още в космоса. Платформата за първия тест ще изгради софийската EnduroSat.",
+    "body": [
+     "Германският космически стартъп NeuralSat от Вюрцбург възложи на българската EnduroSat първата си мисия. Тестовият сателит „Neuron-0“ ще бъде изграден върху стандартизираната 16U платформа на софийската компания и трябва да полети през четвъртото тримесечие на 2027 г. със съвместната мисия Transporter-22 на SpaceX. Двете компании обявиха споразумението малко преди Коледа, а специализираното издание Datacenter Dynamics писа за него на 31 декември. Стойността на поръчката не е оповестена. По собствени данни EnduroSat поема цялата мисия – от платформата и интеграцията до организацията на извеждането в орбита.",
+     "NeuralSat е основана през 2026 г. и строи нещо като магистрала за данни с изчислителен център в орбита. Операторите на сателити ще могат да изпращат данните си към възлите на мрежата, където те да се обработват, подреждат по приоритет и препращат към свободни наземни станции. Целта е скорост до 50 гигабита в секунда чрез оптични и високочестотни радиовръзки. Neuron-0 ще провери връзките и софтуера, който разпределя изчисленията между няколко сателита. Планирани са общо 72 апарата: първите работещи сателити трябва да полетят от 2028 г., а цялата мрежа да е готова до 2032 г. „Днес повечето сателити се изстрелват без възможност за свързване в мрежа на борда“, каза през ноември съоснователят Мохд Билал пред EU-Startups.",
+     "Финансово проектът е в самото начало. През ноември NeuralSat набра 2,9 млн. евро в предпосевен (pre-seed) рунд, воден от Capnamic Ventures и Bayern Kapital – фонда за рисков капитал на провинция Бавария. Участват още ZOHO.VC, Robin Capital, бременската банка за насърчаване BAB, KIEMIS Holding и Mission E Capital. Стартъпът е част и от бизнес инкубатора на Европейската космическа агенция (ЕКА), както и от програмата за млади компании на чиповия концерн Nvidia. Зад идеята стои бурният растеж в орбита: по данни на ЕКА, цитирани от EU-Startups, до 2030 г. там може да има около 100 000 сателита, а натискът върху наземните станции и капацитета за пренос ще расте.",
+     "За EnduroSat поръчката е част от цяла поредица. Софийската компания, която по собствени данни има над 100 сателита в орбита и около 450 клиенти, обяви само през декември няколко нови мисии. На 29 декември се присъедини и швейцарският стартъп DPhi Space: неговият сателит OmniSat-1 ще отнесе в космоса сървър с няколко графични процесора върху по-голямата платформа FRAME S на EnduroSat (200 кг, 3,4 киловата пикова мощност) – не по-рано от края на 2027 г. „Капацитетът за сваляне на данни ограничава колко полезна информация могат да доставят днес сателитите в орбита“, обясни Виктория Маркилева, ръководител „Космически услуги“ в EnduroSat, в съобщението за поръчката на NeuralSat. През есента на 2026 г. компанията набра според „Капитал“ 205 млн. долара (около 178 млн. евро) – най-големия кръг на финансиране на българска компания.",
+     "Контекст: Центровете за данни в космоса са сред най-амбициозните теми на пазарите на бъдещето – идеята е данните да се обработват там, където възникват, вместо суровата информация да се изпраща с усилие към Земята. За Германия случаят показва, че и извън големите космически центрове като Бремен и Мюнхен се раждат млади компании, които стартират с публичен рисков капитал – чрез Bayern Kapital част от риска носят данъкоплатците. За България посланието е друго: EnduroSat, която заедно с Payhawk е според Bloomberg TV България един от двата български „еднорога“ с частна оценка над 1 млрд. евро, се превръща в доставчик, произвеждащ сателити на поток за европейски основатели. Това носи поръчки и квалифицирани работни места в София. Рисковете обаче са сериозни: 2,9 млн. евро стигат за тест, но не и за мрежа от 72 сателита. През следващите години NeuralSat ще има нужда от многократно повече капитал, а отлагане на изстрелвания, технически проблеми в орбита и конкуренцията на големите играчи могат да объркат графика.",
+     "Доколко бизнес моделът е устойчив, ще стане ясно най-рано в края на 2027 г., когато Neuron-0 трябва да тества връзките си в орбита. Ако опитът успее, NeuralSat ще трябва да търси следващ, много по-голям рунд – а EnduroSat ще трябва да докаже, че новият завод в София може да поеме нарастващия поток от поръчки."
+    ]
+   },
+   "de": {
+    "t": "Rechenzentrum im All: Würzburger Start-up lässt ersten Satelliten in Sofia bauen",
+    "d": "NeuralSat aus Würzburg plant ein Netz aus 72 Satelliten, das Daten schon im Orbit verarbeitet. Die Plattform für den ersten Test liefert Bulgariens Satellitenhersteller EnduroSat.",
+    "body": [
+     "Das Würzburger Raumfahrt-Start-up NeuralSat hat den bulgarischen Satellitenhersteller EnduroSat mit seiner ersten Mission beauftragt. Der Testsatellit „Neuron-0“ entsteht auf einer standardisierten 16U-Plattform des Sofioter Unternehmens und soll im vierten Quartal 2027 mit der Sammelmission Transporter-22 von SpaceX starten. Beide Firmen gaben die Vereinbarung kurz vor Weihnachten bekannt, das Fachportal Datacenter Dynamics berichtete am 31. Dezember darüber. Was der Auftrag kostet, blieb offen. EnduroSat übernimmt nach eigenen Angaben die komplette Mission – von der Plattform über die Integration bis zur Organisation des Starts.",
+     "NeuralSat wurde 2026 gegründet und will eine Art Datenautobahn mit angeschlossenem Rechenzentrum im Orbit aufbauen. Satellitenbetreiber sollen ihre Daten an Knoten des Netzes schicken, wo sie verarbeitet, nach Dringlichkeit sortiert und an gerade verfügbare Bodenstationen weitergeleitet werden. Angestrebt sind bis zu 50 Gigabit pro Sekunde über optische und hochfrequente Funkverbindungen. Neuron-0 soll diese Verbindungen erproben, außerdem die Software, die Rechenaufgaben auf mehrere Satelliten verteilt. Insgesamt sind 72 Satelliten geplant; die ersten Betriebssatelliten sollen ab 2028 fliegen, das vollständige Netz bis 2032 stehen. „Today, most satellites are launched without onboard networking capabilities“ – die meisten Satelliten starteten heute ohne eigene Vernetzung an Bord, sagte Mitgründer Mohd Bilal im November dem Portal EU-Startups.",
+     "Finanziell steht das Vorhaben noch ganz am Anfang. Im November sammelte NeuralSat in einer Pre-Seed-Runde 2,9 Millionen Euro ein. Angeführt wurde sie von Capnamic Ventures und Bayern Kapital, der Wagniskapitalgesellschaft des Freistaats; dabei sind außerdem ZOHO.VC, Robin Capital, die Bremer Förderbank BAB, KIEMIS Holding und Mission E Capital. Das Start-up gehört zum Gründerzentrum der Europäischen Weltraumorganisation ESA und zum Start-up-Programm des Chipkonzerns Nvidia. Hinter der Idee steht das rasante Wachstum im Orbit: Die ESA rechnet laut EU-Startups bis 2030 mit rund 100.000 Satelliten – und mit entsprechend wachsendem Druck auf Bodenstationen und Übertragungskapazitäten.",
+     "Für EnduroSat ist der Auftrag Teil einer ganzen Serie. Das Sofioter Unternehmen, das nach eigenen Angaben mehr als 100 Satelliten im Orbit und rund 450 Kunden hat, meldete allein im Dezember mehrere neue Missionen. Am 29. Dezember folgte das Schweizer Start-up DPhi Space: Sein Satellit OmniSat-1 soll auf EnduroSats größerer Plattform FRAME S (200 Kilogramm, 3,4 Kilowatt Spitzenleistung) einen Server mit mehreren Grafikprozessoren ins All bringen, frühestens Ende 2027. „Downlink capacity limits how much useful data satellites in orbit can deliver today“, sagte Viktoriya Markileva, bei EnduroSat Leiterin der Weltraumdienste, in der Mitteilung zum NeuralSat-Auftrag – die Übertragungskapazität zur Erde begrenze, wie viele nutzbare Daten Satelliten heute liefern können. Im Herbst 2026 hatte EnduroSat laut Capital 205 Millionen Dollar (rund 178 Millionen Euro) eingeworben – die größte Finanzierungsrunde eines bulgarischen Unternehmens.",
+     "Einordnung: Rechenzentren im Weltraum gehören zu den ehrgeizigsten Themen der Zukunftsmärkte. Die Idee dahinter: Daten dort auswerten, wo sie entstehen, statt Rohdaten mühsam zur Erde zu funken. Für Deutschland zeigt der Fall, dass auch abseits der großen Raumfahrtstandorte Bremen und München junge Firmen entstehen, die mit öffentlichem Wagniskapital starten – über Bayern Kapital trägt hier auch der Steuerzahler einen Teil des Risikos. Für Bulgarien ist die Botschaft eine andere: EnduroSat, neben dem Finanz-Start-up Payhawk laut Bloomberg TV Bulgaria eines von zwei bulgarischen „Einhörnern“ mit einer privaten Bewertung über einer Milliarde Euro, wird für europäische Gründer zum Zulieferer, der Satelliten in Serie baut. Das bringt Aufträge und qualifizierte Arbeitsplätze nach Sofia. Die Risiken sind allerdings erheblich: 2,9 Millionen Euro reichen für einen Test, nicht für ein Netz aus 72 Satelliten. NeuralSat wird in den kommenden Jahren ein Vielfaches an Kapital brauchen; Startverschiebungen, technische Probleme im Orbit und die Konkurrenz großer Anbieter können den Zeitplan kippen.",
+     "Ob das Geschäftsmodell trägt, zeigt sich frühestens Ende 2027, wenn Neuron-0 im Orbit seine Verbindungen testen soll. Gelingt der Versuch, steht NeuralSat vor der nächsten, deutlich größeren Finanzierungsrunde – und EnduroSat vor der Aufgabe, mit der neuen Fabrik in Sofia die wachsende Zahl an Bestellungen zu bewältigen."
+    ]
+   },
+   "en": {
+    "t": "A data centre in orbit: German start-up NeuralSat has its first satellite built in Sofia",
+    "d": "Würzburg-based NeuralSat plans a 72-satellite network that processes data in space. The platform for its first test flight comes from Bulgarian satellite maker EnduroSat.",
+    "body": [
+     "NeuralSat, a space start-up from the German city of Würzburg, has hired Bulgarian satellite manufacturer EnduroSat for its first mission. The test satellite, Neuron-0, will be built on the Sofia company's standardised 16U platform and is due to fly in the fourth quarter of 2027 on SpaceX's Transporter-22 rideshare. The two firms announced the agreement just before Christmas, and the trade publication Datacenter Dynamics reported on it on 31 December. The value of the contract was not disclosed. EnduroSat says it will handle the entire mission, from the platform and integration to launch logistics.",
+     "Founded in 2026, NeuralSat wants to build what amounts to a data motorway with a computing centre attached, in orbit. Satellite operators would send their data to nodes in the network, where it is processed, prioritised and passed on to whichever ground station is available. The company is aiming for speeds of up to 50 gigabits per second over optical and high-frequency radio links. Neuron-0 is meant to test those links as well as the software that spreads computing tasks across several satellites. A total of 72 satellites are planned: the first operational ones from 2028, the full network by 2032. \"Today, most satellites are launched without onboard networking capabilities,\" co-founder Mohd Bilal told EU-Startups in November.",
+     "Financially, the project is at a very early stage. In November NeuralSat raised €2.9 million in a pre-seed round led by Capnamic Ventures and Bayern Kapital, the Bavarian state's venture capital arm, with ZOHO.VC, Robin Capital, Bremen's development bank BAB, KIEMIS Holding and Mission E Capital also taking part. The start-up belongs to the European Space Agency's Business Incubation Centre and to chipmaker Nvidia's start-up programme. The bet rests on the rapid growth of activity in orbit: according to ESA figures cited by EU-Startups, around 100,000 satellites could be circling the Earth by 2030, piling pressure on ground stations and transmission capacity.",
+     "For EnduroSat the order is one of a string. The Sofia company, which says it has more than 100 satellites in orbit and about 450 customers, announced several new missions in December alone. On 29 December the Swiss start-up DPhi Space followed: its OmniSat-1 satellite is to carry a server with several graphics processors into space on EnduroSat's larger FRAME S platform (200 kilograms, 3.4 kilowatts peak power), no earlier than late 2027. \"Downlink capacity limits how much useful data satellites in orbit can deliver today,\" said Viktoriya Markileva, EnduroSat's head of space services, in the announcement of the NeuralSat order. In autumn 2026 EnduroSat raised $205 million (about €178 million), according to Capital – the largest funding round ever for a Bulgarian company.",
+     "Context: Data centres in space are among the most ambitious themes in future markets. The idea is to analyse data where it is generated rather than laboriously beaming raw data back to Earth. For Germany, the case shows that young companies are emerging outside the big space hubs of Bremen and Munich, starting out with public venture money – through Bayern Kapital, taxpayers carry part of the risk. For Bulgaria the message is different: EnduroSat, which alongside fintech Payhawk is one of the country's two \"unicorns\" with a private valuation above €1 billion, according to Bloomberg TV Bulgaria, is becoming a supplier that builds satellites in series for European founders. That brings orders and skilled jobs to Sofia. The risks are considerable, though: €2.9 million pays for a test, not for a 72-satellite network. NeuralSat will need many times that amount in the coming years, and launch delays, technical problems in orbit and competition from large players could derail its timetable.",
+     "Whether the business model works will become clear in late 2027 at the earliest, when Neuron-0 is due to test its links in orbit. If the trial succeeds, NeuralSat faces its next, far larger funding round – and EnduroSat the task of handling a growing order book with its new Sofia factory."
+    ]
+   },
+   "notes": "Faktencheck 2.1.2027: 16U, Transporter-22, Q4 2027, 72 Satelliten, ab 2028/bis 2032, >100 Satelliten/450 Kunden (EnduroSat 23.12.); 2,9 Mio. €, Investoren, Bilal-Zitat, ESA 100.000 bis 2030 (EU-Startups); 50 Gbit/s, ESA BIC, Nvidia Inception (DCD 27.11.); DPhi/FRAME S 200 kg/3,4 kW, NET Q4 2027 (EnduroSat 29.12.) bestätigt. Korrigiert: Markileva-Zitat stammt aus der NeuralSat-Mitteilung (23.12.), nicht aus der DPhi-Mitteilung – Zuordnung ergänzt; „Im Juni 43 Mio. € für 17.500-m²-Fabrik“ nicht belegt (43 Mio. € war Mai 2025) → 205 Mio. USD (ca. 178 Mio. €) im Herbst 2026 laut Capital; Einhorn-Angabe als private Bewertung laut Bloomberg TV BG gekennzeichnet. Hinweis: EnduroSat-Mitteilung nennt Aurélie Bressollette als „Founding CEO“ von NeuralSat, EU-Startups/DCD nennen Mohd Bilal CEO – Text nennt Bilal nur „Mitgründer“.",
+   "img": {
+    "f": "/assets/news/2027-01-02/neuralsat-endurosat-rechenzentrum-im-orbit-wuerzburg-sofia-2027-01-02.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "NASA",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:ISS-38_NanoRacks_CubeSat_Deployment_Iss038e044916.jpg",
+    "alt": {
+     "bg": "Кубсати се отделят от МКС (символна снимка, архив НАСА 2014)",
+     "de": "CubeSats werden von der ISS ausgesetzt (Symbolbild, NASA-Archiv 2014)",
+     "en": "CubeSats deployed from the ISS (symbolic image, NASA archive 2014)"
+    }
+   }
+  },
+  {
+   "id": "dronamics-nasdaq-spac-boersengang-bulgarien-2027-01-02",
+   "s": "business",
+   "bk": "ipo",
+   "time": "07:50",
+   "src": [
+    {
+     "n": "Bloomberg TV България – Dronamics планира експанзия в САЩ и увеличаване на производството в България (29.12.2026)",
+     "u": "https://www.bloombergtv.bg/a/17-v-razvitie/168755-dronamics-planira-ekspanziya-v-sasht-i-uvelichavane-na-proizvodstvoto-v-balgariya"
+    },
+    {
+     "n": "Investor.bg – Листването на Dronamics на Nasdaq – успех за цялата екосистема в България (29.12.2026)",
+     "u": "https://www.investor.bg/a/566-novini-i-analizi/441567-listvaneto-na-dronamics-na-nasdaq-uspeh-za-tsyalata-ekosistema-v-balgariya"
+    },
+    {
+     "n": "SEC – GP-Act III Acquisition Corp., Pressemitteilung zur Fusion mit Dronamics (03.11.2026)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001834526/000121390026115724/ea031085801ex99-1.htm"
+    },
+    {
+     "n": "SEC – GP-Act III Acquisition Corp., Form 8-K: Fristverlängerung und Rückgaben (13.11.2026)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001834526/000121390026119270/ea0311935-8k425_gpact3.htm"
+    },
+    {
+     "n": "The Recursive – Dronamics to go public on Nasdaq through SPAC merger (04.11.2026)",
+     "u": "https://www.therecursive.com/dronamics-to-go-public-on-nasdaq-through-spac-merger-valued-at-500m/"
+    },
+    {
+     "n": "Mediapool – Българска компания се готви за дебют на американската фондова борса (05.11.2026)",
+     "u": "https://www.mediapool.bg/biznes/balgarska-kompaniya-se-gotvi-za-debyut-na-amerikanskata-fondova-borsa/"
+    },
+    {
+     "n": "AIN – Large Cargo Drone Maker Dronamics Floats Its Black Swan on Nasdaq via SPAC (19.11.2026)",
+     "u": "https://www.ainonline.com/aviation-news/defense/2026-11-18/dronamics-floats-its-black-swan-nasdaq-spac"
+    },
+    {
+     "n": "Air Cargo News – Dronamics set to be listed on Nasdaq (09.11.2026)",
+     "u": "https://www.aircargonews.net/business/2026/11/dronamics-set-to-become-public-company/"
+    }
+   ],
+   "bg": {
+    "t": "Dronamics се цели в Nasdaq: българският пионер в карго дроновете пред година на изпитание",
+    "d": "Чрез сливане с компания „черупка“ Dronamics иска през 2027 г. да стане първата компания с български произход на Nasdaq. Парите са предвидени основно за производство в България, но пътят не е сигурен.",
+    "body": [
+     "Софийският разработчик на товарни дронове Dronamics влиза в новата година с амбициозна цел: още през първото полугодие на 2027 г. да бъде листван на американската технологична борса Nasdaq. По данни на компанията това ще е първото листване там на фирма с български произход. Съоснователят Свилен Рангелов подчерта пред Bloomberg TV България на 29 декември, че листването към момента не е гарантирано. „Потенциално листване на Nasdaq би било страхотен успех и за по-цялостната екосистема в България“, каза той. Основната част от набрания капитал ще бъде вложена в увеличаване на производството в България и в навлизане на нови пазари – на първо място в САЩ.",
+     "Dronamics не избира класическо първично публично предлагане, а сливане със SPAC – вече листвана компания „черупка“ без собствен бизнес, която събира пари, за да придобие друга фирма. Партньор е GP-Act III Acquisition Corp., търгувана на Nasdaq от май 2024 г. Според споразумението от 3 ноември Dronamics е оценена на 400 млн. долара преди новото финансиране, а стойността на обединената компания е около 500 млн. долара. Сегашните собственици запазват изцяло дяловете си. Целта е около 100 млн. долара нетно, като след разходите в Dronamics трябва да постъпят поне 25 млн. долара.",
+     "Точно тук е несигурността. Акционерите на SPAC могат да върнат акциите си преди сливането и да си поискат парите – и мнозина го правят. На общото събрание на 12 ноември, на което срокът за сделка беше удължен до 8 май 2027 г., акционери са изтеглили около 6,27 млн. акции за общо около 69,5 млн. долара, сочи задължителното уведомление до Комисията по ценните книжа на САЩ (SEC). В доверителната сметка остават около 30 млн. долара. Още през май 2026 г. оттам са изтекли около 215 млн. долара, пише The Recursive. Останалата част от сумата трябва да дойде от допълнително частно пласиране при инвеститори (PIPE). Освен това сделката трябва да бъде одобрена от акционерите на SPAC и от регулаторите.",
+     "Dronamics е основана през 2014 г. от братята Свилен и Константин Рангелови и се представя като първата лицензирана карго авиокомпания за дронове в Европа. Основният ѝ продукт Black Swan трябва да пренася до 350 кг товар на разстояние до 2500 км и да излита от съществуващи регионални летища. Според Рангелов през 2027 г. компанията иска да започне да генерира приходи от едно или повече направления. Чрез меморандуми и предварителни споразумения Dronamics очаква над 730 самолета да влязат в употреба – документите обаче не са обвързващи. Освен товарите фирмата залага все повече на отбраната: през ноември Black Swan полетя с радар за ранно предупреждение на германския концерн Hensoldt.",
+     "Контекст: Dronamics е по-тясно свързана с Германия, отколкото подсказва седалището ѝ. Логистичната група Hellmann Worldwide Logistics от Оснабрюк е подписала обвързващо споразумение, според което трябва да осигури поне 30% от световния товарен капацитет на Dronamics. С Hensoldt компанията разработва безпилотна платформа за ранно предупреждение – споразумението е подписано през февруари в кулоарите на Мюнхенската конференция по сигурността. За България стъпката би била сигнал: според Рангелов почти всички служители и инвестициите от десетки милиони долари през годините са в страната. Още през 2021 г. дружеството Dronamics Capital набра до около 5,87 млн. лв. на пазара BEAM на Българската фондова борса при търсене почти 4,5 пъти над предлагането. Шансовете: капитал за производство и работни места, видимост за българския технологичен сектор. Рисковете: много компании, листвани чрез SPAC, се представиха слабо на борсата през последните години, бизнесът все още почти не е изпитан на пазара, а разрешенията за безпилотни товарни полети остават препятствие. Това не е инвестиционна препоръка.",
+     "Следващата стъпка е GP-Act III да подаде в SEC регистрационния документ с проспекта – към средата на ноември той все още не е бил внесен. Едва след това акционерите могат да гласуват. Срокът изтича на 8 май; ако сливането не се осъществи дотогава и срокът не бъде удължен отново, компанията „черупка“ трябва да бъде ликвидирана и да върне парите на акционерите."
+    ]
+   },
+   "de": {
+    "t": "Dronamics will an die Nasdaq: Bulgariens Frachtdrohnen-Pionier vor dem Härtetest",
+    "d": "Über die Fusion mit einem Börsenmantel will Dronamics 2027 als erste Firma bulgarischer Herkunft an die Nasdaq. Das Geld soll vor allem in die Fertigung in Bulgarien fließen – doch gesichert ist der Weg nicht.",
+    "body": [
+     "Der Sofioter Frachtdrohnen-Entwickler Dronamics geht mit einem ehrgeizigen Ziel ins neue Jahr: Noch im ersten Halbjahr 2027 will er an der US-Technologiebörse Nasdaq notiert sein. Es wäre nach Unternehmensangaben die erste Notierung einer Firma bulgarischer Herkunft dort. Garantiert sei der Börsengang derzeit nicht, räumte Mitgründer Swilen Rangelow am 29. Dezember im Sender Bloomberg TV Bulgaria ein. Gelinge er, wäre das aus seiner Sicht mehr als ein Firmenereignis: Eine Notierung an der Nasdaq „wäre ein großartiger Erfolg auch für das gesamte Ökosystem in Bulgarien“. Der Großteil des eingeworbenen Kapitals soll nach Rangelows Worten in den Ausbau der Produktion in Bulgarien und in neue Märkte fließen, allen voran die USA.",
+     "Dronamics wählt nicht den klassischen Börsengang, sondern die Fusion mit einer SPAC – einer bereits notierten Mantelgesellschaft ohne eigenes Geschäft, die Geld einsammelt, um damit ein Unternehmen zu übernehmen. Partner ist GP-Act III Acquisition Corp., seit Mai 2024 an der Nasdaq gelistet. Laut der Vereinbarung vom 3. November wird Dronamics vor der neuen Finanzierung mit 400 Millionen US-Dollar bewertet, der Unternehmenswert der fusionierten Gesellschaft liegt rechnerisch bei rund 500 Millionen Dollar. Die bisherigen Eigentümer sollen ihre Anteile vollständig behalten. Angestrebt sind rund 100 Millionen Dollar netto; mindestens 25 Millionen Dollar müssen nach Abzug der Kosten bei Dronamics ankommen.",
+     "Genau hier liegt die Unsicherheit. Die Anleger einer SPAC dürfen ihre Aktien vor einer Fusion zurückgeben und ihr Geld zurückverlangen – und viele tun das. Auf der Hauptversammlung am 12. November, die die Frist für eine Übernahme bis zum 8. Mai 2027 verlängerte, lösten Aktionäre laut Pflichtmitteilung an die US-Börsenaufsicht SEC rund 6,27 Millionen Aktien für zusammen etwa 69,5 Millionen Dollar ein. Auf dem Treuhandkonto blieben rund 30 Millionen Dollar. Bereits im Mai 2026 waren laut dem Fachportal The Recursive rund 215 Millionen Dollar abgeflossen. Der Rest muss deshalb über eine zusätzliche Privatplatzierung bei Investoren (PIPE) kommen. Zudem müssen die SPAC-Aktionäre und die Behörden der Fusion noch zustimmen.",
+     "Dronamics wurde 2014 von den Brüdern Swilen und Konstantin Rangelow gegründet und bezeichnet sich als erste lizenzierte Frachtdrohnen-Fluggesellschaft Europas. Das Kernprodukt Black Swan soll bis zu 350 Kilogramm Fracht über bis zu 2.500 Kilometer befördern und von bestehenden Regionalflughäfen aus starten. Erste Umsätze in einem oder mehreren Geschäftsfeldern will das Unternehmen laut Rangelow 2027 erzielen. Über Absichtserklärungen und Vorverträge rechnet Dronamics mit mehr als 730 Flugzeugen im Einsatz – verbindlich ist das nicht. Neben der Fracht setzt die Firma zunehmend auf Verteidigung: Im November flog die Black Swan mit einem Frühwarnradar des deutschen Elektronikkonzerns Hensoldt.",
+     "Einordnung: Mit Deutschland ist Dronamics enger verflochten, als der Firmensitz vermuten lässt. Der Osnabrücker Logistikkonzern Hellmann Worldwide Logistics soll nach einer verbindlichen Kooperationsvereinbarung mindestens 30 Prozent der weltweiten Frachtkapazität von Dronamics beisteuern. Mit Hensoldt entsteht eine unbemannte Frühwarnplattform, vereinbart im Februar am Rande der Münchner Sicherheitskonferenz. Für Bulgarien wäre der Schritt ein Signal: Fast alle Beschäftigten und die über Jahre investierten zweistelligen Millionenbeträge sind nach Rangelows Angaben im Land. Schon 2021 sammelte die Gesellschaft Dronamics Capital im Wachstumssegment BEAM der Börse Sofia bis zu rund 5,87 Millionen Lewa ein, bei fast 4,5-facher Nachfrage. Die Chancen: Kapital für Fertigung und Arbeitsplätze, Sichtbarkeit für die bulgarische Technologiebranche. Die Risiken: Viele über SPACs gelistete Firmen haben sich an der Börse in den vergangenen Jahren schwach entwickelt, das Geschäft ist am Markt kaum erprobt, und die Zulassung unbemannter Frachtflüge bleibt eine Hürde. Dies ist keine Anlageempfehlung.",
+     "Als Nächstes muss GP-Act III die Registrierungsunterlagen samt Prospekt bei der SEC einreichen – Mitte November lagen sie laut Pflichtmitteilung noch nicht vor. Erst danach können die Aktionäre abstimmen. Die Frist läuft am 8. Mai ab; gelingt die Fusion bis dahin nicht und wird die Frist nicht erneut verlängert, müsste die Mantelgesellschaft abgewickelt werden und den Aktionären ihr Geld zurückzahlen."
+    ]
+   },
+   "en": {
+    "t": "Dronamics eyes Nasdaq: Bulgaria's cargo drone pioneer faces its test year",
+    "d": "Through a merger with a blank-cheque company, Dronamics aims to become the first company of Bulgarian origin on Nasdaq in 2027. The money is earmarked mainly for production in Bulgaria – but the path is far from certain.",
+    "body": [
+     "Sofia-based cargo drone developer Dronamics enters the new year with an ambitious goal: to be listed on the US technology exchange Nasdaq in the first half of 2027. According to the company, it would be the first listing there of a firm of Bulgarian origin. Co-founder Svilen Rangelov acknowledged on Bloomberg TV Bulgaria on 29 December that the listing is not guaranteed at this point. If it happens, he sees it as more than a corporate milestone: a Nasdaq listing \"would be a great success for the wider ecosystem in Bulgaria as well\". Most of the capital raised, Rangelov said, would go into expanding production in Bulgaria and entering new markets, above all the United States.",
+     "Rather than a classic initial public offering, Dronamics is merging with a SPAC – a listed shell company with no business of its own that raises money in order to acquire a company. Its partner is GP-Act III Acquisition Corp., listed on Nasdaq since May 2024. Under the agreement signed on 3 November, Dronamics is valued at $400 million before new financing, giving the combined company an implied enterprise value of about $500 million. Existing owners are to keep all of their shares. The target is around $100 million in net proceeds, with at least $25 million required to reach Dronamics after costs.",
+     "That is where the uncertainty lies. SPAC investors can hand back their shares before a merger and reclaim their money – and many do. At a shareholder meeting on 12 November that extended the deadline for a deal to 8 May 2027, investors redeemed about 6.27 million shares worth roughly $69.5 million in total, according to a filing with the US Securities and Exchange Commission (SEC). About $30 million remained in the trust account. In May 2026, around $215 million had already been withdrawn, The Recursive reported. The rest of the money therefore has to come from an additional private placement with investors (PIPE). SPAC shareholders and regulators also still have to approve the merger.",
+     "Dronamics was founded in 2014 by brothers Svilen and Konstantin Rangelov and describes itself as Europe's first licensed cargo drone airline. Its core product, the Black Swan, is designed to carry up to 350 kilograms of freight over as much as 2,500 kilometres, operating from existing regional airports. Rangelov said the company aims to start generating revenue from one or more of its business lines in 2027. Through memoranda of understanding and preliminary agreements, Dronamics expects more than 730 aircraft to enter service – none of which is binding. Beyond cargo, the company is increasingly targeting defence: in November the Black Swan flew with an airborne early-warning radar from German electronics group Hensoldt.",
+     "Context: Dronamics is more closely tied to Germany than its headquarters suggests. Osnabrück-based logistics group Hellmann Worldwide Logistics is set, under a binding cooperation agreement, to contribute at least 30 per cent of Dronamics' global cargo capacity. With Hensoldt, the company is developing an unmanned early-warning platform, agreed in February on the sidelines of the Munich Security Conference. For Bulgaria, the move would send a signal: almost all employees and the tens of millions of dollars invested over the years are in the country, according to Rangelov. As early as 2021, Dronamics Capital raised up to about 5.87 million leva on the BEAM growth segment of the Bulgarian Stock Exchange, with demand almost 4.5 times the shares on offer. The opportunities: capital for manufacturing and jobs, and visibility for Bulgaria's tech sector. The risks: many companies listed via SPACs have performed poorly on the stock market in recent years, the business is largely untested commercially, and approval for unmanned cargo flights remains a hurdle. This is not investment advice.",
+     "Next, GP-Act III has to file its registration statement and prospectus with the SEC – as of mid-November it had not yet been submitted, according to the filing. Only then can shareholders vote. The deadline expires on 8 May; if the merger is not completed by then and the deadline is not extended again, the shell company would have to wind up and return shareholders' money."
+    ]
+   },
+   "notes": "Faktencheck 2.1.2027: Bewertung 400 Mio./EV ca. 500 Mio. USD, 100 % Rollover, ca. 100 Mio. netto, mind. 25 Mio., Gründung 2014, >730 Flugzeuge (MOUs/LOIs), „erste lizenzierte Frachtdrohnen-Airline Europas“ (SEC-PM 3.11.); HV 12.11., Frist 8.5.2027, 6.266.194 Aktien/ca. 69,53 Mio. USD, Trust ca. 30,04 Mio., Registrierung nicht eingereicht (8-K); GP-Act III seit Mai 2024 an der Nasdaq, ca. 215 Mio. USD Rückgaben im Mai (The Recursive); erste Firma bulgarischer Herkunft an der Nasdaq (The Recursive, Mediapool); 350 kg/2.500 km (Mediapool); Hellmann „binding cooperation agreement“, mind. 30 % (Air Cargo News); Hensoldt-Radarflug (AIN, Mitteilung 10.11.); Hensoldt-Vereinbarung Februar am Rande der MSC (Bloomberg TV BG, Erzähltext); BEAM 2021: 5,87 Mio. Lewa, 4,5-fach überzeichnet (Elana, Capital). Rangelow-Zitat BG wörtlich bestätigt: „Потенциално листване на Nasdaq би било страхотен успех и за по-цялостната екосистема в България.“ Keine Korrekturen nötig.",
+   "img": {
+    "f": "/assets/news/2027-01-02/dronamics-nasdaq-spac-boersengang-bulgarien-2027-01-02.webp",
+    "w": 1200,
+    "h": 675,
+    "art": "David Merrett from Daventry, England",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dronamics_Delivery_Drone_(53876861827).jpg",
+    "alt": {
+     "bg": "Товарен дрон на Dronamics на Goodwood Festival of Speed (архивна снимка)",
+     "de": "Frachtdrohne von Dronamics beim Goodwood Festival of Speed (Archivbild)",
+     "en": "Dronamics cargo drone at the Goodwood Festival of Speed (archive image)"
+    }
+   }
+  }
+ ]
+}
