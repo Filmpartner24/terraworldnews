@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # immer die neueste Merkliste (Nedy 02.01.2027: wartende Läufe hatten einen alten Stand → YouTube-Videos doppelt)
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Werkzeuge (ffmpeg ohne apt, Nedy 24.12.2026 – apt-get hing 20 Minuten)
