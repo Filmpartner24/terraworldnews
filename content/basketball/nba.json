@@ -8,7 +8,7 @@
   "tr": "NBA"
  },
  "season": "2026/27",
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "tables": [
   {
    "name": {
@@ -22,21 +22,21 @@
    "rows": [
     {
      "team": "Boston Celtics",
-     "w": 25,
+     "w": 26,
      "l": 8
     },
     {
      "team": "Philadelphia 76ers",
-     "w": 22,
+     "w": 23,
      "l": 12
     },
     {
-     "team": "Atlanta Hawks",
-     "w": 20,
+     "team": "Detroit Pistons",
+     "w": 21,
      "l": 13
     },
     {
-     "team": "Detroit Pistons",
+     "team": "Atlanta Hawks",
      "w": 20,
      "l": 13
     },
@@ -48,7 +48,7 @@
     {
      "team": "Orlando Magic",
      "w": 18,
-     "l": 15
+     "l": 16
     },
     {
      "team": "New York Knicks",
@@ -66,12 +66,12 @@
      "l": 19
     },
     {
-     "team": "Charlotte Hornets",
-     "w": 14,
+     "team": "Toronto Raptors",
+     "w": 15,
      "l": 19
     },
     {
-     "team": "Toronto Raptors",
+     "team": "Charlotte Hornets",
      "w": 14,
      "l": 19
     },
@@ -88,12 +88,12 @@
     {
      "team": "Washington Wizards",
      "w": 12,
-     "l": 22
+     "l": 23
     },
     {
      "team": "Milwaukee Bucks",
      "w": 5,
-     "l": 30
+     "l": 31
     }
    ]
   },
@@ -109,7 +109,7 @@
    "rows": [
     {
      "team": "San Antonio Spurs",
-     "w": 30,
+     "w": 31,
      "l": 6
     },
     {
@@ -118,14 +118,14 @@
      "l": 8
     },
     {
-     "team": "Houston Rockets",
-     "w": 22,
+     "team": "Dallas Mavericks",
+     "w": 21,
      "l": 11
     },
     {
-     "team": "Dallas Mavericks",
-     "w": 20,
-     "l": 11
+     "team": "Houston Rockets",
+     "w": 22,
+     "l": 12
     },
     {
      "team": "Minnesota Timberwolves",
@@ -165,7 +165,7 @@
     {
      "team": "Utah Jazz",
      "w": 9,
-     "l": 25
+     "l": 26
     },
     {
      "team": "New Orleans Pelicans",
@@ -175,7 +175,7 @@
     {
      "team": "LA Clippers",
      "w": 6,
-     "l": 27
+     "l": 28
     },
     {
      "team": "Sacramento Kings",
@@ -186,6 +186,60 @@
   }
  ],
  "matches": [
+  {
+   "t1": "Washington Wizards",
+   "t2": "San Antonio Spurs",
+   "date": "2027-01-01",
+   "ft": [
+    101,
+    120
+   ]
+  },
+  {
+   "t1": "Detroit Pistons",
+   "t2": "Orlando Magic",
+   "date": "2027-01-01",
+   "ft": [
+    119,
+    104
+   ]
+  },
+  {
+   "t1": "Milwaukee Bucks",
+   "t2": "Philadelphia 76ers",
+   "date": "2027-01-01",
+   "ft": [
+    101,
+    113
+   ]
+  },
+  {
+   "t1": "Houston Rockets",
+   "t2": "Dallas Mavericks",
+   "date": "2027-01-01",
+   "ft": [
+    104,
+    114
+   ]
+  },
+  {
+   "t1": "Toronto Raptors",
+   "t2": "LA Clippers",
+   "date": "2027-01-01",
+   "ft": [
+    130,
+    95
+   ]
+  },
+  {
+   "t1": "Utah Jazz",
+   "t2": "Boston Celtics",
+   "date": "2027-01-01",
+   "ft": [
+    107,
+    121
+   ]
+  },
   {
    "t1": "Charlotte Hornets",
    "t2": "San Antonio Spurs",
@@ -221,90 +275,36 @@
     114,
     109
    ]
-  },
-  {
-   "t1": "Golden State Warriors",
-   "t2": "Houston Rockets",
-   "date": "2026-12-30",
-   "ft": [
-    106,
-    105
-   ]
-  },
-  {
-   "t1": "Utah Jazz",
-   "t2": "New York Knicks",
-   "date": "2026-12-30",
-   "ft": [
-    111,
-    115
-   ]
-  },
-  {
-   "t1": "Phoenix Suns",
-   "t2": "Philadelphia 76ers",
-   "date": "2026-12-30",
-   "ft": [
-    123,
-    117
-   ]
-  },
-  {
-   "t1": "Chicago Bulls",
-   "t2": "Boston Celtics",
-   "date": "2026-12-30",
-   "ft": [
-    100,
-    115
-   ]
-  },
-  {
-   "t1": "Toronto Raptors",
-   "t2": "Washington Wizards",
-   "date": "2026-12-30",
-   "ft": [
-    113,
-    100
-   ]
-  },
-  {
-   "t1": "Detroit Pistons",
-   "t2": "New Orleans Pelicans",
-   "date": "2026-12-30",
-   "ft": [
-    115,
-    97
-   ]
   }
  ],
  "src": [
   {
-   "n": "ESPN – NBA Standings 2026-27 (Stand nach dem 31.12.2026)",
-   "u": "https://www.espn.ph/nba/standings"
+   "n": "ESPN – NBA Standings 2026-27 (abgerufen 02.01.2027, ergänzt um die Ergebnisse vom 01.01.2027)",
+   "u": "https://www.espn.com/nba/table"
   },
   {
-   "n": "NBA.com – Spurs vs. Hornets, Final 115:93 (31.12.2026)",
-   "u": "https://www.nba.com/hornets/game/0022600477-spurs-vs-hornets-charlotte-nc-12-31-2026"
+   "n": "ESPN/AP – 76ers 113:101 bei den Bucks (01.01.2027)",
+   "u": "https://www.espn.com/nba/recap/_/gameId/401910238"
   },
   {
-   "n": "Sports Radio Service – Kings fall to Nets 129-105 on New Year’s Eve (31.12.2026)",
-   "u": "https://sportsradioservice.com/2026/12/31/kings-suffer-another-blowout-loss-fall-to-nets-129-105-on-new-years-eve/"
+   "n": "ESPN/AP – Spurs 120:101 bei den Wizards (01.01.2027)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910235"
   },
   {
-   "n": "ESPN/AP – Suns 121-102 Knicks (31.12.2026)",
-   "u": "https://www.espn.com/nba/recap?gameId=401910234"
+   "n": "ESPN/AP – Mavericks 114:104 bei den Rockets (01.01.2027)",
+   "u": "https://www.espn.com/nba/recap?gameId=401910239"
   },
   {
-   "n": "ESPN (PH) – NBA Scoreboard mit Ergebnissen vom 30./31.12.2026",
-   "u": "https://www.espn.ph/nba/scoreboard"
+   "n": "AP/WRAL – Pistons 119:104 gegen Magic (02.01.2027)",
+   "u": "https://www.wral.com/news/ap/5dd20-daniss-jenkins-leads-balanced-scoring-for-pistons-in-119-104-win-over-magic/"
   },
   {
-   "n": "TheBasketballScores – NBA 30.12.2026 (Ergebnisse)",
-   "u": "https://thebasketballscores.com/en/nba/2026-12-30"
+   "n": "NBA.com – Game Recap: Raptors 130, Clippers 95 (01.01.2027)",
+   "u": "https://www.nba.com/watch/video/game-recap-raptors-130-clippers-95-jan-1?plsrc=nba&collection=2026-27-game-recaps"
   },
   {
-   "n": "uxscoreboard – NBA Scores 30.12.2026",
-   "u": "https://uxscoreboard.com/nba/scores/2026-12-30"
+   "n": "ESPN – Celtics 121:107 bei den Jazz (01.01.2027)",
+   "u": "https://www.espn.com/nba/recap/_/gameId/401910240"
   }
  ],
  "img": {
