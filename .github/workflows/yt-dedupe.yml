@@ -1,0 +1,17 @@
+name: Einmalig – doppelte YouTube-Shorts löschen (Nedy 02.01.2027)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dedupe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q upload-post requests
+      - env:
+          UPLOADPOST_API_KEY: ${{ secrets.UPLOADPOST_API_KEY }}
+        run: python3 tools/yt_dedupe.py
